@@ -1,0 +1,199 @@
+//! gunsmith — the fleet skill/agent-card manager.
+//!
+//! Three surfaces over one library (dual-usability):
+//! - bare `gunsmith` (or `gunsmith serve`): the rmcp MCP
+//!   server on stdio, modern era only (2026-07-28); sessions
+//!   open with `server/discover`, legacy `initialize` contact
+//!   is refused at the era guard with `-32022`.
+//! - `gunsmith census | verify <member> | regenerate <member>
+//!   | skills | skill-verify <skill> | drift [--live]`: the
+//!   CLI, printing the same JSON the tools return.
+//! - `gunsmith tui`: the ratatui roll-call.
+//!
+//! Fleet roots resolve from the environment (see
+//! `gunsmith::Config`) or flags: `--opt-root`, `--manifest`,
+//! `--skills-root` (repeatable), `--mirror-root` (repeatable).
+
+#![forbid(unsafe_code)]
+
+use std::process::ExitCode;
+use std::sync::Arc;
+
+use rmcp::ServiceExt;
+use rmcp::transport::async_rw::AsyncRwTransport;
+use tokio::sync::Mutex;
+
+use gunsmith::guard;
+use gunsmith::ops;
+use gunsmith::server;
+use gunsmith::Config;
+
+const DUPLEX_BUFFER_BYTES: usize = 1024 * 1024;
+
+fn main() -> ExitCode {
+    let argv: Vec<String> = std::env::args().skip(1).collect();
+    let mut cfg = Config::from_env();
+    let mut rest: Vec<String> = Vec::new();
+    let mut i = 0;
+    while i < argv.len() {
+        match argv[i].as_str() {
+            "--opt-root" => {
+                i += 1;
+                let Some(v) = argv.get(i) else {
+                    return usage_fail("--opt-root needs a value");
+                };
+                cfg.opt_root = v.into();
+            }
+            "--manifest" => {
+                i += 1;
+                let Some(v) = argv.get(i) else {
+                    return usage_fail("--manifest needs a value");
+                };
+                cfg.manifest_path = v.into();
+            }
+            "--skills-root" => {
+                i += 1;
+                let Some(v) = argv.get(i) else {
+                    return usage_fail("--skills-root needs a value");
+                };
+                cfg.skills_roots.push(v.into());
+            }
+            "--mirror-root" => {
+                i += 1;
+                let Some(v) = argv.get(i) else {
+                    return usage_fail("--mirror-root needs a value");
+                };
+                cfg.mirror_roots.push(v.into());
+            }
+            other => rest.push(other.to_string()),
+        }
+        i += 1;
+    }
+
+    match rest.first().map(String::as_str) {
+        None | Some("serve") => serve(cfg),
+        Some("tui") => match gunsmith::tui::run(cfg) {
+            Ok(()) => ExitCode::SUCCESS,
+            Err(e) => {
+                eprintln!("gunsmith tui: {e}");
+                ExitCode::FAILURE
+            }
+        },
+        Some(cmd) => cli(cfg, cmd, &rest[1..]),
+    }
+}
+
+fn usage_fail(message: &str) -> ExitCode {
+    eprintln!("gunsmith: {message}");
+    eprintln!(
+        "usage: gunsmith [--opt-root D] [--manifest F] [--skills-root D] [--mirror-root D] \
+         [serve | tui | census | verify <member> | regenerate <member> | skills | \
+         skill-verify <skill> | drift [--live]]"
+    );
+    ExitCode::from(2)
+}
+
+fn cli(cfg: Config, cmd: &str, args: &[String]) -> ExitCode {
+    let result = match cmd {
+        "census" => ops::fleet_census(&cfg),
+        "verify" => match args.first() {
+            Some(member) => ops::card_verify(&cfg, &serde_json::json!({"member": member})),
+            None => return usage_fail("verify needs a member name"),
+        },
+        "regenerate" => match args.first() {
+            Some(member) => ops::card_regenerate(&cfg, &serde_json::json!({"member": member})),
+            None => return usage_fail("regenerate needs a member name"),
+        },
+        "skills" => ops::skill_census(&cfg),
+        "skill-verify" => match args.first() {
+            Some(skill) => ops::skill_verify(&cfg, &serde_json::json!({"skill": skill})),
+            None => return usage_fail("skill-verify needs a skill name"),
+        },
+        "drift" => {
+            let live = args.iter().any(|a| a == "--live");
+            ops::drift_report(&cfg, &serde_json::json!({"live": live}))
+        }
+        other => return usage_fail(&format!("unknown command: {other}")),
+    };
+    match result {
+        Ok(payload) => {
+            println!(
+                "{}",
+                serde_json::to_string_pretty(&payload).unwrap_or_default()
+            );
+            ExitCode::SUCCESS
+        }
+        Err(failure) => {
+            eprintln!(
+                "{}",
+                serde_json::json!({"error": {"code": failure.code, "message": failure.message}})
+            );
+            ExitCode::FAILURE
+        }
+    }
+}
+
+/// Wire the serve loop: the era guard owns stdio, the SDK
+/// service sits behind an in-process duplex, and a pump copies
+/// its responses back to stdout (the fleet pattern, as in
+/// boudoir's main).
+fn serve(cfg: Config) -> ExitCode {
+    let runtime = match tokio::runtime::Builder::new_multi_thread()
+        .worker_threads(2)
+        .enable_all()
+        .build()
+    {
+        Ok(runtime) => runtime,
+        Err(e) => {
+            eprintln!("gunsmith: cannot start runtime: {e}");
+            return ExitCode::FAILURE;
+        }
+    };
+    match runtime.block_on(run(cfg)) {
+        Ok(()) => ExitCode::SUCCESS,
+        Err(e) => {
+            eprintln!("gunsmith: serve loop ended: {e}");
+            ExitCode::FAILURE
+        }
+    }
+}
+
+async fn run(cfg: Config) -> std::io::Result<()> {
+    let (client_side, server_side) = tokio::io::duplex(DUPLEX_BUFFER_BYTES);
+    let (server_read, server_write) = tokio::io::split(server_side);
+    let (client_read, client_write) = tokio::io::split(client_side);
+    let stdout: guard::SharedStdout = Arc::new(Mutex::new(tokio::io::stdout()));
+
+    let ordering = guard::Ordering::new();
+    let handler = server::GunsmithServer::new(cfg);
+    let serve = tokio::spawn(async move {
+        let transport = AsyncRwTransport::new_server(server_read, server_write);
+        match handler.serve(transport).await {
+            Ok(running) => running
+                .waiting()
+                .await
+                .map(|_| ())
+                .map_err(|e| std::io::Error::other(e.to_string())),
+            Err(rmcp::service::ServerInitializeError::ConnectionClosed(_)) => Ok(()),
+            Err(e) => Err(std::io::Error::other(e.to_string())),
+        }
+    });
+    let mut pump = tokio::spawn(guard::pump(
+        client_read,
+        Arc::clone(&stdout),
+        Arc::clone(&ordering),
+    ));
+
+    let guard_result = guard::run(tokio::io::stdin(), client_write, stdout, ordering).await;
+    let serve_result = match serve.await {
+        Ok(result) => result,
+        Err(e) => Err(std::io::Error::other(e.to_string())),
+    };
+    if tokio::time::timeout(std::time::Duration::from_secs(2), &mut pump)
+        .await
+        .is_err()
+    {
+        pump.abort();
+    }
+    guard_result.and(serve_result)
+}

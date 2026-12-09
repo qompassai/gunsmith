@@ -1,0 +1,113 @@
+//! gunsmith — the fleet skill/agent-card manager.
+//!
+//! Gunsmith's domain is the fleet itself: the /opt installs on
+//! primo, their agent cards and server manifests, and the skills
+//! that document them. It holds no member state of its own. Its
+//! sources of record are the fleet MANIFEST, each member's
+//! `specs/server.json` + `specs/agent-card.json`, each repo's
+//! layout under the estate repo standard, and the live members
+//! spoken to over MCP with the fleet session discipline.
+//!
+//! Surfaces (dual-usability): an rmcp MCP server (modern era
+//! only, 2026-07-28), a CLI, and a ratatui TUI — all three over
+//! the same library operations in [`ops`].
+
+#![forbid(unsafe_code)]
+
+pub mod card;
+pub mod client;
+pub mod fleet;
+pub mod guard;
+pub mod ops;
+pub mod server;
+pub mod skills;
+pub mod tui;
+
+use std::path::PathBuf;
+
+/// Runtime configuration: where the fleet lives. Every root is
+/// overridable by flag or environment so the same binary runs
+/// against fixture fleets in tests and the real fleet in
+/// production.
+#[derive(Debug, Clone)]
+pub struct Config {
+    /// The /opt root holding one directory per fleet member.
+    pub opt_root: PathBuf,
+    /// The fleet manifest of record (MANIFEST.md).
+    pub manifest_path: PathBuf,
+    /// Mirror roots holding member repos (`~/.GH/Qompass`,
+    /// `~/.GH/NTRanch`).
+    pub mirror_roots: Vec<PathBuf>,
+    /// Skill corpus roots (dirs whose subdirectories are skills).
+    pub skills_roots: Vec<PathBuf>,
+    /// Operator home, for default resolution.
+    pub home: PathBuf,
+}
+
+impl Config {
+    /// Resolve from environment + defaults. Flags are applied by
+    /// the caller after this.
+    pub fn from_env() -> Config {
+        let home = std::env::var("HOME")
+            .map(PathBuf::from)
+            .unwrap_or_else(|_| PathBuf::from("."));
+        let opt_root = std::env::var("GUNSMITH_OPT_ROOT")
+            .map(PathBuf::from)
+            .unwrap_or_else(|_| PathBuf::from("/opt"));
+        let manifest_path = resolve_manifest(&home, &opt_root);
+        let mirror_roots = vec![
+            home.join(".GH").join("Qompass"),
+            home.join(".GH").join("NTRanch"),
+        ];
+        let skills_roots = vec![home.join("workspace").join("custom-skills")];
+        Config {
+            opt_root,
+            manifest_path,
+            mirror_roots,
+            skills_roots,
+            home,
+        }
+    }
+}
+
+/// Manifest resolution order: `$GUNSMITH_MANIFEST`, the installed
+/// copy under the caller's own /opt specs, the estate workspace
+/// of record, a seat copy. First existing path wins; if none
+/// exists the last candidate is returned so the census can
+/// report the manifest as missing rather than guess.
+fn resolve_manifest(home: &std::path::Path, opt_root: &std::path::Path) -> PathBuf {
+    if let Ok(p) = std::env::var("GUNSMITH_MANIFEST")
+        && !p.is_empty()
+    {
+        return PathBuf::from(p);
+    }
+    let candidates = [
+        opt_root.join("gunsmith").join("specs").join("fleet-manifest.md"),
+        home.join("workspace")
+            .join("opt-fleet-install-20261208")
+            .join("MANIFEST.md"),
+        home.join(".local")
+            .join("share")
+            .join("pax")
+            .join("gunsmith")
+            .join("fleet-manifest.md"),
+    ];
+    for c in &candidates {
+        if c.exists() {
+            return c.clone();
+        }
+    }
+    candidates[1].clone()
+}
+
+/// Today's date as `YYYY-MM-DD` (for generatedFrom stamps).
+pub fn today() -> String {
+    std::process::Command::new("date")
+        .arg("+%F")
+        .output()
+        .ok()
+        .and_then(|o| String::from_utf8(o.stdout).ok())
+        .map(|s| s.trim().to_string())
+        .filter(|s| !s.is_empty())
+        .unwrap_or_else(|| "unknown".to_string())
+}

@@ -1,0 +1,21 @@
+[package]
+name = "gunsmith"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "Gunsmith — the fleet skill/agent-card manager: censuses the /opt fleet, verifies each member's agent card against its live tools/list, regenerates cards from the live surface, and censuses skills across the fleet. Modern MCP era only (2026-07-28)."
+repository = "https://github.com/qompassai/gunsmith"
+keywords = ["mcp", "fleet", "agent-card", "skills", "registry"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+# Fleet pin (D-113): one rmcp version across every estate server.
+rmcp = { version = "=3.8.0", default-features = false, features = ["server"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["io-std", "io-util", "macros", "rt-multi-thread", "sync", "time"] }
+ratatui = "0.29"
+crossterm = "0.28"
+
+[lints.clippy]
+all = "warn"

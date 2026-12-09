@@ -95,10 +95,11 @@ pub fn parse_roster(manifest: &str) -> Vec<RosterEntry> {
             }
             continue;
         }
-        if in_closing_table && line.starts_with('|') {
-            if let Some((name, commit)) = parse_table_row(line) {
-                upsert(&mut entries, name, commit, None, true);
-            }
+        if in_closing_table
+            && line.starts_with('|')
+            && let Some((name, commit)) = parse_table_row(line)
+        {
+            upsert(&mut entries, name, commit, None, true);
         }
     }
     // The spine-transcode → spina rename: the old name's /opt home
@@ -171,7 +172,7 @@ fn parse_heading(line: &str) -> Option<(String, Option<String>)> {
         return None;
     }
     let note = rest[raw.len()..]
-        .trim_start_matches(|c| c == '\u{2014}' || c == '-' || c == ':' || c == ' ')
+        .trim_start_matches(['\u{2014}', '-', ':', ' '])
         .trim()
         .to_string();
     Some((name, if note.is_empty() { None } else { Some(note) }))

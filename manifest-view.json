@@ -1,0 +1,2948 @@
+{
+  "generatedFrom": {
+    "sourceCommit": "754cde8",
+    "date": "2026-12-09",
+    "generator": "gunsmith manifest-view"
+  },
+  "counter": "est. tokens = ceil(chars / 4) over compact JSON (CCR study estimator)",
+  "member_count": 45,
+  "probed_count": 16,
+  "totals_probed": {
+    "full_list_tokens": 60845,
+    "index_tokens": 21127
+  },
+  "members": [
+    {
+      "member": "fathom",
+      "pending": false,
+      "tool_count": 10,
+      "budget": {
+        "full_list_tokens": 1935,
+        "index_tokens": 510
+      },
+      "index": [
+        {
+          "display_tokens": 315,
+          "full_tokens": 315,
+          "purpose": "Bind caller-authored reconstruction claims to the subject's retained export: server-computed record digests, subject/export/producer bindings, stored as a verif\u2026",
+          "server": "fathom",
+          "tool": "build_reconstruction_obligation_ledger"
+        },
+        {
+          "display_tokens": 105,
+          "full_tokens": 105,
+          "purpose": "Compare two artifacts: identity, sizes, and byte equality",
+          "server": "fathom",
+          "tool": "compare_artifacts"
+        },
+        {
+          "display_tokens": 130,
+          "full_tokens": 130,
+          "purpose": "Delete one stored reconstruction proof for a subject (operator verb)",
+          "server": "fathom",
+          "tool": "delete_reconstruction_proof"
+        },
+        {
+          "display_tokens": 108,
+          "full_tokens": 108,
+          "purpose": "Package evidence envelopes into a digest-sealed bundle",
+          "server": "fathom",
+          "tool": "export_evidence_bundle"
+        },
+        {
+          "display_tokens": 143,
+          "full_tokens": 151,
+          "purpose": "Run the GGUF intake gate (the pinned gguf-radar) over one artefact: a fail-closed PASS / SUSPICIOUS / FAIL / ERROR verdict with the gate's per-file report; stat\u2026",
+          "server": "fathom",
+          "tool": "scan_gguf_artifact"
+        },
+        {
+          "display_tokens": 172,
+          "full_tokens": 187,
+          "purpose": "Run the model-artefact intake gate (model_gate.py, the standing gate of record) over one artefact: static analysis only, GGUF inputs deferred to gguf-radar; a f\u2026",
+          "server": "fathom",
+          "tool": "scan_model_artifact"
+        },
+        {
+          "display_tokens": 87,
+          "full_tokens": 87,
+          "purpose": "Server identity, catalog digest, and tool availability",
+          "server": "fathom",
+          "tool": "session_info"
+        },
+        {
+          "display_tokens": 411,
+          "full_tokens": 504,
+          "purpose": "Write, validate, or diff a fathom-spec/1 spec record (rebuild lane R11).",
+          "server": "fathom",
+          "tool": "spec_record"
+        },
+        {
+          "display_tokens": 100,
+          "full_tokens": 100,
+          "purpose": "Verify a bundle's digest and re-hash its subjects",
+          "server": "fathom",
+          "tool": "verify_evidence_bundle"
+        },
+        {
+          "display_tokens": 249,
+          "full_tokens": 247,
+          "purpose": "Re-check a stored or inline reconstruction proof against the subject and the retained export: per-claim outcomes and an aggregate verdict, computed fresh on eve\u2026",
+          "server": "fathom",
+          "tool": "verify_reconstruction_proof"
+        }
+      ]
+    },
+    {
+      "member": "spina",
+      "pending": true,
+      "reason": "GUN-LIVE-FAILED: spina: spawn spina: No such file or directory (os error 2) (spawn-failed)"
+    },
+    {
+      "member": "torogao",
+      "pending": false,
+      "tool_count": 76,
+      "budget": {
+        "full_list_tokens": 14616,
+        "index_tokens": 4413
+      },
+      "index": [
+        {
+          "display_tokens": 191,
+          "full_tokens": 193,
+          "purpose": "Would rewrite a project file to repair validation findings automatically.",
+          "server": "torogao",
+          "tool": "apply-fixes"
+        },
+        {
+          "display_tokens": 206,
+          "full_tokens": 206,
+          "purpose": "Runs the deterministic physics preview with a stored expression state and/or stage variant applied as an input layer.",
+          "server": "torogao",
+          "tool": "apply-state"
+        },
+        {
+          "display_tokens": 296,
+          "full_tokens": 308,
+          "purpose": "Validate an attack/1 record document against the combat-data crate: parse + shape validation, plus binding validation when any registry argument (clip_ids, coll\u2026",
+          "server": "torogao",
+          "tool": "attack_record_validate"
+        },
+        {
+          "display_tokens": 225,
+          "full_tokens": 225,
+          "purpose": "Bakes a WAV file's amplitude envelope (house attack/release follower constants) into a torogao-curves/1 document that drives parameters.",
+          "server": "torogao",
+          "tool": "audio-bake"
+        },
+        {
+          "display_tokens": 219,
+          "full_tokens": 234,
+          "purpose": "Renders a recipe deterministically to a 48 kHz 24-bit WAV master normalized to the loudness standard, plus a manifest (recipe hash, seed, engine, measured loudn\u2026",
+          "server": "torogao",
+          "tool": "audio-render"
+        },
+        {
+          "display_tokens": 139,
+          "full_tokens": 139,
+          "purpose": "Checks a torogao-audio-recipe/1 document against the recipe schema and returns findings with stable TG-AUDIO- codes.",
+          "server": "torogao",
+          "tool": "audio-validate"
+        },
+        {
+          "display_tokens": 180,
+          "full_tokens": 206,
+          "purpose": "Defines and validates a torogao-awareness-meter/1 document: a leveled suspicion meter (cap, per-level threshold and duration, thresholds strictly increasing) pl\u2026",
+          "server": "torogao",
+          "tool": "awareness-meter-define"
+        },
+        {
+          "display_tokens": 191,
+          "full_tokens": 208,
+          "purpose": "Run the battle/1 algebra evaluators over one case table (statblock_cases, recovery_cases, judge_cases, or frame_sim_cases with the frame_rows companion) and ret\u2026",
+          "server": "torogao",
+          "tool": "battle_evaluate"
+        },
+        {
+          "display_tokens": 282,
+          "full_tokens": 302,
+          "purpose": "Parse and validate one battle/1 table (shared-core battle spec, bundled by torogao) against the spec's validators; companion tables (skills, buffs, frame_rows) \u2026",
+          "server": "torogao",
+          "tool": "battle_table_validate"
+        },
+        {
+          "display_tokens": 160,
+          "full_tokens": 162,
+          "purpose": "Run the conversation-graph/1.0 spec validator (bundled by torogao) over one graph document; returns {valid, refusals} with the spec's CG-* codes in the spec's p\u2026",
+          "server": "torogao",
+          "tool": "conversation_graph_validate"
+        },
+        {
+          "display_tokens": 203,
+          "full_tokens": 250,
+          "purpose": "Run the conversation-graph/1.0 deterministic walker (10,000-step bound) over one graph document under a walk script ({steps, language?}); returns the canonical \u2026",
+          "server": "torogao",
+          "tool": "conversation_graph_walk"
+        },
+        {
+          "display_tokens": 260,
+          "full_tokens": 265,
+          "purpose": "The Character Creator, headless: lane pack + base template + presets + a character record (consent validated against the pack's model) become a NEW project carr\u2026",
+          "server": "torogao",
+          "tool": "create-character"
+        },
+        {
+          "display_tokens": 168,
+          "full_tokens": 179,
+          "purpose": "Defines and validates a torogao-durability/1 document: per-part equipment durability values, each with a break threshold in (0, durability].",
+          "server": "torogao",
+          "tool": "durability-define"
+        },
+        {
+          "display_tokens": 204,
+          "full_tokens": 204,
+          "purpose": "Compiles a torogao-effects/1 stack against a project's live parameters into a torogao-effects-manifest/1.",
+          "server": "torogao",
+          "tool": "effects-compile"
+        },
+        {
+          "display_tokens": 149,
+          "full_tokens": 149,
+          "purpose": "Validates a torogao-effects/1 stack; with a project, dashboard bindings resolve against its live parameters.",
+          "server": "torogao",
+          "tool": "effects-validate"
+        },
+        {
+          "display_tokens": 166,
+          "full_tokens": 178,
+          "purpose": "Parse, validate, and deterministically simulate a wave/1 encounter, returning the census text (event trace + spawn census) exactly as the wave1 CLI prints it, w\u2026",
+          "server": "torogao",
+          "tool": "encounter_wave_census"
+        },
+        {
+          "display_tokens": 168,
+          "full_tokens": 180,
+          "purpose": "Parse a wave/1 document and return its canonical form, with byte_identical reporting whether the input already was the canonical bytes (the CLI encodes a mismat\u2026",
+          "server": "torogao",
+          "tool": "encounter_wave_roundtrip"
+        },
+        {
+          "display_tokens": 168,
+          "full_tokens": 185,
+          "purpose": "Parse and validate a wave/1 encounter document against the ratified format rules (roster/flag references, mode rules, the boss-placement rule).",
+          "server": "torogao",
+          "tool": "encounter_wave_validate"
+        },
+        {
+          "display_tokens": 169,
+          "full_tokens": 188,
+          "purpose": "Defines and validates a torogao-escape-gauge/1 document: an alternating-input (left/right) escape gauge with a per-press gain, a per-tick decay, and an escape t\u2026",
+          "server": "torogao",
+          "tool": "escape-gauge-define"
+        },
+        {
+          "display_tokens": 222,
+          "full_tokens": 222,
+          "purpose": "Validates an event spec against the project's animations (unknown motion / beyond duration refuse, typed) and writes a NEW project file carrying the events.",
+          "server": "torogao",
+          "tool": "events-author"
+        },
+        {
+          "display_tokens": 114,
+          "full_tokens": 114,
+          "purpose": "Reads the consumer layer's motionEvents of a project.",
+          "server": "torogao",
+          "tool": "events-list"
+        },
+        {
+          "display_tokens": 213,
+          "full_tokens": 231,
+          "purpose": "Converts a project to the lumen-rig model format, writing the model and a conversion report (mapped / approximated / dropped, every entry reasoned) to the named\u2026",
+          "server": "torogao",
+          "tool": "export-rig"
+        },
+        {
+          "display_tokens": 156,
+          "full_tokens": 156,
+          "purpose": "Checks a project's states against a lane pack's governed expression set; missing names are listed (TG-EXPR-MISSING).",
+          "server": "torogao",
+          "tool": "expression-check"
+        },
+        {
+          "display_tokens": 249,
+          "full_tokens": 249,
+          "purpose": "Runs the deterministic fixed-step fluid simulation for a scene's emitters against the project's EXT hit areas and writes the torogao-fluid/1 landing record.",
+          "server": "torogao",
+          "tool": "fluid-sim"
+        },
+        {
+          "display_tokens": 175,
+          "full_tokens": 184,
+          "purpose": "Defines and validates a torogao-dual-gauge/1 document: exactly two gauges, each advancing and regressing per fixed tick, clamped to [0, 1].",
+          "server": "torogao",
+          "tool": "gauge-define"
+        },
+        {
+          "display_tokens": 167,
+          "full_tokens": 167,
+          "purpose": "Cross-medium governance: every governed expression of the pack must map to morphs the GLB actually has, at weights in [0, 1].",
+          "server": "torogao",
+          "tool": "glb-expression-check"
+        },
+        {
+          "display_tokens": 111,
+          "full_tokens": 111,
+          "purpose": "Reads a GLB container: nodes, meshes, skins, morph targets, animations.",
+          "server": "torogao",
+          "tool": "glb-info"
+        },
+        {
+          "display_tokens": 142,
+          "full_tokens": 142,
+          "purpose": "Resolves one governed expression name to its morph weights from an expression map.",
+          "server": "torogao",
+          "tool": "glb-resolve-expression"
+        },
+        {
+          "display_tokens": 232,
+          "full_tokens": 236,
+          "purpose": "Writes a NEW project file whose consumer layer carries the spec's hit areas; the spec is validated first (unknown part or bad shape refuses the write).",
+          "server": "torogao",
+          "tool": "hitareas-author"
+        },
+        {
+          "display_tokens": 122,
+          "full_tokens": 122,
+          "purpose": "Lists a project's consumer-layer hit areas (names, shapes, part bindings).",
+          "server": "torogao",
+          "tool": "hitareas-list"
+        },
+        {
+          "display_tokens": 129,
+          "full_tokens": 129,
+          "purpose": "Loads an INP/INX project and returns its census: metadata, node tree, parameters, parts, and texture slots.",
+          "server": "torogao",
+          "tool": "inspect"
+        },
+        {
+          "display_tokens": 247,
+          "full_tokens": 248,
+          "purpose": "Instantiates a puppet template plus zero or more physics-chain presets into a NEW INP puppet file at the named output path.",
+          "server": "torogao",
+          "tool": "instantiate-template"
+        },
+        {
+          "display_tokens": 228,
+          "full_tokens": 230,
+          "purpose": "Measures a WAV (RMS, zero-crossing, spectral centroid per 1/60 s frame) and writes a lip-sync PROPOSAL: track, baked curves, and the features behind every event\u2026",
+          "server": "torogao",
+          "tool": "lipsync-analyze"
+        },
+        {
+          "display_tokens": 143,
+          "full_tokens": 143,
+          "purpose": "Lists a project's stored expression states, stage variants, blend shapes, hit areas, tracking claims, and rating meta from its vendor-extension section.",
+          "server": "torogao",
+          "tool": "list-states"
+        },
+        {
+          "display_tokens": 118,
+          "full_tokens": 118,
+          "purpose": "Lists the rig templates and physics-chain presets available for instantiation (base puppets, the six physics presets, and any lane-pack templates).",
+          "server": "torogao",
+          "tool": "list-templates"
+        },
+        {
+          "display_tokens": 146,
+          "full_tokens": 144,
+          "purpose": "Returns a lane pack in full: lane profile, rating rules and stamp contract, consent model, governed expression set, tracking sets, arc ladder, and word-count bo\u2026",
+          "server": "torogao",
+          "tool": "pack-info"
+        },
+        {
+          "display_tokens": 385,
+          "full_tokens": 413,
+          "purpose": "Steps a project's physics at a fixed rate (default 60/s) under a scripted input track and returns every parameter's curve as a canonical torogao-curves/1 docume\u2026",
+          "server": "torogao",
+          "tool": "physics-preview"
+        },
+        {
+          "display_tokens": 214,
+          "full_tokens": 214,
+          "purpose": "Runs the session's full composition (state, variant, controllers, drivers, scene fluids) and returns the snapshot: series, expressions fired, fluid runs.",
+          "server": "torogao",
+          "tool": "playroom-compose"
+        },
+        {
+          "display_tokens": 274,
+          "full_tokens": 274,
+          "purpose": "The Playroom creator tool: creates a character project (create-character machinery) and opens a session on it in one call.",
+          "server": "torogao",
+          "tool": "playroom-create"
+        },
+        {
+          "display_tokens": 251,
+          "full_tokens": 251,
+          "purpose": "Creates a torogao-playroom/1 session for a character: pack, scene, activity, expression state, vocal lane.",
+          "server": "torogao",
+          "tool": "playroom-open"
+        },
+        {
+          "display_tokens": 175,
+          "full_tokens": 173,
+          "purpose": "Sets one session field (scene, activity, expressionState, variant, vocalMode, vocalIntensity, drivers).",
+          "server": "torogao",
+          "tool": "playroom-set"
+        },
+        {
+          "display_tokens": 167,
+          "full_tokens": 167,
+          "purpose": "Applies a named set to a session, validating wardrobe articles and their parts against the character (TG-WARDROBE-UNKNOWN-PART on a missing part).",
+          "server": "torogao",
+          "tool": "prefset-apply"
+        },
+        {
+          "display_tokens": 119,
+          "full_tokens": 119,
+          "purpose": "Lists the named preference sets in the sets directory (Addition S data default).",
+          "server": "torogao",
+          "tool": "prefset-list"
+        },
+        {
+          "display_tokens": 219,
+          "full_tokens": 219,
+          "purpose": "Saves a named torogao-preference-set/1 set \u2014 from a set document or harvested from a session (wardrobe, morphs, appearance, controllers).",
+          "server": "torogao",
+          "tool": "prefset-save"
+        },
+        {
+          "display_tokens": 148,
+          "full_tokens": 146,
+          "purpose": "Reads only the INP container (no puppet load): file size, metadata, payload sections, and texture section summary.",
+          "server": "torogao",
+          "tool": "project-info"
+        },
+        {
+          "display_tokens": 222,
+          "full_tokens": 257,
+          "purpose": "Defines and validates a torogao-puzzle-derive/1 rule set: the expected puzzle state as a pure function of a unit's serial code (prefix bands, digit parity, digi\u2026",
+          "server": "torogao",
+          "tool": "puzzle-derive-define"
+        },
+        {
+          "display_tokens": 137,
+          "full_tokens": 137,
+          "purpose": "Returns the rating stamp a project would export with, and reports a typed mismatch when the rating is one its lane forbids.",
+          "server": "torogao",
+          "tool": "rating-check"
+        },
+        {
+          "display_tokens": 167,
+          "full_tokens": 179,
+          "purpose": "Defines and validates a torogao-restraint-state/1 document: a multi-stage restraint state whose stages each name the mash count that escapes them.",
+          "server": "torogao",
+          "tool": "restraint-state-define"
+        },
+        {
+          "display_tokens": 129,
+          "full_tokens": 129,
+          "purpose": "Returns the census of a scene document (torogao-scene/1): plates, fixtures, props, fluid emitters, characters, effects.",
+          "server": "torogao",
+          "tool": "scene-info"
+        },
+        {
+          "display_tokens": 179,
+          "full_tokens": 181,
+          "purpose": "Validates a scene structurally and, with a project, grounded: anchor parts, hook parameters, dashboard bindings, emitter sources and consent records against the\u2026",
+          "server": "torogao",
+          "tool": "scene-validate"
+        },
+        {
+          "display_tokens": 172,
+          "full_tokens": 186,
+          "purpose": "Defines and validates a torogao-score-table/1 document: an event-priced score award table plus a peak-then-decay escape resolution (peak, decay per tick, floor)\u2026",
+          "server": "torogao",
+          "tool": "score-table-define"
+        },
+        {
+          "display_tokens": 158,
+          "full_tokens": 161,
+          "purpose": "Validate and freeze a segment-manifest/1 document: returns the frozen document in canonical bytes (text) plus its freeze hash.",
+          "server": "torogao",
+          "tool": "segment_manifest_freeze"
+        },
+        {
+          "display_tokens": 152,
+          "full_tokens": 152,
+          "purpose": "Validate a segment-manifest/1 document against the format's typed rules. Returns {\"valid\": true} or an isError result naming the SEG-* refusal.",
+          "server": "torogao",
+          "tool": "segment_manifest_validate"
+        },
+        {
+          "display_tokens": 239,
+          "full_tokens": 239,
+          "purpose": "Play a segment-manifest/1 document through the generic scene player (one director clock, surrender/restore, embargo) and return the deterministic segment-trace/\u2026",
+          "server": "torogao",
+          "tool": "segment_play"
+        },
+        {
+          "display_tokens": 212,
+          "full_tokens": 211,
+          "purpose": "Compiles a session into a torogao-audio-recipe/1 (phases become crossfaded binaural stems) and renders it through the P2 audio renderer into the named output di\u2026",
+          "server": "torogao",
+          "tool": "session-build"
+        },
+        {
+          "display_tokens": 133,
+          "full_tokens": 133,
+          "purpose": "Structural validation of a torogao-session/1 document, including the subliminal depth and solo-peak rules.",
+          "server": "torogao",
+          "tool": "session-validate"
+        },
+        {
+          "display_tokens": 113,
+          "full_tokens": 113,
+          "purpose": "Lists the SFX library index: named entries authored as deterministic audio recipes, attachable as cue points in scene data.",
+          "server": "torogao",
+          "tool": "sfx-list"
+        },
+        {
+          "display_tokens": 166,
+          "full_tokens": 181,
+          "purpose": "Defines and validates a torogao-stat-counters/1 document: stat counters carried on a character record, each with a [min, max] range and an initial value inside \u2026",
+          "server": "torogao",
+          "tool": "stat-counter-define"
+        },
+        {
+          "display_tokens": 244,
+          "full_tokens": 244,
+          "purpose": "Resamples a tracking take onto the step grid by linear interpolation into a torogao-curves/1 set the preview consumes through the authored-motion override.",
+          "server": "torogao",
+          "tool": "tracking-bake"
+        },
+        {
+          "display_tokens": 178,
+          "full_tokens": 178,
+          "purpose": "Checks a project's parameters against a governed tracking set: every ID present (TG-TRACK-MISSING) and in range (TG-TRACK-RANGE).",
+          "server": "torogao",
+          "tool": "tracking-check"
+        },
+        {
+          "display_tokens": 144,
+          "full_tokens": 144,
+          "purpose": "Validates a torogao-tracking-take/1 take against a pack tracking set: known IDs, declared ranges, ordered times.",
+          "server": "torogao",
+          "tool": "tracking-validate"
+        },
+        {
+          "display_tokens": 226,
+          "full_tokens": 236,
+          "purpose": "Runs one lesson's machine check against a project through the criteria validator, preview composer, coverage helpers and export builder; on a pass, records the \u2026",
+          "server": "torogao",
+          "tool": "tutorial-check"
+        },
+        {
+          "display_tokens": 132,
+          "full_tokens": 132,
+          "purpose": "Lists the lessons of a lane pack's tutorial track (torogao-lessons/1 data) with levels, XP and check kinds.",
+          "server": "torogao",
+          "tool": "tutorial-list"
+        },
+        {
+          "display_tokens": 158,
+          "full_tokens": 158,
+          "purpose": "Reads the local tutorial progress store (Addition S state path by default): XP total, completions, lessons remaining.",
+          "server": "torogao",
+          "tool": "tutorial-status"
+        },
+        {
+          "display_tokens": 147,
+          "full_tokens": 144,
+          "purpose": "Runs the structural validation gates over a project and returns the findings (stable TG- codes); a clean project returns result \"clean\" with an empty findings l\u2026",
+          "server": "torogao",
+          "tool": "validate"
+        },
+        {
+          "display_tokens": 181,
+          "full_tokens": 181,
+          "purpose": "Sequences a flat clip list back-to-back onto one video track as a torogao-timeline/1 document.",
+          "server": "torogao",
+          "tool": "video-build"
+        },
+        {
+          "display_tokens": 196,
+          "full_tokens": 196,
+          "purpose": "Writes the edit-decision artifacts for a timeline: ffmpeg concat list, JSON EDL, chapters. Transcoding is out of scope for the editing core.",
+          "server": "torogao",
+          "tool": "video-export"
+        },
+        {
+          "display_tokens": 128,
+          "full_tokens": 128,
+          "purpose": "Measures clip boundaries against the tempo beat grid: which cuts land on the beat and by how much others miss.",
+          "server": "torogao",
+          "tool": "video-tempo"
+        },
+        {
+          "display_tokens": 143,
+          "full_tokens": 143,
+          "purpose": "Validates a torogao-timeline/1 document: clip ranges, per-track overlap, motionTake references, overlays.",
+          "server": "torogao",
+          "tool": "video-validate"
+        },
+        {
+          "display_tokens": 213,
+          "full_tokens": 213,
+          "purpose": "Turns an authoring spec (explicit event ends) into a canonical torogao-viseme-track/1, validating visemes, order and overlaps.",
+          "server": "torogao",
+          "tool": "viseme-author"
+        },
+        {
+          "display_tokens": 230,
+          "full_tokens": 230,
+          "purpose": "Bakes a viseme track (timed viseme events) into a torogao-curves/1 document over the contract mouth parameters, using the contract's hold/blend rule.",
+          "server": "torogao",
+          "tool": "viseme-bake"
+        },
+        {
+          "display_tokens": 180,
+          "full_tokens": 182,
+          "purpose": "Checks a project against the viseme contract: every contract mouth parameter must be present (error TG-VISEME-PARAM-MISSING) and bound or driven (warning TG-VIS\u2026",
+          "server": "torogao",
+          "tool": "viseme-check"
+        },
+        {
+          "display_tokens": 171,
+          "full_tokens": 171,
+          "purpose": "Validates a track's format, order and overlaps, plus the project's mouth parameters against the viseme contract.",
+          "server": "torogao",
+          "tool": "viseme-validate"
+        },
+        {
+          "display_tokens": 141,
+          "full_tokens": 141,
+          "purpose": "Validates a voice record: estate-synthetic provenance only (TG-VOICE-PROVENANCE) and a versioned anchor (TG-VOICE-ANCHOR).",
+          "server": "torogao",
+          "tool": "voice-check"
+        },
+        {
+          "display_tokens": 324,
+          "full_tokens": 345,
+          "purpose": "Builds the writer core's scaffold first \u2014 a canon gap returns the gap and the model is never asked \u2014 then fills its slots through the lane transport and gates t\u2026",
+          "server": "torogao",
+          "tool": "writer-draft"
+        },
+        {
+          "display_tokens": 312,
+          "full_tokens": 316,
+          "purpose": "Builds a canon-grounded scene scaffold for (character x kink x stage), or a loud gap report naming the missing canon when the canon does not cover the request.",
+          "server": "torogao",
+          "tool": "writer-scaffold"
+        }
+      ]
+    },
+    {
+      "member": "lumen",
+      "pending": false,
+      "tool_count": 32,
+      "budget": {
+        "full_list_tokens": 7148,
+        "index_tokens": 1796
+      },
+      "index": [
+        {
+          "display_tokens": 108,
+          "full_tokens": 108,
+          "purpose": "Probe a Bevy Remote Protocol endpoint and classify it: BRP-confirmed, JSON-RPC-speaking, unreachable, or not-BRP.",
+          "server": "lumen",
+          "tool": "bevy_discover"
+        },
+        {
+          "display_tokens": 283,
+          "full_tokens": 347,
+          "purpose": "Convert a project PNG under a canon record: the record's palette governs a colour remap (nearest palette colour within its tolerance), and the converted artifac\u2026",
+          "server": "lumen",
+          "tool": "canon_convert"
+        },
+        {
+          "display_tokens": 230,
+          "full_tokens": 236,
+          "purpose": "Gate an artifact's measurements against a canon record: proportion + register bands, per-metric deltas on drift.",
+          "server": "lumen",
+          "tool": "canon_gate"
+        },
+        {
+          "display_tokens": 460,
+          "full_tokens": 503,
+          "purpose": "Anchored generation broker: a job requires a canon handle, an anchor role, the keeper anchor + style-authority hashes in its inputs, and turnaround + plate refe\u2026",
+          "server": "lumen",
+          "tool": "canon_generate"
+        },
+        {
+          "display_tokens": 172,
+          "full_tokens": 170,
+          "purpose": "Resolve a canon handle (canon://<lane>/<character>@<version> + record SHA-256) to a record summary.",
+          "server": "lumen",
+          "tool": "canon_resolve"
+        },
+        {
+          "display_tokens": 132,
+          "full_tokens": 151,
+          "purpose": "Canonical pose snapshot of an engine session at its current frame, with its SHA-256: the replay artefact.",
+          "server": "lumen",
+          "tool": "engine_capture"
+        },
+        {
+          "display_tokens": 160,
+          "full_tokens": 193,
+          "purpose": "Parse, validate and freeze-check a torogao-motion-clip/2 document (project-relative) into an engine session; returns the freeze hash and census.",
+          "server": "lumen",
+          "tool": "engine_clip_load"
+        },
+        {
+          "display_tokens": 298,
+          "full_tokens": 377,
+          "purpose": "Canon-gate a sprite/atlas asset (project-relative) against a canon record and, on PASS only, bind it into an engine session as a sprite delivery with a provenan\u2026",
+          "server": "lumen",
+          "tool": "engine_deliver_asset"
+        },
+        {
+          "display_tokens": 132,
+          "full_tokens": 151,
+          "purpose": "Resolved face channel values of an engine session at its current frame: the session's loaded face blocks (Fac_* panel morphs and mat.* material channels) solved\u2026",
+          "server": "lumen",
+          "tool": "engine_face_state"
+        },
+        {
+          "display_tokens": 125,
+          "full_tokens": 125,
+          "purpose": "Current pose of an engine session: per-node world transforms, parameter values, morph weights and sprite cell selections, plus the canonical pose hash.",
+          "server": "lumen",
+          "tool": "engine_pose"
+        },
+        {
+          "display_tokens": 151,
+          "full_tokens": 151,
+          "purpose": "Evaluate an engine session at an absolute integer frame (pure recompute; seek equals step bit for bit). Returns the frame and pose hash.",
+          "server": "lumen",
+          "tool": "engine_seek"
+        },
+        {
+          "display_tokens": 103,
+          "full_tokens": 103,
+          "purpose": "Drop an engine session, freeing its registry slot.",
+          "server": "lumen",
+          "tool": "engine_session_close"
+        },
+        {
+          "display_tokens": 174,
+          "full_tokens": 243,
+          "purpose": "Freeze an engine session into an engine-session/1 record at a project-relative .json path: every logged call with its arguments and evaluated-state outcome, the\u2026",
+          "server": "lumen",
+          "tool": "engine_session_freeze"
+        },
+        {
+          "display_tokens": 127,
+          "full_tokens": 135,
+          "purpose": "Load a lumen-rig/1 document (project-relative) and open an evaluator session (bounded: 8 live sessions, monotonic ids). Returns the session id and rig summary.",
+          "server": "lumen",
+          "tool": "engine_session_open"
+        },
+        {
+          "display_tokens": 125,
+          "full_tokens": 193,
+          "purpose": "Replay an engine-session/1 record (project-relative) against the deterministic evaluator: re-applies the record's logged calls to a fresh session over its embed\u2026",
+          "server": "lumen",
+          "tool": "engine_session_replay"
+        },
+        {
+          "display_tokens": 114,
+          "full_tokens": 114,
+          "purpose": "Engine session status: rig summary, current frame, and the loaded clips with their freeze hashes.",
+          "server": "lumen",
+          "tool": "engine_session_status"
+        },
+        {
+          "display_tokens": 145,
+          "full_tokens": 145,
+          "purpose": "Advance an engine session N frames (1..=3600, default 1) at the fixed step; returns the new frame and pose hash.",
+          "server": "lumen",
+          "tool": "engine_step"
+        },
+        {
+          "display_tokens": 873,
+          "full_tokens": 1009,
+          "purpose": "Upload generated media to a Hugging Face dataset from a manifest (manifest_path, or manifest inline): every file's sha256 is asserted before upload, identical r\u2026",
+          "server": "lumen",
+          "tool": "hf_dataset_upload"
+        },
+        {
+          "display_tokens": 382,
+          "full_tokens": 440,
+          "purpose": "Generate one image with a registered image model (`model` id; omitted = the configured img2img default) from one PNG source under the active profile's allowed s\u2026",
+          "server": "lumen",
+          "tool": "lumen_img2img"
+        },
+        {
+          "display_tokens": 273,
+          "full_tokens": 356,
+          "purpose": "Retarget one source motion onto a target rig through the lumen-ingest core and freeze it as a torogao-motion-clip/2 document.",
+          "server": "lumen",
+          "tool": "lumen_ingest_clip"
+        },
+        {
+          "display_tokens": 121,
+          "full_tokens": 161,
+          "purpose": "List every registered model with its modality and availability (checkpoint file present): admitted ones under `models` (backend readiness, pinned-hash result), \u2026",
+          "server": "lumen",
+          "tool": "lumen_models"
+        },
+        {
+          "display_tokens": 80,
+          "full_tokens": 99,
+          "purpose": "Report atelier's active profile, version, config status, backend, engine state (stopped/owned_running/unowned_present/degraded), lifecycle owner, GPU, current j\u2026",
+          "server": "lumen",
+          "tool": "lumen_status"
+        },
+        {
+          "display_tokens": 337,
+          "full_tokens": 488,
+          "purpose": "Generate one image from a text prompt with a registered image model (`model` id, e.g.",
+          "server": "lumen",
+          "tool": "lumen_txt2img"
+        },
+        {
+          "display_tokens": 116,
+          "full_tokens": 161,
+          "purpose": "Declare a card offer (run-wave-offer/1 document as raw JSON text) against its embedded run config: the wave must be an offer wave (every k waves), choose_n must\u2026",
+          "server": "lumen",
+          "tool": "run_wave_declare_card_offer"
+        },
+        {
+          "display_tokens": 115,
+          "full_tokens": 181,
+          "purpose": "Declare a run/wave economy run config (run-wave-config/1 document as raw JSON text): wave budget growth, enemy cap, tier bases, retreat/defeat loot banking, pla\u2026",
+          "server": "lumen",
+          "tool": "run_wave_declare_config"
+        },
+        {
+          "display_tokens": 116,
+          "full_tokens": 174,
+          "purpose": "Declare a wave table (run-wave-table/1 document as raw JSON text) against its embedded run config: tier intervals with hp/attack bonuses tiling the waves, per-w\u2026",
+          "server": "lumen",
+          "tool": "run_wave_declare_wave_table"
+        },
+        {
+          "display_tokens": 81,
+          "full_tokens": 81,
+          "purpose": "Report width, height, color type and alpha presence of a project .png sprite.",
+          "server": "lumen",
+          "tool": "sprite_info"
+        },
+        {
+          "display_tokens": 163,
+          "full_tokens": 163,
+          "purpose": "Apply a named style grade preset to every layer of a project .lumen.json document.",
+          "server": "lumen",
+          "tool": "style_apply"
+        },
+        {
+          "display_tokens": 55,
+          "full_tokens": 55,
+          "purpose": "List the style grade presets (name + description) that style_apply accepts.",
+          "server": "lumen",
+          "tool": "style_list"
+        },
+        {
+          "display_tokens": 91,
+          "full_tokens": 91,
+          "purpose": "Validate a .png against the Light Show atlas contract: 384x1152, 4x6 grid of 96x192 cells, RGBA.",
+          "server": "lumen",
+          "tool": "validate_atlas"
+        },
+        {
+          "display_tokens": 165,
+          "full_tokens": 165,
+          "purpose": "Grade a VRM avatar's embedded textures with a named style preset; writes the repackaged .vrm.",
+          "server": "lumen",
+          "tool": "vrm_grade"
+        },
+        {
+          "display_tokens": 83,
+          "full_tokens": 83,
+          "purpose": "Inspect a VRM avatar file: flavor (VRM 1.0 or 0.x), meta name and author, embedded textures.",
+          "server": "lumen",
+          "tool": "vrm_inspect"
+        }
+      ]
+    },
+    {
+      "member": "sam3rs",
+      "pending": true,
+      "reason": "GUN-CLI: sam3rs is a CLI member; it serves no MCP tool surface to index"
+    },
+    {
+      "member": "gguf-radar",
+      "pending": true,
+      "reason": "GUN-CLI: gguf-radar is a CLI member; it serves no MCP tool surface to index"
+    },
+    {
+      "member": "model-gate",
+      "pending": true,
+      "reason": "GUN-CLI: model-gate is a CLI member; it serves no MCP tool surface to index"
+    },
+    {
+      "member": "ardor",
+      "pending": false,
+      "tool_count": 138,
+      "budget": {
+        "full_list_tokens": 19326,
+        "index_tokens": 7864
+      },
+      "index": [
+        {
+          "display_tokens": 111,
+          "full_tokens": 248,
+          "purpose": "Activate a keeper chain (Amendment A1: Ardor-side).",
+          "server": "ardor",
+          "tool": "activate_chain"
+        },
+        {
+          "display_tokens": 91,
+          "full_tokens": 91,
+          "purpose": "Add a canon rule: kind lock (fields frozen for a character), fact (a field's canonical value), or note. Rules must reference existing characters.",
+          "server": "ardor",
+          "tool": "add_canon_rule"
+        },
+        {
+          "display_tokens": 83,
+          "full_tokens": 83,
+          "purpose": "Record a screenshot specification (id, node, viewport, notes) for store/listing capture. The node must exist.",
+          "server": "ardor",
+          "tool": "add_screenshot_spec"
+        },
+        {
+          "display_tokens": 74,
+          "full_tokens": 74,
+          "purpose": "Run the safety audit alone: every surface present, enabled and ungated, plus the age-gate check for adult ratings.",
+          "server": "ardor",
+          "tool": "audit_safety"
+        },
+        {
+          "display_tokens": 103,
+          "full_tokens": 126,
+          "purpose": "Bind a reaction item (typed form, group 4): an emoji/emotion reaction item attached to a cast character and fired by named timeline/UI events \u2014 a binding shape \u2026",
+          "server": "ardor",
+          "tool": "bind_reaction_item"
+        },
+        {
+          "display_tokens": 99,
+          "full_tokens": 97,
+          "purpose": "Dry-run a proposed character/scene/dialogue/level write against the gate and report the verdict \u2014 allowed, or refused with the gate's code \u2014 without writing any\u2026",
+          "server": "ardor",
+          "tool": "check_canon"
+        },
+        {
+          "display_tokens": 95,
+          "full_tokens": 157,
+          "purpose": "Verify bind reports (bind_report.json, named directly or discovered by walking directories): each report's twin frames and loop-closure frames are pixel-diffed \u2026",
+          "server": "ardor",
+          "tool": "clip_verify_bind"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 124,
+          "purpose": "Run the full clip corpus sweep over files or directories: the freeze check over every .json found plus the bind check over every bind_report.json, with a combin\u2026",
+          "server": "ardor",
+          "tool": "clip_verify_corpus"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 196,
+          "purpose": "Recompute frozen clips' freeze hashes and compare with the recorded freeze.sha256.",
+          "server": "ardor",
+          "tool": "clip_verify_freeze"
+        },
+        {
+          "display_tokens": 249,
+          "full_tokens": 312,
+          "purpose": "Signed colour drift between a judged base frame and a candidate (read-only): per-region d_hue wrapped to [-180, 180), d_sat, d_val, and iris drift with amber_wa\u2026",
+          "server": "ardor",
+          "tool": "colour_drift"
+        },
+        {
+          "display_tokens": 231,
+          "full_tokens": 319,
+          "purpose": "Measure one frame's colour (read-only): background corner RGB, per-region patch HSV (mean per-pixel HSV, the judged-picks method), and iris annulus readings (ci\u2026",
+          "server": "ardor",
+          "tool": "colour_sample"
+        },
+        {
+          "display_tokens": 96,
+          "full_tokens": 131,
+          "purpose": "Two-phase resource conversion (read-only): apply conversion recipes in authored order against the phase-1 inventory (e.g.",
+          "server": "ardor",
+          "tool": "conversion_plan"
+        },
+        {
+          "display_tokens": 153,
+          "full_tokens": 154,
+          "purpose": "Scaffold a new project (name, engine, rating, age gate) with its safety surfaces seeded enabled and ungated.",
+          "server": "ardor",
+          "tool": "create_project"
+        },
+        {
+          "display_tokens": 94,
+          "full_tokens": 101,
+          "purpose": "Per-channel credential rollup over the whole registry: auth kind, best status (verified/unverified/expired/missing), and the account records.",
+          "server": "ardor",
+          "tool": "credential_status"
+        },
+        {
+          "display_tokens": 100,
+          "full_tokens": 169,
+          "purpose": "Declare a character-level age gate (typed form, group 3): the character-level counterpart to the project age-gate invariant.",
+          "server": "ardor",
+          "tool": "declare_age_gate"
+        },
+        {
+          "display_tokens": 103,
+          "full_tokens": 183,
+          "purpose": "Declare a battle-as-subsystem table (typed form, group 3; battle/1 subsystem + phase_fsm kinds): the seam naming the host's shared cast and economy (shares_cast\u2026",
+          "server": "ardor",
+          "tool": "declare_battle_table"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 168,
+          "purpose": "Declare a buff table (typed form, group 3; battle/1 buff kind): series with one shared max-stack, per-stack integer contributions, trigger/tick timepoints, requ\u2026",
+          "server": "ardor",
+          "tool": "declare_buff_table"
+        },
+        {
+          "display_tokens": 107,
+          "full_tokens": 130,
+          "purpose": "Declare a canon table as data (canon-census 1.0): typed columns, one row per fact with a ruling reference, optional frozen cells, a declared row total, and whet\u2026",
+          "server": "ardor",
+          "tool": "declare_canon_table"
+        },
+        {
+          "display_tokens": 95,
+          "full_tokens": 95,
+          "purpose": "Declare a card offer rule (typed form, group 3): every k waves, offer a number of cards, choose n of them (choose_n <= offered), with a skip payout.",
+          "server": "ardor",
+          "tool": "declare_card_offer"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 102,
+          "purpose": "Declare a card table (typed form, group 3): rarity tiers and cards carrying a point value, a rarity in the tiers, a type, and a scene binding that must resolve \u2026",
+          "server": "ardor",
+          "tool": "declare_card_table"
+        },
+        {
+          "display_tokens": 98,
+          "full_tokens": 114,
+          "purpose": "Declare a foreign cast for differentiation: members with descriptor fields, a source reference, and optionally the Owner's overlap threshold (per-mille) with it\u2026",
+          "server": "ardor",
+          "tool": "declare_cast_pair"
+        },
+        {
+          "display_tokens": 103,
+          "full_tokens": 104,
+          "purpose": "Declare a chapter hand (typed form, group 3): a fixed hand of cards from a declared card table, gated by a declared flag, with a played-ids persistence list dra\u2026",
+          "server": "ardor",
+          "tool": "declare_chapter_hand"
+        },
+        {
+          "display_tokens": 106,
+          "full_tokens": 152,
+          "purpose": "Declare a client/issue generator (typed form, group 3): a work-preference-gated issue pool (each issue may name a declared flag it requires), a second-issue dra\u2026",
+          "server": "ardor",
+          "tool": "declare_client_generator"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 151,
+          "purpose": "Declare a combo table (typed form, group 3; battle/1 combo kind): timed chains whose steps name skills from a declared skill table (optionally one named table) \u2026",
+          "server": "ardor",
+          "tool": "declare_combo_table"
+        },
+        {
+          "display_tokens": 103,
+          "full_tokens": 142,
+          "purpose": "Declare one conditional dialogue set: a character, the declared state-kind set (config, carried with the record), and entries keyed by state kind with optional \u2026",
+          "server": "ardor",
+          "tool": "declare_conditional_dialogue"
+        },
+        {
+          "display_tokens": 105,
+          "full_tokens": 119,
+          "purpose": "Declare a deduction board (typed form, group 3): clues and deductions, each deduction requiring clues from the same board and stating its conclusion.",
+          "server": "ardor",
+          "tool": "declare_deduction_board"
+        },
+        {
+          "display_tokens": 106,
+          "full_tokens": 144,
+          "purpose": "Declare a difficulty table (typed form, group 3; battle/1 difficulty kind): rows of multiplicative milli-unit fixes over base stats, each row carrying its combi\u2026",
+          "server": "ardor",
+          "tool": "declare_difficulty_table"
+        },
+        {
+          "display_tokens": 103,
+          "full_tokens": 130,
+          "purpose": "Declare an elite-effect table (typed form, group 3; battle/1 elite_effect kind): named modifier rows applying a declared buff at a declared stack.",
+          "server": "ardor",
+          "tool": "declare_effect_table"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 138,
+          "purpose": "Declare an enemy frame-timer table (typed form, group 3; battle/1 frame_row kind): rows of damage, hit-stun frames, post-hit invincibility frames and knockback \u2026",
+          "server": "ardor",
+          "tool": "declare_enemy_table"
+        },
+        {
+          "display_tokens": 89,
+          "full_tokens": 89,
+          "purpose": "Declare a named flag (story, relationship, progression or system). Dialogue prerequisites and level gates may only reference declared flags.",
+          "server": "ardor",
+          "tool": "declare_flag"
+        },
+        {
+          "display_tokens": 99,
+          "full_tokens": 152,
+          "purpose": "Declare a condition-gated collection gallery (typed form, group 3): entries each carrying conditions in the unlock-gate shape over declared state fields, plus a\u2026",
+          "server": "ardor",
+          "tool": "declare_gallery"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 146,
+          "purpose": "Declare a banded gauge game (typed form, group 3; with the minigame family): bands with strictly increasing thresholds and per-band values, a per-cycle stamina \u2026",
+          "server": "ardor",
+          "tool": "declare_gauge_game"
+        },
+        {
+          "display_tokens": 100,
+          "full_tokens": 109,
+          "purpose": "Declare a minigame definition (typed form, group 3): win and fail outcomes, each carrying effect hooks whose flag targets must be declared flags and whose stat \u2026",
+          "server": "ardor",
+          "tool": "declare_minigame"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 110,
+          "purpose": "Declare a run economy config (typed form, group 3): base budget, growth rate, unit cap, defeat/refund/defection rates and placement step as data; rates must sit\u2026",
+          "server": "ardor",
+          "tool": "declare_run_config"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 114,
+          "purpose": "Declare a scene table (typed form, group 3): scene entries in folders, each belonging to a chapter of the table's chapter chain; chapter next links and entry ch\u2026",
+          "server": "ardor",
+          "tool": "declare_scene_table"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 128,
+          "purpose": "Declare an end-of-day settlement rule (typed form, group 3): skill points are per-issue points times issues fixed; the reputation delta is a fixed amount plus c\u2026",
+          "server": "ardor",
+          "tool": "declare_settlement"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 131,
+          "purpose": "Declare a skill table (typed form, group 3; battle/1 skill kind): rows of cost type (sp, hp, none), cost amount, cast/need/cooldown ticks and range, all integer\u2026",
+          "server": "ardor",
+          "tool": "declare_skill_table"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 126,
+          "purpose": "Declare a skill tree (typed form, group 5): nodes bought with points, each with a non-negative cost and requirements naming nodes of the same tree.",
+          "server": "ardor",
+          "tool": "declare_skill_tree"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 126,
+          "purpose": "Declare a per-character stage gate (typed form, group 3): a character's level variable \u2014 a stat in a declared stat block \u2014 gates stage switches through a level-\u2026",
+          "server": "ardor",
+          "tool": "declare_stage_gate"
+        },
+        {
+          "display_tokens": 105,
+          "full_tokens": 157,
+          "purpose": "Declare a per-character stage sequence (typed form, group 5): a fixed sequence of stages numbered consecutively from 1, each split into exactly two scene-script\u2026",
+          "server": "ardor",
+          "tool": "declare_stage_sequence"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 235,
+          "purpose": "Declare a stat block (typed form, group 3): named stats of closed kind (resource, counter, derived), each with min <= max and optional closed-shape growth/resto\u2026",
+          "server": "ardor",
+          "tool": "declare_stat_block"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 125,
+          "purpose": "Declare a text table (typed form, group 3): keyed text rows across one or more languages with an ordered fallback list.",
+          "server": "ardor",
+          "tool": "declare_text_table"
+        },
+        {
+          "display_tokens": 106,
+          "full_tokens": 104,
+          "purpose": "Declare threshold events (typed form, group 3): events keyed on a meter that must be a stat in a declared stat block; threshold values must be strictly increasi\u2026",
+          "server": "ardor",
+          "tool": "declare_threshold_events"
+        },
+        {
+          "display_tokens": 100,
+          "full_tokens": 217,
+          "purpose": "Declare a timeline (typed form, group 5; scheduler/1 schedule kind): typed tracks of one-shot events at integer ticks, in strictly increasing tick order, at lea\u2026",
+          "server": "ardor",
+          "tool": "declare_timeline"
+        },
+        {
+          "display_tokens": 103,
+          "full_tokens": 154,
+          "purpose": "Declare a sequential unlock chain (typed form, group 3): one shared lock key and at least two stages in sequence, each with its own unlock key and an optional d\u2026",
+          "server": "ardor",
+          "tool": "declare_unlock_chain"
+        },
+        {
+          "display_tokens": 102,
+          "full_tokens": 163,
+          "purpose": "Declare an unlock gate (typed form, group 3): a closed membership list of subjects gated by conditions over declared state fields \u2014 a condition names a declared\u2026",
+          "server": "ardor",
+          "tool": "declare_unlock_gate"
+        },
+        {
+          "display_tokens": 96,
+          "full_tokens": 96,
+          "purpose": "Declare a wave tier table (typed form, group 3): tier intervals over wave numbers with optional bonuses; intervals must be ordered and non-overlapping.",
+          "server": "ardor",
+          "tool": "declare_wave_table"
+        },
+        {
+          "display_tokens": 90,
+          "full_tokens": 140,
+          "purpose": "Describe a live Godot editor session for a title: returns both bindings' describe results (the read-only estate-editor-session/1 query surface and the estate-ed\u2026",
+          "server": "ardor",
+          "tool": "editor_session_describe"
+        },
+        {
+          "display_tokens": 115,
+          "full_tokens": 284,
+          "purpose": "Execute a batch of named commands (estate-editor-command/1) against the live editor session: node.set_property, node.add_child, node.remove, node.rename, node.r\u2026",
+          "server": "ardor",
+          "tool": "editor_session_execute"
+        },
+        {
+          "display_tokens": 103,
+          "full_tokens": 154,
+          "purpose": "Run one read-only query op against the live editor session (estate-editor-session/1: session.describe, session.ping, godot.scenes.list, godot.scene.current, god\u2026",
+          "server": "ardor",
+          "tool": "editor_session_query"
+        },
+        {
+          "display_tokens": 76,
+          "full_tokens": 76,
+          "purpose": "Redo the next undone command batch on the editor session's command stack. Refused nothing_to_redo at the top of the stack.",
+          "server": "ardor",
+          "tool": "editor_session_redo"
+        },
+        {
+          "display_tokens": 89,
+          "full_tokens": 102,
+          "purpose": "Read the editor session's command stack: every entry (batch name, ruling reference, full command data with captured before/after values) plus the undo/redo curs\u2026",
+          "server": "ardor",
+          "tool": "editor_session_stack"
+        },
+        {
+          "display_tokens": 89,
+          "full_tokens": 92,
+          "purpose": "Undo the most recent applied command batch on the editor session's command stack (one composite entry, exact before-values restored).",
+          "server": "ardor",
+          "tool": "editor_session_undo"
+        },
+        {
+          "display_tokens": 111,
+          "full_tokens": 141,
+          "purpose": "Exploration-economy gating loop (read-only, SFW mechanism): sell the artifact haul, then deterministically craft traversal tools (ascending id order, prerequisi\u2026",
+          "server": "ardor",
+          "tool": "exploration_economy_plan"
+        },
+        {
+          "display_tokens": 104,
+          "full_tokens": 104,
+          "purpose": "Generate a deterministic playthrough of the authored graph under a seed (default seed 1) without recording it. The run hash is the replay contract.",
+          "server": "ardor",
+          "tool": "generate_playtest"
+        },
+        {
+          "display_tokens": 82,
+          "full_tokens": 82,
+          "purpose": "Read the census of current canon and whether it is verified now (canon_unverified, census_stale, or the latest run's refusal) without writing.",
+          "server": "ardor",
+          "tool": "get_canon_census"
+        },
+        {
+          "display_tokens": 91,
+          "full_tokens": 91,
+          "purpose": "One keeper chain: its stored record, the current completeness validation, and its keeper-chain run records (validation and activation).",
+          "server": "ardor",
+          "tool": "get_chain"
+        },
+        {
+          "display_tokens": 64,
+          "full_tokens": 64,
+          "purpose": "One channel's full registry record, including its credential/auth record.",
+          "server": "ardor",
+          "tool": "get_channel"
+        },
+        {
+          "display_tokens": 78,
+          "full_tokens": 78,
+          "purpose": "A channel's registry + auth record together with its account records and statuses.",
+          "server": "ardor",
+          "tool": "get_channel_account"
+        },
+        {
+          "display_tokens": 78,
+          "full_tokens": 78,
+          "purpose": "One cast member's full record, including version and reaction profile.",
+          "server": "ardor",
+          "tool": "get_character"
+        },
+        {
+          "display_tokens": 72,
+          "full_tokens": 72,
+          "purpose": "Read the versioned genesis sheet, ledger, seed manifest, census and conformance runs without writing.",
+          "server": "ardor",
+          "tool": "get_genesis_state"
+        },
+        {
+          "display_tokens": 64,
+          "full_tokens": 64,
+          "purpose": "One graph node's full record.",
+          "server": "ardor",
+          "tool": "get_node"
+        },
+        {
+          "display_tokens": 108,
+          "full_tokens": 154,
+          "purpose": "One character's portrait-lock state: her current frame (locked if one stands, else working-set) and every registered frame, each pin re-verified against the fil\u2026",
+          "server": "ardor",
+          "tool": "get_portrait_lock"
+        },
+        {
+          "display_tokens": 67,
+          "full_tokens": 67,
+          "purpose": "Project summary: metadata, per-document counts, and whether the safety audit passes.",
+          "server": "ardor",
+          "tool": "get_project"
+        },
+        {
+          "display_tokens": 71,
+          "full_tokens": 71,
+          "purpose": "The project's safety document: rating, age gate, content tags, all five surfaces, and the audit result.",
+          "server": "ardor",
+          "tool": "get_safety"
+        },
+        {
+          "display_tokens": 125,
+          "full_tokens": 156,
+          "purpose": "Intake a torogao-scene-record/1 session record (JSON wire form) plus the conditioning record Ardor holds for that generation request.",
+          "server": "ardor",
+          "tool": "intake_session_record"
+        },
+        {
+          "display_tokens": 55,
+          "full_tokens": 55,
+          "purpose": "All asset records and asset handoffs.",
+          "server": "ardor",
+          "tool": "list_assets"
+        },
+        {
+          "display_tokens": 53,
+          "full_tokens": 53,
+          "purpose": "All canon rules for a project.",
+          "server": "ardor",
+          "tool": "list_canon"
+        },
+        {
+          "display_tokens": 62,
+          "full_tokens": 62,
+          "purpose": "All keeper chains for a project, with the keeper-chain run count.",
+          "server": "ardor",
+          "tool": "list_chains"
+        },
+        {
+          "display_tokens": 86,
+          "full_tokens": 86,
+          "purpose": "All channel account records (references and status only), optionally filtered by channel. Pass now (ISO timestamp) to evaluate expiry.",
+          "server": "ardor",
+          "tool": "list_channel_accounts"
+        },
+        {
+          "display_tokens": 73,
+          "full_tokens": 82,
+          "purpose": "The channel-target registry: every English-language adult distribution channel with platforms, content policy, automation class, artifact requirements, handoff \u2026",
+          "server": "ardor",
+          "tool": "list_channels"
+        },
+        {
+          "display_tokens": 57,
+          "full_tokens": 57,
+          "purpose": "The full cast plus the amendment history.",
+          "server": "ardor",
+          "tool": "list_characters"
+        },
+        {
+          "display_tokens": 78,
+          "full_tokens": 78,
+          "purpose": "Defect records, optionally filtered by status (open matches records with no status yet).",
+          "server": "ardor",
+          "tool": "list_defects"
+        },
+        {
+          "display_tokens": 57,
+          "full_tokens": 57,
+          "purpose": "All prepared release handoffs for a project.",
+          "server": "ardor",
+          "tool": "list_handoffs"
+        },
+        {
+          "display_tokens": 48,
+          "full_tokens": 48,
+          "purpose": "All levels.",
+          "server": "ardor",
+          "tool": "list_levels"
+        },
+        {
+          "display_tokens": 74,
+          "full_tokens": 74,
+          "purpose": "Graph nodes, optionally filtered by kind (scene or dialogue).",
+          "server": "ardor",
+          "tool": "list_nodes"
+        },
+        {
+          "display_tokens": 106,
+          "full_tokens": 106,
+          "purpose": "A character's full portrait registry: every registered frame in registration order with its supersession links, rulings, notes, and pins re-verified against the\u2026",
+          "server": "ardor",
+          "tool": "list_portrait_history"
+        },
+        {
+          "display_tokens": 91,
+          "full_tokens": 101,
+          "purpose": "The portrait-lock manifest: every cast member's current frame (locked if one stands, else working-set) with SHA-256 pins re-verified against the files on disk, \u2026",
+          "server": "ardor",
+          "tool": "list_portrait_locks"
+        },
+        {
+          "display_tokens": 46,
+          "full_tokens": 46,
+          "purpose": "Every project in the server home, with name, engine and rating.",
+          "server": "ardor",
+          "tool": "list_projects"
+        },
+        {
+          "display_tokens": 51,
+          "full_tokens": 51,
+          "purpose": "All declared systems.",
+          "server": "ardor",
+          "tool": "list_systems"
+        },
+        {
+          "display_tokens": 128,
+          "full_tokens": 172,
+          "purpose": "Lock a registered portrait as a character's frame of record, by portrait id or by path.",
+          "server": "ardor",
+          "tool": "lock_portrait"
+        },
+        {
+          "display_tokens": 140,
+          "full_tokens": 169,
+          "purpose": "Minigame auto-clear at best record (read-only anti-grind rule): after at least one manual completion, auto-clear pays best_record * rate (optionally capped); wi\u2026",
+          "server": "ardor",
+          "tool": "minigame_autoclear"
+        },
+        {
+          "display_tokens": 86,
+          "full_tokens": 157,
+          "purpose": "Transparency check over an image (read: PNG on the server host).",
+          "server": "ardor",
+          "tool": "paint_check_alpha"
+        },
+        {
+          "display_tokens": 152,
+          "full_tokens": 362,
+          "purpose": "Gap check over a paint document's line layer (read: PNG on the server host).",
+          "server": "ardor",
+          "tool": "paint_check_gaps"
+        },
+        {
+          "display_tokens": 126,
+          "full_tokens": 257,
+          "purpose": "Paint check over a paint document's layers (read: line and paint PNGs on the server host).",
+          "server": "ardor",
+          "tool": "paint_check_unpainted"
+        },
+        {
+          "display_tokens": 206,
+          "full_tokens": 395,
+          "purpose": "Flood-fill line art with a gap census (write: one output PNG).",
+          "server": "ardor",
+          "tool": "paint_fill"
+        },
+        {
+          "display_tokens": 121,
+          "full_tokens": 170,
+          "purpose": "Photography scoring + encyclopaedia submission loop (read-only, SFW mechanism): score one shot (sharpness, subject fraction, distance, natural behaviour; occlus\u2026",
+          "server": "ardor",
+          "tool": "photo_score_submission"
+        },
+        {
+          "display_tokens": 113,
+          "full_tokens": 145,
+          "purpose": "Prepare a release handoff record for a channel.",
+          "server": "ardor",
+          "tool": "prepare_handoff"
+        },
+        {
+          "display_tokens": 114,
+          "full_tokens": 118,
+          "purpose": "Deterministically preview a character's reaction under a context (relationship, arousal, fatigue, scene_history, prior_choices, action): score 0-100 and band (g\u2026",
+          "server": "ardor",
+          "tool": "preview_reaction"
+        },
+        {
+          "display_tokens": 91,
+          "full_tokens": 109,
+          "purpose": "Describe a channel's verification probe (e.g. itch.io key validation, Patreon token validation) and its current attested status.",
+          "server": "ardor",
+          "tool": "probe_channel_auth"
+        },
+        {
+          "display_tokens": 113,
+          "full_tokens": 116,
+          "purpose": "The publish preflight for a project + channel: channel known and verified, safety audit green, auth registered, verified, and (when now is supplied) unexpired \u2014\u2026",
+          "server": "ardor",
+          "tool": "publish_preflight"
+        },
+        {
+          "display_tokens": 150,
+          "full_tokens": 235,
+          "purpose": "The glowing-pupil screen (read-only): per-eye pupil-disc median V and dark-core fraction (share of disc pixels with V <= dark_v_max).",
+          "server": "ardor",
+          "tool": "pupil_screen"
+        },
+        {
+          "display_tokens": 108,
+          "full_tokens": 146,
+          "purpose": "Race as a timed choice sequence (read-only): per segment a correct decision inside its window scores 50 and a shift scores up to 50 by distance from the ideal s\u2026",
+          "server": "ardor",
+          "tool": "race_run_sequence"
+        },
+        {
+          "display_tokens": 109,
+          "full_tokens": 109,
+          "purpose": "Record that an asset was handed to a specialist (lumen, torori, ache, neemu, slipway) or a registry channel. The asset must be registered first.",
+          "server": "ardor",
+          "tool": "record_asset_handoff"
+        },
+        {
+          "display_tokens": 149,
+          "full_tokens": 162,
+          "purpose": "Record a verification attestation for an account: result (verified/failed), method, verified_at (ISO timestamp), optional detail.",
+          "server": "ardor",
+          "tool": "record_auth_verification"
+        },
+        {
+          "display_tokens": 374,
+          "full_tokens": 373,
+          "purpose": "Record skill-produced clearance evidence, with exact leg coverage and evidence grades.",
+          "server": "ardor",
+          "tool": "record_clearance_sheet"
+        },
+        {
+          "display_tokens": 113,
+          "full_tokens": 110,
+          "purpose": "Record a custody refusal Torogao has issued against a chain's asset, verbatim, in the chain.",
+          "server": "ardor",
+          "tool": "record_custody_refusal"
+        },
+        {
+          "display_tokens": 172,
+          "full_tokens": 192,
+          "purpose": "Record an Owner block or individual ruling. Items start inherited. Confirmed preserves the profile value; re-ruled changes it. Append-only ledger.",
+          "server": "ardor",
+          "tool": "record_default_ruling"
+        },
+        {
+          "display_tokens": 78,
+          "full_tokens": 78,
+          "purpose": "Record a QA defect (id, title, severity low/medium/high/critical, optional node and detail).",
+          "server": "ardor",
+          "tool": "record_defect"
+        },
+        {
+          "display_tokens": 127,
+          "full_tokens": 135,
+          "purpose": "Replace the project's denylist (studio names, real persons, real projects) as genesis state: one ledger entry per change, Owner ruling reference required.",
+          "server": "ardor",
+          "tool": "record_denylist"
+        },
+        {
+          "display_tokens": 98,
+          "full_tokens": 211,
+          "purpose": "Register an asset record: id, kind, SHA-256 content hash, provenance (source required), lane stamp (origin_lane ntranch|qompassai and content_label sfw|nsfw, bo\u2026",
+          "server": "ardor",
+          "tool": "register_asset"
+        },
+        {
+          "display_tokens": 98,
+          "full_tokens": 181,
+          "purpose": "Register (or update) a keeper chain (keeper-chain 1.0) for a registered asset: the ART-BIBLE field set generalized to Ardor \u2014 canon references with hashes, the \u2026",
+          "server": "ardor",
+          "tool": "register_chain"
+        },
+        {
+          "display_tokens": 88,
+          "full_tokens": 120,
+          "purpose": "Register a channel account as a credential REFERENCE: channel, account identity, the channel's real credential kind, and store_ref naming where the value lives \u2026",
+          "server": "ardor",
+          "tool": "register_channel_account"
+        },
+        {
+          "display_tokens": 100,
+          "full_tokens": 168,
+          "purpose": "Register a portrait frame in the project's portrait-lock registry (portrait-registry/1).",
+          "server": "ardor",
+          "tool": "register_portrait"
+        },
+        {
+          "display_tokens": 101,
+          "full_tokens": 127,
+          "purpose": "Register one scene command (id, description, args_shape as data) in the project's scene-command registry \u2014 the registry conversation-graph invocations name.",
+          "server": "ardor",
+          "tool": "register_scene_command"
+        },
+        {
+          "display_tokens": 125,
+          "full_tokens": 233,
+          "purpose": "A10.1 bend battery + Step 0 measures on an exported GLB rig, run under the official Blender build.",
+          "server": "ardor",
+          "tool": "rig_bend_battery"
+        },
+        {
+          "display_tokens": 129,
+          "full_tokens": 224,
+          "purpose": "Torso band circumferences at the artefact's true section rows on a GLB: the battery's band_circ replicated exactly (same torso population, window and ellipse) w\u2026",
+          "server": "ardor",
+          "tool": "rig_measure_bands"
+        },
+        {
+          "display_tokens": 117,
+          "full_tokens": 211,
+          "purpose": "Face-zone and structural census of a rig artefact (.glb or .blend), with an optional pair for the A10.2 one-body proof.",
+          "server": "ardor",
+          "tool": "rig_zone_census"
+        },
+        {
+          "display_tokens": 90,
+          "full_tokens": 103,
+          "purpose": "Run canon-census 1.0 over current canon and record the run (input state hash, census artifact hash, verdict, refusal codes).",
+          "server": "ardor",
+          "tool": "run_canon_census"
+        },
+        {
+          "display_tokens": 103,
+          "full_tokens": 114,
+          "purpose": "Run the keeper-chain 1.0 validator over a stored chain and record the run (section 7 conformance): completeness findings, keeper state, refusal codes.",
+          "server": "ardor",
+          "tool": "run_chain_validation"
+        },
+        {
+          "display_tokens": 103,
+          "full_tokens": 103,
+          "purpose": "Generate a playthrough under a seed AND record the run (hash, step count, stop reason) in the project's QA document for later replay verification.",
+          "server": "ardor",
+          "tool": "run_playtest"
+        },
+        {
+          "display_tokens": 115,
+          "full_tokens": 116,
+          "purpose": "Set a character's reaction profile: base_receptivity, sensitivity, conditioning, stamina (each 0-100), optional per-action modifiers and notes.",
+          "server": "ardor",
+          "tool": "set_reaction_profile"
+        },
+        {
+          "display_tokens": 117,
+          "full_tokens": 140,
+          "purpose": "Configure one safety surface (stop, safeword, accessibility, aftercare, purge): presentation, wording, behaviour.",
+          "server": "ardor",
+          "tool": "set_safety_surface"
+        },
+        {
+          "display_tokens": 236,
+          "full_tokens": 351,
+          "purpose": "Build a contact sheet from panel stills: every panel sits under a caption band naming it and its Rule-9 class (fixture/construction/finished/candidate...).",
+          "server": "ardor",
+          "tool": "sheet_build"
+        },
+        {
+          "display_tokens": 155,
+          "full_tokens": 154,
+          "purpose": "Patch project metadata (name, engine, rating, age_gate, content_tags, start_node) through the gate: an adult rating still requires an age gate, and start_node m\u2026",
+          "server": "ardor",
+          "tool": "update_project_meta"
+        },
+        {
+          "display_tokens": 78,
+          "full_tokens": 78,
+          "purpose": "Create or update a story arc with beats referencing graph nodes; mark ending arcs with ending=true.",
+          "server": "ardor",
+          "tool": "upsert_arc"
+        },
+        {
+          "display_tokens": 108,
+          "full_tokens": 114,
+          "purpose": "Create or update a cast member through the canon gate: locked fields and stated facts refuse the write unless an amendment with a reason is attached (amendments\u2026",
+          "server": "ardor",
+          "tool": "upsert_character"
+        },
+        {
+          "display_tokens": 133,
+          "full_tokens": 171,
+          "purpose": "Create or replace one conversation-graph/1 document (shared-core spec conversation-graph/1.0): validated by the bundled spec validator (CG-* codes, spec order) \u2026",
+          "server": "ardor",
+          "tool": "upsert_conversation_graph"
+        },
+        {
+          "display_tokens": 98,
+          "full_tokens": 115,
+          "purpose": "Create or update a dialogue node: participants, lines, kink-legitimate actions with affirmative consent state and coverage, intensity 0-10, choices, prerequisit\u2026",
+          "server": "ardor",
+          "tool": "upsert_dialogue"
+        },
+        {
+          "display_tokens": 98,
+          "full_tokens": 113,
+          "purpose": "Create or update a level: node placements, minigame placements (must reference declared minigame systems), and progression gates whose target node exists and wh\u2026",
+          "server": "ardor",
+          "tool": "upsert_level"
+        },
+        {
+          "display_tokens": 98,
+          "full_tokens": 139,
+          "purpose": "Create or update a quest (typed form, group 5): a named quest with an optional cast character, an optional declared flag it requires, an optional calendar gate \u2026",
+          "server": "ardor",
+          "tool": "upsert_quest"
+        },
+        {
+          "display_tokens": 97,
+          "full_tokens": 97,
+          "purpose": "Create or update a scene node (next, choices, triggers, cues).",
+          "server": "ardor",
+          "tool": "upsert_scene"
+        },
+        {
+          "display_tokens": 100,
+          "full_tokens": 105,
+          "purpose": "Create or update a schedule (typed form, group 3): a calendar as data, entries, consumable one-shot events targeting graph nodes, and location gates whose requi\u2026",
+          "server": "ardor",
+          "tool": "upsert_schedule"
+        },
+        {
+          "display_tokens": 90,
+          "full_tokens": 90,
+          "purpose": "Create or update a game system (schedule, economy, state_machine, minigame, progression). A system id may not collide with a safety surface.",
+          "server": "ardor",
+          "tool": "upsert_system"
+        },
+        {
+          "display_tokens": 101,
+          "full_tokens": 105,
+          "purpose": "Create or update a timetable table (typed form, group 3): entries place cast characters at graph scene nodes by time slot.",
+          "server": "ardor",
+          "tool": "upsert_timetable"
+        },
+        {
+          "display_tokens": 110,
+          "full_tokens": 124,
+          "purpose": "Read-only conformance check of a conversation-graph/1 document: pass graph_id to validate the stored graph, or graph to validate a candidate without storing.",
+          "server": "ardor",
+          "tool": "validate_conversation_graph"
+        },
+        {
+          "display_tokens": 74,
+          "full_tokens": 74,
+          "purpose": "Read-only story audit: beats referencing unknown nodes, nodes unreachable from the start node, declared endings.",
+          "server": "ardor",
+          "tool": "validate_story"
+        },
+        {
+          "display_tokens": 86,
+          "full_tokens": 187,
+          "purpose": "Style-reference check over a lumen-vector-level/1 document (read: JSON on the server host).",
+          "server": "ardor",
+          "tool": "vector_check_styles"
+        },
+        {
+          "display_tokens": 344,
+          "full_tokens": 485,
+          "purpose": "Assemble a verdict pack (D-629 format) into out_dir: PACK.md carrying the SHOULD-be-seen statement, the one-sentence stakes line, and one section per item \u2014 ver\u2026",
+          "server": "ardor",
+          "tool": "verdict_pack_build"
+        },
+        {
+          "display_tokens": 86,
+          "full_tokens": 86,
+          "purpose": "Regenerate a recorded run from its seed and compare hashes: proof the authored graph still replays byte-identically.",
+          "server": "ardor",
+          "tool": "verify_replay"
+        },
+        {
+          "display_tokens": 100,
+          "full_tokens": 159,
+          "purpose": "Branching flowchart census (read-only): over an authored node graph and the nodes a player has visited, list the missed branches (edges from visited into unvisi\u2026",
+          "server": "ardor",
+          "tool": "vn_branch_flowchart"
+        },
+        {
+          "display_tokens": 107,
+          "full_tokens": 139,
+          "purpose": "Dual solve modes over the same case data (read-only). Story mode returns the authored solution walk (every required fact in order).",
+          "server": "ardor",
+          "tool": "vn_case_mode"
+        },
+        {
+          "display_tokens": 96,
+          "full_tokens": 131,
+          "purpose": "Chapter-end decision summary (read-only): build one chapter's player-facing recap from the choices recorded for it \u2014 choice ids, prompts, and taken branches in \u2026",
+          "server": "ardor",
+          "tool": "vn_chapter_summary"
+        },
+        {
+          "display_tokens": 109,
+          "full_tokens": 180,
+          "purpose": "Assembled-deduction finale over tripartite clue links (read-only): nodes are typed person/event/place, each link between two nodes renders as a reconstruction v\u2026",
+          "server": "ardor",
+          "tool": "vn_deduction_assemble"
+        },
+        {
+          "display_tokens": 106,
+          "full_tokens": 159,
+          "purpose": "Episode-entry start (read-only): compute the start state for entering a serially published VN at target_episode \u2014 route-state entry_defaults merged in episode o\u2026",
+          "server": "ardor",
+          "tool": "vn_episode_entry"
+        },
+        {
+          "display_tokens": 124,
+          "full_tokens": 167,
+          "purpose": "Evidence-presentation interrogation (read-only): present one clue object to one character \u2014 the clue carries its scene unlock and that character's reaction.",
+          "server": "ardor",
+          "tool": "vn_evidence_present"
+        },
+        {
+          "display_tokens": 107,
+          "full_tokens": 145,
+          "purpose": "Key-phrase inventory (read-only): spend one overheard key phrase from the player's inventory to open its character-specific line.",
+          "server": "ardor",
+          "tool": "vn_key_phrase_use"
+        },
+        {
+          "display_tokens": 99,
+          "full_tokens": 149,
+          "purpose": "Relationship-definition parameter (read-only): generate scene framing from the relationship the player declared up front.",
+          "server": "ardor",
+          "tool": "vn_relationship_define"
+        }
+      ]
+    },
+    {
+      "member": "meister",
+      "pending": false,
+      "tool_count": 4,
+      "budget": {
+        "full_list_tokens": 907,
+        "index_tokens": 227
+      },
+      "index": [
+        {
+          "display_tokens": 240,
+          "full_tokens": 299,
+          "purpose": "Run the canon census over a project: every claim recomputed from its source artifact and SHA-256 (D-713); any unverified claim fails the census closed with the \u2026",
+          "server": "meister",
+          "tool": "meister_canon_check"
+        },
+        {
+          "display_tokens": 205,
+          "full_tokens": 205,
+          "purpose": "Run the lane gate over a candidate record envelope and return its verdict (allow, or refuse with the typed lane code).",
+          "server": "meister",
+          "tool": "meister_lane_check"
+        },
+        {
+          "display_tokens": 252,
+          "full_tokens": 252,
+          "purpose": "Inspect one project record: engine shell, metadata, lane stamps, and cast and canon counts computed from the record set.",
+          "server": "meister",
+          "tool": "meister_project_inspect"
+        },
+        {
+          "display_tokens": 149,
+          "full_tokens": 149,
+          "purpose": "List projects, bounded: limit defaults to 25, maximum 100, with a continuation cursor.",
+          "server": "meister",
+          "tool": "meister_project_list"
+        }
+      ]
+    },
+    {
+      "member": "phlow",
+      "pending": false,
+      "tool_count": 7,
+      "budget": {
+        "full_list_tokens": 668,
+        "index_tokens": 308
+      },
+      "index": [
+        {
+          "display_tokens": 96,
+          "full_tokens": 96,
+          "purpose": "Alignment between your published focus and a partner agent's focus (same saliency snapshot only)",
+          "server": "flow",
+          "tool": "flow_attention_alignment"
+        },
+        {
+          "display_tokens": 96,
+          "full_tokens": 96,
+          "purpose": "Coordination decision against a partner agent's focus: parallel, serialize, or reject (stale frame)",
+          "server": "flow",
+          "tool": "flow_attention_decide"
+        },
+        {
+          "display_tokens": 90,
+          "full_tokens": 90,
+          "purpose": "Read a partner agent's currently advertised focus from the coordination board",
+          "server": "flow",
+          "tool": "flow_attention_focus"
+        },
+        {
+          "display_tokens": 157,
+          "full_tokens": 157,
+          "purpose": "Publish your attention focus (ordered salient targets + saliency snapshot hash) to the coordination board",
+          "server": "flow",
+          "tool": "flow_attention_publish"
+        },
+        {
+          "display_tokens": 76,
+          "full_tokens": 76,
+          "purpose": "Run operator-configured named checks; never arbitrary argv",
+          "server": "flow",
+          "tool": "flow_check"
+        },
+        {
+          "display_tokens": 82,
+          "full_tokens": 82,
+          "purpose": "Bounded local planner/coder/reviewer run with real verification",
+          "server": "flow",
+          "tool": "flow_run"
+        },
+        {
+          "display_tokens": 70,
+          "full_tokens": 70,
+          "purpose": "Local health, configured models/checks, editor capabilities",
+          "server": "flow",
+          "tool": "flow_status"
+        }
+      ]
+    },
+    {
+      "member": "rose",
+      "pending": true,
+      "reason": "GUN-CLI: rose is a CLI member; it serves no MCP tool surface to index"
+    },
+    {
+      "member": "mesmer",
+      "pending": false,
+      "tool_count": 15,
+      "budget": {
+        "full_list_tokens": 3497,
+        "index_tokens": 834
+      },
+      "index": [
+        {
+          "display_tokens": 70,
+          "full_tokens": 70,
+          "purpose": "The closed effect taxonomy with evidence grades, bounds, grants, and encoding parameters.",
+          "server": "mesmer",
+          "tool": "canon_show"
+        },
+        {
+          "display_tokens": 248,
+          "full_tokens": 295,
+          "purpose": "Deliver one composite inside an active session: up to four layered theme packs in named roles (exactly one bed, at most one subliminal, at most one visual), jud\u2026",
+          "server": "mesmer",
+          "tool": "composite_deliver"
+        },
+        {
+          "display_tokens": 278,
+          "full_tokens": 331,
+          "purpose": "Amend a profile. Narrowing is always allowed; widening is refused while a server session is active (MESMER-WIDEN-IN-SESSION). Inverse: consent_revoke.",
+          "server": "mesmer",
+          "tool": "consent_profile_amend"
+        },
+        {
+          "display_tokens": 316,
+          "full_tokens": 383,
+          "purpose": "Create a consent profile and open a session (the consent act; alert state only). Returns a session handle. Requires adult_attested=true.",
+          "server": "mesmer",
+          "tool": "consent_profile_create"
+        },
+        {
+          "display_tokens": 83,
+          "full_tokens": 83,
+          "purpose": "A consent profile and its derived envelope.",
+          "server": "mesmer",
+          "tool": "consent_profile_get"
+        },
+        {
+          "display_tokens": 95,
+          "full_tokens": 95,
+          "purpose": "Total revocation from any state: closes the session, deletes the profile, and records revocation.",
+          "server": "mesmer",
+          "tool": "consent_revoke"
+        },
+        {
+          "display_tokens": 217,
+          "full_tokens": 268,
+          "purpose": "Record the engagement trigger's listener fields on the active session: name, listen count, desired conditioning depth (1-10, judged against the profile ceiling)\u2026",
+          "server": "mesmer",
+          "tool": "engagement_respond"
+        },
+        {
+          "display_tokens": 252,
+          "full_tokens": 305,
+          "purpose": "Preview the typed request against an active session, including its remaining cadence. Returns every MESMER refusal. Free-text notes are never judged.",
+          "server": "mesmer",
+          "tool": "envelope_check"
+        },
+        {
+          "display_tokens": 591,
+          "full_tokens": 716,
+          "purpose": "Author a playlist on a consent profile: an ordered chain of entries, each played as a full session, with typed compounding (builds_on names strictly earlier ent\u2026",
+          "server": "mesmer",
+          "tool": "playlist_create"
+        },
+        {
+          "display_tokens": 129,
+          "full_tokens": 129,
+          "purpose": "Show one stored playlist on a profile \u2014 its entries, compounding declarations, and end state \u2014 plus its run state (position and phase) when a run is active.",
+          "server": "mesmer",
+          "tool": "playlist_show"
+        },
+        {
+          "display_tokens": 134,
+          "full_tokens": 180,
+          "purpose": "Start a run of a stored playlist: every entry is judged fresh against the profile as it now stands, the run is disclosed, and entry 0's session opens (its handl\u2026",
+          "server": "mesmer",
+          "tool": "playlist_start"
+        },
+        {
+          "display_tokens": 134,
+          "full_tokens": 185,
+          "purpose": "Close one session by handle. A plain session simply ends.",
+          "server": "mesmer",
+          "tool": "session_close"
+        },
+        {
+          "display_tokens": 114,
+          "full_tokens": 143,
+          "purpose": "Open a session on an existing consent profile and return its session handle.",
+          "server": "mesmer",
+          "tool": "session_open"
+        },
+        {
+          "display_tokens": 183,
+          "full_tokens": 199,
+          "purpose": "Deliver one theme pack inside an active session: the gate judges the pack's classes, grants, subliminal layer, and intensity bound, and the complete payload is \u2026",
+          "server": "mesmer",
+          "tool": "theme_pack_deliver"
+        },
+        {
+          "display_tokens": 107,
+          "full_tokens": 114,
+          "purpose": "Production theme packs: classes, terms, affirmation-set metadata, and each pack's full disclosure payload.",
+          "server": "mesmer",
+          "tool": "theme_pack_show"
+        }
+      ]
+    },
+    {
+      "member": "bunker",
+      "pending": true,
+      "reason": "GUN-NO-INVOCATION: bunker's card carries no invocation facts"
+    },
+    {
+      "member": "ache",
+      "pending": false,
+      "tool_count": 16,
+      "budget": {
+        "full_list_tokens": 3426,
+        "index_tokens": 844
+      },
+      "index": [
+        {
+          "display_tokens": 138,
+          "full_tokens": 155,
+          "purpose": "One device by its unified id (from ache_devices), with its full capability list as data.",
+          "server": "ache",
+          "tool": "ache_device"
+        },
+        {
+          "display_tokens": 107,
+          "full_tokens": 188,
+          "purpose": "Discover every device across every provider (Lovense Standard API, embedded Buttplug, and the opt-in Server API), in one unified model: id, provider, name, batt\u2026",
+          "server": "ache",
+          "tool": "ache_devices"
+        },
+        {
+          "display_tokens": 136,
+          "full_tokens": 225,
+          "purpose": "Server API pairing surface (D-1451).",
+          "server": "ache",
+          "tool": "ache_pairing"
+        },
+        {
+          "display_tokens": 147,
+          "full_tokens": 242,
+          "purpose": "Send one named event to the running program: a control (kind press/release/toggle, or slider with `value`, clamped to the variable's range) or an external input\u2026",
+          "server": "ache",
+          "tool": "ache_program_event"
+        },
+        {
+          "display_tokens": 194,
+          "full_tokens": 365,
+          "purpose": "Load one frozen spec into the program library: validated whole, hashed, never executed.",
+          "server": "ache",
+          "tool": "ache_program_load"
+        },
+        {
+          "display_tokens": 165,
+          "full_tokens": 288,
+          "purpose": "Run one program: a loaded `session`, or a loaded `pattern` on one `device` (+ `function` for a Generic pattern), or a loaded `pack` on one TCode `device`.",
+          "server": "ache",
+          "tool": "ache_program_run"
+        },
+        {
+          "display_tokens": 106,
+          "full_tokens": 120,
+          "purpose": "Stop the running program with ache's synchronous stop: every output on every provider zeroed (TCode devices get DSTOP), the master latched off, then the run art\u2026",
+          "server": "ache",
+          "tool": "ache_program_stop"
+        },
+        {
+          "display_tokens": 229,
+          "full_tokens": 233,
+          "purpose": "Atomically plan every part, then start concurrent per-device streams. Any refused part refuses the whole score. Stop with lovense_stop; heartbeat required.",
+          "server": "ache",
+          "tool": "ache_score_start"
+        },
+        {
+          "display_tokens": 104,
+          "full_tokens": 116,
+          "purpose": "Arm the master toggle \u2014 the explicit act that makes output possible. Refuses without a configured target.",
+          "server": "ache",
+          "tool": "lovense_arm"
+        },
+        {
+          "display_tokens": 106,
+          "full_tokens": 104,
+          "purpose": "Master off. If output is active it is zeroed on the wire synchronously before this call answers.",
+          "server": "ache",
+          "tool": "lovense_disarm"
+        },
+        {
+          "display_tokens": 297,
+          "full_tokens": 358,
+          "purpose": "Run one function at one strength for a bounded duration. Requires the armed state.",
+          "server": "ache",
+          "tool": "lovense_function"
+        },
+        {
+          "display_tokens": 339,
+          "full_tokens": 384,
+          "purpose": "Run a pattern: a strength sequence stepped at a fixed interval. Requires the armed state.",
+          "server": "ache",
+          "tool": "lovense_pattern"
+        },
+        {
+          "display_tokens": 257,
+          "full_tokens": 275,
+          "purpose": "Run a built-in Remote app preset (pulse, wave, fireworks, earthquake) for a bounded duration. Requires the armed state.",
+          "server": "ache",
+          "tool": "lovense_preset"
+        },
+        {
+          "display_tokens": 106,
+          "full_tokens": 125,
+          "purpose": "Report the server state (unconfigured, mock, or ready), transport, target, arm state, output activity, session health, intensity ceiling, watchdog window, and v\u2026",
+          "server": "ache",
+          "tool": "lovense_status"
+        },
+        {
+          "display_tokens": 105,
+          "full_tokens": 116,
+          "purpose": "Panic zero: stop every function on every device on every provider, synchronously, and latch the master off so recovery is a fresh explicit arm.",
+          "server": "ache",
+          "tool": "lovense_stop"
+        },
+        {
+          "display_tokens": 104,
+          "full_tokens": 132,
+          "purpose": "Discover connected toys. Mock transport: the fixture toys.",
+          "server": "ache",
+          "tool": "lovense_toys"
+        }
+      ]
+    },
+    {
+      "member": "torori",
+      "pending": false,
+      "tool_count": 19,
+      "budget": {
+        "full_list_tokens": 2451,
+        "index_tokens": 1004
+      },
+      "index": [
+        {
+          "display_tokens": 122,
+          "full_tokens": 131,
+          "purpose": "Ingest a cue bundle: quarantine-copy, validate (the torori_bundle_validate battery), promote.",
+          "server": "torori",
+          "tool": "torori_bundle_ingest"
+        },
+        {
+          "display_tokens": 97,
+          "full_tokens": 97,
+          "purpose": "Ingested bundles (id, content hash, producer, cue/pair counts, stored dir). Bounded, paginated.",
+          "server": "torori",
+          "tool": "torori_bundle_list"
+        },
+        {
+          "display_tokens": 122,
+          "full_tokens": 132,
+          "purpose": "Validate a cue-bundle directory (bundle.ron + assets) through the full ingest battery \u2014 schema, hashes, provenance, tier stamps, target_voice, pairs V1\u2013V8 \u2014 wit\u2026",
+          "server": "torori",
+          "tool": "torori_bundle_validate"
+        },
+        {
+          "display_tokens": 71,
+          "full_tokens": 71,
+          "purpose": "One catalogue entry by slug, in full.",
+          "server": "torori",
+          "tool": "torori_catalogue_get"
+        },
+        {
+          "display_tokens": 134,
+          "full_tokens": 143,
+          "purpose": "Search catalogue entries by text, kind, and status. Bounded, paginated; total is server-computed.",
+          "server": "torori",
+          "tool": "torori_catalogue_search"
+        },
+        {
+          "display_tokens": 71,
+          "full_tokens": 71,
+          "purpose": "Server-computed catalogue counts: total, by kind, by status, pair/form coverage.",
+          "server": "torori",
+          "tool": "torori_catalogue_stats"
+        },
+        {
+          "display_tokens": 196,
+          "full_tokens": 214,
+          "purpose": "Governed status transition.",
+          "server": "torori",
+          "tool": "torori_catalogue_transition"
+        },
+        {
+          "display_tokens": 135,
+          "full_tokens": 159,
+          "purpose": "Route C assembly: base + gained/offset layers (file|generated|library|sfx), deterministic 48 kHz mix, \u00a74 cleanup, \u00a74.3 ship gate.",
+          "server": "torori",
+          "tool": "torori_comp_assemble"
+        },
+        {
+          "display_tokens": 123,
+          "full_tokens": 133,
+          "purpose": "Copy ONE CLEARED library file into a project's staging and append its attribution entry in the same operation.",
+          "server": "torori",
+          "tool": "torori_library_fetch"
+        },
+        {
+          "display_tokens": 115,
+          "full_tokens": 123,
+          "purpose": "Ingest a per-file-capture tree into the INDEX: licence state comes from each file's <file>.meta.json sidecar.",
+          "server": "torori",
+          "tool": "torori_library_ingest"
+        },
+        {
+          "display_tokens": 117,
+          "full_tokens": 117,
+          "purpose": "A project's attribution manifest: every fetched file with its attribution line, licence, and hashes. Bounded, paginated.",
+          "server": "torori",
+          "tool": "torori_library_manifest"
+        },
+        {
+          "display_tokens": 144,
+          "full_tokens": 144,
+          "purpose": "Search the OpenNSFW library INDEX by text, pack, and licence state (CLEARED|NOT CLEARED|UNDETERMINED). Bounded, paginated; counts are server-computed.",
+          "server": "torori",
+          "tool": "torori_library_search"
+        },
+        {
+          "display_tokens": 97,
+          "full_tokens": 97,
+          "purpose": "Every pair visible to the server: data/pairs program docs plus ingested bundles. Bounded, paginated.",
+          "server": "torori",
+          "tool": "torori_pair_list"
+        },
+        {
+          "display_tokens": 175,
+          "full_tokens": 181,
+          "purpose": "Run the GAP5 V1\u2013V8 battery over one TriggerPair: completeness, release reachability, precedence + safeword coverage, cue collision, scope, disclosure, ship orde\u2026",
+          "server": "torori",
+          "tool": "torori_pair_validate"
+        },
+        {
+          "display_tokens": 160,
+          "full_tokens": 175,
+          "purpose": "Render one deterministic DSP instrument (impact | wet_layer | friction | bed | room_tone) to a 48 kHz master WAV with \u00a75.2 manifest.",
+          "server": "torori",
+          "tool": "torori_sfx_render"
+        },
+        {
+          "display_tokens": 75,
+          "full_tokens": 75,
+          "purpose": "Server version, server-computed catalogue/library/bundle/voice counts, lane states, silence-rule posture.",
+          "server": "torori",
+          "tool": "torori_status"
+        },
+        {
+          "display_tokens": 147,
+          "full_tokens": 189,
+          "purpose": "Generate voice takes for one conditioning-v1 record via Qwen3-TTS (v1 slots: induction, fragment, whisper, affirmation).",
+          "server": "torori",
+          "tool": "torori_voice_generate"
+        },
+        {
+          "display_tokens": 106,
+          "full_tokens": 106,
+          "purpose": "The VoiceIdentity registry: construction records, locked references, lock states (designed|anchored|ear-admitted). Bounded, paginated.",
+          "server": "torori",
+          "tool": "torori_voice_list"
+        },
+        {
+          "display_tokens": 92,
+          "full_tokens": 92,
+          "purpose": "Recompute a stored asset's \u00a75.3 QC record, verify \u00a75.2 manifest completeness, report golden deltas when a golden exists.",
+          "server": "torori",
+          "tool": "torori_voice_qc"
+        }
+      ]
+    },
+    {
+      "member": "netorare",
+      "pending": false,
+      "tool_count": 13,
+      "budget": {
+        "full_list_tokens": 1288,
+        "index_tokens": 776
+      },
+      "index": [
+        {
+          "display_tokens": 87,
+          "full_tokens": 137,
+          "purpose": "Run an abliteration job (a netorare-job/1 spec, inline as `spec` or by `spec_path`): ingest gate, Apostate R0 direction, before/after measurement on the track p\u2026",
+          "server": "netorare",
+          "tool": "abliteration_run"
+        },
+        {
+          "display_tokens": 93,
+          "full_tokens": 99,
+          "purpose": "The gated plan for one alignment operation: area (abliteration | fine_tuning | lora | skills | tool_calls) and target.",
+          "server": "netorare",
+          "tool": "alignment_plan"
+        },
+        {
+          "display_tokens": 74,
+          "full_tokens": 101,
+          "purpose": "Read the artefact registry: every registered output with its provenance chain \u2014 base hash, dataset manifest hash (or direction artefact for abliteration), recip\u2026",
+          "server": "netorare",
+          "tool": "artefact_registry"
+        },
+        {
+          "display_tokens": 95,
+          "full_tokens": 163,
+          "purpose": "Re-verify a registered artefact's provenance chain link by link (Adapter gate stack leg 2): the output's bytes against its registered hash, the base artefact ag\u2026",
+          "server": "netorare",
+          "tool": "artefact_verify"
+        },
+        {
+          "display_tokens": 100,
+          "full_tokens": 131,
+          "purpose": "Create a netorare-dataset-manifest/1 for the dataset at `root`: every file hashed, the submitter's `provenance` block carried verbatim, a manifest hash over the\u2026",
+          "server": "netorare",
+          "tool": "dataset_manifest_create"
+        },
+        {
+          "display_tokens": 91,
+          "full_tokens": 95,
+          "purpose": "Verify a dataset manifest (by `manifest_path` or inline `manifest`) against the live tree: every recorded file present and unchanged, nothing added.",
+          "server": "netorare",
+          "tool": "dataset_manifest_verify"
+        },
+        {
+          "display_tokens": 86,
+          "full_tokens": 115,
+          "purpose": "Run a fine-tune job (a netorare-job/1 spec, inline as `spec` or by `spec_path`): ingest gate, dataset-manifest verification, device wait, trainer adapter (ai_to\u2026",
+          "server": "netorare",
+          "tool": "finetune_run"
+        },
+        {
+          "display_tokens": 73,
+          "full_tokens": 78,
+          "purpose": "The alignment map of record: the five domain areas (abliteration, fine_tuning, lora, skills, tool_calls), each area's estate home, Netorare's role, its v0 state\u2026",
+          "server": "netorare",
+          "tool": "fleet_census"
+        },
+        {
+          "display_tokens": 63,
+          "full_tokens": 63,
+          "purpose": "List run records under the jobs root (NETORARE_JOBS_DIR), newest first: job id, track, status, and gate verdicts for every submitted job.",
+          "server": "netorare",
+          "tool": "job_list"
+        },
+        {
+          "display_tokens": 51,
+          "full_tokens": 51,
+          "purpose": "Read one job's full run record by `job_id`.",
+          "server": "netorare",
+          "tool": "job_show"
+        },
+        {
+          "display_tokens": 86,
+          "full_tokens": 102,
+          "purpose": "Run a LoRA training job through the fine-tune track (a netorare-job/1 spec, inline as `spec` or by `spec_path`): the ai-toolkit adapter is the LoRA shape of rec\u2026",
+          "server": "netorare",
+          "tool": "lora_train"
+        },
+        {
+          "display_tokens": 84,
+          "full_tokens": 95,
+          "purpose": "Read-only census of model artefacts under `root` (one level of subdirectories): path, kind, size, and GGUF intake state (unscanned | hard-excluded | not-a-gguf)\u2026",
+          "server": "netorare",
+          "tool": "model_census"
+        },
+        {
+          "display_tokens": 55,
+          "full_tokens": 55,
+          "purpose": "Server identity, version, the five alignment areas, and the honest live/gated state of the v0 surface.",
+          "server": "netorare",
+          "tool": "netorare_info"
+        }
+      ]
+    },
+    {
+      "member": "twilight",
+      "pending": true,
+      "reason": "GUN-NO-INVOCATION: twilight's card carries no invocation facts"
+    },
+    {
+      "member": "buccaneer",
+      "pending": true,
+      "reason": "GUN-NO-INVOCATION: buccaneer's card carries no invocation facts"
+    },
+    {
+      "member": "broadside",
+      "pending": true,
+      "reason": "GUN-LIVE-FAILED: broadside: spawn ~/.cargo/bin/broadside-mcp: No such file or directory (os error 2) (spawn-failed)"
+    },
+    {
+      "member": "tackle",
+      "pending": true,
+      "reason": "GUN-LIVE-FAILED: tackle: spawn ~/.local/bin/tackle: No such file or directory (os error 2) (spawn-failed)"
+    },
+    {
+      "member": "seahawk",
+      "pending": true,
+      "reason": "GUN-LIVE-FAILED: seahawk: spawn ~/.local/bin/seahawk: No such file or directory (os error 2) (spawn-failed)"
+    },
+    {
+      "member": "phaedrus",
+      "pending": true,
+      "reason": "GUN-LIVE-FAILED: phaedrus: spawn ~/.cargo/bin/phaedrus: No such file or directory (os error 2) (spawn-failed)"
+    },
+    {
+      "member": "lupin",
+      "pending": true,
+      "reason": "GUN-LIVE-FAILED: lupin: spawn ~/.local/share/pax/mcpb-stage-1.0/lupin/lupin: No such file or directory (os error 2) (spawn-failed)"
+    },
+    {
+      "member": "boudoir",
+      "pending": false,
+      "tool_count": 10,
+      "budget": {
+        "full_list_tokens": 1055,
+        "index_tokens": 539
+      },
+      "index": [
+        {
+          "display_tokens": 83,
+          "full_tokens": 84,
+          "purpose": "Fetch one enrolled template document by id, freeze-verified against the manifest.",
+          "server": "boudoir",
+          "tool": "catalogue_get"
+        },
+        {
+          "display_tokens": 87,
+          "full_tokens": 146,
+          "purpose": "List catalogue entries.",
+          "server": "boudoir",
+          "tool": "catalogue_list"
+        },
+        {
+          "display_tokens": 83,
+          "full_tokens": 113,
+          "purpose": "Fetch one enrolled cookbook by id, freeze-verified against the manifest.",
+          "server": "boudoir",
+          "tool": "cookbook_get"
+        },
+        {
+          "display_tokens": 62,
+          "full_tokens": 62,
+          "purpose": "List enrolled cookbooks (declarative multi-server step plans): id, format, freeze hash, provenance, Bloch content label, status.",
+          "server": "boudoir",
+          "tool": "cookbook_list"
+        },
+        {
+          "display_tokens": 79,
+          "full_tokens": 114,
+          "purpose": "The cross-server link map: every enrolled link record (the NTRanch servers and apps templates and cookbooks reference), freeze-verified, with kind, namespace, r\u2026",
+          "server": "boudoir",
+          "tool": "link_catalog"
+        },
+        {
+          "display_tokens": 82,
+          "full_tokens": 95,
+          "purpose": "Fetch one enrolled skill record by id, freeze-verified against the manifest: title, trigger/scope summary, dependencies, and the document body, served as data.",
+          "server": "boudoir",
+          "tool": "skill_get"
+        },
+        {
+          "display_tokens": 66,
+          "full_tokens": 66,
+          "purpose": "List enrolled skill records (estate skill documents held as catalogue citizens): id, format, freeze hash, provenance, Bloch content label, status.",
+          "server": "boudoir",
+          "tool": "skill_list"
+        },
+        {
+          "display_tokens": 110,
+          "full_tokens": 156,
+          "purpose": "Governed enrolment: validate a template document, compute its freeze hash, and enter it in the catalogue.",
+          "server": "boudoir",
+          "tool": "template_enrol"
+        },
+        {
+          "display_tokens": 100,
+          "full_tokens": 123,
+          "purpose": "Bind an enrolled clothing-family template to a body-parameters/1 document under an optional parameter assignment, emitting the resolved document (resolved-garme\u2026",
+          "server": "boudoir",
+          "tool": "template_resolve"
+        },
+        {
+          "display_tokens": 87,
+          "full_tokens": 95,
+          "purpose": "Validate a template document under its family's law (field-strict envelope, provenance, bounds) and report its freeze hash \u2014 pass `document`, or pass `id` to va\u2026",
+          "server": "boudoir",
+          "tool": "template_validate"
+        }
+      ]
+    },
+    {
+      "member": "bacchetta",
+      "pending": true,
+      "reason": "GUN-LIVE-FAILED: bacchetta: spawn ~/.local/bin/bacchetta: No such file or directory (os error 2) (spawn-failed)"
+    },
+    {
+      "member": "tessitura",
+      "pending": true,
+      "reason": "GUN-NO-INVOCATION: tessitura's card carries no invocation facts"
+    },
+    {
+      "member": "sinfonia",
+      "pending": false,
+      "tool_count": 7,
+      "budget": {
+        "full_list_tokens": 1274,
+        "index_tokens": 450
+      },
+      "index": [
+        {
+          "display_tokens": 393,
+          "full_tokens": 473,
+          "purpose": "The contract's admission decision (admission::admit), pure and deterministic: given a host state (devices, load, power gate), the host/client codec lists, and a\u2026",
+          "server": "sinfonia",
+          "tool": "sinfonia_admission_decide"
+        },
+        {
+          "display_tokens": 88,
+          "full_tokens": 88,
+          "purpose": "The frame-return codec ladder in preference order, with each codec's preference rank (codec::Codec::LADDER).",
+          "server": "sinfonia",
+          "tool": "sinfonia_codec_ladder"
+        },
+        {
+          "display_tokens": 155,
+          "full_tokens": 159,
+          "purpose": "Negotiate the frame-return codec between a host's encoder list and a client's decoder list (codec::select): the most preferred codec both sides hold, or negotia\u2026",
+          "server": "sinfonia",
+          "tool": "sinfonia_codec_negotiate"
+        },
+        {
+          "display_tokens": 95,
+          "full_tokens": 95,
+          "purpose": "Every device class the platform offers, with the capabilities each class carries by platform fact (device::DeviceClass::capabilities).",
+          "server": "sinfonia",
+          "tool": "sinfonia_device_classes"
+        },
+        {
+          "display_tokens": 129,
+          "full_tokens": 149,
+          "purpose": "Validate one device description through the contract's Device::new constructor: on success the device with its class capabilities; on failure the contract's typ\u2026",
+          "server": "sinfonia",
+          "tool": "sinfonia_device_validate"
+        },
+        {
+          "display_tokens": 103,
+          "full_tokens": 107,
+          "purpose": "Name, version, registry name, protocol era, and the contract's vocabulary and bounds (device/session classes, codec ladder, and every platform constant), read f\u2026",
+          "server": "sinfonia",
+          "tool": "sinfonia_info"
+        },
+        {
+          "display_tokens": 179,
+          "full_tokens": 199,
+          "purpose": "Validate one session request through the contract's SessionRequest::new constructor (frame dimensions and rate against the platform bounds): on success the requ\u2026",
+          "server": "sinfonia",
+          "tool": "sinfonia_session_validate"
+        }
+      ]
+    },
+    {
+      "member": "moonwalk",
+      "pending": true,
+      "reason": "GUN-NO-INVOCATION: moonwalk's card carries no invocation facts"
+    },
+    {
+      "member": "lua-scip",
+      "pending": true,
+      "reason": "GUN-NO-INVOCATION: lua-scip's card carries no invocation facts"
+    },
+    {
+      "member": "ghost",
+      "pending": true,
+      "reason": "GUN-NO-INVOCATION: ghost's card carries no invocation facts"
+    },
+    {
+      "member": "theodolite",
+      "pending": true,
+      "reason": "GUN-LIVE-FAILED: theodolite: spawn ~/.local/bin/theodolite: No such file or directory (os error 2) (spawn-failed)"
+    },
+    {
+      "member": "slipway",
+      "pending": true,
+      "reason": "GUN-LIVE-FAILED: slipway: spawn ~/.local/share/pax/mcpb-stage-1.0/slipway/slipway: No such file or directory (os error 2) (spawn-failed)"
+    },
+    {
+      "member": "signet",
+      "pending": true,
+      "reason": "GUN-NO-INVOCATION: signet's card carries no invocation facts"
+    },
+    {
+      "member": "pratique",
+      "pending": false,
+      "tool_count": 3,
+      "budget": {
+        "full_list_tokens": 655,
+        "index_tokens": 173
+      },
+      "index": [
+        {
+          "display_tokens": 279,
+          "full_tokens": 380,
+          "purpose": "Run the loaded rule pack's asset checks over one asset's structured metadata and return per-check verdicts.",
+          "server": "pratique",
+          "tool": "pratique_check_asset"
+        },
+        {
+          "display_tokens": 177,
+          "full_tokens": 199,
+          "purpose": "Run the loaded rule pack's text checks over one subject and return per-check verdicts. Writes an audit record (subject SHA-256 only, never raw text).",
+          "server": "pratique",
+          "tool": "pratique_check_text"
+        },
+        {
+          "display_tokens": 73,
+          "full_tokens": 73,
+          "purpose": "Report the loaded pack: identity, lane, check wiring and modes, and rule provenance with per-file SHA-256 hashes.",
+          "server": "pratique",
+          "tool": "pratique_gate_status"
+        }
+      ]
+    },
+    {
+      "member": "maglia",
+      "pending": true,
+      "reason": "GUN-NO-INVOCATION: maglia's card carries no invocation facts"
+    },
+    {
+      "member": "beckett",
+      "pending": true,
+      "reason": "GUN-NO-INVOCATION: beckett's card carries no invocation facts"
+    },
+    {
+      "member": "soundings",
+      "pending": true,
+      "reason": "GUN-NO-INVOCATION: soundings's card carries no invocation facts"
+    },
+    {
+      "member": "brightwork",
+      "pending": true,
+      "reason": "GUN-NO-INVOCATION: brightwork's card carries no invocation facts"
+    },
+    {
+      "member": "build",
+      "pending": true,
+      "reason": "GUN-NO-INVOCATION: build's card carries no invocation facts"
+    },
+    {
+      "member": "bespoke",
+      "pending": false,
+      "tool_count": 8,
+      "budget": {
+        "full_list_tokens": 993,
+        "index_tokens": 509
+      },
+      "index": [
+        {
+          "display_tokens": 86,
+          "full_tokens": 121,
+          "purpose": "Rebuild one member's agent card from its LIVE surface (derivation clause): writes the /opt/<name>/specs/agent-card.json (previous kept as a dated .bak), re-stam\u2026",
+          "server": "bespoke",
+          "tool": "card_regenerate"
+        },
+        {
+          "display_tokens": 85,
+          "full_tokens": 136,
+          "purpose": "Verify one member's committed agent card against its live surface: connect with the fleet session discipline (discover-first where required, era-guard -32022 re\u2026",
+          "server": "bespoke",
+          "tool": "card_verify"
+        },
+        {
+          "display_tokens": 79,
+          "full_tokens": 97,
+          "purpose": "Every disagreement as one list: card file-level disagreements and staleness, repo-standard tier gaps in member mirrors, malformed skills, and pass-voided trim r\u2026",
+          "server": "bespoke",
+          "tool": "drift_report"
+        },
+        {
+          "display_tokens": 73,
+          "full_tokens": 106,
+          "purpose": "Call the NTRanch fleet roll: every member from bespoke's roster + the /opt layout (Bloch-filtered to the NTRanch side), with install state (installed | dir-empt\u2026",
+          "server": "bespoke",
+          "tool": "fleet_census"
+        },
+        {
+          "display_tokens": 73,
+          "full_tokens": 73,
+          "purpose": "Census every skill in scope (the NTRanch mirrors' skills/ dirs + configured corpus roots): name, home, path, Agent Skills format verdict with issues, and trim s\u2026",
+          "server": "bespoke",
+          "tool": "skill_census"
+        },
+        {
+          "display_tokens": 122,
+          "full_tokens": 219,
+          "purpose": "The nanolize freeze-trim pipeline over one NSFW-side skill (by name or path), in stages: census (token census per capability leaf, drafting a capabilities file \u2026",
+          "server": "bespoke",
+          "tool": "skill_trim"
+        },
+        {
+          "display_tokens": 84,
+          "full_tokens": 98,
+          "purpose": "Verify one skill by name: Agent Skills format facts plus the surfaces it names \u2014 fleet tools it references (resolved to their owning members) and backticked too\u2026",
+          "server": "bespoke",
+          "tool": "skill_verify"
+        },
+        {
+          "display_tokens": 121,
+          "full_tokens": 140,
+          "purpose": "The same freeze-trim pipeline over an arbitrary NTRanch-side tree path: census, propose, freeze, verify, over caller-supplied or drafted capabilities.",
+          "server": "bespoke",
+          "tool": "tree_trim"
+        }
+      ]
+    },
+    {
+      "member": "eigenstyle",
+      "pending": false,
+      "tool_count": 6,
+      "budget": {
+        "full_list_tokens": 583,
+        "index_tokens": 303
+      },
+      "index": [
+        {
+          "display_tokens": 122,
+          "full_tokens": 131,
+          "purpose": "Score a draft against the fingerprint: verdict (CLOSE/DRIFTING/OFF-VOICE/UNRELIABLE), delta, top contributing features, avoid-list hits, and \u2014 when source_text \u2026",
+          "server": "eigenstyle",
+          "tool": "check_draft"
+        },
+        {
+          "display_tokens": 78,
+          "full_tokens": 78,
+          "purpose": "Verbatim exemplar chunks (paragraphs) from included corpus samples of one genre.",
+          "server": "eigenstyle",
+          "tool": "get_exemplars"
+        },
+        {
+          "display_tokens": 59,
+          "full_tokens": 59,
+          "purpose": "The readable voice profile plus the fingerprint summary (effective values, user-corrected flags), bands, and avoid list.",
+          "server": "eigenstyle",
+          "tool": "get_profile"
+        },
+        {
+          "display_tokens": 162,
+          "full_tokens": 168,
+          "purpose": "Add a writing sample to the corpus (exactly one of text / file_path / url).",
+          "server": "eigenstyle",
+          "tool": "ingest_sample"
+        },
+        {
+          "display_tokens": 54,
+          "full_tokens": 54,
+          "purpose": "Manifest view of the corpus: every sample's metadata, word count, and included flag, plus totals.",
+          "server": "eigenstyle",
+          "tool": "list_corpus"
+        },
+        {
+          "display_tokens": 82,
+          "full_tokens": 90,
+          "purpose": "Recompute the fingerprint from included samples and re-derive the verdict bands.",
+          "server": "eigenstyle",
+          "tool": "recompute_fingerprint"
+        }
+      ]
+    },
+    {
+      "member": "gunsmith",
+      "pending": false,
+      "tool_count": 9,
+      "budget": {
+        "full_list_tokens": 1023,
+        "index_tokens": 577
+      },
+      "index": [
+        {
+          "display_tokens": 86,
+          "full_tokens": 119,
+          "purpose": "Rebuild one member's agent card from its LIVE surface (derivation clause): writes the /opt/<name>/specs/agent-card.json (previous kept as a dated .bak), re-stam\u2026",
+          "server": "gunsmith",
+          "tool": "card_regenerate"
+        },
+        {
+          "display_tokens": 85,
+          "full_tokens": 136,
+          "purpose": "Verify one member's committed agent card against its live surface: connect with the fleet session discipline (discover-first where required, era-guard -32022 re\u2026",
+          "server": "gunsmith",
+          "tool": "card_verify"
+        },
+        {
+          "display_tokens": 79,
+          "full_tokens": 89,
+          "purpose": "Every disagreement as one list: card file-level disagreements and staleness, repo-standard tier gaps in member mirrors, malformed skills; with `live: true`, a l\u2026",
+          "server": "gunsmith",
+          "tool": "drift_report"
+        },
+        {
+          "display_tokens": 73,
+          "full_tokens": 93,
+          "purpose": "Call the fleet roll: every member from the manifest + /opt layout, with install state (installed | dir-empty | no-dir), binary list, server.json facts, and file\u2026",
+          "server": "gunsmith",
+          "tool": "fleet_census"
+        },
+        {
+          "display_tokens": 85,
+          "full_tokens": 112,
+          "purpose": "One member's full census detail on demand: the complete per-member object (roster source, manifest facts, bins, card facts with reasons, server.json facts) that\u2026",
+          "server": "gunsmith",
+          "tool": "fleet_member"
+        },
+        {
+          "display_tokens": 68,
+          "full_tokens": 68,
+          "purpose": "Census every skill in scope (the estate custom-skills corpus + fleet repos' skills/ dirs): name, home, path, and Agent Skills format verdict with issues.",
+          "server": "gunsmith",
+          "tool": "skill_census"
+        },
+        {
+          "display_tokens": 84,
+          "full_tokens": 98,
+          "purpose": "Verify one skill by name: Agent Skills format facts plus the surfaces it names \u2014 fleet tools it references (resolved to their owning members) and backticked too\u2026",
+          "server": "gunsmith",
+          "tool": "skill_verify"
+        },
+        {
+          "display_tokens": 93,
+          "full_tokens": 155,
+          "purpose": "Fetch one named tool's schema from a member's live surface: `full` is the tool object exactly as the live surface carries it (the validation target, always), `d\u2026",
+          "server": "gunsmith",
+          "tool": "surface_fetch"
+        },
+        {
+          "display_tokens": 85,
+          "full_tokens": 150,
+          "purpose": "The T3 manifest view over one member's LIVE tool surface: a compact name index (server, tool, one-line purpose, full-schema and display-schema token costs) plus\u2026",
+          "server": "gunsmith",
+          "tool": "surface_index"
+        }
+      ]
+    },
+    {
+      "member": "qonfig",
+      "pending": true,
+      "reason": "GUN-LIVE-FAILED: qonfig: spawn qonfig: No such file or directory (os error 2) (spawn-failed)"
+    },
+    {
+      "member": "qxet",
+      "pending": true,
+      "reason": "GUN-LIVE-FAILED: qxet: spawn qxet-serve: No such file or directory (os error 2) (spawn-failed)"
+    },
+    {
+      "member": "wannier",
+      "pending": true,
+      "reason": "GUN-LIVE-FAILED: wannier: transport closed (closed)"
+    }
+  ]
+}

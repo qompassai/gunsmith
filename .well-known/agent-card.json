@@ -1,42 +1,37 @@
 {
-  "name": "Gunsmith",
-  "description": "The fleet skill/agent-card manager: censuses the /opt fleet, verifies each member agent card against its live tools/list, regenerates cards from the live surface, and censuses skills.",
-  "version": "0.1.0",
-  "provider": {
-    "name": "Qompass AI",
-    "url": "https://qompass.ai"
-  },
-  "documentationUrl": "https://github.com/qompassai/gunsmith",
   "capabilities": {
     "extensions": [
       {
-        "uri": "https://qompass.ai/extensions/mcp-interface/v1",
-        "required": false,
-        "description": "This agent interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
+        "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
         "params": {
-          "interface": "mcp",
-          "implementation": "rmcp",
-          "registryName": "ai.qompass/gunsmith",
-          "invocation": {
-            "command": "/opt/gunsmith/bin/gunsmith",
-            "args": [],
-            "transport": "stdio",
-            "protocolEra": "2026-07-28"
+          "generatedFrom": {
+            "date": "2026-12-09",
+            "generator": "gunsmith 0.2.0",
+            "sourceCommit": "1e103c7"
           },
+          "implementation": "rmcp",
+          "interface": "mcp",
+          "invocation": {
+            "args": [],
+            "command": "/opt/gunsmith/bin/gunsmith",
+            "protocolEra": "2026-07-28",
+            "transport": "stdio"
+          },
+          "registryName": "ai.qompass/gunsmith",
           "tools": [
             "card_regenerate",
             "card_verify",
             "drift_report",
             "fleet_census",
+            "fleet_member",
             "skill_census",
-            "skill_verify"
-          ],
-          "generatedFrom": {
-            "sourceCommit": "6ff653e",
-            "date": "2026-12-08",
-            "generator": "gunsmith 0.1.0"
-          }
-        }
+            "skill_verify",
+            "surface_fetch",
+            "surface_index"
+          ]
+        },
+        "required": false,
+        "uri": "https://qompass.ai/extensions/mcp-interface/v1"
       }
     ],
     "pushNotifications": false,
@@ -48,11 +43,26 @@
   "defaultOutputModes": [
     "application/json"
   ],
+  "description": "The fleet skill/agent-card manager: censuses the /opt fleet, verifies each member agent card against its live tools/list, regenerates cards from the live surface, and censuses skills.",
+  "documentationUrl": "https://github.com/qompassai/gunsmith",
+  "name": "Gunsmith",
+  "provider": {
+    "name": "Qompass AI",
+    "url": "https://qompass.ai"
+  },
   "skills": [
     {
+      "description": "Fleet census, card verification and regeneration, skill census and verification, drift reporting (card_regenerate, card_verify, drift_report, fleet_census, skill_census, skill_verify).",
       "id": "gunsmith-surface",
       "name": "Gunsmith surface",
-      "description": "Fleet census, card verification and regeneration, skill census and verification, drift reporting (card_regenerate, card_verify, drift_report, fleet_census, skill_census, skill_verify).",
+      "tags": [
+        "mcp"
+      ]
+    },
+    {
+      "description": "fleet_member: One member's full census detail on demand: the complete per-member object (roster source, manifest facts, bins, card facts with reasons, server; surface_fetch: Fetch one named tool's schema from a member's live surface: `full` is the tool object exactly as the live surface carries it (the validation target, always), `display` is a simplified rendering for reading only ($ref elided with a marker, examples stripped, enums of 5+ values elided with a count, long descriptions truncated and marked); surface_index: The T3 manifest view over one member's LIVE tool surface: a compact name index (server, tool, one-line purpose, full-schema and display-schema token costs) plus the token-budget report (full tools/list total vs index total, measured with the named counter) (fleet_member, surface_fetch, surface_index).",
+      "id": "gunsmith-surface",
+      "name": "gunsmith surface",
       "tags": [
         "mcp"
       ]
@@ -60,9 +70,10 @@
   ],
   "supportedInterfaces": [
     {
-      "url": "/opt/gunsmith/bin/gunsmith",
       "protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
-      "protocolVersion": "1.0"
+      "protocolVersion": "1.0",
+      "url": "/opt/gunsmith/bin/gunsmith"
     }
-  ]
+  ],
+  "version": "0.2.0"
 }

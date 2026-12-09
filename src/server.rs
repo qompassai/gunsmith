@@ -1,4 +1,4 @@
-//! The rmcp server: gunsmith's six tools over [`crate::ops`].
+//! The rmcp server: gunsmith's nine tools over [`crate::ops`].
 //!
 //! Born on the fleet's standardized pattern (D-113): rmcp owns
 //! the envelope, the era guard (see `guard.rs`) owns the stdio
@@ -30,7 +30,10 @@ use crate::ops;
 const INSTRUCTIONS: &str = "Gunsmith — the fleet skill/agent-card manager. It keeps the \
     /opt fleet's agent cards true against the live servers they describe: fleet_census \
     calls the roll (every member, install state, card state), card_verify diffs one \
-    member's committed card against its live tools/list field by field, card_regenerate \
+    member's committed card against its live tools/list field by field, surface_index \
+    renders a member's live tool surface as a token-budget name index (full schemas stay \
+    on the member), surface_fetch returns one tool's full schema whole plus a display-only \
+    simplified rendering, card_regenerate \
     rebuilds a card from the live surface (the one consequential write; the repo copy \
     is staged, never committed), skill_census and skill_verify cover the estate's \
     skills (format + the surfaces they name), and drift_report lists every \
@@ -71,6 +74,11 @@ fn tool_definitions() -> Vec<Tool> {
             schema(&[], &[]),
         ),
         (
+            "fleet_member",
+            "One member's full census detail on demand: the complete per-member object (roster source, manifest facts, bins, card facts with reasons, server.json facts) that fleet_census now summarizes index-first. Detail for one member is this call away; the census itself stays a routing view.",
+            schema(&[("member", s())], &["member"]),
+        ),
+        (
             "card_verify",
             "Verify one member's committed agent card against its live surface: connect with the fleet session discipline (discover-first where required, era-guard -32022 read correctly, _meta inside params), take the live tools/list, and diff field by field (identity, versions, invocation, tool set both directions). CLI members are reported by their CLI surface, never spoken to as servers.",
             schema(&[("member", s())], &["member"]),
@@ -89,6 +97,16 @@ fn tool_definitions() -> Vec<Tool> {
             "skill_verify",
             "Verify one skill by name: Agent Skills format facts plus the surfaces it names — fleet tools it references (resolved to their owning members) and backticked tool-like tokens that resolve to nothing (candidate dead references).",
             schema(&[("skill", s())], &["skill"]),
+        ),
+        (
+            "surface_index",
+            "The T3 manifest view over one member's LIVE tool surface: a compact name index (server, tool, one-line purpose, full-schema and display-schema token costs) plus the token-budget report (full tools/list total vs index total, measured with the named counter). The resident artefact for context budgets; full schemas are fetched whole via surface_fetch. A member serving zero tools renders an empty index with a note, never an omission.",
+            schema(&[("member", s())], &["member"]),
+        ),
+        (
+            "surface_fetch",
+            "Fetch one named tool's schema from a member's live surface: `full` is the tool object exactly as the live surface carries it (the validation target, always), `display` is a simplified rendering for reading only ($ref elided with a marker, examples stripped, enums of 5+ values elided with a count, long descriptions truncated and marked). Fetching a tool the member does not serve is a typed refusal naming what is served.",
+            schema(&[("member", s()), ("tool", s())], &["member", "tool"]),
         ),
         (
             "drift_report",
@@ -121,11 +139,14 @@ impl GunsmithServer {
 fn dispatch(cfg: &Config, name: &str, args: &Value) -> ops::OpResult {
     match name {
         "fleet_census" => ops::fleet_census(cfg),
+        "fleet_member" => ops::fleet_member(cfg, args),
         "card_verify" => ops::card_verify(cfg, args),
         "card_regenerate" => ops::card_regenerate(cfg, args),
         "skill_census" => ops::skill_census(cfg),
         "skill_verify" => ops::skill_verify(cfg, args),
         "drift_report" => ops::drift_report(cfg, args),
+        "surface_index" => ops::surface_index(cfg, args),
+        "surface_fetch" => ops::surface_fetch(cfg, args),
         _ => Err(ops::Failure {
             code: "GUN-PARAMS",
             message: format!("unknown tool: {name}"),
@@ -170,8 +191,7 @@ impl ServerHandler for GunsmithServer {
         let name = request.name.to_string();
         let arguments = Value::Object(request.arguments.unwrap_or_default());
         let cfg = self.cfg.clone();
-        let outcome =
-            tokio::task::spawn_blocking(move || dispatch(&cfg, &name, &arguments)).await;
+        let outcome = tokio::task::spawn_blocking(move || dispatch(&cfg, &name, &arguments)).await;
         match outcome {
             Ok(Ok(payload)) => Ok(CallToolResult::success(vec![ContentBlock::text(
                 serde_json::to_string_pretty(&payload).unwrap_or_default(),

@@ -5,9 +5,10 @@
 //!   server on stdio, modern era only (2026-07-28); sessions
 //!   open with `server/discover`, legacy `initialize` contact
 //!   is refused at the era guard with `-32022`.
-//! - `gunsmith census | verify <member> | regenerate <member>
-//!   | skills | skill-verify <skill> | drift [--live]`: the
-//!   CLI, printing the same JSON the tools return.
+//! - `gunsmith census | member <member> | verify <member> |
+//!   regenerate <member> | skills | skill-verify <skill> |
+//!   drift [--live] | surface <member> | fetch <member> <tool>`:
+//!   the CLI, printing the same JSON the tools return.
 //! - `gunsmith tui`: the ratatui roll-call.
 //!
 //! Fleet roots resolve from the environment (see
@@ -23,10 +24,10 @@ use rmcp::ServiceExt;
 use rmcp::transport::async_rw::AsyncRwTransport;
 use tokio::sync::Mutex;
 
+use gunsmith::Config;
 use gunsmith::guard;
 use gunsmith::ops;
 use gunsmith::server;
-use gunsmith::Config;
 
 const DUPLEX_BUFFER_BYTES: usize = 1024 * 1024;
 
@@ -87,8 +88,8 @@ fn usage_fail(message: &str) -> ExitCode {
     eprintln!("gunsmith: {message}");
     eprintln!(
         "usage: gunsmith [--opt-root D] [--manifest F] [--skills-root D] [--mirror-root D] \
-         [serve | tui | census | verify <member> | regenerate <member> | skills | \
-         skill-verify <skill> | drift [--live]]"
+         [serve | tui | census | member <member> | verify <member> | regenerate <member> | skills | \
+         skill-verify <skill> | drift [--live] | surface <member> | fetch <member> <tool>]"
     );
     ExitCode::from(2)
 }
@@ -96,6 +97,10 @@ fn usage_fail(message: &str) -> ExitCode {
 fn cli(cfg: Config, cmd: &str, args: &[String]) -> ExitCode {
     let result = match cmd {
         "census" => ops::fleet_census(&cfg),
+        "member" => match args.first() {
+            Some(member) => ops::fleet_member(&cfg, &serde_json::json!({"member": member})),
+            None => return usage_fail("member needs a member name"),
+        },
         "verify" => match args.first() {
             Some(member) => ops::card_verify(&cfg, &serde_json::json!({"member": member})),
             None => return usage_fail("verify needs a member name"),
@@ -108,6 +113,16 @@ fn cli(cfg: Config, cmd: &str, args: &[String]) -> ExitCode {
         "skill-verify" => match args.first() {
             Some(skill) => ops::skill_verify(&cfg, &serde_json::json!({"skill": skill})),
             None => return usage_fail("skill-verify needs a skill name"),
+        },
+        "surface" => match args.first() {
+            Some(member) => ops::surface_index(&cfg, &serde_json::json!({"member": member})),
+            None => return usage_fail("surface needs a member name"),
+        },
+        "fetch" => match (args.first(), args.get(1)) {
+            (Some(member), Some(tool)) => {
+                ops::surface_fetch(&cfg, &serde_json::json!({"member": member, "tool": tool}))
+            }
+            _ => return usage_fail("fetch needs a member name and a tool name"),
         },
         "drift" => {
             let live = args.iter().any(|a| a == "--live");

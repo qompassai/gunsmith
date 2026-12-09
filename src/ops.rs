@@ -1,4 +1,4 @@
-//! The six operations, shared verbatim by the MCP server, the
+//! The nine operations, shared verbatim by the MCP server, the
 //! CLI, and the TUI. Domain failures carry stable `GUN-*` codes
 //! as error content; malformed arguments are params failures
 //! (surfaced as `-32602` by the server face).
@@ -9,19 +9,22 @@ use std::time::Duration;
 
 use serde_json::{Value, json};
 
+use crate::Config;
 use crate::card;
 use crate::client;
 use crate::fleet::{self, Fleet, InstallState, Member};
 use crate::skills;
-use crate::Config;
 
-pub const OWN_TOOLS: [&str; 6] = [
+pub const OWN_TOOLS: [&str; 9] = [
     "fleet_census",
+    "fleet_member",
     "card_verify",
     "card_regenerate",
     "skill_census",
     "skill_verify",
     "drift_report",
+    "surface_index",
+    "surface_fetch",
 ];
 
 const CLIENT_TIMEOUT: Duration = Duration::from_secs(20);
@@ -148,10 +151,36 @@ fn member_json(m: &Member) -> Value {
     })
 }
 
+/// The index-first summary line for one member (S4): the
+/// routing fields only. `card.state` and `install_state` keep
+/// the paths the full object carries — a summary consumer and
+/// a detail consumer read the same two fields the same way.
+fn member_summary(m: &Member) -> Value {
+    json!({
+        "name": m.name,
+        "install_state": m.install_state.as_str(),
+        "card": {
+            "state": m.card.state,
+            "version": m.card.value.as_ref().and_then(|c| c.get("version")).and_then(Value::as_str),
+            "declared_tools": m.card.value.as_ref().map(|c| card::declared_tools(c).len()),
+        },
+        "server_json": {
+            "present": m.server_json.is_some(),
+            "version": m.server_json.as_ref().and_then(|sj| sj.get("version")).and_then(Value::as_str),
+        },
+        "bin_count": m.bins.len(),
+    })
+}
+
 /// fleet_census — every member, install state, card state.
+/// Index-first (S4, CCR package): `members` carries one
+/// summary line per member; the full per-member detail is one
+/// `fleet_member` call away and is also carried whole under
+/// `detail` for consumers that asked for the census itself.
 pub fn fleet_census(cfg: &Config) -> OpResult {
     let facts = fleet::discover(cfg);
-    let members: Vec<Value> = facts.members.iter().map(member_json).collect();
+    let members: Vec<Value> = facts.members.iter().map(member_summary).collect();
+    let detail: Vec<Value> = facts.members.iter().map(member_json).collect();
     let mut by_state: BTreeMap<String, usize> = BTreeMap::new();
     for m in &facts.members {
         *by_state.entry(m.card.state.clone()).or_default() += 1;
@@ -163,6 +192,7 @@ pub fn fleet_census(cfg: &Config) -> OpResult {
         "member_count": facts.members.len(),
         "card_states": by_state,
         "members": members,
+        "detail": detail,
     }))
 }
 
@@ -288,13 +318,18 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
     if member.install_state != InstallState::Installed {
         return Err(Failure::domain(
             "GUN-NOT-INSTALLED",
-            format!("{name} is not installed (state: {})", member.install_state.as_str()),
+            format!(
+                "{name} is not installed (state: {})",
+                member.install_state.as_str()
+            ),
         ));
     }
     if member.card.interface.as_deref() == Some("cli") {
         return Err(Failure::domain(
             "GUN-CLI",
-            format!("{name} is a CLI member; its card is authored against its CLI binding, not regenerated from a live MCP surface"),
+            format!(
+                "{name} is a CLI member; its card is authored against its CLI binding, not regenerated from a live MCP surface"
+            ),
         ));
     }
     let live = fetch_live(&member)?;
@@ -330,7 +365,10 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
         .map_err(|e| Failure::domain("GUN-IO", format!("mkdir specs: {e}")))?;
     let card_path = specs_dir.join("agent-card.json");
     if card_path.exists() {
-        let bak = specs_dir.join(format!("agent-card.json.bak-{}-gunsmith", date.replace('-', "")));
+        let bak = specs_dir.join(format!(
+            "agent-card.json.bak-{}-gunsmith",
+            date.replace('-', "")
+        ));
         std::fs::copy(&card_path, &bak)
             .map_err(|e| Failure::domain("GUN-IO", format!("backup card: {e}")))?;
     }
@@ -403,28 +441,38 @@ fn write_json_pretty(path: &Path, value: &Value) -> Result<(), Failure> {
 }
 
 /// skill_census — every skill in scope with format facts.
+/// Index-first (S4, CCR package): `skills` carries one summary
+/// line per skill (name, home, format verdict, issue count);
+/// the full per-skill detail rides under `detail`, and one
+/// skill's whole record is a `skill_verify` call away.
 pub fn skill_census(cfg: &Config) -> OpResult {
     let all = skills::census(cfg);
     let mut malformed = 0usize;
-    let entries: Vec<Value> = all
-        .iter()
-        .map(|s| {
-            if !s.frontmatter_ok {
-                malformed += 1;
-            }
-            json!({
-                "name": s.name,
-                "home": s.home,
-                "path": s.path.display().to_string(),
-                "format_ok": s.frontmatter_ok,
-                "issues": s.issues,
-            })
-        })
-        .collect();
+    let mut summaries: Vec<Value> = Vec::new();
+    let mut detail: Vec<Value> = Vec::new();
+    for s in &all {
+        if !s.frontmatter_ok {
+            malformed += 1;
+        }
+        summaries.push(json!({
+            "name": s.name,
+            "home": s.home,
+            "format_ok": s.frontmatter_ok,
+            "issue_count": s.issues.len(),
+        }));
+        detail.push(json!({
+            "name": s.name,
+            "home": s.home,
+            "path": s.path.display().to_string(),
+            "format_ok": s.frontmatter_ok,
+            "issues": s.issues,
+        }));
+    }
     Ok(json!({
         "skill_count": all.len(),
         "malformed_count": malformed,
-        "skills": entries,
+        "skills": summaries,
+        "detail": detail,
     }))
 }
 
@@ -439,7 +487,10 @@ pub fn skill_verify(cfg: &Config, args: &Value) -> OpResult {
         .iter()
         .find(|s| s.name == needle || s.path.display().to_string() == needle)
         .ok_or_else(|| {
-            Failure::domain("GUN-NO-SUCH-SKILL", format!("no skill named {needle} in scope"))
+            Failure::domain(
+                "GUN-NO-SUCH-SKILL",
+                format!("no skill named {needle} in scope"),
+            )
         })?;
     Ok(skills::verify(cfg, facts))
 }
@@ -453,7 +504,10 @@ pub fn drift_report(cfg: &Config, args: &Value) -> OpResult {
     let mut entries: Vec<Value> = Vec::new();
     for m in &facts.members {
         // Card file-level disagreements.
-        if m.card.state == "disagreeing" || m.card.state == "malformed" || m.card.state == "missing" && m.install_state == InstallState::Installed {
+        if m.card.state == "disagreeing"
+            || m.card.state == "malformed"
+            || m.card.state == "missing" && m.install_state == InstallState::Installed
+        {
             entries.push(json!({
                 "kind": "card",
                 "member": m.name,
@@ -502,7 +556,10 @@ pub fn drift_report(cfg: &Config, args: &Value) -> OpResult {
             }
         }
         // Live verification fold-in.
-        if live && m.install_state == InstallState::Installed && m.card.interface.as_deref() == Some("mcp") {
+        if live
+            && m.install_state == InstallState::Installed
+            && m.card.interface.as_deref() == Some("mcp")
+        {
             match card_verify(cfg, &json!({"member": m.name})) {
                 Ok(report) => {
                     if report.get("verdict").and_then(Value::as_str) == Some("disagree") {
@@ -539,7 +596,12 @@ pub fn drift_report(cfg: &Config, args: &Value) -> OpResult {
     let mut by_kind: BTreeMap<String, usize> = BTreeMap::new();
     for e in &entries {
         *by_kind
-            .entry(e.get("kind").and_then(Value::as_str).unwrap_or("?").to_string())
+            .entry(
+                e.get("kind")
+                    .and_then(Value::as_str)
+                    .unwrap_or("?")
+                    .to_string(),
+            )
             .or_default() += 1;
     }
     Ok(json!({
@@ -547,5 +609,97 @@ pub fn drift_report(cfg: &Config, args: &Value) -> OpResult {
         "entry_count": entries.len(),
         "by_kind": by_kind,
         "entries": entries,
+    }))
+}
+
+// ---------- T3 manifest view (DESIGN.md §3) ----------
+
+fn member_arg(args: &Value) -> Result<String, Failure> {
+    args.get("member")
+        .and_then(Value::as_str)
+        .map(str::to_string)
+        .ok_or_else(|| Failure::params("argument `member` must be a string".to_string()))
+}
+
+/// fleet_member — one member's full census detail on demand:
+/// exactly the per-member object `fleet_census` carried inline
+/// before the S4 index-first shape, fetched for one member.
+pub fn fleet_member(cfg: &Config, args: &Value) -> OpResult {
+    let name = member_arg(args)?;
+    let facts = fleet::discover(cfg);
+    let member = find_member(&facts, &name)?;
+    Ok(json!({
+        "member": member_json(&member),
+    }))
+}
+
+/// surface_index — the T3 name index + token-budget report
+/// over one member's LIVE tool surface (DESIGN.md §3 outputs
+/// 1 + 4). The full schema persists on the member and is
+/// fetched whole via `surface_fetch`; this view is the
+/// resident artefact, measured with the counter of record.
+pub fn surface_index(cfg: &Config, args: &Value) -> OpResult {
+    let name = member_arg(args)?;
+    let facts = fleet::discover(cfg);
+    let member = find_member(&facts, &name)?;
+    if member.card.interface.as_deref() == Some("cli") {
+        return Err(Failure::domain(
+            "GUN-CLI",
+            format!("{name} is a CLI member; it serves no MCP tool surface to index"),
+        ));
+    }
+    let live = fetch_live(&member)?;
+    let mut view = crate::view::member_view(&live);
+    view["member"] = json!(name);
+    Ok(view)
+}
+
+/// surface_fetch — one named tool's schema from a member's
+/// live surface, returned whole exactly as the live surface
+/// carries it (DESIGN.md §3 output 2), plus its display
+/// rendering (output 3, display-only — validation always runs
+/// against `full`). A tool the member does not serve is a
+/// typed refusal naming what IS served.
+pub fn surface_fetch(cfg: &Config, args: &Value) -> OpResult {
+    let name = member_arg(args)?;
+    let tool_name = args
+        .get("tool")
+        .and_then(Value::as_str)
+        .ok_or_else(|| Failure::params("argument `tool` must be a string".to_string()))?;
+    let facts = fleet::discover(cfg);
+    let member = find_member(&facts, &name)?;
+    if member.card.interface.as_deref() == Some("cli") {
+        return Err(Failure::domain(
+            "GUN-CLI",
+            format!("{name} is a CLI member; it serves no MCP tool surface to fetch from"),
+        ));
+    }
+    let live = fetch_live(&member)?;
+    let tool = live
+        .tools
+        .iter()
+        .find(|t| t.name == tool_name)
+        .ok_or_else(|| {
+            Failure::domain(
+                "GUN-NO-SUCH-TOOL",
+                format!(
+                    "{} serves no tool named {tool_name} (serves: {})",
+                    name,
+                    live.tools
+                        .iter()
+                        .map(|t| t.name.as_str())
+                        .collect::<Vec<_>>()
+                        .join(", ")
+                ),
+            )
+        })?;
+    Ok(json!({
+        "member": name,
+        "tool": tool.name,
+        "full": tool.raw,
+        "display": crate::view::display_schema(&tool.raw),
+        "full_tokens": crate::view::est_tokens(&tool.raw),
+        "display_tokens": crate::view::est_tokens(&crate::view::display_schema(&tool.raw)),
+        "counter": crate::view::TOKEN_COUNTER,
     }))
 }

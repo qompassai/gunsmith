@@ -31,6 +31,12 @@ pub const MODERN_VERSION: &str = "2026-07-28";
 pub struct ToolSurface {
     pub name: String,
     pub description: String,
+    /// The tool object exactly as the live `tools/list`
+    /// carried it — name, description, and the full
+    /// inputSchema, unmodified. The T3 manifest view fetches
+    /// and measures THIS (DESIGN.md §3); name + description
+    /// alone cannot serve a schema fetch or a parity test.
+    pub raw: Value,
 }
 
 #[derive(Debug, Clone)]
@@ -96,7 +102,8 @@ struct Channel {
 
 impl Channel {
     fn send(&mut self, frame: &Value) -> ClientResult<()> {
-        let mut line = serde_json::to_string(frame).map_err(|e| ClientFailure::Io(e.to_string()))?;
+        let mut line =
+            serde_json::to_string(frame).map_err(|e| ClientFailure::Io(e.to_string()))?;
         line.push('\n');
         self.writer
             .write_all(line.as_bytes())
@@ -105,16 +112,14 @@ impl Channel {
     }
 
     fn recv(&self) -> ClientResult<String> {
-        self.lines
-            .recv_timeout(self.timeout)
-            .map_err(|e| match e {
-                mpsc::RecvTimeoutError::Timeout => {
-                    ClientFailure::Timeout(format!("no response within {:?}", self.timeout))
-                }
-                mpsc::RecvTimeoutError::Disconnected => {
-                    ClientFailure::Closed("transport closed".to_string())
-                }
-            })
+        self.lines.recv_timeout(self.timeout).map_err(|e| match e {
+            mpsc::RecvTimeoutError::Timeout => {
+                ClientFailure::Timeout(format!("no response within {:?}", self.timeout))
+            }
+            mpsc::RecvTimeoutError::Disconnected => {
+                ClientFailure::Closed("transport closed".to_string())
+            }
+        })
     }
 
     /// One request/response round trip, skipping notifications
@@ -236,10 +241,7 @@ fn run_session(ch: &mut Channel) -> ClientResult<LiveSurface> {
     let mut server_version = String::new();
     let mut session = "discover".to_string();
 
-    let discover = ch.rpc(
-        "server/discover",
-        json!({"_meta": meta()}),
-    )?;
+    let discover = ch.rpc("server/discover", json!({"_meta": meta()}))?;
     match discover {
         Ok(result) => {
             let versions = result
@@ -359,6 +361,7 @@ fn run_session(ch: &mut Channel) -> ClientResult<LiveSurface> {
                         .and_then(Value::as_str)
                         .unwrap_or("")
                         .to_string(),
+                    raw: t.clone(),
                 });
             }
         }
@@ -370,11 +373,10 @@ fn run_session(ch: &mut Channel) -> ClientResult<LiveSurface> {
             break;
         }
     }
-    if tools.is_empty() {
-        return Err(ClientFailure::Malformed(
-            "tools/list answered with no tools".to_string(),
-        ));
-    }
+    // An empty tools/list is a probed member serving an empty
+    // surface, not a malformed answer: the surface is returned
+    // and the VIEW layer renders it as an empty index with a
+    // note (DESIGN.md §2: a member is never silently omitted).
     tools.sort_by(|a, b| a.name.cmp(&b.name));
     Ok(LiveSurface {
         server_name,

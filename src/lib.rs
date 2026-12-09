@@ -22,6 +22,7 @@ pub mod ops;
 pub mod server;
 pub mod skills;
 pub mod tui;
+pub mod view;
 
 use std::path::PathBuf;
 
@@ -82,7 +83,10 @@ fn resolve_manifest(home: &std::path::Path, opt_root: &std::path::Path) -> PathB
         return PathBuf::from(p);
     }
     let candidates = [
-        opt_root.join("gunsmith").join("specs").join("fleet-manifest.md"),
+        opt_root
+            .join("gunsmith")
+            .join("specs")
+            .join("fleet-manifest.md"),
         home.join("workspace")
             .join("opt-fleet-install-20261208")
             .join("MANIFEST.md"),

@@ -7,11 +7,11 @@
 use std::io::Stdout;
 use std::time::Duration;
 
+use crossterm::ExecutableCommand;
 use crossterm::event::{self, Event, KeyCode, KeyEventKind};
 use crossterm::terminal::{
     EnterAlternateScreen, LeaveAlternateScreen, disable_raw_mode, enable_raw_mode,
 };
-use crossterm::ExecutableCommand;
 use ratatui::Terminal;
 use ratatui::backend::CrosstermBackend;
 use ratatui::layout::{Constraint, Direction, Layout};
@@ -140,7 +140,10 @@ fn skill_line(s: &Value) -> String {
     let name = s.get("name").and_then(Value::as_str).unwrap_or("?");
     let ok = s.get("format_ok").and_then(Value::as_bool).unwrap_or(false);
     let home = s.get("home").and_then(Value::as_str).unwrap_or("?");
-    format!("{name:<40} {} ({home})", if ok { "ok" } else { "MALFORMED" })
+    format!(
+        "{name:<40} {} ({home})",
+        if ok { "ok" } else { "MALFORMED" }
+    )
 }
 
 pub fn run(cfg: Config) -> std::io::Result<()> {

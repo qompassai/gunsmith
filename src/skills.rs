@@ -39,7 +39,9 @@ pub struct SkillFacts {
 /// the `---`-delimited block at the very start of the file.
 pub fn split_frontmatter(text: &str) -> Option<(String, String)> {
     let text = text.strip_prefix('\u{feff}').unwrap_or(text);
-    let rest = text.strip_prefix("---\n").or_else(|| text.strip_prefix("---\r\n"))?;
+    let rest = text
+        .strip_prefix("---\n")
+        .or_else(|| text.strip_prefix("---\r\n"))?;
     let end = rest.find("\n---")?;
     let frontmatter = rest[..end].to_string();
     let body = rest[end + 4..].to_string();
@@ -114,7 +116,8 @@ pub fn inspect_skill(path: &Path, home: &str) -> SkillFacts {
                         issues.push(format!("name exceeds 64 chars ({})", n.len()));
                         ok = false;
                     }
-                    if !n.chars()
+                    if !n
+                        .chars()
                         .all(|c| c.is_ascii_lowercase() || c.is_ascii_digit() || c == '-')
                         || n.starts_with('-')
                         || n.ends_with('-')
@@ -207,7 +210,10 @@ pub fn tool_universe(cfg: &Config) -> BTreeMap<String, BTreeSet<String>> {
     for member in &fleet_facts.members {
         if let Some(card) = &member.card.value {
             for tool in crate::card::declared_tools(card) {
-                universe.entry(tool).or_default().insert(member.name.clone());
+                universe
+                    .entry(tool)
+                    .or_default()
+                    .insert(member.name.clone());
             }
         }
     }
@@ -276,7 +282,10 @@ mod tests {
     #[test]
     fn frontmatter_scalars_parse() {
         let fm = "name: local-demo\ndescription: A folded\n  description line.\nversion: 1\n";
-        assert_eq!(frontmatter_scalar(fm, "name").as_deref(), Some("local-demo"));
+        assert_eq!(
+            frontmatter_scalar(fm, "name").as_deref(),
+            Some("local-demo")
+        );
         assert_eq!(
             frontmatter_scalar(fm, "description").as_deref(),
             Some("A folded description line.")

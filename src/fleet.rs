@@ -329,7 +329,9 @@ fn card_facts(opt_dir: &Path, bins: &[String], server_json: &Option<Value>) -> C
     }
     // Registry name vs server.json name.
     if let (Some(rn), Some(sj)) = (
-        params.and_then(|p| p.get("registryName")).and_then(Value::as_str),
+        params
+            .and_then(|p| p.get("registryName"))
+            .and_then(Value::as_str),
         server_json,
     ) && let Some(sn) = sj.get("name").and_then(Value::as_str)
         && rn != sn
@@ -338,7 +340,11 @@ fn card_facts(opt_dir: &Path, bins: &[String], server_json: &Option<Value>) -> C
         reasons.push(format!("card registryName {rn} != server.json name {sn}"));
     }
     // Staleness suspect: the card predates the newest binary.
-    let mut state = if disagreeing { "disagreeing" } else { "present" };
+    let mut state = if disagreeing {
+        "disagreeing"
+    } else {
+        "present"
+    };
     if state == "present"
         && let (Some(card_t), Some(bin_t)) = (
             file_mtime(&path),
@@ -430,9 +436,7 @@ fn member_facts(cfg: &Config, entry: &RosterEntry, source: &str) -> Member {
     let opt_dir = cfg.opt_root.join(&entry.name);
     let dir_present = opt_dir.is_dir();
     let mut bins: Vec<String> = Vec::new();
-    if dir_present
-        && let Ok(read) = std::fs::read_dir(opt_dir.join("bin"))
-    {
+    if dir_present && let Ok(read) = std::fs::read_dir(opt_dir.join("bin")) {
         bins = read
             .flatten()
             .filter(|d| d.path().is_file())

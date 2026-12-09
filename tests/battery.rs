@@ -11,9 +11,9 @@ use std::time::Duration;
 
 use serde_json::{Value, json};
 
+use gunsmith::Config;
 use gunsmith::client::{self, ClientFailure};
 use gunsmith::ops;
-use gunsmith::Config;
 
 const FAKE_SERVER: &str = r#"
 import sys, json
@@ -72,10 +72,7 @@ for line in sys.stdin:
 const SILENT_SERVER: &str = "import time\ntime.sleep(30)\n";
 
 fn fixture_root(tag: &str) -> PathBuf {
-    let root = std::env::temp_dir().join(format!(
-        "gunsmith-battery-{tag}-{}",
-        std::process::id()
-    ));
+    let root = std::env::temp_dir().join(format!("gunsmith-battery-{tag}-{}", std::process::id()));
     let _ = std::fs::remove_dir_all(&root);
     std::fs::create_dir_all(&root).unwrap();
     root
@@ -223,7 +220,9 @@ fn sentinel_fail_member_disagrees_and_names_the_tool() {
     assert_eq!(report["verdict"], "disagree", "{report}");
     let diffs = report["diffs"].as_array().unwrap();
     assert!(
-        diffs.iter().any(|d| d["field"] == "tool alpha_two" && d["verdict"] == "live-only"),
+        diffs
+            .iter()
+            .any(|d| d["field"] == "tool alpha_two" && d["verdict"] == "live-only"),
         "{diffs:?}"
     );
 }

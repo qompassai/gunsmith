@@ -202,14 +202,20 @@ pub fn verify(member: &Member, live: &LiveSurface) -> Vec<FieldDiff> {
     };
     out.push(diff(
         "version (card vs live)",
-        card.get("version").and_then(Value::as_str).map(str::to_string),
+        card.get("version")
+            .and_then(Value::as_str)
+            .map(str::to_string),
         live_version.clone(),
     ));
     if let Some(sj) = &member.server_json {
         out.push(diff(
             "version (card vs server.json)",
-            card.get("version").and_then(Value::as_str).map(str::to_string),
-            sj.get("version").and_then(Value::as_str).map(str::to_string),
+            card.get("version")
+                .and_then(Value::as_str)
+                .map(str::to_string),
+            sj.get("version")
+                .and_then(Value::as_str)
+                .map(str::to_string),
         ));
         out.push(diff(
             "registryName (card vs server.json)",
@@ -314,7 +320,11 @@ pub fn build_card(
         let prose = if prose.is_empty() {
             format!("Tools: {}", surviving.join(", "))
         } else {
-            format!("{} ({}).", prose.trim_end_matches('.'), surviving.join(", "))
+            format!(
+                "{} ({}).",
+                prose.trim_end_matches('.'),
+                surviving.join(", ")
+            )
         };
         skills.push(json!({
             "id": id,

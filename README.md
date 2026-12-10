@@ -14,12 +14,13 @@ against the reference.
   `card_verify`, `card_regenerate`, `skill_census`,
   `skill_verify`, `drift_report`, `surface_index`,
   `surface_fetch`, `catalogue_status`, `catalogue_queue`,
-  `catalogue_enrol`.
+  `catalogue_enrol`, `census_export`.
 - `gunsmith census | member <member> | verify <member> |
   regenerate <member> | skills | skill-verify <skill> |
   drift [--live] | surface <member> | fetch <member> <tool> |
   catalogue | catalogue-queue <cell> <kind> <evidence> |
-  catalogue-enrol <queue-id> <new-ref> --gate <gate>=<evidence>...`
+  catalogue-enrol <queue-id> <new-ref> --gate <gate>=<evidence>... |
+  census-export [--out FILE] [--generated-at TS]`
   — the CLI, printing the same JSON the tools return.
 - `gunsmith tui` — the ratatui roll-call: members, drift, and
   skills on one screen, with live verify on the selected
@@ -36,6 +37,20 @@ fleet session discipline (discover-first where required,
 correctly — a refusal whose supported list names 2026-07-28
 is a proceeding session; one that doesn't is a true legacy
 refusal, classified and never retried around).
+
+**The census export** (`census_export` tool /
+`census-export` CLI): one hash-identified snapshot document,
+format `gunsmith-census-export/1`, carrying the census join —
+fleet census, per-member card verdicts and surface budgets,
+each member's `server.json` of record verbatim, the skill
+census with per-skill verify verdicts, and pairwise
+tool-overlap findings (Jaccard over live `tools/list` names,
+threshold 0.5, named in the document). The envelope's
+`source_snapshot_id` is the SHA-256 of the canonical entries;
+with a pinned `--generated-at`, two exports of the same census
+state are byte-identical. It is a general export of record
+for any consumer, and read-side only: gunsmith exports the
+census, it writes nothing anywhere.
 
 **The catalogue write path** (v0.3.0, gunsmith ↔ wannier):
 the `catalogue_*` tools make wannier's template catalogue a

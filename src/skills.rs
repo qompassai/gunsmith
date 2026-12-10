@@ -249,9 +249,19 @@ fn backticked_tool_like(body: &str) -> BTreeSet<String> {
 /// Verify one skill: format facts + the surfaces it names.
 pub fn verify(cfg: &Config, facts: &SkillFacts) -> Value {
     let universe = tool_universe(cfg);
+    verify_with_universe(facts, &universe)
+}
+
+/// [`verify`] against a precomputed tool universe — the batch
+/// shape, so a census-wide caller (the census export) pays the
+/// universe's fleet discovery once, not once per skill.
+pub fn verify_with_universe(
+    facts: &SkillFacts,
+    universe: &BTreeMap<String, BTreeSet<String>>,
+) -> Value {
     let body = std::fs::read_to_string(&facts.path).unwrap_or_default();
     let mut referenced: Vec<Value> = Vec::new();
-    for (tool, owners) in &universe {
+    for (tool, owners) in universe {
         if body.contains(tool.as_str()) {
             referenced.push(json!({
                 "tool": tool,

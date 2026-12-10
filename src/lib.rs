@@ -17,6 +17,7 @@
 pub mod card;
 pub mod catalogue;
 pub mod client;
+pub mod events;
 pub mod fleet;
 pub mod guard;
 pub mod ops;

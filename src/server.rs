@@ -1,4 +1,4 @@
-//! The rmcp server: gunsmith's twelve tools over [`crate::ops`],
+//! The rmcp server: gunsmith's thirteen tools over [`crate::ops`],
 //! plus the Events extension's two poll-mode methods
 //! (`events/list`, `events/poll`) over [`crate::events`].
 //!
@@ -48,10 +48,15 @@ const INSTRUCTIONS: &str = "Gunsmith — the fleet skill/agent-card manager. It 
     rebuilds a card from the live surface (the one consequential write; the repo copy \
     is staged, never committed), skill_census and skill_verify cover the estate's \
     skills (format + the surfaces they name), drift_report lists every \
-    disagreement as one roll of failures, and the catalogue_* tools carry the \
-    The fleet_census tool also carries an MCP Apps dashboard (the census \
+    disagreement as one roll of failures. \
+    census_export emits the whole census as one hash-identified snapshot document \
+    (gunsmith-census-export/1: fleet census + card verdicts + surface budgets + \
+    members' server.json documents verbatim + skill census + skill verify verdicts \
+    + tool-overlap findings) — a general export of record, read-side only. The \
+    fleet_census tool also carries an MCP Apps dashboard (the census \
     rendered as a ui:// App resource) for hosts that support \
     io.modelcontextprotocol/ui; the text census is complete without it. The \
+    catalogue_* tools carry the \
     template-manager write path for the wannier catalogue: catalogue_status \
     reads entries, queue, and enrolment ledger; catalogue_queue queues a \
     supersession with the CELL-SHAPE gates it requires; catalogue_enrol lands \
@@ -165,6 +170,11 @@ fn tool_definitions() -> Vec<Tool> {
             ),
         ),
         (
+            "census_export",
+            "Emit the census as one snapshot document (format gunsmith-census-export/1): the snapshot envelope (generated_at, census tool + version, source_snapshot_id = sha256 over the canonical entries), the fleet census, per-member card_verify verdicts and surface_index budgets, each member's server.json of record verbatim, the skill census with per-skill verify verdicts, and pairwise tool-overlap findings (Jaccard over live tools/list names, threshold named in the document). Read-side only; a member that cannot be probed live is carried with its failure named, never dropped. `generated_at` may be pinned for a reproducible export.",
+            schema(&[("generated_at", s())], &[]),
+        ),
+        (
             "drift_report",
             "Every disagreement as one list: card file-level disagreements and staleness, repo-standard tier gaps in member mirrors, malformed skills; with `live: true`, a live card_verify per installed MCP member is folded in.",
             schema(&[("live", b())], &[]),
@@ -209,6 +219,7 @@ fn dispatch(cfg: &Config, name: &str, args: &Value) -> ops::OpResult {
         "catalogue_status" => ops::catalogue_status(cfg),
         "catalogue_queue" => ops::catalogue_queue(cfg, args),
         "catalogue_enrol" => ops::catalogue_enrol(cfg, args),
+        "census_export" => crate::export::census_export(cfg, args),
         _ => Err(ops::Failure {
             code: "GUN-PARAMS",
             message: format!("unknown tool: {name}"),

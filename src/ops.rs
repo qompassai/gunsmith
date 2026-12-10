@@ -1,4 +1,4 @@
-//! The twelve operations, shared verbatim by the MCP server, the
+//! The thirteen operations, shared verbatim by the MCP server, the
 //! CLI, and the TUI. Domain failures carry stable `GUN-*` codes
 //! as error content; malformed arguments are params failures
 //! (surfaced as `-32602` by the server face).
@@ -15,7 +15,7 @@ use crate::client;
 use crate::fleet::{self, Fleet, InstallState, Member};
 use crate::skills;
 
-pub const OWN_TOOLS: [&str; 12] = [
+pub const OWN_TOOLS: [&str; 13] = [
     "fleet_census",
     "fleet_member",
     "card_verify",
@@ -28,6 +28,7 @@ pub const OWN_TOOLS: [&str; 12] = [
     "catalogue_status",
     "catalogue_queue",
     "catalogue_enrol",
+    "census_export",
 ];
 
 const CLIENT_TIMEOUT: Duration = Duration::from_secs(20);
@@ -102,7 +103,7 @@ fn card_socket(member: &Member) -> Option<String> {
 /// Fetch a member's live surface by its card's own invocation
 /// facts — the card alone must be enough to wire the client
 /// (that is the profile's whole point).
-fn fetch_live(member: &Member) -> Result<client::LiveSurface, Failure> {
+pub(crate) fn fetch_live(member: &Member) -> Result<client::LiveSurface, Failure> {
     if let Some(socket) = card_socket(member) {
         let mut live = client::fetch_socket(&socket, CLIENT_TIMEOUT).map_err(|e| {
             Failure::domain(
@@ -131,7 +132,7 @@ fn fetch_live(member: &Member) -> Result<client::LiveSurface, Failure> {
     })
 }
 
-fn member_json(m: &Member) -> Value {
+pub(crate) fn member_json(m: &Member) -> Value {
     json!({
         "name": m.name,
         "roster_source": m.roster_source,
@@ -240,7 +241,7 @@ pub fn card_verify(cfg: &Config, args: &Value) -> OpResult {
 /// CLI members are never spoken to as servers: their surface
 /// is the binary's own self-report (`--help` / `--version`,
 /// bounded), checked against the card's CLI binding.
-fn cli_surface_report(member: &Member) -> Value {
+pub(crate) fn cli_surface_report(member: &Member) -> Value {
     let Some((command, _args)) = card_invocation(member) else {
         return json!({
             "member": member.name,

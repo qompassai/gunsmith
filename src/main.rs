@@ -12,7 +12,8 @@
 //!   [--max-events N] [--max-age-ms N] |
 //!   catalogue | catalogue-queue <cell> <kind> <evidence>
 //!   [--summary TEXT] [--proposed-ref SHA] |
-//!   catalogue-enrol <queue-id> <new-ref> --gate <gate>=<evidence>...`:
+//!   catalogue-enrol <queue-id> <new-ref> --gate <gate>=<evidence>... |
+//!   census-export [--out FILE] [--generated-at TS]`:
 //!   the CLI, printing the same JSON the tools return.
 //! - `gunsmith tui`: the ratatui roll-call.
 //!
@@ -116,7 +117,7 @@ fn usage_fail(message: &str) -> ExitCode {
          [--max-age-ms N] | \
          catalogue | catalogue-queue <cell> <kind> <evidence> [--summary TEXT] \
          [--proposed-ref SHA] | catalogue-enrol <queue-id> <new-ref> \
-         [--gate <gate>=<evidence>]...]"
+         [--gate <gate>=<evidence>]... | census-export [--out FILE] [--generated-at TS]]"
     );
     ExitCode::from(2)
 }
@@ -188,6 +189,55 @@ fn cli(cfg: Config, cmd: &str, args: &[String]) -> ExitCode {
                 j += 2;
             }
             events::poll_cli(&cfg, &payload)
+        }
+        "census-export" => {
+            let mut out: Option<String> = None;
+            let mut generated_at: Option<String> = None;
+            let mut j = 0;
+            while j < args.len() {
+                match args[j].as_str() {
+                    "--out" => {
+                        let Some(v) = args.get(j + 1) else {
+                            return usage_fail("--out needs a value");
+                        };
+                        out = Some(v.clone());
+                        j += 2;
+                    }
+                    "--generated-at" => {
+                        let Some(v) = args.get(j + 1) else {
+                            return usage_fail("--generated-at needs a value");
+                        };
+                        generated_at = Some(v.clone());
+                        j += 2;
+                    }
+                    other => return usage_fail(&format!("unknown census-export flag: {other}")),
+                }
+            }
+            let mut payload = serde_json::json!({});
+            if let Some(ts) = &generated_at {
+                payload["generated_at"] = serde_json::json!(ts);
+            }
+            match gunsmith::export::census_export(&cfg, &payload) {
+                Ok(document) => match &out {
+                    Some(path) => {
+                        let text = serde_json::to_string_pretty(&document).unwrap_or_default();
+                        match std::fs::write(path, format!("{text}\n")) {
+                            Ok(()) => Ok(serde_json::json!({
+                                "written": path,
+                                "format": document["format"],
+                                "source_snapshot_id": document["snapshot"]["source_snapshot_id"],
+                            })),
+                            Err(e) => Err(gunsmith::ops::Failure {
+                                code: "GUN-IO",
+                                message: format!("write {path}: {e}"),
+                                is_params: false,
+                            }),
+                        }
+                    }
+                    None => Ok(document),
+                },
+                Err(e) => Err(e),
+            }
         }
         "catalogue" => ops::catalogue_status(&cfg),
         "catalogue-queue" => {

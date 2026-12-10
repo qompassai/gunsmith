@@ -1,4 +1,8 @@
-//! The rmcp server: gunsmith's twelve tools over [`crate::ops`].
+//! The rmcp server: gunsmith's twelve tools over [`crate::ops`],
+//! plus the Skills extension's delivery surface
+//! (`skills/list`, `skills/get`, and the skill namespace's
+//! `resources/list` / `resources/read`) over
+//! [`crate::skillserve`].
 //!
 //! Born on the fleet's standardized pattern (D-113): rmcp owns
 //! the envelope, the era guard (see `guard.rs`) owns the stdio
@@ -16,9 +20,10 @@ use std::borrow::Cow;
 use std::sync::Arc;
 
 use rmcp::model::{
-    CallToolRequestParams, CallToolResponse, CallToolResult, ContentBlock, Implementation,
-    InitializeResult, ListToolsResult, PaginatedRequestParams, ProtocolVersion, ServerCapabilities,
-    Tool,
+    CallToolRequestParams, CallToolResponse, CallToolResult, ContentBlock, CustomRequest,
+    CustomResult, ErrorCode, ExtensionCapabilities, Implementation, InitializeResult,
+    ListResourcesResult, ListToolsResult, PaginatedRequestParams, ProtocolVersion,
+    ReadResourceRequestParams, ReadResourceResult, ServerCapabilities, Tool,
 };
 use rmcp::service::RequestContext;
 use rmcp::{ErrorData, RoleServer, ServerHandler};
@@ -26,6 +31,7 @@ use serde_json::{Value, json};
 
 use crate::Config;
 use crate::ops;
+use crate::skillserve;
 
 const INSTRUCTIONS: &str = "Gunsmith — the fleet skill/agent-card manager. It keeps the \
     /opt fleet's agent cards true against the live servers they describe: fleet_census \
@@ -43,7 +49,11 @@ const INSTRUCTIONS: &str = "Gunsmith — the fleet skill/agent-card manager. It 
     supersession with the CELL-SHAPE gates it requires; catalogue_enrol lands \
     it once every required gate carries lane evidence (supersession only — \
     in-place edits are refused by construction). Gunsmith holds no member state; its sources \
-    of record are the fleet manifest, the members' cards, and the members themselves.";
+    of record are the fleet manifest, the members' cards, and the members themselves. \
+    It also serves the Skills extension (io.modelcontextprotocol/skills, SEP-2640): \
+    skills/list and skills/get deliver the census's well-formed skills with their \
+    complete frontmatter and a SHA-256 file manifest, and the files themselves \
+    are readable as skill:// resources via resources/read.";
 
 fn s() -> Value {
     json!({"type": "string"})
@@ -204,7 +214,18 @@ impl ServerHandler for GunsmithServer {
         server_info.version = env!("CARGO_PKG_VERSION").to_string();
         let mut info = InitializeResult::default();
         info.protocol_version = ProtocolVersion::V_2026_07_28;
-        info.capabilities = ServerCapabilities::builder().enable_tools().build();
+        let mut capabilities = ServerCapabilities::builder()
+            .enable_tools()
+            .enable_resources()
+            .build();
+        // The Skills extension (SEP-2640): advertised with an
+        // empty settings object — support declared, no optional
+        // features (directoryRead stays off). The resources
+        // capability the extension depends on is enabled above.
+        let mut extensions = ExtensionCapabilities::new();
+        extensions.insert(skillserve::EXTENSION_ID.to_string(), serde_json::Map::new());
+        capabilities.extensions = Some(extensions);
+        info.capabilities = capabilities;
         info.server_info = server_info;
         info.instructions = Some(INSTRUCTIONS.to_string());
         info
@@ -223,6 +244,91 @@ impl ServerHandler for GunsmithServer {
             tools: tool_definitions(),
             ..Default::default()
         })
+    }
+
+    /// The skill namespace's resources: every file of every
+    /// served skill (SEP-2640 Resource Mapping). Pagination
+    /// rides the same cursor the skills methods use.
+    async fn list_resources(
+        &self,
+        request: Option<PaginatedRequestParams>,
+        _context: RequestContext<RoleServer>,
+    ) -> Result<ListResourcesResult, ErrorData> {
+        let params = match request.and_then(|p| p.cursor) {
+            Some(cursor) => json!({"cursor": cursor}),
+            None => json!({}),
+        };
+        let cfg = self.cfg.clone();
+        let outcome =
+            tokio::task::spawn_blocking(move || skillserve::list_resources(&cfg, &params)).await;
+        match outcome {
+            Ok(Ok((resources, next_cursor))) => Ok(ListResourcesResult {
+                resources,
+                next_cursor,
+                ..Default::default()
+            }),
+            Ok(Err(e)) => Err(ErrorData::new(ErrorCode(e.code), e.message, e.data)),
+            Err(join) => Err(ErrorData::internal_error(
+                format!("resources task failed: {join}"),
+                None,
+            )),
+        }
+    }
+
+    /// One skill file's bytes (SEP-2640: file bytes move via
+    /// `resources/read`; unknown URIs are `-32602`).
+    async fn read_resource(
+        &self,
+        request: ReadResourceRequestParams,
+        _context: RequestContext<RoleServer>,
+    ) -> Result<rmcp::model::ReadResourceResponse, ErrorData> {
+        let cfg = self.cfg.clone();
+        let uri = request.uri.clone();
+        let outcome = tokio::task::spawn_blocking(move || skillserve::read(&cfg, &uri)).await;
+        match outcome {
+            Ok(Ok(contents)) => Ok(ReadResourceResult::new(vec![contents]).into()),
+            Ok(Err(e)) => Err(ErrorData::new(ErrorCode(e.code), e.message, e.data)),
+            Err(join) => Err(ErrorData::internal_error(
+                format!("read task failed: {join}"),
+                None,
+            )),
+        }
+    }
+
+    /// The Skills extension's methods arrive as custom requests
+    /// (rmcp has no typed shape for extension methods). A method
+    /// this server does not implement gets the same
+    /// method-not-found the SDK's default returns.
+    async fn on_custom_request(
+        &self,
+        request: CustomRequest,
+        _context: RequestContext<RoleServer>,
+    ) -> Result<CustomResult, ErrorData> {
+        let method = request.method.clone();
+        match method.as_str() {
+            "skills/list" | "skills/get" => {
+                let cfg = self.cfg.clone();
+                let params = request.params.unwrap_or(Value::Null);
+                let is_list = method == "skills/list";
+                let outcome = tokio::task::spawn_blocking(move || {
+                    if is_list {
+                        skillserve::list(&cfg, &params)
+                    } else {
+                        skillserve::get(&cfg, &params)
+                    }
+                })
+                .await;
+                match outcome {
+                    Ok(Ok(payload)) => Ok(CustomResult::new(payload)),
+                    Ok(Err(e)) => Err(ErrorData::new(ErrorCode(e.code), e.message, e.data)),
+                    Err(join) => Err(ErrorData::internal_error(
+                        format!("skills task failed: {join}"),
+                        None,
+                    )),
+                }
+            }
+            _ => Err(ErrorData::new(ErrorCode::METHOD_NOT_FOUND, method, None)),
+        }
     }
 
     async fn call_tool(

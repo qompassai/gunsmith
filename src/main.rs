@@ -7,6 +7,7 @@
 //!   is refused at the era guard with `-32022`.
 //! - `gunsmith census | member <member> | verify <member> |
 //!   regenerate <member> | skills | skill-verify <skill> |
+//!   skills-list [--cursor C] | skills-get <uri> |
 //!   drift [--live] | surface <member> | fetch <member> <tool> |
 //!   catalogue | catalogue-queue <cell> <kind> <evidence>
 //!   [--summary TEXT] [--proposed-ref SHA] |
@@ -32,6 +33,7 @@ use gunsmith::Config;
 use gunsmith::guard;
 use gunsmith::ops;
 use gunsmith::server;
+use gunsmith::skillserve;
 
 const DUPLEX_BUFFER_BYTES: usize = 1024 * 1024;
 
@@ -108,7 +110,8 @@ fn usage_fail(message: &str) -> ExitCode {
         "usage: gunsmith [--opt-root D] [--manifest F] [--skills-root D] [--mirror-root D] \
          [--catalogue-root D] [--data-dir D] \
          [serve | tui | census | member <member> | verify <member> | regenerate <member> | skills | \
-         skill-verify <skill> | drift [--live] | surface <member> | fetch <member> <tool> | \
+         skill-verify <skill> | skills-list [--cursor C] | skills-get <uri> | \
+         drift [--live] | surface <member> | fetch <member> <tool> | \
          catalogue | catalogue-queue <cell> <kind> <evidence> [--summary TEXT] \
          [--proposed-ref SHA] | catalogue-enrol <queue-id> <new-ref> \
          [--gate <gate>=<evidence>]...]"
@@ -135,6 +138,25 @@ fn cli(cfg: Config, cmd: &str, args: &[String]) -> ExitCode {
         "skill-verify" => match args.first() {
             Some(skill) => ops::skill_verify(&cfg, &serde_json::json!({"skill": skill})),
             None => return usage_fail("skill-verify needs a skill name"),
+        },
+        "skills-list" => {
+            let mut payload = serde_json::json!({});
+            let mut j = 0;
+            while j < args.len() {
+                let Some(v) = args.get(j + 1) else {
+                    return usage_fail(&format!("{} needs a value", args[j]));
+                };
+                match args[j].as_str() {
+                    "--cursor" => payload["cursor"] = serde_json::json!(v),
+                    other => return usage_fail(&format!("unknown skills-list flag: {other}")),
+                }
+                j += 2;
+            }
+            skillserve::list_cli(&cfg, &payload)
+        }
+        "skills-get" => match args.first() {
+            Some(uri) => skillserve::get_cli(&cfg, &serde_json::json!({"uri": uri})),
+            None => return usage_fail("skills-get needs a skill://<name>/SKILL.md uri"),
         },
         "surface" => match args.first() {
             Some(member) => ops::surface_index(&cfg, &serde_json::json!({"member": member})),

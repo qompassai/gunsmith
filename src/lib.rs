@@ -22,6 +22,7 @@ pub mod guard;
 pub mod ops;
 pub mod server;
 pub mod skills;
+pub mod skillserve;
 pub mod tui;
 pub mod view;
 

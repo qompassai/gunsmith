@@ -14,6 +14,7 @@
 
 #![forbid(unsafe_code)]
 
+pub mod app;
 pub mod card;
 pub mod catalogue;
 pub mod client;

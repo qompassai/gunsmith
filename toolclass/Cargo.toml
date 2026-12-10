@@ -1,0 +1,13 @@
+[package]
+name = "toolclass"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "toolclass — the registry per-tool risk classifier of record (RATINGS.md §4.8): classifies MCP tools and skills from a gunsmith census export (gunsmith-census-export/1) into OWASP MCP Top 10 / Agentic Skills Top 10 classes, from checkable census evidence only — never a composite grade."
+repository = "https://github.com/qompassai/gunsmith"
+
+[dependencies]
+serde_json = "1.0"
+
+[lints.clippy]
+all = "warn"

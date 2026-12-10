@@ -8,6 +8,8 @@
 //! - `gunsmith census | member <member> | verify <member> |
 //!   regenerate <member> | skills | skill-verify <skill> |
 //!   drift [--live] | surface <member> | fetch <member> <tool> |
+//!   events | events-poll <event-name> [--member M] [--cursor C]
+//!   [--max-events N] [--max-age-ms N] |
 //!   catalogue | catalogue-queue <cell> <kind> <evidence>
 //!   [--summary TEXT] [--proposed-ref SHA] |
 //!   catalogue-enrol <queue-id> <new-ref> --gate <gate>=<evidence>...`:
@@ -29,6 +31,7 @@ use rmcp::transport::async_rw::AsyncRwTransport;
 use tokio::sync::Mutex;
 
 use gunsmith::Config;
+use gunsmith::events;
 use gunsmith::guard;
 use gunsmith::ops;
 use gunsmith::server;
@@ -109,6 +112,8 @@ fn usage_fail(message: &str) -> ExitCode {
          [--catalogue-root D] [--data-dir D] \
          [serve | tui | census | member <member> | verify <member> | regenerate <member> | skills | \
          skill-verify <skill> | drift [--live] | surface <member> | fetch <member> <tool> | \
+         events | events-poll <event-name> [--member M] [--cursor C] [--max-events N] \
+         [--max-age-ms N] | \
          catalogue | catalogue-queue <cell> <kind> <evidence> [--summary TEXT] \
          [--proposed-ref SHA] | catalogue-enrol <queue-id> <new-ref> \
          [--gate <gate>=<evidence>]...]"
@@ -149,6 +154,40 @@ fn cli(cfg: Config, cmd: &str, args: &[String]) -> ExitCode {
         "drift" => {
             let live = args.iter().any(|a| a == "--live");
             ops::drift_report(&cfg, &serde_json::json!({"live": live}))
+        }
+        "events" => events::list_cli(&cfg, &serde_json::json!({})),
+        "events-poll" => {
+            let Some(name) = args.first() else {
+                return usage_fail("events-poll needs an event name (see: gunsmith events)");
+            };
+            let mut payload = serde_json::json!({"name": name});
+            let mut j = 1;
+            while j < args.len() {
+                let Some(v) = args.get(j + 1) else {
+                    return usage_fail(&format!("{} needs a value", args[j]));
+                };
+                match args[j].as_str() {
+                    "--member" => {
+                        payload["arguments"] = serde_json::json!({"member": v});
+                    }
+                    "--cursor" => payload["cursor"] = serde_json::json!(v),
+                    "--max-events" => {
+                        let Ok(n) = v.parse::<u64>() else {
+                            return usage_fail("--max-events must be a positive integer");
+                        };
+                        payload["maxEvents"] = serde_json::json!(n);
+                    }
+                    "--max-age-ms" => {
+                        let Ok(n) = v.parse::<u64>() else {
+                            return usage_fail("--max-age-ms must be a non-negative integer");
+                        };
+                        payload["maxAgeMs"] = serde_json::json!(n);
+                    }
+                    other => return usage_fail(&format!("unknown events-poll flag: {other}")),
+                }
+                j += 2;
+            }
+            events::poll_cli(&cfg, &payload)
         }
         "catalogue" => ops::catalogue_status(&cfg),
         "catalogue-queue" => {

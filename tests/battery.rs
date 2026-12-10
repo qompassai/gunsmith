@@ -168,6 +168,8 @@ fn build_fleet(tag: &str) -> (PathBuf, Config) {
         manifest_path: manifest,
         mirror_roots: vec![root.join("mirrors")],
         skills_roots: vec![root.join("custom-skills")],
+        catalogue_root: root.join("wannier"),
+        data_dir: root.join("data"),
         home: root.clone(),
     };
     (root, cfg)

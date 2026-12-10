@@ -10,12 +10,17 @@ against the reference.
 - `gunsmith` / `gunsmith serve` — the rmcp MCP server (modern
   era only, protocol `2026-07-28`; sessions open with
   `server/discover`, legacy contact is refused at the era
-  guard). Tools: `fleet_census`, `card_verify`,
-  `card_regenerate`, `skill_census`, `skill_verify`,
-  `drift_report`.
-- `gunsmith census | verify <member> | regenerate <member> |
-  skills | skill-verify <skill> | drift [--live]` — the CLI,
-  printing the same JSON the tools return.
+  guard). Tools: `fleet_census`, `fleet_member`,
+  `card_verify`, `card_regenerate`, `skill_census`,
+  `skill_verify`, `drift_report`, `surface_index`,
+  `surface_fetch`, `catalogue_status`, `catalogue_queue`,
+  `catalogue_enrol`.
+- `gunsmith census | member <member> | verify <member> |
+  regenerate <member> | skills | skill-verify <skill> |
+  drift [--live] | surface <member> | fetch <member> <tool> |
+  catalogue | catalogue-queue <cell> <kind> <evidence> |
+  catalogue-enrol <queue-id> <new-ref> --gate <gate>=<evidence>...`
+  — the CLI, printing the same JSON the tools return.
 - `gunsmith tui` — the ratatui roll-call: members, drift, and
   skills on one screen, with live verify on the selected
   member.
@@ -32,7 +37,25 @@ correctly — a refusal whose supported list names 2026-07-28
 is a proceeding session; one that doesn't is a true legacy
 refusal, classified and never retried around).
 
-**The one consequential write** is `card_regenerate`: it
+**The catalogue write path** (v0.3.0, gunsmith ↔ wannier):
+the `catalogue_*` tools make wannier's template catalogue a
+living entry set under the manager's loop. `catalogue_queue`
+queues a supersession for a cell — a change kind (`pin-bump`,
+`payload-change`, `source-update`, `docs-pack`,
+`header-licence`) plus the CELL-SHAPE §7 gates the landing
+must evidence. `catalogue_enrol` lands it only with evidence
+for every required gate, a catalogue still at the queued
+base ref, and a new ref carrying the cell's `wannier.yml` —
+as a ref-move commit in the wannier tree plus an entry in
+gunsmith's enrolment ledger. Updates are supersessions,
+never in-place edits (refused by construction); gate
+execution stays with lanes; a single-writer lock governs
+every mutation. Queue and ledger live in gunsmith's data
+dir (`--data-dir` / `GUNSMITH_DATA_DIR`, XDG data home by
+default); the catalogue tree is `--catalogue-root` /
+`GUNSMITH_CATALOGUE_ROOT` (default `~/.GH/Qompass/wannier`).
+
+**The one consequential fleet write** is `card_regenerate`: it
 rebuilds a member's card from its live `tools/list`
 (derivation clause), writes the /opt specs copy (the previous
 card is kept as a dated `.bak`), re-stamps `server.json`
@@ -41,6 +64,8 @@ member's mirror — v1 never commits to a member repo.
 
 **Configuration** (flags or environment): `--opt-root`
 (`GUNSMITH_OPT_ROOT`, default `/opt`), `--manifest`
-(`GUNSMITH_MANIFEST`), `--skills-root`, `--mirror-root`.
+(`GUNSMITH_MANIFEST`), `--skills-root`, `--mirror-root`,
+`--catalogue-root` (`GUNSMITH_CATALOGUE_ROOT`), `--data-dir`
+(`GUNSMITH_DATA_DIR`).
 
 Fleet pin: rmcp `=3.8.0` (D-113). Licence: Apache-2.0.

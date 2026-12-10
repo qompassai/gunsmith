@@ -1,6 +1,6 @@
 [package]
 name = "gunsmith"
-version = "0.2.0"
+version = "0.3.0"
 edition = "2024"
 license = "Apache-2.0"
 description = "Gunsmith — the fleet skill/agent-card manager: censuses the /opt fleet, verifies each member's agent card against its live tools/list, regenerates cards from the live surface, and censuses skills across the fleet. Modern MCP era only (2026-07-28)."

@@ -1,4 +1,4 @@
-//! The nine operations, shared verbatim by the MCP server, the
+//! The twelve operations, shared verbatim by the MCP server, the
 //! CLI, and the TUI. Domain failures carry stable `GUN-*` codes
 //! as error content; malformed arguments are params failures
 //! (surfaced as `-32602` by the server face).
@@ -15,7 +15,7 @@ use crate::client;
 use crate::fleet::{self, Fleet, InstallState, Member};
 use crate::skills;
 
-pub const OWN_TOOLS: [&str; 9] = [
+pub const OWN_TOOLS: [&str; 12] = [
     "fleet_census",
     "fleet_member",
     "card_verify",
@@ -25,6 +25,9 @@ pub const OWN_TOOLS: [&str; 9] = [
     "drift_report",
     "surface_index",
     "surface_fetch",
+    "catalogue_status",
+    "catalogue_queue",
+    "catalogue_enrol",
 ];
 
 const CLIENT_TIMEOUT: Duration = Duration::from_secs(20);
@@ -37,14 +40,14 @@ pub struct Failure {
 }
 
 impl Failure {
-    fn params(message: String) -> Failure {
+    pub(crate) fn params(message: String) -> Failure {
         Failure {
             code: "GUN-PARAMS",
             message,
             is_params: true,
         }
     }
-    fn domain(code: &'static str, message: String) -> Failure {
+    pub(crate) fn domain(code: &'static str, message: String) -> Failure {
         Failure {
             code,
             message,
@@ -702,4 +705,24 @@ pub fn surface_fetch(cfg: &Config, args: &Value) -> OpResult {
         "display_tokens": crate::view::est_tokens(&crate::view::display_schema(&tool.raw)),
         "counter": crate::view::TOKEN_COUNTER,
     }))
+}
+
+/// catalogue_status — the template catalogue's read side:
+/// entries with pinned refs, the update queue with its
+/// gate-handoff requirements, the enrolment ledger, the
+/// writer-lock state (see [`crate::catalogue`]).
+pub fn catalogue_status(cfg: &Config) -> OpResult {
+    crate::catalogue::status(cfg)
+}
+
+/// catalogue_queue — queue a supersession for a wannier
+/// catalogue entry (evaluate → queue; lanes land it).
+pub fn catalogue_queue(cfg: &Config, args: &Value) -> OpResult {
+    crate::catalogue::queue(cfg, args)
+}
+
+/// catalogue_enrol — land a queued supersession once every
+/// required CELL-SHAPE §7 gate carries lane evidence.
+pub fn catalogue_enrol(cfg: &Config, args: &Value) -> OpResult {
+    crate::catalogue::enrol(cfg, args)
 }

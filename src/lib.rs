@@ -15,6 +15,7 @@
 #![forbid(unsafe_code)]
 
 pub mod card;
+pub mod catalogue;
 pub mod client;
 pub mod fleet;
 pub mod guard;
@@ -41,6 +42,12 @@ pub struct Config {
     pub mirror_roots: Vec<PathBuf>,
     /// Skill corpus roots (dirs whose subdirectories are skills).
     pub skills_roots: Vec<PathBuf>,
+    /// The wannier checkout whose `catalogue.yml` the template
+    /// write path governs (gunsmith ↔ wannier; EVALUATION §4).
+    pub catalogue_root: PathBuf,
+    /// Gunsmith's own state dir (XDG data home): the catalogue
+    /// queue, the enrolment ledger, the writer lock.
+    pub data_dir: PathBuf,
     /// Operator home, for default resolution.
     pub home: PathBuf,
 }
@@ -61,11 +68,24 @@ impl Config {
             home.join(".GH").join("NTRanch"),
         ];
         let skills_roots = vec![home.join("workspace").join("custom-skills")];
+        let catalogue_root = std::env::var("GUNSMITH_CATALOGUE_ROOT")
+            .map(PathBuf::from)
+            .unwrap_or_else(|_| home.join(".GH").join("Qompass").join("wannier"));
+        let data_dir = std::env::var("GUNSMITH_DATA_DIR")
+            .map(PathBuf::from)
+            .unwrap_or_else(|_| {
+                std::env::var("XDG_DATA_HOME")
+                    .map(PathBuf::from)
+                    .unwrap_or_else(|_| home.join(".local").join("share"))
+                    .join("gunsmith")
+            });
         Config {
             opt_root,
             manifest_path,
             mirror_roots,
             skills_roots,
+            catalogue_root,
+            data_dir,
             home,
         }
     }

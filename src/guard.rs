@@ -21,10 +21,14 @@
 //!   process stay up, so a probe can continue with modern frames
 //! - unknown methods → `-32601`, answered here so the message text
 //!   matches the baseline exactly; only `server/discover`, `ping`,
-//!   `tools/list`, `resources/list`, the Skills extension's
-//!   `skills/list` / `skills/get` frames (SEP-2640), and
-//!   shape-validated `tools/call` / `resources/read` frames are
-//!   forwarded to the SDK
+//!   `tools/list`, `resources/list`, and shape-validated
+//!   `tools/call` / `resources/read` frames are forwarded to the
+//!   SDK (the two resource methods arrived with the MCP Apps
+//!   pilot, SEP-1865: the dashboard is a `ui://` resource), and
+//!   the Events extension's `events/list` / `events/poll` frames
+//!   (SEP-3415, poll mode) and the Skills extension's
+//!   `skills/list` / `skills/get` frames (SEP-2640) are forwarded
+//!   likewise
 //! - notifications (no `id`) are dropped silently, as before
 //!
 //! Forwarded frames pass through byte-for-byte except that a missing
@@ -171,8 +175,10 @@ fn classify(line: &[u8]) -> Action {
                 .map_or(Value::Null, |v| Value::String(v.to_string()));
             Action::Respond(unsupported_version_frame(id, requested))
         }
-        "server/discover" | "ping" | "tools/list" | "resources/list" | "skills/list"
-        | "skills/get" => Action::Forward(normalize_params(value)),
+        "server/discover" | "ping" | "tools/list" | "resources/list" | "events/list"
+        | "events/poll" | "skills/list" | "skills/get" => {
+            Action::Forward(normalize_params(value))
+        }
         "tools/call" => match validate_call(object) {
             Ok(()) => Action::Forward(value),
             Err(message) => Action::Respond(error_frame(id, INVALID_PARAMS, &message)),
@@ -487,6 +493,23 @@ mod tests {
     }
 
     #[test]
+    fn malformed_reads_get_baseline_params_errors() {
+        for frame in [
+            "{\"id\":1,\"method\":\"resources/read\",\"params\":{}}",
+            "{\"id\":1,\"method\":\"resources/read\"}",
+            "{\"id\":1,\"method\":\"resources/read\",\"params\":{\"uri\":7}}",
+        ] {
+            match classify_str(frame) {
+                Action::Respond(f) => {
+                    assert_eq!(f["error"]["code"], INVALID_PARAMS);
+                    assert_eq!(f["error"]["message"], "resources/read requires a uri");
+                }
+                other => panic!("expected respond for {frame}, got {other:?}"),
+            }
+        }
+    }
+
+    #[test]
     fn valid_modern_frames_forward() {
         for frame in [
             "{\"id\":1,\"method\":\"server/discover\",\"params\":{\"_meta\":{}}}",
@@ -494,9 +517,12 @@ mod tests {
             "{\"id\":3,\"method\":\"tools/call\",\"params\":{\"name\":\"list_projects\",\"arguments\":{},\"_meta\":{}}}",
             "{\"id\":4,\"method\":\"ping\"}",
             "{\"id\":5,\"method\":\"resources/list\",\"params\":{\"_meta\":{}}}",
-            "{\"id\":6,\"method\":\"resources/read\",\"params\":{\"uri\":\"skill://local-demo/SKILL.md\",\"_meta\":{}}}",
-            "{\"id\":7,\"method\":\"skills/list\",\"params\":{\"_meta\":{}}}",
-            "{\"id\":8,\"method\":\"skills/get\",\"params\":{\"uri\":\"skill://local-demo/SKILL.md\",\"_meta\":{}}}",
+            "{\"id\":6,\"method\":\"resources/read\",\"params\":{\"uri\":\"ui://gunsmith/census-dashboard\",\"_meta\":{}}}",
+            "{\"id\":7,\"method\":\"events/list\",\"params\":{\"_meta\":{}}}",
+            "{\"id\":8,\"method\":\"events/poll\",\"params\":{\"name\":\"fleet.census.changed\",\"cursor\":null,\"_meta\":{}}}",
+            "{\"id\":9,\"method\":\"resources/read\",\"params\":{\"uri\":\"skill://local-demo/SKILL.md\",\"_meta\":{}}}",
+            "{\"id\":10,\"method\":\"skills/list\",\"params\":{\"_meta\":{}}}",
+            "{\"id\":11,\"method\":\"skills/get\",\"params\":{\"uri\":\"skill://local-demo/SKILL.md\",\"_meta\":{}}}",
         ] {
             match classify_str(frame) {
                 Action::Forward(_) => {}

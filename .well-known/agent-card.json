@@ -5,9 +5,9 @@
         "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
         "params": {
           "generatedFrom": {
-            "date": "2026-12-09",
-            "generator": "gunsmith 0.2.0",
-            "sourceCommit": "1e103c7"
+            "date": "2026-12-10",
+            "generator": "gunsmith 0.5.0",
+            "sourceCommit": "1ec660c"
           },
           "implementation": "rmcp",
           "interface": "mcp",
@@ -21,6 +21,10 @@
           "tools": [
             "card_regenerate",
             "card_verify",
+            "catalogue_enrol",
+            "catalogue_queue",
+            "catalogue_status",
+            "census_export",
             "drift_report",
             "fleet_census",
             "fleet_member",
@@ -60,7 +64,23 @@
       ]
     },
     {
-      "description": "fleet_member: One member's full census detail on demand: the complete per-member object (roster source, manifest facts, bins, card facts with reasons, server; surface_fetch: Fetch one named tool's schema from a member's live surface: `full` is the tool object exactly as the live surface carries it (the validation target, always), `display` is a simplified rendering for reading only ($ref elided with a marker, examples stripped, enums of 5+ values elided with a count, long descriptions truncated and marked); surface_index: The T3 manifest view over one member's LIVE tool surface: a compact name index (server, tool, one-line purpose, full-schema and display-schema token costs) plus the token-budget report (full tools/list total vs index total, measured with the named counter) (fleet_member, surface_fetch, surface_index).",
+      "description": "fleet_member: One member's full census detail on demand: the complete per-member object (fleet_member, surface_fetch, surface_index).",
+      "id": "gunsmith-surface",
+      "name": "gunsmith surface",
+      "tags": [
+        "mcp"
+      ]
+    },
+    {
+      "description": "catalogue_enrol: Land a queued supersession: the catalogue entry's ref moves to `new_ref` as a ref-move commit in the wannier tree, with an enrolment-ledger entry; catalogue_queue: Queue a supersession for one catalogue entry (catalogue_enrol, catalogue_queue, catalogue_status).",
+      "id": "gunsmith-surface",
+      "name": "gunsmith surface",
+      "tags": [
+        "mcp"
+      ]
+    },
+    {
+      "description": "census_export: Emit the census as one snapshot document (format gunsmith-census-export/1): the snapshot envelope (generated_at, census tool + version, source_snapshot_id = sha256 over the canonical entries), the fleet census, per-member card_verify verdicts and surface_index budgets, each member's server (census_export).",
       "id": "gunsmith-surface",
       "name": "gunsmith surface",
       "tags": [
@@ -75,5 +95,5 @@
       "url": "/opt/gunsmith/bin/gunsmith"
     }
   ],
-  "version": "0.2.0"
+  "version": "0.5.0"
 }

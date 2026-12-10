@@ -1,8 +1,9 @@
-//! The rmcp server: gunsmith's twelve tools over [`crate::ops`],
-//! plus the Skills extension's delivery surface
-//! (`skills/list`, `skills/get`, and the skill namespace's
-//! `resources/list` / `resources/read`) over
-//! [`crate::skillserve`].
+//! The rmcp server: gunsmith's thirteen tools over [`crate::ops`],
+//! plus two extension surfaces: the Events extension's poll-mode
+//! methods (`events/list`, `events/poll`) over [`crate::events`],
+//! and the Skills extension's delivery surface (`skills/list`,
+//! `skills/get`, and the skill namespace's `resources/list` /
+//! `resources/read`) over [`crate::skillserve`].
 //!
 //! Born on the fleet's standardized pattern (D-113): rmcp owns
 //! the envelope, the era guard (see `guard.rs`) owns the stdio
@@ -10,6 +11,12 @@
 //! `supported_protocol_versions` to 2026-07-28, so
 //! `server/discover` advertises exactly one version and the SDK
 //! validates every request's `_meta` against it.
+//!
+//! The MCP Apps pilot (SEP-1865) rides this handler: the
+//! capabilities advertise `io.modelcontextprotocol/ui`, and
+//! `fleet_census` links the census-dashboard App resource
+//! (see `app.rs`). Its text result is unchanged — the App is
+//! an enhancement, never the only path to the census.
 //!
 //! Failure taxonomy (fleet-wide): params failures return as
 //! protocol errors (`-32602`); domain failures return as
@@ -23,13 +30,15 @@ use rmcp::model::{
     CallToolRequestParams, CallToolResponse, CallToolResult, ContentBlock, CustomRequest,
     CustomResult, ErrorCode, ExtensionCapabilities, Implementation, InitializeResult,
     ListResourcesResult, ListToolsResult, PaginatedRequestParams, ProtocolVersion,
-    ReadResourceRequestParams, ReadResourceResult, ServerCapabilities, Tool,
+    ReadResourceRequestParams, ReadResourceResult, ResourceContents, ServerCapabilities, Tool,
 };
 use rmcp::service::RequestContext;
 use rmcp::{ErrorData, RoleServer, ServerHandler};
 use serde_json::{Value, json};
 
 use crate::Config;
+use crate::app;
+use crate::events;
 use crate::ops;
 use crate::skillserve;
 
@@ -43,13 +52,24 @@ const INSTRUCTIONS: &str = "Gunsmith — the fleet skill/agent-card manager. It 
     rebuilds a card from the live surface (the one consequential write; the repo copy \
     is staged, never committed), skill_census and skill_verify cover the estate's \
     skills (format + the surfaces they name), drift_report lists every \
-    disagreement as one roll of failures, and the catalogue_* tools carry the \
+    disagreement as one roll of failures. \
+    census_export emits the whole census as one hash-identified snapshot document \
+    (gunsmith-census-export/1: fleet census + card verdicts + surface budgets + \
+    members' server.json documents verbatim + skill census + skill verify verdicts \
+    + tool-overlap findings) — a general export of record, read-side only. The \
+    fleet_census tool also carries an MCP Apps dashboard (the census \
+    rendered as a ui:// App resource) for hosts that support \
+    io.modelcontextprotocol/ui; the text census is complete without it. The \
+    catalogue_* tools carry the \
     template-manager write path for the wannier catalogue: catalogue_status \
     reads entries, queue, and enrolment ledger; catalogue_queue queues a \
     supersession with the CELL-SHAPE gates it requires; catalogue_enrol lands \
     it once every required gate carries lane evidence (supersession only — \
     in-place edits are refused by construction). Gunsmith holds no member state; its sources \
     of record are the fleet manifest, the members' cards, and the members themselves. \
+    It also serves the Events extension (io.modelcontextprotocol/events, SEP-3415) \
+    in poll mode: events/list names fleet.census.changed and fleet.drift.transition, \
+    and events/poll delivers them from a durable, cursor-resumable log. \
     It also serves the Skills extension (io.modelcontextprotocol/skills, SEP-2640): \
     skills/list and skills/get deliver the census's well-formed skills with their \
     complete frontmatter and a SHA-256 file manifest, and the files themselves \
@@ -158,6 +178,11 @@ fn tool_definitions() -> Vec<Tool> {
             ),
         ),
         (
+            "census_export",
+            "Emit the census as one snapshot document (format gunsmith-census-export/1): the snapshot envelope (generated_at, census tool + version, source_snapshot_id = sha256 over the canonical entries), the fleet census, per-member card_verify verdicts and surface_index budgets, each member's server.json of record verbatim, the skill census with per-skill verify verdicts, and pairwise tool-overlap findings (Jaccard over live tools/list names, threshold named in the document). Read-side only; a member that cannot be probed live is carried with its failure named, never dropped. `generated_at` may be pinned for a reproducible export.",
+            schema(&[("generated_at", s())], &[]),
+        ),
+        (
             "drift_report",
             "Every disagreement as one list: card file-level disagreements and staleness, repo-standard tier gaps in member mirrors, malformed skills; with `live: true`, a live card_verify per installed MCP member is folded in.",
             schema(&[("live", b())], &[]),
@@ -170,6 +195,9 @@ fn tool_definitions() -> Vec<Tool> {
             tool.name = name.into();
             tool.description = Some(description.into());
             tool.input_schema = Arc::new(input_schema);
+            if name == "fleet_census" {
+                tool.meta = Some(app::tool_ui_meta());
+            }
             tool
         })
         .collect()
@@ -199,6 +227,7 @@ fn dispatch(cfg: &Config, name: &str, args: &Value) -> ops::OpResult {
         "catalogue_status" => ops::catalogue_status(cfg),
         "catalogue_queue" => ops::catalogue_queue(cfg, args),
         "catalogue_enrol" => ops::catalogue_enrol(cfg, args),
+        "census_export" => crate::export::census_export(cfg, args),
         _ => Err(ops::Failure {
             code: "GUN-PARAMS",
             message: format!("unknown tool: {name}"),
@@ -218,11 +247,15 @@ impl ServerHandler for GunsmithServer {
             .enable_tools()
             .enable_resources()
             .build();
+        let mut extensions = ExtensionCapabilities::new();
+        extensions.insert(app::UI_EXTENSION_ID.to_string(), app::extension_settings());
+        // The Events extension (SEP-3415), poll mode: advertised
+        // with an empty settings object — support declared, no
+        // list-change notifications (the event type set is static).
+        extensions.insert(events::EXTENSION_ID.to_string(), serde_json::Map::new());
         // The Skills extension (SEP-2640): advertised with an
         // empty settings object — support declared, no optional
-        // features (directoryRead stays off). The resources
-        // capability the extension depends on is enabled above.
-        let mut extensions = ExtensionCapabilities::new();
+        // features (directoryRead stays off).
         extensions.insert(skillserve::EXTENSION_ID.to_string(), serde_json::Map::new());
         capabilities.extensions = Some(extensions);
         info.capabilities = capabilities;
@@ -235,70 +268,12 @@ impl ServerHandler for GunsmithServer {
         Cow::Borrowed(&[ProtocolVersion::V_2026_07_28])
     }
 
-    async fn list_tools(
-        &self,
-        _request: Option<PaginatedRequestParams>,
-        _context: RequestContext<RoleServer>,
-    ) -> Result<ListToolsResult, ErrorData> {
-        Ok(ListToolsResult {
-            tools: tool_definitions(),
-            ..Default::default()
-        })
-    }
-
-    /// The skill namespace's resources: every file of every
-    /// served skill (SEP-2640 Resource Mapping). Pagination
-    /// rides the same cursor the skills methods use.
-    async fn list_resources(
-        &self,
-        request: Option<PaginatedRequestParams>,
-        _context: RequestContext<RoleServer>,
-    ) -> Result<ListResourcesResult, ErrorData> {
-        let params = match request.and_then(|p| p.cursor) {
-            Some(cursor) => json!({"cursor": cursor}),
-            None => json!({}),
-        };
-        let cfg = self.cfg.clone();
-        let outcome =
-            tokio::task::spawn_blocking(move || skillserve::list_resources(&cfg, &params)).await;
-        match outcome {
-            Ok(Ok((resources, next_cursor))) => Ok(ListResourcesResult {
-                resources,
-                next_cursor,
-                ..Default::default()
-            }),
-            Ok(Err(e)) => Err(ErrorData::new(ErrorCode(e.code), e.message, e.data)),
-            Err(join) => Err(ErrorData::internal_error(
-                format!("resources task failed: {join}"),
-                None,
-            )),
-        }
-    }
-
-    /// One skill file's bytes (SEP-2640: file bytes move via
-    /// `resources/read`; unknown URIs are `-32602`).
-    async fn read_resource(
-        &self,
-        request: ReadResourceRequestParams,
-        _context: RequestContext<RoleServer>,
-    ) -> Result<rmcp::model::ReadResourceResponse, ErrorData> {
-        let cfg = self.cfg.clone();
-        let uri = request.uri.clone();
-        let outcome = tokio::task::spawn_blocking(move || skillserve::read(&cfg, &uri)).await;
-        match outcome {
-            Ok(Ok(contents)) => Ok(ReadResourceResult::new(vec![contents]).into()),
-            Ok(Err(e)) => Err(ErrorData::new(ErrorCode(e.code), e.message, e.data)),
-            Err(join) => Err(ErrorData::internal_error(
-                format!("read task failed: {join}"),
-                None,
-            )),
-        }
-    }
-
-    /// The Skills extension's methods arrive as custom requests
-    /// (rmcp has no typed shape for extension methods). A method
-    /// this server does not implement gets the same
-    /// method-not-found the SDK's default returns.
+    /// The extensions' methods arrive as custom requests
+    /// (rmcp has no typed shape for extension methods). Events
+    /// is poll mode only: `events/stream` and `events/subscribe`
+    /// are refused with the same method-not-found the SDK's
+    /// default returns, which is the spec's fallback for modes
+    /// a server does not offer.
     async fn on_custom_request(
         &self,
         request: CustomRequest,
@@ -306,6 +281,27 @@ impl ServerHandler for GunsmithServer {
     ) -> Result<CustomResult, ErrorData> {
         let method = request.method.clone();
         match method.as_str() {
+            "events/list" | "events/poll" => {
+                let cfg = self.cfg.clone();
+                let params = request.params.unwrap_or(Value::Null);
+                let is_list = method == "events/list";
+                let outcome = tokio::task::spawn_blocking(move || {
+                    if is_list {
+                        events::list(&cfg, &params)
+                    } else {
+                        events::poll(&cfg, &params)
+                    }
+                })
+                .await;
+                match outcome {
+                    Ok(Ok(payload)) => Ok(CustomResult::new(payload)),
+                    Ok(Err(e)) => Err(ErrorData::new(ErrorCode(e.code), e.message, e.data)),
+                    Err(join) => Err(ErrorData::internal_error(
+                        format!("events task failed: {join}"),
+                        None,
+                    )),
+                }
+            }
             "skills/list" | "skills/get" => {
                 let cfg = self.cfg.clone();
                 let params = request.params.unwrap_or(Value::Null);
@@ -328,6 +324,102 @@ impl ServerHandler for GunsmithServer {
                 }
             }
             _ => Err(ErrorData::new(ErrorCode::METHOD_NOT_FOUND, method, None)),
+        }
+    }
+
+    async fn list_tools(
+        &self,
+        _request: Option<PaginatedRequestParams>,
+        _context: RequestContext<RoleServer>,
+    ) -> Result<ListToolsResult, ErrorData> {
+        Ok(ListToolsResult {
+            tools: tool_definitions(),
+            ..Default::default()
+        })
+    }
+
+    /// Resources: the Apps pilot's census-dashboard App
+    /// resource (SEP-1865) plus every file of every served
+    /// skill (SEP-2640's resource mapping). The dashboard
+    /// rides the first page; the skill files paginate under
+    /// it on the skills cursor.
+    async fn list_resources(
+        &self,
+        request: Option<PaginatedRequestParams>,
+        _context: RequestContext<RoleServer>,
+    ) -> Result<ListResourcesResult, ErrorData> {
+        let first_page = request.as_ref().and_then(|p| p.cursor.as_ref()).is_none();
+        let params = match request.and_then(|p| p.cursor) {
+            Some(cursor) => json!({"cursor": cursor}),
+            None => json!({}),
+        };
+        let cfg = self.cfg.clone();
+        let outcome =
+            tokio::task::spawn_blocking(move || skillserve::list_resources(&cfg, &params)).await;
+        match outcome {
+            Ok(Ok((mut resources, next_cursor))) => {
+                if first_page {
+                    resources.insert(0, app::dashboard_resource());
+                }
+                Ok(ListResourcesResult {
+                    resources,
+                    next_cursor,
+                    ..Default::default()
+                })
+            }
+            Ok(Err(e)) => Err(ErrorData::new(ErrorCode(e.code), e.message, e.data)),
+            Err(join) => Err(ErrorData::internal_error(
+                format!("resources task failed: {join}"),
+                None,
+            )),
+        }
+    }
+
+    async fn read_resource(
+        &self,
+        request: ReadResourceRequestParams,
+        _context: RequestContext<RoleServer>,
+    ) -> Result<rmcp::model::ReadResourceResponse, ErrorData> {
+        if request.uri.starts_with("skill://") {
+            // Skill files (SEP-2640): bytes move via the
+            // extension's namespace; unknown URIs are -32602.
+            let cfg = self.cfg.clone();
+            let uri = request.uri.clone();
+            let outcome = tokio::task::spawn_blocking(move || skillserve::read(&cfg, &uri)).await;
+            return match outcome {
+                Ok(Ok(contents)) => Ok(ReadResourceResult::new(vec![contents]).into()),
+                Ok(Err(e)) => Err(ErrorData::new(ErrorCode(e.code), e.message, e.data)),
+                Err(join) => Err(ErrorData::internal_error(
+                    format!("read task failed: {join}"),
+                    None,
+                )),
+            };
+        }
+        if request.uri != app::DASHBOARD_URI {
+            return Err(ErrorData::invalid_params(
+                format!("unknown resource: {}", request.uri),
+                None,
+            ));
+        }
+        let cfg = self.cfg.clone();
+        let outcome = tokio::task::spawn_blocking(move || app::render_dashboard(&cfg)).await;
+        match outcome {
+            Ok(Ok(html)) => {
+                Ok(
+                    ReadResourceResult::new(vec![ResourceContents::TextResourceContents {
+                        uri: app::DASHBOARD_URI.to_string(),
+                        mime_type: Some(app::APP_MIME_TYPE.to_string()),
+                        text: html,
+                        meta: Some(app::resource_ui_meta()),
+                    }])
+                    .into(),
+                )
+            }
+            Ok(Err(failure)) => Err(ErrorData::internal_error(failure.message, None)),
+            Err(join) => Err(ErrorData::internal_error(
+                format!("render task failed: {join}"),
+                None,
+            )),
         }
     }
 

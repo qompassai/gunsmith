@@ -1,5 +1,8 @@
 # gunsmith
 
+<a href="./LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache 2.0"></a>
+<a href="https://registry.modelcontextprotocol.io/v0/servers/ai.qompass%2Fgunsmith/versions"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fregistry.modelcontextprotocol.io%2Fv0%2Fservers%2Fai.qompass%252Fgunsmith%2Fversions&query=%24.servers%5B0%5D.server.version&label=MCP%20Registry" alt="MCP Registry"></a>
+
 The fleet skill/agent-card manager. Gunsmith keeps the /opt
 fleet's agent cards true against the live servers they
 describe — the armorer who proves every piece sits true

@@ -4,7 +4,7 @@
 //! (surfaced as `-32602` by the server face).
 
 use std::collections::BTreeMap;
-use std::path::Path;
+use std::path::{Path, PathBuf};
 use std::time::Duration;
 
 use serde_json::{Value, json};
@@ -91,6 +91,52 @@ fn card_invocation(member: &Member) -> Option<(String, Vec<String>)> {
     Some((command, args))
 }
 
+/// Resolve a card's invocation command to the binary that will
+/// actually be spawned. Cards are the wiring record, but two
+/// pre-/opt-era conventions survive in the fleet's cards and
+/// neither is spawnable as written: home-relative paths
+/// (`~/.cargo/bin/bloch` — exec has no shell to expand the tilde)
+/// and bare or stale paths naming a binary the member's /opt
+/// install also carries. For an installed member the /opt binary
+/// is the install of record (the manifest's own accounting), so
+/// it wins over a card path naming the same binary elsewhere;
+/// the stale card path still surfaces afterwards as the
+/// invocation.command diff in card_verify, and card_regenerate
+/// rewrites the card from the surface this resolution reached.
+/// Multi-word commands (interpreter + script) are the card's
+/// own business and pass through untouched.
+fn resolve_invocation_command(member: &Member, command: &str) -> String {
+    if command.contains(char::is_whitespace) {
+        return command.to_string();
+    }
+    let home = std::env::var_os("HOME").map(PathBuf::from);
+    let expanded = expand_home(command, home.as_deref());
+    if member.install_state == InstallState::Installed
+        && let Some(base) = Path::new(&expanded).file_name()
+    {
+        let opt_bin = member.opt_dir.join("bin").join(base);
+        if opt_bin.is_file() {
+            return opt_bin.to_string_lossy().into_owned();
+        }
+    }
+    expanded
+}
+
+/// Expand a leading `~/` (or a bare `~`) against the home dir;
+/// anything else passes through unchanged.
+fn expand_home(command: &str, home: Option<&Path>) -> String {
+    let Some(home) = home else {
+        return command.to_string();
+    };
+    if let Some(rest) = command.strip_prefix("~/") {
+        return format!("{}/{rest}", home.display());
+    }
+    if command == "~" {
+        return home.display().to_string();
+    }
+    command.to_string()
+}
+
 fn card_socket(member: &Member) -> Option<String> {
     let params = card::extension_params(member.card.value.as_ref()?)?;
     params
@@ -124,6 +170,7 @@ pub(crate) fn fetch_live(member: &Member) -> Result<client::LiveSurface, Failure
             format!("{}'s card carries no invocation facts", member.name),
         )
     })?;
+    let command = resolve_invocation_command(member, &command);
     client::fetch_stdio(&command, &args, CLIENT_TIMEOUT).map_err(|e| {
         Failure::domain(
             "GUN-LIVE-FAILED",
@@ -726,4 +773,96 @@ pub fn catalogue_queue(cfg: &Config, args: &Value) -> OpResult {
 /// required CELL-SHAPE §7 gate carries lane evidence.
 pub fn catalogue_enrol(cfg: &Config, args: &Value) -> OpResult {
     crate::catalogue::enrol(cfg, args)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::fleet::CardFacts;
+
+    fn member_with_bin(tag: &str, installed: bool, bin: Option<&str>) -> (Member, PathBuf) {
+        let root =
+            std::env::temp_dir().join(format!("gunsmith-resolve-{tag}-{}", std::process::id()));
+        let opt_dir = root.join("opt").join("bloch");
+        if installed {
+            let bin_dir = opt_dir.join("bin");
+            std::fs::create_dir_all(&bin_dir).unwrap();
+            if let Some(b) = bin {
+                std::fs::write(bin_dir.join(b), b"").unwrap();
+            }
+        }
+        let member = Member {
+            name: "bloch".to_string(),
+            roster_source: "manifest".to_string(),
+            manifest_commit: None,
+            manifest_note: None,
+            opt_dir: opt_dir.clone(),
+            install_state: if installed {
+                InstallState::Installed
+            } else {
+                InstallState::NoDir
+            },
+            bins: Vec::new(),
+            card: CardFacts {
+                path: None,
+                state: "present".to_string(),
+                reasons: Vec::new(),
+                value: None,
+                interface: Some("stdio".to_string()),
+            },
+            server_json: None,
+            server_json_path: None,
+        };
+        (member, root)
+    }
+
+    #[test]
+    fn opt_binary_wins_over_stale_absolute_path() {
+        let (m, root) = member_with_bin("stale", true, Some("bloch"));
+        let got = resolve_invocation_command(&m, "/home/phaedrus/.cargo/bin/bloch");
+        assert_eq!(got, m.opt_dir.join("bin").join("bloch").to_string_lossy());
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn opt_binary_wins_over_bare_name() {
+        let (m, root) = member_with_bin("bare", true, Some("bloch"));
+        let got = resolve_invocation_command(&m, "bloch");
+        assert_eq!(got, m.opt_dir.join("bin").join("bloch").to_string_lossy());
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn card_path_kept_when_no_matching_opt_bin() {
+        let (m, root) = member_with_bin("nomatch", true, Some("other"));
+        let got = resolve_invocation_command(&m, "/somewhere/else/bloch");
+        assert_eq!(got, "/somewhere/else/bloch");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn card_path_kept_when_not_installed() {
+        let (m, root) = member_with_bin("nodir", false, None);
+        let got = resolve_invocation_command(&m, "/somewhere/else/bloch");
+        assert_eq!(got, "/somewhere/else/bloch");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn multiword_command_passes_through() {
+        let (m, root) = member_with_bin("multi", true, Some("python3"));
+        let cmd = "python3 /opt/model-gate/bin/model_gate.py";
+        assert_eq!(resolve_invocation_command(&m, cmd), cmd);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn expand_home_cases() {
+        let home = Path::new("/home/phaedrus");
+        assert_eq!(expand_home("~/bin/x", Some(home)), "/home/phaedrus/bin/x");
+        assert_eq!(expand_home("~", Some(home)), "/home/phaedrus");
+        assert_eq!(expand_home("/abs/x", Some(home)), "/abs/x");
+        assert_eq!(expand_home("bare", Some(home)), "bare");
+        assert_eq!(expand_home("~/x", None), "~/x");
+    }
 }

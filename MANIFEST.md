@@ -1613,9 +1613,14 @@ installed + verified.
 - `~/.cargo/bin/bloch` (sha256 `7b886d05d189a7ac…`) and its five
   backups `bloch.bak-20261118-pre103`, `bloch.bak-20261118-prediet`,
   `bloch.bak-20261119-preembed`, `bloch.bak-20261119-premerge`,
-  `bloch.bak-20261125-pre105` — **no /opt/bloch exists** (install
+  `bloch.bak-20261125-pre105` — ~~**no /opt/bloch exists** (install
   blocked on the missing Owner-minted directory); these are the
-  only bloch binaries on the host. Kept whole.
+  only bloch binaries on the host~~ **CORRECTED 2026-12-11:**
+  `/opt/bloch` was Owner-minted 2026-12-09 15:17 PT and bloch
+  0.5.0 was installed there 2026-12-10 (card cured the same
+  evening); the `~/.cargo/bin` copies remain on the host but are
+  no longer the only bloch binaries, nor the install of record.
+  See the bloch member section (§17 below). Kept whole.
 - `~/.cargo/bin/seahawk` (sha256 `323df9f8375fbda7…`) — /opt
   replacement verified (§11.3), but §11.3's recorded decision left
   BOTH byte-identical shadow copies in place as a pair pending the
@@ -1819,3 +1824,43 @@ untouched.
   evidence, staged binary, build worktree — kept as
   evidence): primo
   `~/.local/share/pax/opt-bunker-mcp-install-20261208/`.
+
+---
+
+## 17. APPEND — bloch enrolled in the fleet census (2026-12-11)
+
+### bloch — ✅ INSTALLED + SMOKED
+
+- Repo of record: primo `~/.GH/Qompass/bloch`, local main
+  `11e9147` (merge of `pax/bloch-apps-20261209`: MCP Apps rollup
+  board, SEP-1865). Binary set: `bloch` (the MCP server) →
+  `bin/`.
+- /opt home: `/opt/bloch` (`bin/ config/ specs/ tools/`),
+  Owner-minted 2026-12-09 15:17 PT — after §14.2's census
+  recorded no /opt/bloch (corrected in place in §14.2, rule 13).
+- Installed: `/opt/bloch/bin/bloch`, sha256
+  `d39fd03942fa3057…`; version 0.5.0 (installed 2026-12-10
+  08:31 PT; the superseded binary is kept beside it as
+  `bloch.bak-20261210-pre-fix`). Specs: `server.json`
+  (ai.qompass/bloch 0.5.0) + `agent-card.json` →
+  `/opt/bloch/specs/`.
+- Enrollment (2026-12-11, gunsmith census re-run under 0.6.0):
+  this section puts bloch on the manifest roll — it previously
+  surfaced in the census only as an opt-card discovery. Its
+  card named the pre-/opt binary (`~/.cargo/bin/bloch`) as its
+  invocation: unspawnable as written (exec has no shell to
+  expand the tilde) and stale besides. Gunsmith's invocation
+  resolution (gunsmith `5d2a0de`) reached the /opt binary of
+  record; the stale path surfaced as the invocation.command
+  diff in card_verify, and `card_regenerate bloch` then
+  rewrote the card from the live surface.
+- Final state: `card_verify bloch` **AGREE** — 19/19 tools,
+  every checked field matching; the regenerated card (gunsmith
+  0.6.0, sourceCommit `4da4213`) names `/opt/bloch/bin/bloch`
+  as its invocation, and the previous card is kept as
+  `agent-card.json.bak-20261211-gunsmith`. The regenerated
+  repo card + restamped server.json are staged uncommitted in
+  bloch's mirror for bloch's own next landing. Census note:
+  bloch's serve refuses a home-directory root (its
+  private-memory guard), so gunsmith's live probes of bloch
+  run from a neutral repo cwd.

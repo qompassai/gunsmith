@@ -176,9 +176,7 @@ fn classify(line: &[u8]) -> Action {
             Action::Respond(unsupported_version_frame(id, requested))
         }
         "server/discover" | "ping" | "tools/list" | "resources/list" | "events/list"
-        | "events/poll" | "skills/list" | "skills/get" => {
-            Action::Forward(normalize_params(value))
-        }
+        | "events/poll" | "skills/list" | "skills/get" => Action::Forward(normalize_params(value)),
         "tools/call" => match validate_call(object) {
             Ok(()) => Action::Forward(value),
             Err(message) => Action::Respond(error_frame(id, INVALID_PARAMS, &message)),
@@ -493,7 +491,7 @@ mod tests {
     }
 
     #[test]
-    fn malformed_reads_get_baseline_params_errors() {
+    fn malformed_reads_get_baseline_params_errors_additional() {
         for frame in [
             "{\"id\":1,\"method\":\"resources/read\",\"params\":{}}",
             "{\"id\":1,\"method\":\"resources/read\"}",

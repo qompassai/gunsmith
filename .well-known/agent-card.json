@@ -5,9 +5,9 @@
         "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
         "params": {
           "generatedFrom": {
-            "date": "2026-12-10",
-            "generator": "gunsmith 0.5.0",
-            "sourceCommit": "1ec660c"
+            "date": "2026-12-11",
+            "generator": "gunsmith 0.6.0",
+            "sourceCommit": "5d2a0de"
           },
           "implementation": "rmcp",
           "interface": "mcp",
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "description": "census_export: Emit the census as one snapshot document (format gunsmith-census-export/1): the snapshot envelope (generated_at, census tool + version, source_snapshot_id = sha256 over the canonical entries), the fleet census, per-member card_verify verdicts and surface_index budgets, each member's server (census_export).",
+      "description": "census_export: Emit the census as one snapshot document (census_export).",
       "id": "gunsmith-surface",
       "name": "gunsmith surface",
       "tags": [
@@ -95,5 +95,5 @@
       "url": "/opt/gunsmith/bin/gunsmith"
     }
   ],
-  "version": "0.5.0"
+  "version": "0.6.0"
 }

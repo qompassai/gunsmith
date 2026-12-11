@@ -1,109 +1,88 @@
 {
   "generatedFrom": {
-    "sourceCommit": "754cde8",
-    "date": "2026-12-09",
+    "sourceCommit": "5d2a0de",
+    "date": "2026-12-11",
     "generator": "gunsmith manifest-view"
   },
   "counter": "est. tokens = ceil(chars / 4) over compact JSON (CCR study estimator)",
-  "member_count": 45,
-  "probed_count": 16,
+  "member_count": 54,
+  "probed_count": 35,
   "totals_probed": {
-    "full_list_tokens": 60845,
-    "index_tokens": 21127
+    "full_list_tokens": 87171,
+    "index_tokens": 30035
   },
   "members": [
     {
       "member": "fathom",
-      "pending": false,
-      "tool_count": 10,
-      "budget": {
-        "full_list_tokens": 1935,
-        "index_tokens": 510
-      },
-      "index": [
-        {
-          "display_tokens": 315,
-          "full_tokens": 315,
-          "purpose": "Bind caller-authored reconstruction claims to the subject's retained export: server-computed record digests, subject/export/producer bindings, stored as a verif\u2026",
-          "server": "fathom",
-          "tool": "build_reconstruction_obligation_ledger"
-        },
-        {
-          "display_tokens": 105,
-          "full_tokens": 105,
-          "purpose": "Compare two artifacts: identity, sizes, and byte equality",
-          "server": "fathom",
-          "tool": "compare_artifacts"
-        },
-        {
-          "display_tokens": 130,
-          "full_tokens": 130,
-          "purpose": "Delete one stored reconstruction proof for a subject (operator verb)",
-          "server": "fathom",
-          "tool": "delete_reconstruction_proof"
-        },
-        {
-          "display_tokens": 108,
-          "full_tokens": 108,
-          "purpose": "Package evidence envelopes into a digest-sealed bundle",
-          "server": "fathom",
-          "tool": "export_evidence_bundle"
-        },
-        {
-          "display_tokens": 143,
-          "full_tokens": 151,
-          "purpose": "Run the GGUF intake gate (the pinned gguf-radar) over one artefact: a fail-closed PASS / SUSPICIOUS / FAIL / ERROR verdict with the gate's per-file report; stat\u2026",
-          "server": "fathom",
-          "tool": "scan_gguf_artifact"
-        },
-        {
-          "display_tokens": 172,
-          "full_tokens": 187,
-          "purpose": "Run the model-artefact intake gate (model_gate.py, the standing gate of record) over one artefact: static analysis only, GGUF inputs deferred to gguf-radar; a f\u2026",
-          "server": "fathom",
-          "tool": "scan_model_artifact"
-        },
-        {
-          "display_tokens": 87,
-          "full_tokens": 87,
-          "purpose": "Server identity, catalog digest, and tool availability",
-          "server": "fathom",
-          "tool": "session_info"
-        },
-        {
-          "display_tokens": 411,
-          "full_tokens": 504,
-          "purpose": "Write, validate, or diff a fathom-spec/1 spec record (rebuild lane R11).",
-          "server": "fathom",
-          "tool": "spec_record"
-        },
-        {
-          "display_tokens": 100,
-          "full_tokens": 100,
-          "purpose": "Verify a bundle's digest and re-hash its subjects",
-          "server": "fathom",
-          "tool": "verify_evidence_bundle"
-        },
-        {
-          "display_tokens": 249,
-          "full_tokens": 247,
-          "purpose": "Re-check a stored or inline reconstruction proof against the subject and the retained export: per-claim outcomes and an aggregate verdict, computed fresh on eve\u2026",
-          "server": "fathom",
-          "tool": "verify_reconstruction_proof"
-        }
-      ]
+      "pending": true,
+      "reason": "GUN-NO-INVOCATION: fathom's card carries no invocation facts"
     },
     {
       "member": "spina",
-      "pending": true,
-      "reason": "GUN-LIVE-FAILED: spina: spawn spina: No such file or directory (os error 2) (spawn-failed)"
+      "pending": false,
+      "tool_count": 7,
+      "budget": {
+        "full_list_tokens": 903,
+        "index_tokens": 430
+      },
+      "index": [
+        {
+          "display_tokens": 115,
+          "full_tokens": 143,
+          "purpose": "Per-file read census of Spine skeleton files (.skel binary or .json): byte size, sha256, version, and counts of bones, slots, skins, animations, constraints, an…",
+          "server": "spina",
+          "tool": "census"
+        },
+        {
+          "display_tokens": 121,
+          "full_tokens": 161,
+          "purpose": "The gate_compare surface: score a transcode output tree (outroot/<name>/{rig.json, clips/*.sidecar.json, summary.json}) against an oracle directory of Spine-edi…",
+          "server": "spina",
+          "tool": "compare"
+        },
+        {
+          "display_tokens": 119,
+          "full_tokens": 138,
+          "purpose": "Detailed structural inspection of one skeleton file: header (version, bounds, fps), bones with parents and setup transforms, slots, skins with attachment kinds …",
+          "server": "spina",
+          "tool": "inspect"
+        },
+        {
+          "display_tokens": 116,
+          "full_tokens": 118,
+          "purpose": "Independent-oracle comparison: every parsed bone name of the skeleton must appear in the teardown dump text, in skeleton order.",
+          "server": "spina",
+          "tool": "oracle"
+        },
+        {
+          "display_tokens": 91,
+          "full_tokens": 100,
+          "purpose": "Run the verifier-clause positive controls (hand-authored JSON and hand-constructed binary fixtures with known values, twin-run determinism, refusal controls) an…",
+          "server": "spina",
+          "tool": "selftest"
+        },
+        {
+          "display_tokens": 118,
+          "full_tokens": 139,
+          "purpose": "Transcode one skeleton file into the estate rig format plus torogao-motion-clip/2 clips: writes rig.json, clips/<anim>.clip.json and .sidecar.json, and summary.…",
+          "server": "spina",
+          "tool": "transcode"
+        },
+        {
+          "display_tokens": 105,
+          "full_tokens": 102,
+          "purpose": "Verifier-clause checks on one skeleton file: FK keyframe agreement, deform agreement, and bake consistency, reported per animation with check counts and max err…",
+          "server": "spina",
+          "tool": "verify"
+        }
+      ]
     },
     {
       "member": "torogao",
       "pending": false,
       "tool_count": 76,
       "budget": {
-        "full_list_tokens": 14616,
+        "full_list_tokens": 14628,
         "index_tokens": 4413
       },
       "index": [
@@ -124,7 +103,7 @@
         {
           "display_tokens": 296,
           "full_tokens": 308,
-          "purpose": "Validate an attack/1 record document against the combat-data crate: parse + shape validation, plus binding validation when any registry argument (clip_ids, coll\u2026",
+          "purpose": "Validate an attack/1 record document against the combat-data crate: parse + shape validation, plus binding validation when any registry argument (clip_ids, coll…",
           "server": "torogao",
           "tool": "attack_record_validate"
         },
@@ -138,7 +117,7 @@
         {
           "display_tokens": 219,
           "full_tokens": 234,
-          "purpose": "Renders a recipe deterministically to a 48 kHz 24-bit WAV master normalized to the loudness standard, plus a manifest (recipe hash, seed, engine, measured loudn\u2026",
+          "purpose": "Renders a recipe deterministically to a 48 kHz 24-bit WAV master normalized to the loudness standard, plus a manifest (recipe hash, seed, engine, measured loudn…",
           "server": "torogao",
           "tool": "audio-render"
         },
@@ -152,42 +131,42 @@
         {
           "display_tokens": 180,
           "full_tokens": 206,
-          "purpose": "Defines and validates a torogao-awareness-meter/1 document: a leveled suspicion meter (cap, per-level threshold and duration, thresholds strictly increasing) pl\u2026",
+          "purpose": "Defines and validates a torogao-awareness-meter/1 document: a leveled suspicion meter (cap, per-level threshold and duration, thresholds strictly increasing) pl…",
           "server": "torogao",
           "tool": "awareness-meter-define"
         },
         {
           "display_tokens": 191,
           "full_tokens": 208,
-          "purpose": "Run the battle/1 algebra evaluators over one case table (statblock_cases, recovery_cases, judge_cases, or frame_sim_cases with the frame_rows companion) and ret\u2026",
+          "purpose": "Run the battle/1 algebra evaluators over one case table (statblock_cases, recovery_cases, judge_cases, or frame_sim_cases with the frame_rows companion) and ret…",
           "server": "torogao",
           "tool": "battle_evaluate"
         },
         {
           "display_tokens": 282,
           "full_tokens": 302,
-          "purpose": "Parse and validate one battle/1 table (shared-core battle spec, bundled by torogao) against the spec's validators; companion tables (skills, buffs, frame_rows) \u2026",
+          "purpose": "Parse and validate one battle/1 table (shared-core battle spec, bundled by torogao) against the spec's validators; companion tables (skills, buffs, frame_rows) …",
           "server": "torogao",
           "tool": "battle_table_validate"
         },
         {
           "display_tokens": 160,
           "full_tokens": 162,
-          "purpose": "Run the conversation-graph/1.0 spec validator (bundled by torogao) over one graph document; returns {valid, refusals} with the spec's CG-* codes in the spec's p\u2026",
+          "purpose": "Run the conversation-graph/1.0 spec validator (bundled by torogao) over one graph document; returns {valid, refusals} with the spec's CG-* codes in the spec's p…",
           "server": "torogao",
           "tool": "conversation_graph_validate"
         },
         {
           "display_tokens": 203,
           "full_tokens": 250,
-          "purpose": "Run the conversation-graph/1.0 deterministic walker (10,000-step bound) over one graph document under a walk script ({steps, language?}); returns the canonical \u2026",
+          "purpose": "Run the conversation-graph/1.0 deterministic walker (10,000-step bound) over one graph document under a walk script ({steps, language?}); returns the canonical …",
           "server": "torogao",
           "tool": "conversation_graph_walk"
         },
         {
           "display_tokens": 260,
           "full_tokens": 265,
-          "purpose": "The Character Creator, headless: lane pack + base template + presets + a character record (consent validated against the pack's model) become a NEW project carr\u2026",
+          "purpose": "The Character Creator, headless: lane pack + base template + presets + a character record (consent validated against the pack's model) become a NEW project carr…",
           "server": "torogao",
           "tool": "create-character"
         },
@@ -215,14 +194,14 @@
         {
           "display_tokens": 166,
           "full_tokens": 178,
-          "purpose": "Parse, validate, and deterministically simulate a wave/1 encounter, returning the census text (event trace + spawn census) exactly as the wave1 CLI prints it, w\u2026",
+          "purpose": "Parse, validate, and deterministically simulate a wave/1 encounter, returning the census text (event trace + spawn census) exactly as the wave1 CLI prints it, w…",
           "server": "torogao",
           "tool": "encounter_wave_census"
         },
         {
           "display_tokens": 168,
           "full_tokens": 180,
-          "purpose": "Parse a wave/1 document and return its canonical form, with byte_identical reporting whether the input already was the canonical bytes (the CLI encodes a mismat\u2026",
+          "purpose": "Parse a wave/1 document and return its canonical form, with byte_identical reporting whether the input already was the canonical bytes (the CLI encodes a mismat…",
           "server": "torogao",
           "tool": "encounter_wave_roundtrip"
         },
@@ -236,7 +215,7 @@
         {
           "display_tokens": 169,
           "full_tokens": 188,
-          "purpose": "Defines and validates a torogao-escape-gauge/1 document: an alternating-input (left/right) escape gauge with a per-press gain, a per-tick decay, and an escape t\u2026",
+          "purpose": "Defines and validates a torogao-escape-gauge/1 document: an alternating-input (left/right) escape gauge with a per-press gain, a per-tick decay, and an escape t…",
           "server": "torogao",
           "tool": "escape-gauge-define"
         },
@@ -257,7 +236,7 @@
         {
           "display_tokens": 213,
           "full_tokens": 231,
-          "purpose": "Converts a project to the lumen-rig model format, writing the model and a conversion report (mapped / approximated / dropped, every entry reasoned) to the named\u2026",
+          "purpose": "Converts a project to the lumen-rig model format, writing the model and a conversion report (mapped / approximated / dropped, every entry reasoned) to the named…",
           "server": "torogao",
           "tool": "export-rig"
         },
@@ -334,7 +313,7 @@
         {
           "display_tokens": 228,
           "full_tokens": 230,
-          "purpose": "Measures a WAV (RMS, zero-crossing, spectral centroid per 1/60 s frame) and writes a lip-sync PROPOSAL: track, baked curves, and the features behind every event\u2026",
+          "purpose": "Measures a WAV (RMS, zero-crossing, spectral centroid per 1/60 s frame) and writes a lip-sync PROPOSAL: track, baked curves, and the features behind every event…",
           "server": "torogao",
           "tool": "lipsync-analyze"
         },
@@ -346,8 +325,8 @@
           "tool": "list-states"
         },
         {
-          "display_tokens": 118,
-          "full_tokens": 118,
+          "display_tokens": 130,
+          "full_tokens": 130,
           "purpose": "Lists the rig templates and physics-chain presets available for instantiation (base puppets, the six physics presets, and any lane-pack templates).",
           "server": "torogao",
           "tool": "list-templates"
@@ -355,14 +334,14 @@
         {
           "display_tokens": 146,
           "full_tokens": 144,
-          "purpose": "Returns a lane pack in full: lane profile, rating rules and stamp contract, consent model, governed expression set, tracking sets, arc ladder, and word-count bo\u2026",
+          "purpose": "Returns a lane pack in full: lane profile, rating rules and stamp contract, consent model, governed expression set, tracking sets, arc ladder, and word-count bo…",
           "server": "torogao",
           "tool": "pack-info"
         },
         {
           "display_tokens": 385,
           "full_tokens": 413,
-          "purpose": "Steps a project's physics at a fixed rate (default 60/s) under a scripted input track and returns every parameter's curve as a canonical torogao-curves/1 docume\u2026",
+          "purpose": "Steps a project's physics at a fixed rate (default 60/s) under a scripted input track and returns every parameter's curve as a canonical torogao-curves/1 docume…",
           "server": "torogao",
           "tool": "physics-preview"
         },
@@ -411,7 +390,7 @@
         {
           "display_tokens": 219,
           "full_tokens": 219,
-          "purpose": "Saves a named torogao-preference-set/1 set \u2014 from a set document or harvested from a session (wardrobe, morphs, appearance, controllers).",
+          "purpose": "Saves a named torogao-preference-set/1 set — from a set document or harvested from a session (wardrobe, morphs, appearance, controllers).",
           "server": "torogao",
           "tool": "prefset-save"
         },
@@ -425,7 +404,7 @@
         {
           "display_tokens": 222,
           "full_tokens": 257,
-          "purpose": "Defines and validates a torogao-puzzle-derive/1 rule set: the expected puzzle state as a pure function of a unit's serial code (prefix bands, digit parity, digi\u2026",
+          "purpose": "Defines and validates a torogao-puzzle-derive/1 rule set: the expected puzzle state as a pure function of a unit's serial code (prefix bands, digit parity, digi…",
           "server": "torogao",
           "tool": "puzzle-derive-define"
         },
@@ -453,14 +432,14 @@
         {
           "display_tokens": 179,
           "full_tokens": 181,
-          "purpose": "Validates a scene structurally and, with a project, grounded: anchor parts, hook parameters, dashboard bindings, emitter sources and consent records against the\u2026",
+          "purpose": "Validates a scene structurally and, with a project, grounded: anchor parts, hook parameters, dashboard bindings, emitter sources and consent records against the…",
           "server": "torogao",
           "tool": "scene-validate"
         },
         {
           "display_tokens": 172,
           "full_tokens": 186,
-          "purpose": "Defines and validates a torogao-score-table/1 document: an event-priced score award table plus a peak-then-decay escape resolution (peak, decay per tick, floor)\u2026",
+          "purpose": "Defines and validates a torogao-score-table/1 document: an event-priced score award table plus a peak-then-decay escape resolution (peak, decay per tick, floor)…",
           "server": "torogao",
           "tool": "score-table-define"
         },
@@ -481,14 +460,14 @@
         {
           "display_tokens": 239,
           "full_tokens": 239,
-          "purpose": "Play a segment-manifest/1 document through the generic scene player (one director clock, surrender/restore, embargo) and return the deterministic segment-trace/\u2026",
+          "purpose": "Play a segment-manifest/1 document through the generic scene player (one director clock, surrender/restore, embargo) and return the deterministic segment-trace/…",
           "server": "torogao",
           "tool": "segment_play"
         },
         {
           "display_tokens": 212,
           "full_tokens": 211,
-          "purpose": "Compiles a session into a torogao-audio-recipe/1 (phases become crossfaded binaural stems) and renders it through the P2 audio renderer into the named output di\u2026",
+          "purpose": "Compiles a session into a torogao-audio-recipe/1 (phases become crossfaded binaural stems) and renders it through the P2 audio renderer into the named output di…",
           "server": "torogao",
           "tool": "session-build"
         },
@@ -509,7 +488,7 @@
         {
           "display_tokens": 166,
           "full_tokens": 181,
-          "purpose": "Defines and validates a torogao-stat-counters/1 document: stat counters carried on a character record, each with a [min, max] range and an initial value inside \u2026",
+          "purpose": "Defines and validates a torogao-stat-counters/1 document: stat counters carried on a character record, each with a [min, max] range and an initial value inside …",
           "server": "torogao",
           "tool": "stat-counter-define"
         },
@@ -537,7 +516,7 @@
         {
           "display_tokens": 226,
           "full_tokens": 236,
-          "purpose": "Runs one lesson's machine check against a project through the criteria validator, preview composer, coverage helpers and export builder; on a pass, records the \u2026",
+          "purpose": "Runs one lesson's machine check against a project through the criteria validator, preview composer, coverage helpers and export builder; on a pass, records the …",
           "server": "torogao",
           "tool": "tutorial-check"
         },
@@ -558,7 +537,7 @@
         {
           "display_tokens": 147,
           "full_tokens": 144,
-          "purpose": "Runs the structural validation gates over a project and returns the findings (stable TG- codes); a clean project returns result \"clean\" with an empty findings l\u2026",
+          "purpose": "Runs the structural validation gates over a project and returns the findings (stable TG- codes); a clean project returns result \"clean\" with an empty findings l…",
           "server": "torogao",
           "tool": "validate"
         },
@@ -607,7 +586,7 @@
         {
           "display_tokens": 180,
           "full_tokens": 182,
-          "purpose": "Checks a project against the viseme contract: every contract mouth parameter must be present (error TG-VISEME-PARAM-MISSING) and bound or driven (warning TG-VIS\u2026",
+          "purpose": "Checks a project against the viseme contract: every contract mouth parameter must be present (error TG-VISEME-PARAM-MISSING) and bound or driven (warning TG-VIS…",
           "server": "torogao",
           "tool": "viseme-check"
         },
@@ -628,7 +607,7 @@
         {
           "display_tokens": 324,
           "full_tokens": 345,
-          "purpose": "Builds the writer core's scaffold first \u2014 a canon gap returns the gap and the model is never asked \u2014 then fills its slots through the lane transport and gates t\u2026",
+          "purpose": "Builds the writer core's scaffold first — a canon gap returns the gap and the model is never asked — then fills its slots through the lane transport and gates t…",
           "server": "torogao",
           "tool": "writer-draft"
         },
@@ -646,7 +625,7 @@
       "pending": false,
       "tool_count": 32,
       "budget": {
-        "full_list_tokens": 7148,
+        "full_list_tokens": 7163,
         "index_tokens": 1796
       },
       "index": [
@@ -660,7 +639,7 @@
         {
           "display_tokens": 283,
           "full_tokens": 347,
-          "purpose": "Convert a project PNG under a canon record: the record's palette governs a colour remap (nearest palette colour within its tolerance), and the converted artifac\u2026",
+          "purpose": "Convert a project PNG under a canon record: the record's palette governs a colour remap (nearest palette colour within its tolerance), and the converted artifac…",
           "server": "lumen",
           "tool": "canon_convert"
         },
@@ -674,7 +653,7 @@
         {
           "display_tokens": 460,
           "full_tokens": 503,
-          "purpose": "Anchored generation broker: a job requires a canon handle, an anchor role, the keeper anchor + style-authority hashes in its inputs, and turnaround + plate refe\u2026",
+          "purpose": "Anchored generation broker: a job requires a canon handle, an anchor role, the keeper anchor + style-authority hashes in its inputs, and turnaround + plate refe…",
           "server": "lumen",
           "tool": "canon_generate"
         },
@@ -702,14 +681,14 @@
         {
           "display_tokens": 298,
           "full_tokens": 377,
-          "purpose": "Canon-gate a sprite/atlas asset (project-relative) against a canon record and, on PASS only, bind it into an engine session as a sprite delivery with a provenan\u2026",
+          "purpose": "Canon-gate a sprite/atlas asset (project-relative) against a canon record and, on PASS only, bind it into an engine session as a sprite delivery with a provenan…",
           "server": "lumen",
           "tool": "engine_deliver_asset"
         },
         {
           "display_tokens": 132,
           "full_tokens": 151,
-          "purpose": "Resolved face channel values of an engine session at its current frame: the session's loaded face blocks (Fac_* panel morphs and mat.* material channels) solved\u2026",
+          "purpose": "Resolved face channel values of an engine session at its current frame: the session's loaded face blocks (Fac_* panel morphs and mat.* material channels) solved…",
           "server": "lumen",
           "tool": "engine_face_state"
         },
@@ -737,7 +716,7 @@
         {
           "display_tokens": 174,
           "full_tokens": 243,
-          "purpose": "Freeze an engine session into an engine-session/1 record at a project-relative .json path: every logged call with its arguments and evaluated-state outcome, the\u2026",
+          "purpose": "Freeze an engine session into an engine-session/1 record at a project-relative .json path: every logged call with its arguments and evaluated-state outcome, the…",
           "server": "lumen",
           "tool": "engine_session_freeze"
         },
@@ -751,13 +730,13 @@
         {
           "display_tokens": 125,
           "full_tokens": 193,
-          "purpose": "Replay an engine-session/1 record (project-relative) against the deterministic evaluator: re-applies the record's logged calls to a fresh session over its embed\u2026",
+          "purpose": "Replay an engine-session/1 record (project-relative) against the deterministic evaluator: re-applies the record's logged calls to a fresh session over its embed…",
           "server": "lumen",
           "tool": "engine_session_replay"
         },
         {
-          "display_tokens": 114,
-          "full_tokens": 114,
+          "display_tokens": 129,
+          "full_tokens": 129,
           "purpose": "Engine session status: rig summary, current frame, and the loaded clips with their freeze hashes.",
           "server": "lumen",
           "tool": "engine_session_status"
@@ -772,14 +751,14 @@
         {
           "display_tokens": 873,
           "full_tokens": 1009,
-          "purpose": "Upload generated media to a Hugging Face dataset from a manifest (manifest_path, or manifest inline): every file's sha256 is asserted before upload, identical r\u2026",
+          "purpose": "Upload generated media to a Hugging Face dataset from a manifest (manifest_path, or manifest inline): every file's sha256 is asserted before upload, identical r…",
           "server": "lumen",
           "tool": "hf_dataset_upload"
         },
         {
           "display_tokens": 382,
           "full_tokens": 440,
-          "purpose": "Generate one image with a registered image model (`model` id; omitted = the configured img2img default) from one PNG source under the active profile's allowed s\u2026",
+          "purpose": "Generate one image with a registered image model (`model` id; omitted = the configured img2img default) from one PNG source under the active profile's allowed s…",
           "server": "lumen",
           "tool": "lumen_img2img"
         },
@@ -793,14 +772,14 @@
         {
           "display_tokens": 121,
           "full_tokens": 161,
-          "purpose": "List every registered model with its modality and availability (checkpoint file present): admitted ones under `models` (backend readiness, pinned-hash result), \u2026",
+          "purpose": "List every registered model with its modality and availability (checkpoint file present): admitted ones under `models` (backend readiness, pinned-hash result), …",
           "server": "lumen",
           "tool": "lumen_models"
         },
         {
           "display_tokens": 80,
           "full_tokens": 99,
-          "purpose": "Report atelier's active profile, version, config status, backend, engine state (stopped/owned_running/unowned_present/degraded), lifecycle owner, GPU, current j\u2026",
+          "purpose": "Report atelier's active profile, version, config status, backend, engine state (stopped/owned_running/unowned_present/degraded), lifecycle owner, GPU, current j…",
           "server": "lumen",
           "tool": "lumen_status"
         },
@@ -814,21 +793,21 @@
         {
           "display_tokens": 116,
           "full_tokens": 161,
-          "purpose": "Declare a card offer (run-wave-offer/1 document as raw JSON text) against its embedded run config: the wave must be an offer wave (every k waves), choose_n must\u2026",
+          "purpose": "Declare a card offer (run-wave-offer/1 document as raw JSON text) against its embedded run config: the wave must be an offer wave (every k waves), choose_n must…",
           "server": "lumen",
           "tool": "run_wave_declare_card_offer"
         },
         {
           "display_tokens": 115,
           "full_tokens": 181,
-          "purpose": "Declare a run/wave economy run config (run-wave-config/1 document as raw JSON text): wave budget growth, enemy cap, tier bases, retreat/defeat loot banking, pla\u2026",
+          "purpose": "Declare a run/wave economy run config (run-wave-config/1 document as raw JSON text): wave budget growth, enemy cap, tier bases, retreat/defeat loot banking, pla…",
           "server": "lumen",
           "tool": "run_wave_declare_config"
         },
         {
           "display_tokens": 116,
           "full_tokens": 174,
-          "purpose": "Declare a wave table (run-wave-table/1 document as raw JSON text) against its embedded run config: tier intervals with hp/attack bonuses tiling the waves, per-w\u2026",
+          "purpose": "Declare a wave table (run-wave-table/1 document as raw JSON text) against its embedded run config: tier intervals with hp/attack bonuses tiling the waves, per-w…",
           "server": "lumen",
           "tool": "run_wave_declare_wave_table"
         },
@@ -896,7 +875,7 @@
       "pending": false,
       "tool_count": 138,
       "budget": {
-        "full_list_tokens": 19326,
+        "full_list_tokens": 19342,
         "index_tokens": 7864
       },
       "index": [
@@ -931,28 +910,28 @@
         {
           "display_tokens": 103,
           "full_tokens": 126,
-          "purpose": "Bind a reaction item (typed form, group 4): an emoji/emotion reaction item attached to a cast character and fired by named timeline/UI events \u2014 a binding shape \u2026",
+          "purpose": "Bind a reaction item (typed form, group 4): an emoji/emotion reaction item attached to a cast character and fired by named timeline/UI events — a binding shape …",
           "server": "ardor",
           "tool": "bind_reaction_item"
         },
         {
           "display_tokens": 99,
           "full_tokens": 97,
-          "purpose": "Dry-run a proposed character/scene/dialogue/level write against the gate and report the verdict \u2014 allowed, or refused with the gate's code \u2014 without writing any\u2026",
+          "purpose": "Dry-run a proposed character/scene/dialogue/level write against the gate and report the verdict — allowed, or refused with the gate's code — without writing any…",
           "server": "ardor",
           "tool": "check_canon"
         },
         {
           "display_tokens": 95,
           "full_tokens": 157,
-          "purpose": "Verify bind reports (bind_report.json, named directly or discovered by walking directories): each report's twin frames and loop-closure frames are pixel-diffed \u2026",
+          "purpose": "Verify bind reports (bind_report.json, named directly or discovered by walking directories): each report's twin frames and loop-closure frames are pixel-diffed …",
           "server": "ardor",
           "tool": "clip_verify_bind"
         },
         {
           "display_tokens": 102,
           "full_tokens": 124,
-          "purpose": "Run the full clip corpus sweep over files or directories: the freeze check over every .json found plus the bind check over every bind_report.json, with a combin\u2026",
+          "purpose": "Run the full clip corpus sweep over files or directories: the freeze check over every .json found plus the bind check over every bind_report.json, with a combin…",
           "server": "ardor",
           "tool": "clip_verify_corpus"
         },
@@ -966,14 +945,14 @@
         {
           "display_tokens": 249,
           "full_tokens": 312,
-          "purpose": "Signed colour drift between a judged base frame and a candidate (read-only): per-region d_hue wrapped to [-180, 180), d_sat, d_val, and iris drift with amber_wa\u2026",
+          "purpose": "Signed colour drift between a judged base frame and a candidate (read-only): per-region d_hue wrapped to [-180, 180), d_sat, d_val, and iris drift with amber_wa…",
           "server": "ardor",
           "tool": "colour_drift"
         },
         {
           "display_tokens": 231,
           "full_tokens": 319,
-          "purpose": "Measure one frame's colour (read-only): background corner RGB, per-region patch HSV (mean per-pixel HSV, the judged-picks method), and iris annulus readings (ci\u2026",
+          "purpose": "Measure one frame's colour (read-only): background corner RGB, per-region patch HSV (mean per-pixel HSV, the judged-picks method), and iris annulus readings (ci…",
           "server": "ardor",
           "tool": "colour_sample"
         },
@@ -1008,21 +987,21 @@
         {
           "display_tokens": 103,
           "full_tokens": 183,
-          "purpose": "Declare a battle-as-subsystem table (typed form, group 3; battle/1 subsystem + phase_fsm kinds): the seam naming the host's shared cast and economy (shares_cast\u2026",
+          "purpose": "Declare a battle-as-subsystem table (typed form, group 3; battle/1 subsystem + phase_fsm kinds): the seam naming the host's shared cast and economy (shares_cast…",
           "server": "ardor",
           "tool": "declare_battle_table"
         },
         {
           "display_tokens": 102,
           "full_tokens": 168,
-          "purpose": "Declare a buff table (typed form, group 3; battle/1 buff kind): series with one shared max-stack, per-stack integer contributions, trigger/tick timepoints, requ\u2026",
+          "purpose": "Declare a buff table (typed form, group 3; battle/1 buff kind): series with one shared max-stack, per-stack integer contributions, trigger/tick timepoints, requ…",
           "server": "ardor",
           "tool": "declare_buff_table"
         },
         {
           "display_tokens": 107,
           "full_tokens": 130,
-          "purpose": "Declare a canon table as data (canon-census 1.0): typed columns, one row per fact with a ruling reference, optional frozen cells, a declared row total, and whet\u2026",
+          "purpose": "Declare a canon table as data (canon-census 1.0): typed columns, one row per fact with a ruling reference, optional frozen cells, a declared row total, and whet…",
           "server": "ardor",
           "tool": "declare_canon_table"
         },
@@ -1036,42 +1015,42 @@
         {
           "display_tokens": 102,
           "full_tokens": 102,
-          "purpose": "Declare a card table (typed form, group 3): rarity tiers and cards carrying a point value, a rarity in the tiers, a type, and a scene binding that must resolve \u2026",
+          "purpose": "Declare a card table (typed form, group 3): rarity tiers and cards carrying a point value, a rarity in the tiers, a type, and a scene binding that must resolve …",
           "server": "ardor",
           "tool": "declare_card_table"
         },
         {
           "display_tokens": 98,
           "full_tokens": 114,
-          "purpose": "Declare a foreign cast for differentiation: members with descriptor fields, a source reference, and optionally the Owner's overlap threshold (per-mille) with it\u2026",
+          "purpose": "Declare a foreign cast for differentiation: members with descriptor fields, a source reference, and optionally the Owner's overlap threshold (per-mille) with it…",
           "server": "ardor",
           "tool": "declare_cast_pair"
         },
         {
           "display_tokens": 103,
           "full_tokens": 104,
-          "purpose": "Declare a chapter hand (typed form, group 3): a fixed hand of cards from a declared card table, gated by a declared flag, with a played-ids persistence list dra\u2026",
+          "purpose": "Declare a chapter hand (typed form, group 3): a fixed hand of cards from a declared card table, gated by a declared flag, with a played-ids persistence list dra…",
           "server": "ardor",
           "tool": "declare_chapter_hand"
         },
         {
           "display_tokens": 106,
           "full_tokens": 152,
-          "purpose": "Declare a client/issue generator (typed form, group 3): a work-preference-gated issue pool (each issue may name a declared flag it requires), a second-issue dra\u2026",
+          "purpose": "Declare a client/issue generator (typed form, group 3): a work-preference-gated issue pool (each issue may name a declared flag it requires), a second-issue dra…",
           "server": "ardor",
           "tool": "declare_client_generator"
         },
         {
           "display_tokens": 102,
           "full_tokens": 151,
-          "purpose": "Declare a combo table (typed form, group 3; battle/1 combo kind): timed chains whose steps name skills from a declared skill table (optionally one named table) \u2026",
+          "purpose": "Declare a combo table (typed form, group 3; battle/1 combo kind): timed chains whose steps name skills from a declared skill table (optionally one named table) …",
           "server": "ardor",
           "tool": "declare_combo_table"
         },
         {
           "display_tokens": 103,
           "full_tokens": 142,
-          "purpose": "Declare one conditional dialogue set: a character, the declared state-kind set (config, carried with the record), and entries keyed by state kind with optional \u2026",
+          "purpose": "Declare one conditional dialogue set: a character, the declared state-kind set (config, carried with the record), and entries keyed by state kind with optional …",
           "server": "ardor",
           "tool": "declare_conditional_dialogue"
         },
@@ -1085,7 +1064,7 @@
         {
           "display_tokens": 106,
           "full_tokens": 144,
-          "purpose": "Declare a difficulty table (typed form, group 3; battle/1 difficulty kind): rows of multiplicative milli-unit fixes over base stats, each row carrying its combi\u2026",
+          "purpose": "Declare a difficulty table (typed form, group 3; battle/1 difficulty kind): rows of multiplicative milli-unit fixes over base stats, each row carrying its combi…",
           "server": "ardor",
           "tool": "declare_difficulty_table"
         },
@@ -1099,7 +1078,7 @@
         {
           "display_tokens": 102,
           "full_tokens": 138,
-          "purpose": "Declare an enemy frame-timer table (typed form, group 3; battle/1 frame_row kind): rows of damage, hit-stun frames, post-hit invincibility frames and knockback \u2026",
+          "purpose": "Declare an enemy frame-timer table (typed form, group 3; battle/1 frame_row kind): rows of damage, hit-stun frames, post-hit invincibility frames and knockback …",
           "server": "ardor",
           "tool": "declare_enemy_table"
         },
@@ -1113,49 +1092,49 @@
         {
           "display_tokens": 99,
           "full_tokens": 152,
-          "purpose": "Declare a condition-gated collection gallery (typed form, group 3): entries each carrying conditions in the unlock-gate shape over declared state fields, plus a\u2026",
+          "purpose": "Declare a condition-gated collection gallery (typed form, group 3): entries each carrying conditions in the unlock-gate shape over declared state fields, plus a…",
           "server": "ardor",
           "tool": "declare_gallery"
         },
         {
           "display_tokens": 102,
           "full_tokens": 146,
-          "purpose": "Declare a banded gauge game (typed form, group 3; with the minigame family): bands with strictly increasing thresholds and per-band values, a per-cycle stamina \u2026",
+          "purpose": "Declare a banded gauge game (typed form, group 3; with the minigame family): bands with strictly increasing thresholds and per-band values, a per-cycle stamina …",
           "server": "ardor",
           "tool": "declare_gauge_game"
         },
         {
           "display_tokens": 100,
           "full_tokens": 109,
-          "purpose": "Declare a minigame definition (typed form, group 3): win and fail outcomes, each carrying effect hooks whose flag targets must be declared flags and whose stat \u2026",
+          "purpose": "Declare a minigame definition (typed form, group 3): win and fail outcomes, each carrying effect hooks whose flag targets must be declared flags and whose stat …",
           "server": "ardor",
           "tool": "declare_minigame"
         },
         {
           "display_tokens": 102,
           "full_tokens": 110,
-          "purpose": "Declare a run economy config (typed form, group 3): base budget, growth rate, unit cap, defeat/refund/defection rates and placement step as data; rates must sit\u2026",
+          "purpose": "Declare a run economy config (typed form, group 3): base budget, growth rate, unit cap, defeat/refund/defection rates and placement step as data; rates must sit…",
           "server": "ardor",
           "tool": "declare_run_config"
         },
         {
           "display_tokens": 102,
           "full_tokens": 114,
-          "purpose": "Declare a scene table (typed form, group 3): scene entries in folders, each belonging to a chapter of the table's chapter chain; chapter next links and entry ch\u2026",
+          "purpose": "Declare a scene table (typed form, group 3): scene entries in folders, each belonging to a chapter of the table's chapter chain; chapter next links and entry ch…",
           "server": "ardor",
           "tool": "declare_scene_table"
         },
         {
           "display_tokens": 102,
           "full_tokens": 128,
-          "purpose": "Declare an end-of-day settlement rule (typed form, group 3): skill points are per-issue points times issues fixed; the reputation delta is a fixed amount plus c\u2026",
+          "purpose": "Declare an end-of-day settlement rule (typed form, group 3): skill points are per-issue points times issues fixed; the reputation delta is a fixed amount plus c…",
           "server": "ardor",
           "tool": "declare_settlement"
         },
         {
           "display_tokens": 102,
           "full_tokens": 131,
-          "purpose": "Declare a skill table (typed form, group 3; battle/1 skill kind): rows of cost type (sp, hp, none), cost amount, cast/need/cooldown ticks and range, all integer\u2026",
+          "purpose": "Declare a skill table (typed form, group 3; battle/1 skill kind): rows of cost type (sp, hp, none), cost amount, cast/need/cooldown ticks and range, all integer…",
           "server": "ardor",
           "tool": "declare_skill_table"
         },
@@ -1169,21 +1148,21 @@
         {
           "display_tokens": 102,
           "full_tokens": 126,
-          "purpose": "Declare a per-character stage gate (typed form, group 3): a character's level variable \u2014 a stat in a declared stat block \u2014 gates stage switches through a level-\u2026",
+          "purpose": "Declare a per-character stage gate (typed form, group 3): a character's level variable — a stat in a declared stat block — gates stage switches through a level-…",
           "server": "ardor",
           "tool": "declare_stage_gate"
         },
         {
           "display_tokens": 105,
           "full_tokens": 157,
-          "purpose": "Declare a per-character stage sequence (typed form, group 5): a fixed sequence of stages numbered consecutively from 1, each split into exactly two scene-script\u2026",
+          "purpose": "Declare a per-character stage sequence (typed form, group 5): a fixed sequence of stages numbered consecutively from 1, each split into exactly two scene-script…",
           "server": "ardor",
           "tool": "declare_stage_sequence"
         },
         {
           "display_tokens": 102,
           "full_tokens": 235,
-          "purpose": "Declare a stat block (typed form, group 3): named stats of closed kind (resource, counter, derived), each with min <= max and optional closed-shape growth/resto\u2026",
+          "purpose": "Declare a stat block (typed form, group 3): named stats of closed kind (resource, counter, derived), each with min <= max and optional closed-shape growth/resto…",
           "server": "ardor",
           "tool": "declare_stat_block"
         },
@@ -1197,28 +1176,28 @@
         {
           "display_tokens": 106,
           "full_tokens": 104,
-          "purpose": "Declare threshold events (typed form, group 3): events keyed on a meter that must be a stat in a declared stat block; threshold values must be strictly increasi\u2026",
+          "purpose": "Declare threshold events (typed form, group 3): events keyed on a meter that must be a stat in a declared stat block; threshold values must be strictly increasi…",
           "server": "ardor",
           "tool": "declare_threshold_events"
         },
         {
           "display_tokens": 100,
           "full_tokens": 217,
-          "purpose": "Declare a timeline (typed form, group 5; scheduler/1 schedule kind): typed tracks of one-shot events at integer ticks, in strictly increasing tick order, at lea\u2026",
+          "purpose": "Declare a timeline (typed form, group 5; scheduler/1 schedule kind): typed tracks of one-shot events at integer ticks, in strictly increasing tick order, at lea…",
           "server": "ardor",
           "tool": "declare_timeline"
         },
         {
           "display_tokens": 103,
           "full_tokens": 154,
-          "purpose": "Declare a sequential unlock chain (typed form, group 3): one shared lock key and at least two stages in sequence, each with its own unlock key and an optional d\u2026",
+          "purpose": "Declare a sequential unlock chain (typed form, group 3): one shared lock key and at least two stages in sequence, each with its own unlock key and an optional d…",
           "server": "ardor",
           "tool": "declare_unlock_chain"
         },
         {
           "display_tokens": 102,
           "full_tokens": 163,
-          "purpose": "Declare an unlock gate (typed form, group 3): a closed membership list of subjects gated by conditions over declared state fields \u2014 a condition names a declared\u2026",
+          "purpose": "Declare an unlock gate (typed form, group 3): a closed membership list of subjects gated by conditions over declared state fields — a condition names a declared…",
           "server": "ardor",
           "tool": "declare_unlock_gate"
         },
@@ -1232,21 +1211,21 @@
         {
           "display_tokens": 90,
           "full_tokens": 140,
-          "purpose": "Describe a live Godot editor session for a title: returns both bindings' describe results (the read-only estate-editor-session/1 query surface and the estate-ed\u2026",
+          "purpose": "Describe a live Godot editor session for a title: returns both bindings' describe results (the read-only estate-editor-session/1 query surface and the estate-ed…",
           "server": "ardor",
           "tool": "editor_session_describe"
         },
         {
           "display_tokens": 115,
           "full_tokens": 284,
-          "purpose": "Execute a batch of named commands (estate-editor-command/1) against the live editor session: node.set_property, node.add_child, node.remove, node.rename, node.r\u2026",
+          "purpose": "Execute a batch of named commands (estate-editor-command/1) against the live editor session: node.set_property, node.add_child, node.remove, node.rename, node.r…",
           "server": "ardor",
           "tool": "editor_session_execute"
         },
         {
           "display_tokens": 103,
           "full_tokens": 154,
-          "purpose": "Run one read-only query op against the live editor session (estate-editor-session/1: session.describe, session.ping, godot.scenes.list, godot.scene.current, god\u2026",
+          "purpose": "Run one read-only query op against the live editor session (estate-editor-session/1: session.describe, session.ping, godot.scenes.list, godot.scene.current, god…",
           "server": "ardor",
           "tool": "editor_session_query"
         },
@@ -1260,7 +1239,7 @@
         {
           "display_tokens": 89,
           "full_tokens": 102,
-          "purpose": "Read the editor session's command stack: every entry (batch name, ruling reference, full command data with captured before/after values) plus the undo/redo curs\u2026",
+          "purpose": "Read the editor session's command stack: every entry (batch name, ruling reference, full command data with captured before/after values) plus the undo/redo curs…",
           "server": "ardor",
           "tool": "editor_session_stack"
         },
@@ -1274,7 +1253,7 @@
         {
           "display_tokens": 111,
           "full_tokens": 141,
-          "purpose": "Exploration-economy gating loop (read-only, SFW mechanism): sell the artifact haul, then deterministically craft traversal tools (ascending id order, prerequisi\u2026",
+          "purpose": "Exploration-economy gating loop (read-only, SFW mechanism): sell the artifact haul, then deterministically craft traversal tools (ascending id order, prerequisi…",
           "server": "ardor",
           "tool": "exploration_economy_plan"
         },
@@ -1337,7 +1316,7 @@
         {
           "display_tokens": 108,
           "full_tokens": 154,
-          "purpose": "One character's portrait-lock state: her current frame (locked if one stands, else working-set) and every registered frame, each pin re-verified against the fil\u2026",
+          "purpose": "One character's portrait-lock state: her current frame (locked if one stands, else working-set) and every registered frame, each pin re-verified against the fil…",
           "server": "ardor",
           "tool": "get_portrait_lock"
         },
@@ -1393,7 +1372,7 @@
         {
           "display_tokens": 73,
           "full_tokens": 82,
-          "purpose": "The channel-target registry: every English-language adult distribution channel with platforms, content policy, automation class, artifact requirements, handoff \u2026",
+          "purpose": "The channel-target registry: every English-language adult distribution channel with platforms, content policy, automation class, artifact requirements, handoff …",
           "server": "ardor",
           "tool": "list_channels"
         },
@@ -1435,20 +1414,20 @@
         {
           "display_tokens": 106,
           "full_tokens": 106,
-          "purpose": "A character's full portrait registry: every registered frame in registration order with its supersession links, rulings, notes, and pins re-verified against the\u2026",
+          "purpose": "A character's full portrait registry: every registered frame in registration order with its supersession links, rulings, notes, and pins re-verified against the…",
           "server": "ardor",
           "tool": "list_portrait_history"
         },
         {
           "display_tokens": 91,
           "full_tokens": 101,
-          "purpose": "The portrait-lock manifest: every cast member's current frame (locked if one stands, else working-set) with SHA-256 pins re-verified against the files on disk, \u2026",
+          "purpose": "The portrait-lock manifest: every cast member's current frame (locked if one stands, else working-set) with SHA-256 pins re-verified against the files on disk, …",
           "server": "ardor",
           "tool": "list_portrait_locks"
         },
         {
-          "display_tokens": 46,
-          "full_tokens": 46,
+          "display_tokens": 62,
+          "full_tokens": 62,
           "purpose": "Every project in the server home, with name, engine and rating.",
           "server": "ardor",
           "tool": "list_projects"
@@ -1470,7 +1449,7 @@
         {
           "display_tokens": 140,
           "full_tokens": 169,
-          "purpose": "Minigame auto-clear at best record (read-only anti-grind rule): after at least one manual completion, auto-clear pays best_record * rate (optionally capped); wi\u2026",
+          "purpose": "Minigame auto-clear at best record (read-only anti-grind rule): after at least one manual completion, auto-clear pays best_record * rate (optionally capped); wi…",
           "server": "ardor",
           "tool": "minigame_autoclear"
         },
@@ -1505,7 +1484,7 @@
         {
           "display_tokens": 121,
           "full_tokens": 170,
-          "purpose": "Photography scoring + encyclopaedia submission loop (read-only, SFW mechanism): score one shot (sharpness, subject fraction, distance, natural behaviour; occlus\u2026",
+          "purpose": "Photography scoring + encyclopaedia submission loop (read-only, SFW mechanism): score one shot (sharpness, subject fraction, distance, natural behaviour; occlus…",
           "server": "ardor",
           "tool": "photo_score_submission"
         },
@@ -1519,7 +1498,7 @@
         {
           "display_tokens": 114,
           "full_tokens": 118,
-          "purpose": "Deterministically preview a character's reaction under a context (relationship, arousal, fatigue, scene_history, prior_choices, action): score 0-100 and band (g\u2026",
+          "purpose": "Deterministically preview a character's reaction under a context (relationship, arousal, fatigue, scene_history, prior_choices, action): score 0-100 and band (g…",
           "server": "ardor",
           "tool": "preview_reaction"
         },
@@ -1533,7 +1512,7 @@
         {
           "display_tokens": 113,
           "full_tokens": 116,
-          "purpose": "The publish preflight for a project + channel: channel known and verified, safety audit green, auth registered, verified, and (when now is supplied) unexpired \u2014\u2026",
+          "purpose": "The publish preflight for a project + channel: channel known and verified, safety audit green, auth registered, verified, and (when now is supplied) unexpired —…",
           "server": "ardor",
           "tool": "publish_preflight"
         },
@@ -1547,7 +1526,7 @@
         {
           "display_tokens": 108,
           "full_tokens": 146,
-          "purpose": "Race as a timed choice sequence (read-only): per segment a correct decision inside its window scores 50 and a shift scores up to 50 by distance from the ideal s\u2026",
+          "purpose": "Race as a timed choice sequence (read-only): per segment a correct decision inside its window scores 50 and a shift scores up to 50 by distance from the ideal s…",
           "server": "ardor",
           "tool": "race_run_sequence"
         },
@@ -1603,21 +1582,21 @@
         {
           "display_tokens": 98,
           "full_tokens": 211,
-          "purpose": "Register an asset record: id, kind, SHA-256 content hash, provenance (source required), lane stamp (origin_lane ntranch|qompassai and content_label sfw|nsfw, bo\u2026",
+          "purpose": "Register an asset record: id, kind, SHA-256 content hash, provenance (source required), lane stamp (origin_lane ntranch|qompassai and content_label sfw|nsfw, bo…",
           "server": "ardor",
           "tool": "register_asset"
         },
         {
           "display_tokens": 98,
           "full_tokens": 181,
-          "purpose": "Register (or update) a keeper chain (keeper-chain 1.0) for a registered asset: the ART-BIBLE field set generalized to Ardor \u2014 canon references with hashes, the \u2026",
+          "purpose": "Register (or update) a keeper chain (keeper-chain 1.0) for a registered asset: the ART-BIBLE field set generalized to Ardor — canon references with hashes, the …",
           "server": "ardor",
           "tool": "register_chain"
         },
         {
           "display_tokens": 88,
           "full_tokens": 120,
-          "purpose": "Register a channel account as a credential REFERENCE: channel, account identity, the channel's real credential kind, and store_ref naming where the value lives \u2026",
+          "purpose": "Register a channel account as a credential REFERENCE: channel, account identity, the channel's real credential kind, and store_ref naming where the value lives …",
           "server": "ardor",
           "tool": "register_channel_account"
         },
@@ -1631,7 +1610,7 @@
         {
           "display_tokens": 101,
           "full_tokens": 127,
-          "purpose": "Register one scene command (id, description, args_shape as data) in the project's scene-command registry \u2014 the registry conversation-graph invocations name.",
+          "purpose": "Register one scene command (id, description, args_shape as data) in the project's scene-command registry — the registry conversation-graph invocations name.",
           "server": "ardor",
           "tool": "register_scene_command"
         },
@@ -1645,7 +1624,7 @@
         {
           "display_tokens": 129,
           "full_tokens": 224,
-          "purpose": "Torso band circumferences at the artefact's true section rows on a GLB: the battery's band_circ replicated exactly (same torso population, window and ellipse) w\u2026",
+          "purpose": "Torso band circumferences at the artefact's true section rows on a GLB: the battery's band_circ replicated exactly (same torso population, window and ellipse) w…",
           "server": "ardor",
           "tool": "rig_measure_bands"
         },
@@ -1701,7 +1680,7 @@
         {
           "display_tokens": 155,
           "full_tokens": 154,
-          "purpose": "Patch project metadata (name, engine, rating, age_gate, content_tags, start_node) through the gate: an adult rating still requires an age gate, and start_node m\u2026",
+          "purpose": "Patch project metadata (name, engine, rating, age_gate, content_tags, start_node) through the gate: an adult rating still requires an age gate, and start_node m…",
           "server": "ardor",
           "tool": "update_project_meta"
         },
@@ -1715,35 +1694,35 @@
         {
           "display_tokens": 108,
           "full_tokens": 114,
-          "purpose": "Create or update a cast member through the canon gate: locked fields and stated facts refuse the write unless an amendment with a reason is attached (amendments\u2026",
+          "purpose": "Create or update a cast member through the canon gate: locked fields and stated facts refuse the write unless an amendment with a reason is attached (amendments…",
           "server": "ardor",
           "tool": "upsert_character"
         },
         {
           "display_tokens": 133,
           "full_tokens": 171,
-          "purpose": "Create or replace one conversation-graph/1 document (shared-core spec conversation-graph/1.0): validated by the bundled spec validator (CG-* codes, spec order) \u2026",
+          "purpose": "Create or replace one conversation-graph/1 document (shared-core spec conversation-graph/1.0): validated by the bundled spec validator (CG-* codes, spec order) …",
           "server": "ardor",
           "tool": "upsert_conversation_graph"
         },
         {
           "display_tokens": 98,
           "full_tokens": 115,
-          "purpose": "Create or update a dialogue node: participants, lines, kink-legitimate actions with affirmative consent state and coverage, intensity 0-10, choices, prerequisit\u2026",
+          "purpose": "Create or update a dialogue node: participants, lines, kink-legitimate actions with affirmative consent state and coverage, intensity 0-10, choices, prerequisit…",
           "server": "ardor",
           "tool": "upsert_dialogue"
         },
         {
           "display_tokens": 98,
           "full_tokens": 113,
-          "purpose": "Create or update a level: node placements, minigame placements (must reference declared minigame systems), and progression gates whose target node exists and wh\u2026",
+          "purpose": "Create or update a level: node placements, minigame placements (must reference declared minigame systems), and progression gates whose target node exists and wh…",
           "server": "ardor",
           "tool": "upsert_level"
         },
         {
           "display_tokens": 98,
           "full_tokens": 139,
-          "purpose": "Create or update a quest (typed form, group 5): a named quest with an optional cast character, an optional declared flag it requires, an optional calendar gate \u2026",
+          "purpose": "Create or update a quest (typed form, group 5): a named quest with an optional cast character, an optional declared flag it requires, an optional calendar gate …",
           "server": "ardor",
           "tool": "upsert_quest"
         },
@@ -1757,7 +1736,7 @@
         {
           "display_tokens": 100,
           "full_tokens": 105,
-          "purpose": "Create or update a schedule (typed form, group 3): a calendar as data, entries, consumable one-shot events targeting graph nodes, and location gates whose requi\u2026",
+          "purpose": "Create or update a schedule (typed form, group 3): a calendar as data, entries, consumable one-shot events targeting graph nodes, and location gates whose requi…",
           "server": "ardor",
           "tool": "upsert_schedule"
         },
@@ -1799,7 +1778,7 @@
         {
           "display_tokens": 344,
           "full_tokens": 485,
-          "purpose": "Assemble a verdict pack (D-629 format) into out_dir: PACK.md carrying the SHOULD-be-seen statement, the one-sentence stakes line, and one section per item \u2014 ver\u2026",
+          "purpose": "Assemble a verdict pack (D-629 format) into out_dir: PACK.md carrying the SHOULD-be-seen statement, the one-sentence stakes line, and one section per item — ver…",
           "server": "ardor",
           "tool": "verdict_pack_build"
         },
@@ -1813,7 +1792,7 @@
         {
           "display_tokens": 100,
           "full_tokens": 159,
-          "purpose": "Branching flowchart census (read-only): over an authored node graph and the nodes a player has visited, list the missed branches (edges from visited into unvisi\u2026",
+          "purpose": "Branching flowchart census (read-only): over an authored node graph and the nodes a player has visited, list the missed branches (edges from visited into unvisi…",
           "server": "ardor",
           "tool": "vn_branch_flowchart"
         },
@@ -1827,28 +1806,28 @@
         {
           "display_tokens": 96,
           "full_tokens": 131,
-          "purpose": "Chapter-end decision summary (read-only): build one chapter's player-facing recap from the choices recorded for it \u2014 choice ids, prompts, and taken branches in \u2026",
+          "purpose": "Chapter-end decision summary (read-only): build one chapter's player-facing recap from the choices recorded for it — choice ids, prompts, and taken branches in …",
           "server": "ardor",
           "tool": "vn_chapter_summary"
         },
         {
           "display_tokens": 109,
           "full_tokens": 180,
-          "purpose": "Assembled-deduction finale over tripartite clue links (read-only): nodes are typed person/event/place, each link between two nodes renders as a reconstruction v\u2026",
+          "purpose": "Assembled-deduction finale over tripartite clue links (read-only): nodes are typed person/event/place, each link between two nodes renders as a reconstruction v…",
           "server": "ardor",
           "tool": "vn_deduction_assemble"
         },
         {
           "display_tokens": 106,
           "full_tokens": 159,
-          "purpose": "Episode-entry start (read-only): compute the start state for entering a serially published VN at target_episode \u2014 route-state entry_defaults merged in episode o\u2026",
+          "purpose": "Episode-entry start (read-only): compute the start state for entering a serially published VN at target_episode — route-state entry_defaults merged in episode o…",
           "server": "ardor",
           "tool": "vn_episode_entry"
         },
         {
           "display_tokens": 124,
           "full_tokens": 167,
-          "purpose": "Evidence-presentation interrogation (read-only): present one clue object to one character \u2014 the clue carries its scene unlock and that character's reaction.",
+          "purpose": "Evidence-presentation interrogation (read-only): present one clue object to one character — the clue carries its scene unlock and that character's reaction.",
           "server": "ardor",
           "tool": "vn_evidence_present"
         },
@@ -1873,14 +1852,14 @@
       "pending": false,
       "tool_count": 4,
       "budget": {
-        "full_list_tokens": 907,
+        "full_list_tokens": 923,
         "index_tokens": 227
       },
       "index": [
         {
           "display_tokens": 240,
           "full_tokens": 299,
-          "purpose": "Run the canon census over a project: every claim recomputed from its source artifact and SHA-256 (D-713); any unverified claim fails the census closed with the \u2026",
+          "purpose": "Run the canon census over a project: every claim recomputed from its source artifact and SHA-256 (D-713); any unverified claim fails the census closed with the …",
           "server": "meister",
           "tool": "meister_canon_check"
         },
@@ -1892,8 +1871,8 @@
           "tool": "meister_lane_check"
         },
         {
-          "display_tokens": 252,
-          "full_tokens": 252,
+          "display_tokens": 269,
+          "full_tokens": 269,
           "purpose": "Inspect one project record: engine shell, metadata, lane stamps, and cast and canon counts computed from the record set.",
           "server": "meister",
           "tool": "meister_project_inspect"
@@ -1977,13 +1956,13 @@
       "pending": false,
       "tool_count": 15,
       "budget": {
-        "full_list_tokens": 3497,
+        "full_list_tokens": 3514,
         "index_tokens": 834
       },
       "index": [
         {
-          "display_tokens": 70,
-          "full_tokens": 70,
+          "display_tokens": 86,
+          "full_tokens": 86,
           "purpose": "The closed effect taxonomy with evidence grades, bounds, grants, and encoding parameters.",
           "server": "mesmer",
           "tool": "canon_show"
@@ -1991,7 +1970,7 @@
         {
           "display_tokens": 248,
           "full_tokens": 295,
-          "purpose": "Deliver one composite inside an active session: up to four layered theme packs in named roles (exactly one bed, at most one subliminal, at most one visual), jud\u2026",
+          "purpose": "Deliver one composite inside an active session: up to four layered theme packs in named roles (exactly one bed, at most one subliminal, at most one visual), jud…",
           "server": "mesmer",
           "tool": "composite_deliver"
         },
@@ -2026,7 +2005,7 @@
         {
           "display_tokens": 217,
           "full_tokens": 268,
-          "purpose": "Record the engagement trigger's listener fields on the active session: name, listen count, desired conditioning depth (1-10, judged against the profile ceiling)\u2026",
+          "purpose": "Record the engagement trigger's listener fields on the active session: name, listen count, desired conditioning depth (1-10, judged against the profile ceiling)…",
           "server": "mesmer",
           "tool": "engagement_respond"
         },
@@ -2040,21 +2019,21 @@
         {
           "display_tokens": 591,
           "full_tokens": 716,
-          "purpose": "Author a playlist on a consent profile: an ordered chain of entries, each played as a full session, with typed compounding (builds_on names strictly earlier ent\u2026",
+          "purpose": "Author a playlist on a consent profile: an ordered chain of entries, each played as a full session, with typed compounding (builds_on names strictly earlier ent…",
           "server": "mesmer",
           "tool": "playlist_create"
         },
         {
           "display_tokens": 129,
           "full_tokens": 129,
-          "purpose": "Show one stored playlist on a profile \u2014 its entries, compounding declarations, and end state \u2014 plus its run state (position and phase) when a run is active.",
+          "purpose": "Show one stored playlist on a profile — its entries, compounding declarations, and end state — plus its run state (position and phase) when a run is active.",
           "server": "mesmer",
           "tool": "playlist_show"
         },
         {
           "display_tokens": 134,
           "full_tokens": 180,
-          "purpose": "Start a run of a stored playlist: every entry is judged fresh against the profile as it now stands, the run is disclosed, and entry 0's session opens (its handl\u2026",
+          "purpose": "Start a run of a stored playlist: every entry is judged fresh against the profile as it now stands, the run is disclosed, and entry 0's session opens (its handl…",
           "server": "mesmer",
           "tool": "playlist_start"
         },
@@ -2075,7 +2054,7 @@
         {
           "display_tokens": 183,
           "full_tokens": 199,
-          "purpose": "Deliver one theme pack inside an active session: the gate judges the pack's classes, grants, subliminal layer, and intensity bound, and the complete payload is \u2026",
+          "purpose": "Deliver one theme pack inside an active session: the gate judges the pack's classes, grants, subliminal layer, and intensity bound, and the complete payload is …",
           "server": "mesmer",
           "tool": "theme_pack_deliver"
         },
@@ -2098,7 +2077,7 @@
       "pending": false,
       "tool_count": 16,
       "budget": {
-        "full_list_tokens": 3426,
+        "full_list_tokens": 3440,
         "index_tokens": 844
       },
       "index": [
@@ -2110,9 +2089,9 @@
           "tool": "ache_device"
         },
         {
-          "display_tokens": 107,
-          "full_tokens": 188,
-          "purpose": "Discover every device across every provider (Lovense Standard API, embedded Buttplug, and the opt-in Server API), in one unified model: id, provider, name, batt\u2026",
+          "display_tokens": 121,
+          "full_tokens": 202,
+          "purpose": "Discover every device across every provider (Lovense Standard API, embedded Buttplug, and the opt-in Server API), in one unified model: id, provider, name, batt…",
           "server": "ache",
           "tool": "ache_devices"
         },
@@ -2126,7 +2105,7 @@
         {
           "display_tokens": 147,
           "full_tokens": 242,
-          "purpose": "Send one named event to the running program: a control (kind press/release/toggle, or slider with `value`, clamped to the variable's range) or an external input\u2026",
+          "purpose": "Send one named event to the running program: a control (kind press/release/toggle, or slider with `value`, clamped to the variable's range) or an external input…",
           "server": "ache",
           "tool": "ache_program_event"
         },
@@ -2147,7 +2126,7 @@
         {
           "display_tokens": 106,
           "full_tokens": 120,
-          "purpose": "Stop the running program with ache's synchronous stop: every output on every provider zeroed (TCode devices get DSTOP), the master latched off, then the run art\u2026",
+          "purpose": "Stop the running program with ache's synchronous stop: every output on every provider zeroed (TCode devices get DSTOP), the master latched off, then the run art…",
           "server": "ache",
           "tool": "ache_program_stop"
         },
@@ -2161,7 +2140,7 @@
         {
           "display_tokens": 104,
           "full_tokens": 116,
-          "purpose": "Arm the master toggle \u2014 the explicit act that makes output possible. Refuses without a configured target.",
+          "purpose": "Arm the master toggle — the explicit act that makes output possible. Refuses without a configured target.",
           "server": "ache",
           "tool": "lovense_arm"
         },
@@ -2196,7 +2175,7 @@
         {
           "display_tokens": 106,
           "full_tokens": 125,
-          "purpose": "Report the server state (unconfigured, mock, or ready), transport, target, arm state, output activity, session health, intensity ceiling, watchdog window, and v\u2026",
+          "purpose": "Report the server state (unconfigured, mock, or ready), transport, target, arm state, output activity, session health, intensity ceiling, watchdog window, and v…",
           "server": "ache",
           "tool": "lovense_status"
         },
@@ -2221,7 +2200,7 @@
       "pending": false,
       "tool_count": 19,
       "budget": {
-        "full_list_tokens": 2451,
+        "full_list_tokens": 2467,
         "index_tokens": 1004
       },
       "index": [
@@ -2242,7 +2221,7 @@
         {
           "display_tokens": 122,
           "full_tokens": 132,
-          "purpose": "Validate a cue-bundle directory (bundle.ron + assets) through the full ingest battery \u2014 schema, hashes, provenance, tier stamps, target_voice, pairs V1\u2013V8 \u2014 wit\u2026",
+          "purpose": "Validate a cue-bundle directory (bundle.ron + assets) through the full ingest battery — schema, hashes, provenance, tier stamps, target_voice, pairs V1–V8 — wit…",
           "server": "torori",
           "tool": "torori_bundle_validate"
         },
@@ -2261,8 +2240,8 @@
           "tool": "torori_catalogue_search"
         },
         {
-          "display_tokens": 71,
-          "full_tokens": 71,
+          "display_tokens": 86,
+          "full_tokens": 86,
           "purpose": "Server-computed catalogue counts: total, by kind, by status, pair/form coverage.",
           "server": "torori",
           "tool": "torori_catalogue_stats"
@@ -2277,7 +2256,7 @@
         {
           "display_tokens": 135,
           "full_tokens": 159,
-          "purpose": "Route C assembly: base + gained/offset layers (file|generated|library|sfx), deterministic 48 kHz mix, \u00a74 cleanup, \u00a74.3 ship gate.",
+          "purpose": "Route C assembly: base + gained/offset layers (file|generated|library|sfx), deterministic 48 kHz mix, §4 cleanup, §4.3 ship gate.",
           "server": "torori",
           "tool": "torori_comp_assemble"
         },
@@ -2319,14 +2298,14 @@
         {
           "display_tokens": 175,
           "full_tokens": 181,
-          "purpose": "Run the GAP5 V1\u2013V8 battery over one TriggerPair: completeness, release reachability, precedence + safeword coverage, cue collision, scope, disclosure, ship orde\u2026",
+          "purpose": "Run the GAP5 V1–V8 battery over one TriggerPair: completeness, release reachability, precedence + safeword coverage, cue collision, scope, disclosure, ship orde…",
           "server": "torori",
           "tool": "torori_pair_validate"
         },
         {
           "display_tokens": 160,
           "full_tokens": 175,
-          "purpose": "Render one deterministic DSP instrument (impact | wet_layer | friction | bed | room_tone) to a 48 kHz master WAV with \u00a75.2 manifest.",
+          "purpose": "Render one deterministic DSP instrument (impact | wet_layer | friction | bed | room_tone) to a 48 kHz master WAV with §5.2 manifest.",
           "server": "torori",
           "tool": "torori_sfx_render"
         },
@@ -2354,7 +2333,7 @@
         {
           "display_tokens": 92,
           "full_tokens": 92,
-          "purpose": "Recompute a stored asset's \u00a75.3 QC record, verify \u00a75.2 manifest completeness, report golden deltas when a golden exists.",
+          "purpose": "Recompute a stored asset's §5.3 QC record, verify §5.2 manifest completeness, report golden deltas when a golden exists.",
           "server": "torori",
           "tool": "torori_voice_qc"
         }
@@ -2365,14 +2344,14 @@
       "pending": false,
       "tool_count": 13,
       "budget": {
-        "full_list_tokens": 1288,
-        "index_tokens": 776
+        "full_list_tokens": 1304,
+        "index_tokens": 777
       },
       "index": [
         {
           "display_tokens": 87,
           "full_tokens": 137,
-          "purpose": "Run an abliteration job (a netorare-job/1 spec, inline as `spec` or by `spec_path`): ingest gate, Apostate R0 direction, before/after measurement on the track p\u2026",
+          "purpose": "Run an abliteration job (a netorare-job/1 spec, inline as `spec` or by `spec_path`): ingest gate, Apostate R0 direction, before/after measurement on the track p…",
           "server": "netorare",
           "tool": "abliteration_run"
         },
@@ -2386,21 +2365,21 @@
         {
           "display_tokens": 74,
           "full_tokens": 101,
-          "purpose": "Read the artefact registry: every registered output with its provenance chain \u2014 base hash, dataset manifest hash (or direction artefact for abliteration), recip\u2026",
+          "purpose": "Read the artefact registry: every registered output with its provenance chain — base hash, dataset manifest hash (or direction artefact for abliteration), recip…",
           "server": "netorare",
           "tool": "artefact_registry"
         },
         {
           "display_tokens": 95,
           "full_tokens": 163,
-          "purpose": "Re-verify a registered artefact's provenance chain link by link (Adapter gate stack leg 2): the output's bytes against its registered hash, the base artefact ag\u2026",
+          "purpose": "Re-verify a registered artefact's provenance chain link by link (Adapter gate stack leg 2): the output's bytes against its registered hash, the base artefact ag…",
           "server": "netorare",
           "tool": "artefact_verify"
         },
         {
           "display_tokens": 100,
           "full_tokens": 131,
-          "purpose": "Create a netorare-dataset-manifest/1 for the dataset at `root`: every file hashed, the submitter's `provenance` block carried verbatim, a manifest hash over the\u2026",
+          "purpose": "Create a netorare-dataset-manifest/1 for the dataset at `root`: every file hashed, the submitter's `provenance` block carried verbatim, a manifest hash over the…",
           "server": "netorare",
           "tool": "dataset_manifest_create"
         },
@@ -2414,14 +2393,14 @@
         {
           "display_tokens": 86,
           "full_tokens": 115,
-          "purpose": "Run a fine-tune job (a netorare-job/1 spec, inline as `spec` or by `spec_path`): ingest gate, dataset-manifest verification, device wait, trainer adapter (ai_to\u2026",
+          "purpose": "Run a fine-tune job (a netorare-job/1 spec, inline as `spec` or by `spec_path`): ingest gate, dataset-manifest verification, device wait, trainer adapter (ai_to…",
           "server": "netorare",
           "tool": "finetune_run"
         },
         {
           "display_tokens": 73,
           "full_tokens": 78,
-          "purpose": "The alignment map of record: the five domain areas (abliteration, fine_tuning, lora, skills, tool_calls), each area's estate home, Netorare's role, its v0 state\u2026",
+          "purpose": "The alignment map of record: the five domain areas (abliteration, fine_tuning, lora, skills, tool_calls), each area's estate home, Netorare's role, its v0 state…",
           "server": "netorare",
           "tool": "fleet_census"
         },
@@ -2442,14 +2421,14 @@
         {
           "display_tokens": 86,
           "full_tokens": 102,
-          "purpose": "Run a LoRA training job through the fine-tune track (a netorare-job/1 spec, inline as `spec` or by `spec_path`): the ai-toolkit adapter is the LoRA shape of rec\u2026",
+          "purpose": "Run a LoRA training job through the fine-tune track (a netorare-job/1 spec, inline as `spec` or by `spec_path`): the ai-toolkit adapter is the LoRA shape of rec…",
           "server": "netorare",
           "tool": "lora_train"
         },
         {
-          "display_tokens": 84,
-          "full_tokens": 95,
-          "purpose": "Read-only census of model artefacts under `root` (one level of subdirectories): path, kind, size, and GGUF intake state (unscanned | hard-excluded | not-a-gguf)\u2026",
+          "display_tokens": 100,
+          "full_tokens": 111,
+          "purpose": "Read-only census of model artefacts under `root` (one level of subdirectories): path, kind, size, and GGUF intake state (unscanned | hard-excluded | not-a-gguf)…",
           "server": "netorare",
           "tool": "model_census"
         },
@@ -2469,40 +2448,391 @@
     },
     {
       "member": "buccaneer",
-      "pending": true,
-      "reason": "GUN-NO-INVOCATION: buccaneer's card carries no invocation facts"
+      "pending": false,
+      "tool_count": 4,
+      "budget": {
+        "full_list_tokens": 675,
+        "index_tokens": 209
+      },
+      "index": [
+        {
+          "display_tokens": 106,
+          "full_tokens": 106,
+          "purpose": "A public HackerOne program's bounty figures: base bounty, average bounty range, resolved report count, launch date and state.",
+          "server": "hackerone",
+          "tool": "get_program"
+        },
+        {
+          "display_tokens": 147,
+          "full_tokens": 153,
+          "purpose": "A public HackerOne program's structured scope (in-scope and out-of-scope assets, bounty eligibility, max severity, per-asset instructions) and its policy text.",
+          "server": "hackerone",
+          "tool": "get_program_scope"
+        },
+        {
+          "display_tokens": 130,
+          "full_tokens": 158,
+          "purpose": "Fetch a disclosed HackerOne report's full write-up body and public metadata by id or url.",
+          "server": "hackerone",
+          "tool": "get_report"
+        },
+        {
+          "display_tokens": 223,
+          "full_tokens": 255,
+          "purpose": "Search HackerOne Hacktivity's disclosed reports.",
+          "server": "hackerone",
+          "tool": "search_disclosed_reports"
+        }
+      ]
     },
     {
       "member": "broadside",
-      "pending": true,
-      "reason": "GUN-LIVE-FAILED: broadside: spawn ~/.cargo/bin/broadside-mcp: No such file or directory (os error 2) (spawn-failed)"
+      "pending": false,
+      "tool_count": 5,
+      "budget": {
+        "full_list_tokens": 626,
+        "index_tokens": 330
+      },
+      "index": [
+        {
+          "display_tokens": 66,
+          "full_tokens": 93,
+          "purpose": "Build qompass.ai deterministically: cargo leptos build --release, prerender, JWKS placement from the signed key record, canary injection (manifest signature ver…",
+          "server": "broadside",
+          "tool": "broadside_build"
+        },
+        {
+          "display_tokens": 165,
+          "full_tokens": 216,
+          "purpose": "Deploy exactly one dist hash, only behind a passing verify receipt for that identical hash, only with confirm: true on this call (per-call Owner confirmation by…",
+          "server": "broadside",
+          "tool": "broadside_deploy"
+        },
+        {
+          "display_tokens": 68,
+          "full_tokens": 91,
+          "purpose": "Read-only check of the live site against the deployed manifest: key routes, the JWKS document vs the signed key record, and the H1 canary-log read-back from the…",
+          "server": "broadside",
+          "tool": "broadside_live_check"
+        },
+        {
+          "display_tokens": 82,
+          "full_tokens": 88,
+          "purpose": "Read-only status: site tree git state, current dist hash, receipt-chain summary, latest build/verify/deploy/live_check receipts, key-record and honeypot-manifes…",
+          "server": "broadside",
+          "tool": "broadside_status"
+        },
+        {
+          "display_tokens": 98,
+          "full_tokens": 136,
+          "purpose": "Run the verify battery over the current dist: site tests, generated-data freshness, citation verification by route with the H3 injection quarantine, internal li…",
+          "server": "broadside",
+          "tool": "broadside_verify"
+        }
+      ]
     },
     {
       "member": "tackle",
-      "pending": true,
-      "reason": "GUN-LIVE-FAILED: tackle: spawn ~/.local/bin/tackle: No such file or directory (os error 2) (spawn-failed)"
+      "pending": false,
+      "tool_count": 18,
+      "budget": {
+        "full_list_tokens": 2662,
+        "index_tokens": 993
+      },
+      "index": [
+        {
+          "display_tokens": 172,
+          "full_tokens": 176,
+          "purpose": "Apply 1..=32 undoable writes as one undo group, in order; the first failure rolls the whole batch back.",
+          "server": "tackle",
+          "tool": "tackle_batch_execute"
+        },
+        {
+          "display_tokens": 155,
+          "full_tokens": 155,
+          "purpose": "Add a component (type full name, e.g. UnityEngine.BoxCollider) to a GameObject. Undo-grouped.",
+          "server": "tackle",
+          "tool": "tackle_component_add"
+        },
+        {
+          "display_tokens": 164,
+          "full_tokens": 164,
+          "purpose": "Remove the first component of a type from a GameObject; the Transform cannot be removed. Undo-grouped.",
+          "server": "tackle",
+          "tool": "tackle_component_remove"
+        },
+        {
+          "display_tokens": 128,
+          "full_tokens": 144,
+          "purpose": "Read the connected Unity Editor's console entries, newest first: message, file, line, raw Unity LogEntry mode, identifier.",
+          "server": "tackle",
+          "tool": "tackle_console"
+        },
+        {
+          "display_tokens": 82,
+          "full_tokens": 95,
+          "purpose": "Read the connected Unity Editor's state: Unity version, project name and path, active scene name and path, isPlaying, isCompiling, editor command queue depth.",
+          "server": "tackle",
+          "tool": "tackle_editor_state"
+        },
+        {
+          "display_tokens": 150,
+          "full_tokens": 150,
+          "purpose": "Create a GameObject in the active scene, optionally under a parent path. Undo-grouped; returns its properties.",
+          "server": "tackle",
+          "tool": "tackle_gameobject_create"
+        },
+        {
+          "display_tokens": 132,
+          "full_tokens": 132,
+          "purpose": "Delete a GameObject and its children by hierarchy path. Undo-grouped: tackle_undo restores it.",
+          "server": "tackle",
+          "tool": "tackle_gameobject_delete"
+        },
+        {
+          "display_tokens": 250,
+          "full_tokens": 251,
+          "purpose": "Modify a GameObject by path: active, name, tag, layer (by name), local position, rotation (Euler degrees), scale. Only given fields change.",
+          "server": "tackle",
+          "tool": "tackle_gameobject_modify"
+        },
+        {
+          "display_tokens": 130,
+          "full_tokens": 171,
+          "purpose": "Read one GameObject's properties from the connected Unity Editor by hierarchy path (e.g.",
+          "server": "tackle",
+          "tool": "tackle_gameobject_properties"
+        },
+        {
+          "display_tokens": 160,
+          "full_tokens": 160,
+          "purpose": "Instantiate a prefab asset into the active scene, optionally under a parent path. Undo-grouped; returns the new object's properties.",
+          "server": "tackle",
+          "tool": "tackle_prefab_instantiate"
+        },
+        {
+          "display_tokens": 82,
+          "full_tokens": 105,
+          "purpose": "Read the connected Unity Editor's project info: product and company name, bundle version, Unity version, project name and path, active build target, active scen…",
+          "server": "tackle",
+          "tool": "tackle_project_info"
+        },
+        {
+          "display_tokens": 87,
+          "full_tokens": 87,
+          "purpose": "Redo the last undone undo step; reports whether one was redone.",
+          "server": "tackle",
+          "tool": "tackle_redo"
+        },
+        {
+          "display_tokens": 183,
+          "full_tokens": 230,
+          "purpose": "Read the active scene's GameObject hierarchy from the connected Unity Editor, preorder: name, active flag, child count, depth.",
+          "server": "tackle",
+          "tool": "tackle_scene_hierarchy"
+        },
+        {
+          "display_tokens": 99,
+          "full_tokens": 99,
+          "purpose": "Save the active scene to its existing path; a never-saved scene is refused (tackle never invents a path).",
+          "server": "tackle",
+          "tool": "tackle_scene_save"
+        },
+        {
+          "display_tokens": 166,
+          "full_tokens": 166,
+          "purpose": "Create a C# script under Assets/ (must not exist). Bounded filesystem write (PROGRAM exception class). Recompiles; reports compiled + error CS diagnostics.",
+          "server": "tackle",
+          "tool": "tackle_script_create"
+        },
+        {
+          "display_tokens": 176,
+          "full_tokens": 182,
+          "purpose": "Patch a C# script under Assets/: replace old_text (must match exactly once) with new_text. Bounded filesystem write (PROGRAM exception class).",
+          "server": "tackle",
+          "tool": "tackle_script_patch"
+        },
+        {
+          "display_tokens": 81,
+          "full_tokens": 102,
+          "purpose": "Read the connected Unity Editor's current selection: selected GameObjects with name, hierarchy path and active flag, the active object name, and the count of se…",
+          "server": "tackle",
+          "tool": "tackle_selection"
+        },
+        {
+          "display_tokens": 93,
+          "full_tokens": 93,
+          "purpose": "Undo the most recent undo step (a batch is one step); reports whether one was undone.",
+          "server": "tackle",
+          "tool": "tackle_undo"
+        }
+      ]
     },
     {
       "member": "seahawk",
-      "pending": true,
-      "reason": "GUN-LIVE-FAILED: seahawk: spawn ~/.local/bin/seahawk: No such file or directory (os error 2) (spawn-failed)"
+      "pending": false,
+      "tool_count": 4,
+      "budget": {
+        "full_list_tokens": 467,
+        "index_tokens": 238
+      },
+      "index": [
+        {
+          "display_tokens": 102,
+          "full_tokens": 102,
+          "purpose": "Recent op-log entries (read-class): tool, class, args digest, outcome, latency. Digests only — raw argument values are never logged.",
+          "server": "seahawk",
+          "tool": "seahawk_oplog"
+        },
+        {
+          "display_tokens": 81,
+          "full_tokens": 81,
+          "purpose": "Broker status (read-class): downstream reachability, surface counts, execute policy, op-log health. Does not connect downstream.",
+          "server": "seahawk",
+          "tool": "seahawk_status"
+        },
+        {
+          "display_tokens": 128,
+          "full_tokens": 127,
+          "purpose": "Brokered tool surface (read-class): every downstream tool exposed, with its class, plus withheld unclassified tools and skipped toolsets.",
+          "server": "seahawk",
+          "tool": "seahawk_surface"
+        },
+        {
+          "display_tokens": 91,
+          "full_tokens": 154,
+          "purpose": "Target adapter declarations (read-class): every automation target this broker can drive — Unreal, Blender, Unity, Godot, and the generic-GUI floor when configur…",
+          "server": "seahawk",
+          "tool": "target.list"
+        }
+      ]
     },
     {
       "member": "phaedrus",
-      "pending": true,
-      "reason": "GUN-LIVE-FAILED: phaedrus: spawn ~/.cargo/bin/phaedrus: No such file or directory (os error 2) (spawn-failed)"
+      "pending": false,
+      "tool_count": 8,
+      "budget": {
+        "full_list_tokens": 536,
+        "index_tokens": 380
+      },
+      "index": [
+        {
+          "display_tokens": 60,
+          "full_tokens": 60,
+          "purpose": "Read lupin's capability registry (read-only) as planning vocabulary: capability ids + names, optionally keyword-filtered.",
+          "server": "phaedrus",
+          "tool": "capability_context"
+        },
+        {
+          "display_tokens": 38,
+          "full_tokens": 38,
+          "purpose": "Counts: findings by system/kind, systems watched, parse health.",
+          "server": "phaedrus",
+          "tool": "feed_summary"
+        },
+        {
+          "display_tokens": 40,
+          "full_tokens": 40,
+          "purpose": "Get one curated finding by id.",
+          "server": "phaedrus",
+          "tool": "finding_get"
+        },
+        {
+          "display_tokens": 57,
+          "full_tokens": 57,
+          "purpose": "List curated findings, optionally filtered by system.",
+          "server": "phaedrus",
+          "tool": "finding_list"
+        },
+        {
+          "display_tokens": 77,
+          "full_tokens": 90,
+          "purpose": "Correlate a filed research query with its curated answer: pass the query id returned by research_submit (or the caller ref filed with it) and get its state — pe…",
+          "server": "phaedrus",
+          "tool": "query_status"
+        },
+        {
+          "display_tokens": 130,
+          "full_tokens": 141,
+          "purpose": "File a CANDIDATE (finding, roadmap item, test proposal, or query) into the scan inbox. Never writes the curated store; Pax validates.",
+          "server": "phaedrus",
+          "tool": "research_submit"
+        },
+        {
+          "display_tokens": 66,
+          "full_tokens": 66,
+          "purpose": "Draft a lupin opportunity_submit payload for a revenue-shaped finding. Drafts only — this server never writes lupin's files.",
+          "server": "phaedrus",
+          "tool": "revenue_candidate_draft"
+        },
+        {
+          "display_tokens": 42,
+          "full_tokens": 42,
+          "purpose": "List the watchlist (per-system venues and terms).",
+          "server": "phaedrus",
+          "tool": "watchlist_list"
+        }
+      ]
     },
     {
       "member": "lupin",
-      "pending": true,
-      "reason": "GUN-LIVE-FAILED: lupin: spawn ~/.local/share/pax/mcpb-stage-1.0/lupin/lupin: No such file or directory (os error 2) (spawn-failed)"
+      "pending": false,
+      "tool_count": 6,
+      "budget": {
+        "full_list_tokens": 333,
+        "index_tokens": 254
+      },
+      "index": [
+        {
+          "display_tokens": 42,
+          "full_tokens": 42,
+          "purpose": "List the capability registry (the alignment vocabulary). Lane scope enforced.",
+          "server": "lupin",
+          "tool": "capability_list"
+        },
+        {
+          "display_tokens": 53,
+          "full_tokens": 53,
+          "purpose": "Advisory keyword match of free text against capabilities. Never auto-aligns.",
+          "server": "lupin",
+          "tool": "capability_match"
+        },
+        {
+          "display_tokens": 46,
+          "full_tokens": 46,
+          "purpose": "Get one ledger entry by id, including its raw block.",
+          "server": "lupin",
+          "tool": "opportunity_get"
+        },
+        {
+          "display_tokens": 50,
+          "full_tokens": 50,
+          "purpose": "List ledger opportunities (optionally filtered by status). Lane scope enforced.",
+          "server": "lupin",
+          "tool": "opportunity_list"
+        },
+        {
+          "display_tokens": 83,
+          "full_tokens": 83,
+          "purpose": "File a CANDIDATE into the scan inbox. Never writes the ledger; Pax validates.",
+          "server": "lupin",
+          "tool": "opportunity_submit"
+        },
+        {
+          "display_tokens": 56,
+          "full_tokens": 56,
+          "purpose": "Counts by status/lane plus parse health — the value-demonstration view.",
+          "server": "lupin",
+          "tool": "pipeline_summary"
+        }
+      ]
     },
     {
       "member": "boudoir",
       "pending": false,
       "tool_count": 10,
       "budget": {
-        "full_list_tokens": 1055,
+        "full_list_tokens": 1071,
         "index_tokens": 539
       },
       "index": [
@@ -2514,8 +2844,8 @@
           "tool": "catalogue_get"
         },
         {
-          "display_tokens": 87,
-          "full_tokens": 146,
+          "display_tokens": 103,
+          "full_tokens": 162,
           "purpose": "List catalogue entries.",
           "server": "boudoir",
           "tool": "catalogue_list"
@@ -2537,7 +2867,7 @@
         {
           "display_tokens": 79,
           "full_tokens": 114,
-          "purpose": "The cross-server link map: every enrolled link record (the NTRanch servers and apps templates and cookbooks reference), freeze-verified, with kind, namespace, r\u2026",
+          "purpose": "The cross-server link map: every enrolled link record (the NTRanch servers and apps templates and cookbooks reference), freeze-verified, with kind, namespace, r…",
           "server": "boudoir",
           "tool": "link_catalog"
         },
@@ -2565,14 +2895,14 @@
         {
           "display_tokens": 100,
           "full_tokens": 123,
-          "purpose": "Bind an enrolled clothing-family template to a body-parameters/1 document under an optional parameter assignment, emitting the resolved document (resolved-garme\u2026",
+          "purpose": "Bind an enrolled clothing-family template to a body-parameters/1 document under an optional parameter assignment, emitting the resolved document (resolved-garme…",
           "server": "boudoir",
           "tool": "template_resolve"
         },
         {
           "display_tokens": 87,
           "full_tokens": 95,
-          "purpose": "Validate a template document under its family's law (field-strict envelope, provenance, bounds) and report its freeze hash \u2014 pass `document`, or pass `id` to va\u2026",
+          "purpose": "Validate a template document under its family's law (field-strict envelope, provenance, bounds) and report its freeze hash — pass `document`, or pass `id` to va…",
           "server": "boudoir",
           "tool": "template_validate"
         }
@@ -2580,8 +2910,98 @@
     },
     {
       "member": "bacchetta",
-      "pending": true,
-      "reason": "GUN-LIVE-FAILED: bacchetta: spawn ~/.local/bin/bacchetta: No such file or directory (os error 2) (spawn-failed)"
+      "pending": false,
+      "tool_count": 12,
+      "budget": {
+        "full_list_tokens": 2151,
+        "index_tokens": 669
+      },
+      "index": [
+        {
+          "display_tokens": 116,
+          "full_tokens": 125,
+          "purpose": "Collect a device's diagnostics bundle (platform facts the provisioning flow asks first: battery, storage, build/OS).",
+          "server": "bacchetta",
+          "tool": "bacchetta_device_diagnostics"
+        },
+        {
+          "display_tokens": 92,
+          "full_tokens": 92,
+          "purpose": "Fetch one device's record, including the capabilities the gate will enforce for it.",
+          "server": "bacchetta",
+          "tool": "bacchetta_device_get"
+        },
+        {
+          "display_tokens": 134,
+          "full_tokens": 131,
+          "purpose": "List inventoried devices with platform, enrollment, and declared capabilities.",
+          "server": "bacchetta",
+          "tool": "bacchetta_device_list"
+        },
+        {
+          "display_tokens": 187,
+          "full_tokens": 187,
+          "purpose": "Reboot a device. A mutation: requires operator approval and the reboot capability (Android and Windows; iOS does not declare it at Stage 0).",
+          "server": "bacchetta",
+          "tool": "bacchetta_device_reboot"
+        },
+        {
+          "display_tokens": 260,
+          "full_tokens": 262,
+          "purpose": "Register a device in the inventory. A mutation: requires operator approval.",
+          "server": "bacchetta",
+          "tool": "bacchetta_device_register"
+        },
+        {
+          "display_tokens": 203,
+          "full_tokens": 222,
+          "purpose": "Ask the mutation gate for its verdict on an action (and optionally a device and approval) without performing it.",
+          "server": "bacchetta",
+          "tool": "bacchetta_gate_check"
+        },
+        {
+          "display_tokens": 223,
+          "full_tokens": 262,
+          "purpose": "Generate the .mobileconfig enrollment profile for an inventoried iOS device and open its one-shot enrollment session. A mutation: requires operator approval.",
+          "server": "bacchetta",
+          "tool": "bacchetta_mdm_enrollment_profile"
+        },
+        {
+          "display_tokens": 111,
+          "full_tokens": 110,
+          "purpose": "Read the MDM state: enrolled devices (push-credential presence only, never values) and command records with their states and recorded responses.",
+          "server": "bacchetta",
+          "tool": "bacchetta_mdm_queue"
+        },
+        {
+          "display_tokens": 196,
+          "full_tokens": 221,
+          "purpose": "Send an APNs wake-up push to an enrolled iOS device so it checks in and picks up queued commands.",
+          "server": "bacchetta",
+          "tool": "bacchetta_mdm_send_push"
+        },
+        {
+          "display_tokens": 206,
+          "full_tokens": 220,
+          "purpose": "Install a package on a device. A mutation: requires operator approval and the device's package_install capability.",
+          "server": "bacchetta",
+          "tool": "bacchetta_package_install"
+        },
+        {
+          "display_tokens": 108,
+          "full_tokens": 108,
+          "purpose": "List packages/applications on a device (Android: pm list; Windows: winget list; iOS: the MDM installed-application query). Read-only and ungated.",
+          "server": "bacchetta",
+          "tool": "bacchetta_package_list"
+        },
+        {
+          "display_tokens": 203,
+          "full_tokens": 210,
+          "purpose": "Update packages on a device. A mutation: requires operator approval and the package_update capability.",
+          "server": "bacchetta",
+          "tool": "bacchetta_package_update"
+        }
+      ]
     },
     {
       "member": "tessitura",
@@ -2600,7 +3020,7 @@
         {
           "display_tokens": 393,
           "full_tokens": 473,
-          "purpose": "The contract's admission decision (admission::admit), pure and deterministic: given a host state (devices, load, power gate), the host/client codec lists, and a\u2026",
+          "purpose": "The contract's admission decision (admission::admit), pure and deterministic: given a host state (devices, load, power gate), the host/client codec lists, and a…",
           "server": "sinfonia",
           "tool": "sinfonia_admission_decide"
         },
@@ -2614,7 +3034,7 @@
         {
           "display_tokens": 155,
           "full_tokens": 159,
-          "purpose": "Negotiate the frame-return codec between a host's encoder list and a client's decoder list (codec::select): the most preferred codec both sides hold, or negotia\u2026",
+          "purpose": "Negotiate the frame-return codec between a host's encoder list and a client's decoder list (codec::select): the most preferred codec both sides hold, or negotia…",
           "server": "sinfonia",
           "tool": "sinfonia_codec_negotiate"
         },
@@ -2628,21 +3048,21 @@
         {
           "display_tokens": 129,
           "full_tokens": 149,
-          "purpose": "Validate one device description through the contract's Device::new constructor: on success the device with its class capabilities; on failure the contract's typ\u2026",
+          "purpose": "Validate one device description through the contract's Device::new constructor: on success the device with its class capabilities; on failure the contract's typ…",
           "server": "sinfonia",
           "tool": "sinfonia_device_validate"
         },
         {
           "display_tokens": 103,
           "full_tokens": 107,
-          "purpose": "Name, version, registry name, protocol era, and the contract's vocabulary and bounds (device/session classes, codec ladder, and every platform constant), read f\u2026",
+          "purpose": "Name, version, registry name, protocol era, and the contract's vocabulary and bounds (device/session classes, codec ladder, and every platform constant), read f…",
           "server": "sinfonia",
           "tool": "sinfonia_info"
         },
         {
           "display_tokens": 179,
           "full_tokens": 199,
-          "purpose": "Validate one session request through the contract's SessionRequest::new constructor (frame dimensions and rate against the platform bounds): on success the requ\u2026",
+          "purpose": "Validate one session request through the contract's SessionRequest::new constructor (frame dimensions and rate against the platform bounds): on success the requ…",
           "server": "sinfonia",
           "tool": "sinfonia_session_validate"
         }
@@ -2666,12 +3086,123 @@
     {
       "member": "theodolite",
       "pending": true,
-      "reason": "GUN-LIVE-FAILED: theodolite: spawn ~/.local/bin/theodolite: No such file or directory (os error 2) (spawn-failed)"
+      "reason": "GUN-LIVE-FAILED: theodolite: transport closed (closed)"
     },
     {
       "member": "slipway",
-      "pending": true,
-      "reason": "GUN-LIVE-FAILED: slipway: spawn ~/.local/share/pax/mcpb-stage-1.0/slipway/slipway: No such file or directory (os error 2) (spawn-failed)"
+      "pending": false,
+      "tool_count": 15,
+      "budget": {
+        "full_list_tokens": 2295,
+        "index_tokens": 909
+      },
+      "index": [
+        {
+          "display_tokens": 121,
+          "full_tokens": 132,
+          "purpose": "Run the project's pinned build command (the S0 hand-verified invocation) and gate the outputs: every configured output must exist, be UNSIGNED (S2 builds are un…",
+          "server": "slipway",
+          "tool": "slipway_build"
+        },
+        {
+          "display_tokens": 110,
+          "full_tokens": 110,
+          "purpose": "Re-verify a release bundle: every file's sha256 against the bundle manifest, and the artifact hash still agreeing with the certification record it cites.",
+          "server": "slipway",
+          "tool": "slipway_bundle_check"
+        },
+        {
+          "display_tokens": 177,
+          "full_tokens": 202,
+          "purpose": "Execute the publish-gate battery owned by the publish skills for one project + channel against a built artifact, and issue a certification record with per-gate …",
+          "server": "slipway",
+          "tool": "slipway_certify"
+        },
+        {
+          "display_tokens": 87,
+          "full_tokens": 87,
+          "purpose": "Close a device session. Receipted.",
+          "server": "slipway",
+          "tool": "slipway_device_close"
+        },
+        {
+          "display_tokens": 159,
+          "full_tokens": 159,
+          "purpose": "Open a device session on the emulator for an artifact identified by a hash from slipway's own receipt log (never a free path).",
+          "server": "slipway",
+          "tool": "slipway_device_open"
+        },
+        {
+          "display_tokens": 122,
+          "full_tokens": 132,
+          "purpose": "Verify the session's app on the device: installed, launch dispatched, process alive after launch, and no fatal crash for the package in the log window.",
+          "server": "slipway",
+          "tool": "slipway_device_verify"
+        },
+        {
+          "display_tokens": 122,
+          "full_tokens": 159,
+          "purpose": "D-121 client half: connect as a modern-era MCP client (discover-first, no initialize) to the project's in-app MCP server and run its scripted QA scenario (light…",
+          "server": "slipway",
+          "tool": "slipway_drive_app"
+        },
+        {
+          "display_tokens": 146,
+          "full_tokens": 146,
+          "purpose": "Read one artifact: sha256, entry census, per-.so 16 KB alignment table, manifest facts read back from the artifact, and measured signature state.",
+          "server": "slipway",
+          "tool": "slipway_inspect"
+        },
+        {
+          "display_tokens": 164,
+          "full_tokens": 164,
+          "purpose": "Install an artifact onto the local emulator (emulator serials only; physical devices are out of scope in this build). Receipted.",
+          "server": "slipway",
+          "tool": "slipway_install"
+        },
+        {
+          "display_tokens": 212,
+          "full_tokens": 244,
+          "purpose": "Assemble the release-prep bundle for one project + channel: the artifact, its certification record, and the app's release documents, under a slipway.bundle/v1 m…",
+          "server": "slipway",
+          "tool": "slipway_release"
+        },
+        {
+          "display_tokens": 123,
+          "full_tokens": 135,
+          "purpose": "Per-project release summary: latest certification records per channel, developer-verification registration posture, last receipted actions, ineligible hashes, a…",
+          "server": "slipway",
+          "tool": "slipway_release_check"
+        },
+        {
+          "display_tokens": 181,
+          "full_tokens": 241,
+          "purpose": "Sign an artifact — gated by a fresh, single-use, Owner-signed manifest (schema slipway.sign-manifest/v1: project, artifact hash, channel, key reference, nonce, …",
+          "server": "slipway",
+          "tool": "slipway_sign"
+        },
+        {
+          "display_tokens": 110,
+          "full_tokens": 114,
+          "purpose": "Server status: configured projects and the receipt-log summary (counts, last actions, hashes a failed gate has marked ineligible).",
+          "server": "slipway",
+          "tool": "slipway_status"
+        },
+        {
+          "display_tokens": 85,
+          "full_tokens": 85,
+          "purpose": "Read the Android toolchain census on this host: build-tools/apksigner/aapt2/adb/bundletool/keytool versions, ANDROID_HOME, attached devices.",
+          "server": "slipway",
+          "tool": "slipway_toolchain"
+        },
+        {
+          "display_tokens": 179,
+          "full_tokens": 185,
+          "purpose": "Verify one artifact's measured signature state against an expectation (signed/unsigned) and its signing eligibility (a hash marked ineligible by any failed gate…",
+          "server": "slipway",
+          "tool": "slipway_verify"
+        }
+      ]
     },
     {
       "member": "signet",
@@ -2683,7 +3214,7 @@
       "pending": false,
       "tool_count": 3,
       "budget": {
-        "full_list_tokens": 655,
+        "full_list_tokens": 669,
         "index_tokens": 173
       },
       "index": [
@@ -2702,8 +3233,8 @@
           "tool": "pratique_check_text"
         },
         {
-          "display_tokens": 73,
-          "full_tokens": 73,
+          "display_tokens": 88,
+          "full_tokens": 88,
           "purpose": "Report the loaded pack: identity, lane, check wiring and modes, and rule provenance with per-file SHA-256 hashes.",
           "server": "pratique",
           "tool": "pratique_gate_status"
@@ -2736,60 +3267,278 @@
       "reason": "GUN-NO-INVOCATION: build's card carries no invocation facts"
     },
     {
+      "member": "ontrack",
+      "pending": false,
+      "tool_count": 6,
+      "budget": {
+        "full_list_tokens": 1808,
+        "index_tokens": 338
+      },
+      "index": [
+        {
+          "display_tokens": 267,
+          "full_tokens": 270,
+          "purpose": "Report the OnTrack app/server state: versions, the protocol versions offered (2026-07-28 only), the tool inventory, and a non-secret settings summary.",
+          "server": "ontrack-mcp",
+          "tool": "app_status"
+        },
+        {
+          "display_tokens": 317,
+          "full_tokens": 318,
+          "purpose": "Build the pairwise distance matrix for resolved stops with the app's matrix backends. Haversine is offline and deterministic.",
+          "server": "ontrack-mcp",
+          "tool": "distance_matrix"
+        },
+        {
+          "display_tokens": 208,
+          "full_tokens": 208,
+          "purpose": "Export an ordered route to CSV using the app's exporter. Refuses to overwrite an existing file.",
+          "server": "ontrack-mcp",
+          "tool": "export_route_csv"
+        },
+        {
+          "display_tokens": 293,
+          "full_tokens": 295,
+          "purpose": "Geocode addresses to coordinates with the app's geocoders (Nominatim, or Google when requested and configured).",
+          "server": "ontrack-mcp",
+          "tool": "geocode_stops"
+        },
+        {
+          "display_tokens": 542,
+          "full_tokens": 551,
+          "purpose": "Optimize a route end-to-end — the app's controller pipeline: distance matrix, TSP solve (nearest-neighbor + 2-opt), and navigation links for the ordered stops.",
+          "server": "ontrack-mcp",
+          "tool": "optimize_route"
+        },
+        {
+          "display_tokens": 163,
+          "full_tokens": 163,
+          "purpose": "Parse a stop-list file (CSV or spreadsheet) into an address list, using the app's own parser.",
+          "server": "ontrack-mcp",
+          "tool": "parse_stop_file"
+        }
+      ]
+    },
+    {
+      "member": "bloch",
+      "pending": false,
+      "tool_count": 19,
+      "budget": {
+        "full_list_tokens": 4154,
+        "index_tokens": 989
+      },
+      "index": [
+        {
+          "display_tokens": 275,
+          "full_tokens": 317,
+          "purpose": "Write. Add a governed, model-facing fact record to the edit-record store (NEW-1, storey 1).",
+          "server": "bloch",
+          "tool": "editrecord_add"
+        },
+        {
+          "display_tokens": 89,
+          "full_tokens": 89,
+          "purpose": "Read. Every edit record, sorted by id. All stored records are sfw by the write gate, so no clearance filter applies.",
+          "server": "bloch",
+          "tool": "editrecord_list"
+        },
+        {
+          "display_tokens": 128,
+          "full_tokens": 162,
+          "purpose": "Read. Verbatim-subject match over the trailing policy window of the supplied text (window length is a store policy constant, never a caller parameter).",
+          "server": "bloch",
+          "tool": "editrecord_match"
+        },
+        {
+          "display_tokens": 110,
+          "full_tokens": 110,
+          "purpose": "Write. Remove an edit record by id, returning what was removed. An absent id is refused (editrecord_not_found), never a silent no-op.",
+          "server": "bloch",
+          "tool": "editrecord_remove"
+        },
+        {
+          "display_tokens": 251,
+          "full_tokens": 264,
+          "purpose": "Write. Replace an existing edit record's subjects, answer, provenance, and label (same write gate as editrecord_add). The creation stamp is preserved.",
+          "server": "bloch",
+          "tool": "editrecord_replace"
+        },
+        {
+          "display_tokens": 112,
+          "full_tokens": 112,
+          "purpose": "Read. Anti-duplication pre-flight over the idea register (ID, statement, or alias). Returns the entry or an explicit no-match.",
+          "server": "bloch",
+          "tool": "idea_lookup"
+        },
+        {
+          "display_tokens": 176,
+          "full_tokens": 174,
+          "purpose": "Gated write. Register a new idea (server assigns the next sequential ID, never reused). Registrar: pax or owner.",
+          "server": "bloch",
+          "tool": "idea_register"
+        },
+        {
+          "display_tokens": 217,
+          "full_tokens": 310,
+          "purpose": "Read.",
+          "server": "bloch",
+          "tool": "lessons_lineage"
+        },
+        {
+          "display_tokens": 178,
+          "full_tokens": 178,
+          "purpose": "Read. Cross-repo lessons search: lessons.md, promoted attempt-fix entries, attempt aggregates (confidence trajectories, mean time-to-green). Lane-filtered.",
+          "server": "bloch",
+          "tool": "lessons_search"
+        },
+        {
+          "display_tokens": 144,
+          "full_tokens": 144,
+          "purpose": "Read. One memory entry by id (<repo>:<rel path>): label, state, text. Lane-filtered.",
+          "server": "bloch",
+          "tool": "memory_get"
+        },
+        {
+          "display_tokens": 351,
+          "full_tokens": 701,
+          "purpose": "Gated write. Promote an inbox entry to a curated file. Promoter: pax or owner, never the proposer; evidence must resolve.",
+          "server": "bloch",
+          "tool": "memory_promote"
+        },
+        {
+          "display_tokens": 272,
+          "full_tokens": 328,
+          "purpose": "Write, inbox only. File a memory entry into a repo's .ai/memory/inbox. Requires the repo's current fencing generation + a live MATE lease.",
+          "server": "bloch",
+          "tool": "memory_propose"
+        },
+        {
+          "display_tokens": 206,
+          "full_tokens": 206,
+          "purpose": "Read. Cross-repo search over indexed .ai/memory entries, lane-filtered server-side (nsfw hidden from general-only callers).",
+          "server": "bloch",
+          "tool": "memory_search"
+        },
+        {
+          "display_tokens": 173,
+          "full_tokens": 173,
+          "purpose": "Read. Recent outcome records, newest last, lane-filtered (nsfw hidden from general-only callers). count = visible total; outcomes = bounded tail page.",
+          "server": "bloch",
+          "tool": "outcome_list"
+        },
+        {
+          "display_tokens": 484,
+          "full_tokens": 501,
+          "purpose": "Write. Append a finished run's outcome record (INDEX 2.3).",
+          "server": "bloch",
+          "tool": "outcome_record"
+        },
+        {
+          "display_tokens": 76,
+          "full_tokens": 76,
+          "purpose": "Read. roadmap_state for every bloch-initialised repo (v1 progress).",
+          "server": "bloch",
+          "tool": "roadmap_rollup"
+        },
+        {
+          "display_tokens": 106,
+          "full_tokens": 106,
+          "purpose": "Read. Roadmap rollup for one repo (.ai/roadmap.md): % green per phase, next open task, live attempts with elapsed time, recent lessons.",
+          "server": "bloch",
+          "tool": "roadmap_state"
+        },
+        {
+          "display_tokens": 95,
+          "full_tokens": 95,
+          "purpose": "Read. tracker_state for every registered repo (progress-board order if configured).",
+          "server": "bloch",
+          "tool": "tracker_rollup"
+        },
+        {
+          "display_tokens": 109,
+          "full_tokens": 109,
+          "purpose": "Read. Tracker rollup for one repo (CHECKLIST.md): section counts, fencing generation, overclaims (done items with missing/unpromoted cited evidence).",
+          "server": "bloch",
+          "tool": "tracker_state"
+        }
+      ]
+    },
+    {
       "member": "bespoke",
       "pending": false,
-      "tool_count": 8,
+      "tool_count": 11,
       "budget": {
-        "full_list_tokens": 993,
-        "index_tokens": 509
+        "full_list_tokens": 1483,
+        "index_tokens": 691
       },
       "index": [
         {
           "display_tokens": 86,
           "full_tokens": 121,
-          "purpose": "Rebuild one member's agent card from its LIVE surface (derivation clause): writes the /opt/<name>/specs/agent-card.json (previous kept as a dated .bak), re-stam\u2026",
+          "purpose": "Rebuild one member's agent card from its LIVE surface (derivation clause): writes the /opt/<name>/specs/agent-card.json (previous kept as a dated .bak), re-stam…",
           "server": "bespoke",
           "tool": "card_regenerate"
         },
         {
           "display_tokens": 85,
           "full_tokens": 136,
-          "purpose": "Verify one member's committed agent card against its live surface: connect with the fleet session discipline (discover-first where required, era-guard -32022 re\u2026",
+          "purpose": "Verify one member's committed agent card against its live surface: connect with the fleet session discipline (discover-first where required, era-guard -32022 re…",
           "server": "bespoke",
           "tool": "card_verify"
         },
         {
+          "display_tokens": 109,
+          "full_tokens": 175,
+          "purpose": "Land a queued supersession: the catalogue entry's freeze-hash pin moves to the hash of its document at `new_ref`, as a pin-move commit in the boudoir tree, with…",
+          "server": "bespoke",
+          "tool": "catalogue_enrol"
+        },
+        {
+          "display_tokens": 143,
+          "full_tokens": 203,
+          "purpose": "Queue a supersession for one boudoir catalogue entry (evaluate → queue; nothing in the catalogue tree changes).",
+          "server": "bespoke",
+          "tool": "catalogue_queue"
+        },
+        {
+          "display_tokens": 74,
+          "full_tokens": 96,
+          "purpose": "The boudoir catalogue's read side: every catalogue entry with its freeze-hash pin, the update queue (each entry carrying the gates a landing must evidence — the…",
+          "server": "bespoke",
+          "tool": "catalogue_status"
+        },
+        {
           "display_tokens": 79,
           "full_tokens": 97,
-          "purpose": "Every disagreement as one list: card file-level disagreements and staleness, repo-standard tier gaps in member mirrors, malformed skills, and pass-voided trim r\u2026",
+          "purpose": "Every disagreement as one list: card file-level disagreements and staleness, repo-standard tier gaps in member mirrors, malformed skills, and pass-voided trim r…",
           "server": "bespoke",
           "tool": "drift_report"
         },
         {
-          "display_tokens": 73,
-          "full_tokens": 106,
-          "purpose": "Call the NTRanch fleet roll: every member from bespoke's roster + the /opt layout (Bloch-filtered to the NTRanch side), with install state (installed | dir-empt\u2026",
+          "display_tokens": 89,
+          "full_tokens": 122,
+          "purpose": "Call the NTRanch fleet roll: every member from bespoke's roster + the /opt layout (Bloch-filtered to the NTRanch side), with install state (installed | dir-empt…",
           "server": "bespoke",
           "tool": "fleet_census"
         },
         {
           "display_tokens": 73,
           "full_tokens": 73,
-          "purpose": "Census every skill in scope (the NTRanch mirrors' skills/ dirs + configured corpus roots): name, home, path, Agent Skills format verdict with issues, and trim s\u2026",
+          "purpose": "Census every skill in scope (the NTRanch mirrors' skills/ dirs + configured corpus roots): name, home, path, Agent Skills format verdict with issues, and trim s…",
           "server": "bespoke",
           "tool": "skill_census"
         },
         {
           "display_tokens": 122,
           "full_tokens": 219,
-          "purpose": "The nanolize freeze-trim pipeline over one NSFW-side skill (by name or path), in stages: census (token census per capability leaf, drafting a capabilities file \u2026",
+          "purpose": "The nanolize freeze-trim pipeline over one NSFW-side skill (by name or path), in stages: census (token census per capability leaf, drafting a capabilities file …",
           "server": "bespoke",
           "tool": "skill_trim"
         },
         {
           "display_tokens": 84,
           "full_tokens": 98,
-          "purpose": "Verify one skill by name: Agent Skills format facts plus the surfaces it names \u2014 fleet tools it references (resolved to their owning members) and backticked too\u2026",
+          "purpose": "Verify one skill by name: Agent Skills format facts plus the surfaces it names — fleet tools it references (resolved to their owning members) and backticked too…",
           "server": "bespoke",
           "tool": "skill_verify"
         },
@@ -2803,18 +3552,254 @@
       ]
     },
     {
+      "member": "blender-gate",
+      "pending": false,
+      "tool_count": 20,
+      "budget": {
+        "full_list_tokens": 3073,
+        "index_tokens": 1177
+      },
+      "index": [
+        {
+          "display_tokens": 142,
+          "full_tokens": 148,
+          "purpose": "Search the Python API of the running Blender (types, properties, operators) by live RNA introspection, so results always match the installed version.",
+          "server": "blender-gate",
+          "tool": "api_docs_search"
+        },
+        {
+          "display_tokens": 111,
+          "full_tokens": 111,
+          "purpose": "Summary of the open .blend: path, dirty/saved state, datablock counts by type, and per scene its frame range, fps, resolution, engine, camera, world and units.",
+          "server": "blender-gate",
+          "tool": "blend_file_summary"
+        },
+        {
+          "display_tokens": 138,
+          "full_tokens": 161,
+          "purpose": "Open a .blend into the live Blender (replaces the open file; save first).",
+          "server": "blender-gate",
+          "tool": "blend_open"
+        },
+        {
+          "display_tokens": 145,
+          "full_tokens": 148,
+          "purpose": "Save the live file to a .blend, stamped with the session's lane and label, and write the <file>.gate.json sidecar (label, lanes, sha256, owner) beside it.",
+          "server": "blender-gate",
+          "tool": "blend_save"
+        },
+        {
+          "display_tokens": 88,
+          "full_tokens": 88,
+          "purpose": "Is the live Blender reachable? Returns Blender version, headless or GUI, open file, pid, and the write-lock state (holder, queue, lease).",
+          "server": "blender-gate",
+          "tool": "bridge_status"
+        },
+        {
+          "display_tokens": 156,
+          "full_tokens": 153,
+          "purpose": "The collection tree (from the scene root, or from a named collection) with objects per collection and visibility flags, plus collections not linked into any sce…",
+          "server": "blender-gate",
+          "tool": "collection_summary"
+        },
+        {
+          "display_tokens": 197,
+          "full_tokens": 273,
+          "purpose": "Run bpy Python in the live Blender through the gate.",
+          "server": "blender-gate",
+          "tool": "execute_code"
+        },
+        {
+          "display_tokens": 166,
+          "full_tokens": 168,
+          "purpose": "List objects in the active scene (or in one collection, recursively) with type, parent, location and collections.",
+          "server": "blender-gate",
+          "tool": "list_objects"
+        },
+        {
+          "display_tokens": 119,
+          "full_tokens": 121,
+          "purpose": "Take the single write lock, or join the FIFO queue if another session holds it. The lock is a 600 s lease renewed by each write.",
+          "server": "blender-gate",
+          "tool": "lock_acquire"
+        },
+        {
+          "display_tokens": 97,
+          "full_tokens": 97,
+          "purpose": "Release the write lock (granting it to the next queued session) or leave the queue.",
+          "server": "blender-gate",
+          "tool": "lock_release"
+        },
+        {
+          "display_tokens": 103,
+          "full_tokens": 103,
+          "purpose": "Who holds the write lock (owner, lane stamp, lease remaining) and who is queued. With session_id, also your own position.",
+          "server": "blender-gate",
+          "tool": "lock_status"
+        },
+        {
+          "display_tokens": 112,
+          "full_tokens": 136,
+          "purpose": "Everything about one object: transforms (local and world), dimensions, world bounding box, parent/children, collections, visibility, modifiers, constraints, mat…",
+          "server": "blender-gate",
+          "tool": "object_summary"
+        },
+        {
+          "display_tokens": 184,
+          "full_tokens": 184,
+          "purpose": "Small render from the scene camera (longest edge 16..512 px, scene aspect), returned inline as a PNG. Render settings are restored afterwards.",
+          "server": "blender-gate",
+          "tool": "render_thumbnail"
+        },
+        {
+          "display_tokens": 218,
+          "full_tokens": 223,
+          "purpose": "Render the scene camera at up to 2048 px per edge with WORKBENCH (clay/blocking look), EEVEE or CPU CYCLES, returned inline as a PNG with its sha256.",
+          "server": "blender-gate",
+          "tool": "render_viewport"
+        },
+        {
+          "display_tokens": 142,
+          "full_tokens": 183,
+          "purpose": "Rebuild the active scene from a scene-spec file (replace mode: removes the scene's objects and collections first; meshes become boxes spanning their proxy bound…",
+          "server": "blender-gate",
+          "tool": "scene_spec_apply"
+        },
+        {
+          "display_tokens": 124,
+          "full_tokens": 174,
+          "purpose": "Write the active scene's blocking-level state to a scene-spec JSON file in the project tree (schema blender-gate/scene-spec/v1): frame range, fps, resolution, c…",
+          "server": "blender-gate",
+          "tool": "scene_spec_export"
+        },
+        {
+          "display_tokens": 101,
+          "full_tokens": 101,
+          "purpose": "Close a session; releases the write lock (passing it to the next queued session) or leaves the queue.",
+          "server": "blender-gate",
+          "tool": "session_close"
+        },
+        {
+          "display_tokens": 176,
+          "full_tokens": 177,
+          "purpose": "Open a session as a named scene owner, stamped with origin_lane and content_label (D-1030). Returns the session_id that lock and write tools take.",
+          "server": "blender-gate",
+          "tool": "session_open"
+        },
+        {
+          "display_tokens": 196,
+          "full_tokens": 231,
+          "purpose": "Move the 3D viewport's view (not the scene): preset view (FRONT/BACK/LEFT/RIGHT/TOP/BOTTOM/CAMERA), frame ALL or SELECTED, or explicit location / rotation quate…",
+          "server": "blender-gate",
+          "tool": "viewport_navigate"
+        },
+        {
+          "display_tokens": 92,
+          "full_tokens": 92,
+          "purpose": "Screenshot of the largest open 3D viewport, returned inline as a PNG. GUI sessions only: a headless Blender refuses with unavailable_in_background.",
+          "server": "blender-gate",
+          "tool": "viewport_screenshot"
+        }
+      ]
+    },
+    {
+      "member": "cartone",
+      "pending": false,
+      "tool_count": 6,
+      "budget": {
+        "full_list_tokens": 658,
+        "index_tokens": 290
+      },
+      "index": [
+        {
+          "display_tokens": 79,
+          "full_tokens": 79,
+          "purpose": "Cancel a queued or running job by job id. A terminal job cannot be cancelled.",
+          "server": "cartone",
+          "tool": "cancel_job"
+        },
+        {
+          "display_tokens": 71,
+          "full_tokens": 71,
+          "purpose": "Return one job's current ledger record by job id.",
+          "server": "cartone",
+          "tool": "get_job"
+        },
+        {
+          "display_tokens": 79,
+          "full_tokens": 79,
+          "purpose": "Ledger accounting over current job states: totals overall, per route, and per lane (job counts by status and total cost).",
+          "server": "cartone",
+          "tool": "ledger_summary"
+        },
+        {
+          "display_tokens": 127,
+          "full_tokens": 137,
+          "purpose": "List jobs in submission order, optionally filtered by status and/or route; limit (1..=200, default 50) caps how many of the newest matches are returned.",
+          "server": "cartone",
+          "tool": "list_jobs"
+        },
+        {
+          "display_tokens": 91,
+          "full_tokens": 110,
+          "purpose": "List the route table: each route's kind, enablement, eligible lanes, unit cost, whether an executor command is configured, and whether it is available to take a…",
+          "server": "cartone",
+          "tool": "list_routes"
+        },
+        {
+          "display_tokens": 142,
+          "full_tokens": 180,
+          "purpose": "Submit a generation job to a route.",
+          "server": "cartone",
+          "tool": "submit_job"
+        }
+      ]
+    },
+    {
+      "member": "duenna",
+      "pending": false,
+      "tool_count": 3,
+      "budget": {
+        "full_list_tokens": 1216,
+        "index_tokens": 177
+      },
+      "index": [
+        {
+          "display_tokens": 537,
+          "full_tokens": 559,
+          "purpose": "Classify up to 64 metadata items in one call, for intake gates screening a study set.",
+          "server": "duenna",
+          "tool": "classify_batch"
+        },
+        {
+          "display_tokens": 490,
+          "full_tokens": 545,
+          "purpose": "Classify one media item from its metadata (rating + tags, the Danbooru post shape) with the fathom-video rule: SFW exactly when the rating is \"s\" and no explici…",
+          "server": "duenna",
+          "tool": "classify_media"
+        },
+        {
+          "display_tokens": 105,
+          "full_tokens": 109,
+          "purpose": "Report the classifier's identity: server and version, the explicit tag set with its SHA-256 digest (so a gate can pin the exact classifier revision it screened …",
+          "server": "duenna",
+          "tool": "duenna_info"
+        }
+      ]
+    },
+    {
       "member": "eigenstyle",
       "pending": false,
       "tool_count": 6,
       "budget": {
-        "full_list_tokens": 583,
+        "full_list_tokens": 599,
         "index_tokens": 303
       },
       "index": [
         {
           "display_tokens": 122,
           "full_tokens": 131,
-          "purpose": "Score a draft against the fingerprint: verdict (CLOSE/DRIFTING/OFF-VOICE/UNRELIABLE), delta, top contributing features, avoid-list hits, and \u2014 when source_text \u2026",
+          "purpose": "Score a draft against the fingerprint: verdict (CLOSE/DRIFTING/OFF-VOICE/UNRELIABLE), delta, top contributing features, avoid-list hits, and — when source_text …",
           "server": "eigenstyle",
           "tool": "check_draft"
         },
@@ -2826,8 +3811,8 @@
           "tool": "get_exemplars"
         },
         {
-          "display_tokens": 59,
-          "full_tokens": 59,
+          "display_tokens": 75,
+          "full_tokens": 75,
           "purpose": "The readable voice profile plus the fingerprint summary (effective values, user-corrected flags), bands, and avoid list.",
           "server": "eigenstyle",
           "tool": "get_profile"
@@ -2858,44 +3843,72 @@
     {
       "member": "gunsmith",
       "pending": false,
-      "tool_count": 9,
+      "tool_count": 13,
       "budget": {
-        "full_list_tokens": 1023,
-        "index_tokens": 577
+        "full_list_tokens": 1672,
+        "index_tokens": 818
       },
       "index": [
         {
           "display_tokens": 86,
           "full_tokens": 119,
-          "purpose": "Rebuild one member's agent card from its LIVE surface (derivation clause): writes the /opt/<name>/specs/agent-card.json (previous kept as a dated .bak), re-stam\u2026",
+          "purpose": "Rebuild one member's agent card from its LIVE surface (derivation clause): writes the /opt/<name>/specs/agent-card.json (previous kept as a dated .bak), re-stam…",
           "server": "gunsmith",
           "tool": "card_regenerate"
         },
         {
           "display_tokens": 85,
           "full_tokens": 136,
-          "purpose": "Verify one member's committed agent card against its live surface: connect with the fleet session discipline (discover-first where required, era-guard -32022 re\u2026",
+          "purpose": "Verify one member's committed agent card against its live surface: connect with the fleet session discipline (discover-first where required, era-guard -32022 re…",
           "server": "gunsmith",
           "tool": "card_verify"
         },
         {
+          "display_tokens": 119,
+          "full_tokens": 174,
+          "purpose": "Land a queued supersession: the catalogue entry's ref moves to `new_ref` as a ref-move commit in the wannier tree, with an enrolment-ledger entry.",
+          "server": "gunsmith",
+          "tool": "catalogue_enrol"
+        },
+        {
+          "display_tokens": 118,
+          "full_tokens": 165,
+          "purpose": "Queue a supersession for one catalogue entry (evaluate → queue; nothing in the catalogue tree changes).",
+          "server": "gunsmith",
+          "tool": "catalogue_queue"
+        },
+        {
+          "display_tokens": 74,
+          "full_tokens": 100,
+          "purpose": "The template catalogue's read side: every wannier catalogue entry with its pinned ref, the update queue (each entry carrying the CELL-SHAPE §7 gates a landing m…",
+          "server": "gunsmith",
+          "tool": "catalogue_status"
+        },
+        {
+          "display_tokens": 81,
+          "full_tokens": 195,
+          "purpose": "Emit the census as one snapshot document (format gunsmith-census-export/1): the snapshot envelope (generated_at, census tool + version, source_snapshot_id = sha…",
+          "server": "gunsmith",
+          "tool": "census_export"
+        },
+        {
           "display_tokens": 79,
           "full_tokens": 89,
-          "purpose": "Every disagreement as one list: card file-level disagreements and staleness, repo-standard tier gaps in member mirrors, malformed skills; with `live: true`, a l\u2026",
+          "purpose": "Every disagreement as one list: card file-level disagreements and staleness, repo-standard tier gaps in member mirrors, malformed skills; with `live: true`, a l…",
           "server": "gunsmith",
           "tool": "drift_report"
         },
         {
-          "display_tokens": 73,
-          "full_tokens": 93,
-          "purpose": "Call the fleet roll: every member from the manifest + /opt layout, with install state (installed | dir-empty | no-dir), binary list, server.json facts, and file\u2026",
+          "display_tokens": 89,
+          "full_tokens": 109,
+          "purpose": "Call the fleet roll: every member from the manifest + /opt layout, with install state (installed | dir-empty | no-dir), binary list, server.json facts, and file…",
           "server": "gunsmith",
           "tool": "fleet_census"
         },
         {
           "display_tokens": 85,
           "full_tokens": 112,
-          "purpose": "One member's full census detail on demand: the complete per-member object (roster source, manifest facts, bins, card facts with reasons, server.json facts) that\u2026",
+          "purpose": "One member's full census detail on demand: the complete per-member object (roster source, manifest facts, bins, card facts with reasons, server.json facts) that…",
           "server": "gunsmith",
           "tool": "fleet_member"
         },
@@ -2909,35 +3922,294 @@
         {
           "display_tokens": 84,
           "full_tokens": 98,
-          "purpose": "Verify one skill by name: Agent Skills format facts plus the surfaces it names \u2014 fleet tools it references (resolved to their owning members) and backticked too\u2026",
+          "purpose": "Verify one skill by name: Agent Skills format facts plus the surfaces it names — fleet tools it references (resolved to their owning members) and backticked too…",
           "server": "gunsmith",
           "tool": "skill_verify"
         },
         {
           "display_tokens": 93,
           "full_tokens": 155,
-          "purpose": "Fetch one named tool's schema from a member's live surface: `full` is the tool object exactly as the live surface carries it (the validation target, always), `d\u2026",
+          "purpose": "Fetch one named tool's schema from a member's live surface: `full` is the tool object exactly as the live surface carries it (the validation target, always), `d…",
           "server": "gunsmith",
           "tool": "surface_fetch"
         },
         {
           "display_tokens": 85,
           "full_tokens": 150,
-          "purpose": "The T3 manifest view over one member's LIVE tool surface: a compact name index (server, tool, one-line purpose, full-schema and display-schema token costs) plus\u2026",
+          "purpose": "The T3 manifest view over one member's LIVE tool surface: a compact name index (server, tool, one-line purpose, full-schema and display-schema token costs) plus…",
           "server": "gunsmith",
           "tool": "surface_index"
         }
       ]
     },
     {
+      "member": "itchpack",
+      "pending": false,
+      "tool_count": 3,
+      "budget": {
+        "full_list_tokens": 500,
+        "index_tokens": 191
+      },
+      "index": [
+        {
+          "display_tokens": 198,
+          "full_tokens": 198,
+          "purpose": "Stage a store-ready pack from a pack spec: exact-set staging, pack-manifest.json, page-payload.json, receipt.json. Packaging only — never uploads anything.",
+          "server": "itchpack-mcp",
+          "tool": "itchpack_package"
+        },
+        {
+          "display_tokens": 181,
+          "full_tokens": 181,
+          "purpose": "Validate a pack spec (itchpack-pack/1), run the policy gate, hash every artefact, and report what would be staged. Read-only; writes nothing.",
+          "server": "itchpack-mcp",
+          "tool": "itchpack_plan"
+        },
+        {
+          "display_tokens": 119,
+          "full_tokens": 119,
+          "purpose": "Re-prove a staged pack against its pack-manifest.json: every entry present with matching hash and size, and no unmanifested files. Read-only.",
+          "server": "itchpack-mcp",
+          "tool": "itchpack_verify_pack"
+        }
+      ]
+    },
+    {
+      "member": "neemu",
+      "pending": false,
+      "tool_count": 2,
+      "budget": {
+        "full_list_tokens": 502,
+        "index_tokens": 90
+      },
+      "index": [
+        {
+          "display_tokens": 215,
+          "full_tokens": 221,
+          "purpose": "Tier-checked bundle export of a cleared work's records (file emitted; no registry change).",
+          "server": "neemu",
+          "tool": "neemu_export"
+        },
+        {
+          "display_tokens": 222,
+          "full_tokens": 279,
+          "purpose": "Bounded paginated record listing by kind, server-computed counts.",
+          "server": "neemu",
+          "tool": "neemu_list_records"
+        }
+      ]
+    },
+    {
       "member": "qonfig",
-      "pending": true,
-      "reason": "GUN-LIVE-FAILED: qonfig: spawn qonfig: No such file or directory (os error 2) (spawn-failed)"
+      "pending": false,
+      "tool_count": 6,
+      "budget": {
+        "full_list_tokens": 685,
+        "index_tokens": 359
+      },
+      "index": [
+        {
+          "display_tokens": 113,
+          "full_tokens": 123,
+          "purpose": "Execute the plan for a config against a base directory. Refuses before mutating if any link step is blocked.",
+          "server": "qonfig",
+          "tool": "config_apply"
+        },
+        {
+          "display_tokens": 92,
+          "full_tokens": 92,
+          "purpose": "Parse a qonfig config (YAML, JSON, or JSONC) into the unified task model and report its shape: format, task count, per-directive counts.",
+          "server": "qonfig",
+          "tool": "config_parse"
+        },
+        {
+          "display_tokens": 119,
+          "full_tokens": 142,
+          "purpose": "Build the deterministic dry-run plan for a config against a base directory: per-entry link actions (create / already-linked / relink / replace / blocked with re…",
+          "server": "qonfig",
+          "tool": "config_plan"
+        },
+        {
+          "display_tokens": 93,
+          "full_tokens": 101,
+          "purpose": "Validate a config without planning or mutating: returns {valid, errors} as data — malformed shapes, unknown directives, duplicate link destinations, empty shell…",
+          "server": "qonfig",
+          "tool": "config_validate"
+        },
+        {
+          "display_tokens": 127,
+          "full_tokens": 135,
+          "purpose": "Render the config's 3D scene (directive layers in depth, link edges source → destination) from an orbit camera as 24-bit-colour half-block text.",
+          "server": "qonfig",
+          "tool": "scene3d"
+        },
+        {
+          "display_tokens": 72,
+          "full_tokens": 89,
+          "purpose": "Positive control: in a throwaway temp dir, write twin YAML + JSONC configs, prove they decode identically, plan and apply against a temp base, verify the link, …",
+          "server": "qonfig",
+          "tool": "selftest"
+        }
+      ]
+    },
+    {
+      "member": "qudit",
+      "pending": false,
+      "tool_count": 6,
+      "budget": {
+        "full_list_tokens": 2127,
+        "index_tokens": 350
+      },
+      "index": [
+        {
+          "display_tokens": 482,
+          "full_tokens": 494,
+          "purpose": "Generate the build sheet for a build script (TOML): the quote text and JSON exactly as the qudit surfaces export them, plus the verdict fields.",
+          "server": "qudit-mcp",
+          "tool": "build_quote"
+        },
+        {
+          "display_tokens": 373,
+          "full_tokens": 388,
+          "purpose": "Validate a build script (TOML) against qudit's compatibility engine: verdict, issues with the full rule arithmetic, totals, draw, and PCIe lane budget — without…",
+          "server": "qudit-mcp",
+          "tool": "build_validate"
+        },
+        {
+          "display_tokens": 265,
+          "full_tokens": 265,
+          "purpose": "Fetch one catalog part by id with its full spec payload and vendor SKU map.",
+          "server": "qudit-mcp",
+          "tool": "catalog_get_part"
+        },
+        {
+          "display_tokens": 354,
+          "full_tokens": 365,
+          "purpose": "List the laptop selector's systems with their per-subsystem repairability facts (each fact carries its own source or is marked unverified).",
+          "server": "qudit-mcp",
+          "tool": "catalog_list_laptops"
+        },
+        {
+          "display_tokens": 345,
+          "full_tokens": 346,
+          "purpose": "List catalog parts (id, name, maker, category, reference price, source citation), optionally filtered by category slug.",
+          "server": "qudit-mcp",
+          "tool": "catalog_list_parts"
+        },
+        {
+          "display_tokens": 263,
+          "full_tokens": 265,
+          "purpose": "Report the qudit server state: versions, the protocol versions offered (2026-07-28 only), the tool inventory, and the loaded catalog's summary counts.",
+          "server": "qudit-mcp",
+          "tool": "qudit_status"
+        }
+      ]
     },
     {
       "member": "qxet",
-      "pending": true,
-      "reason": "GUN-LIVE-FAILED: qxet: spawn qxet-serve: No such file or directory (os error 2) (spawn-failed)"
+      "pending": false,
+      "tool_count": 7,
+      "budget": {
+        "full_list_tokens": 1194,
+        "index_tokens": 373
+      },
+      "index": [
+        {
+          "display_tokens": 91,
+          "full_tokens": 108,
+          "purpose": "Run the positive control: compose init, put (twice — the second must be idempotent), list, get (byte-exact round trip), verify, and a gc dry run against a throw…",
+          "server": "qxet-serve",
+          "tool": "selftest"
+        },
+        {
+          "display_tokens": 173,
+          "full_tokens": 202,
+          "purpose": "Collect chunks no manifest references.",
+          "server": "qxet-serve",
+          "tool": "store_gc"
+        },
+        {
+          "display_tokens": 197,
+          "full_tokens": 242,
+          "purpose": "Reassemble an artifact by content ID, rehashing every chunk and failing closed on any mismatch (a failed get leaves nothing behind).",
+          "server": "qxet-serve",
+          "tool": "store_get"
+        },
+        {
+          "display_tokens": 105,
+          "full_tokens": 127,
+          "purpose": "Create a qxet content-addressed store in a directory (its .qxet/ subdirectory), or open the existing one there.",
+          "server": "qxet-serve",
+          "tool": "store_init"
+        },
+        {
+          "display_tokens": 150,
+          "full_tokens": 158,
+          "purpose": "List every artifact in the store: content ID, recorded name, size, chunk count, distinct stored bytes, and creation time.",
+          "server": "qxet-serve",
+          "tool": "store_list"
+        },
+        {
+          "display_tokens": 163,
+          "full_tokens": 192,
+          "purpose": "Chunk a file with FastCDC, deduplicate its chunks into the store, and record its manifest.",
+          "server": "qxet-serve",
+          "tool": "store_put"
+        },
+        {
+          "display_tokens": 149,
+          "full_tokens": 163,
+          "purpose": "Rehash every chunk referenced by every manifest and report corruption without stopping at the first problem: artifacts and chunks checked, the corrupt chunk has…",
+          "server": "qxet-serve",
+          "tool": "store_verify"
+        }
+      ]
+    },
+    {
+      "member": "vongola",
+      "pending": false,
+      "tool_count": 5,
+      "budget": {
+        "full_list_tokens": 389,
+        "index_tokens": 248
+      },
+      "index": [
+        {
+          "display_tokens": 74,
+          "full_tokens": 74,
+          "purpose": "Per-SNI certificate subject, issuer, notAfter, and days remaining; flags anything inside 30 days.",
+          "server": "vongola-mcp",
+          "tool": "cert_status"
+        },
+        {
+          "display_tokens": 78,
+          "full_tokens": 78,
+          "purpose": "Emitted log lines by level and source (vongola, pingora, other), plus lines dropped by the bounded log pipeline.",
+          "server": "vongola-mcp",
+          "tool": "log_counters"
+        },
+        {
+          "display_tokens": 79,
+          "full_tokens": 79,
+          "purpose": "Configured routes with their upstreams, chains, and SNI names.",
+          "server": "vongola-mcp",
+          "tool": "routes_list"
+        },
+        {
+          "display_tokens": 82,
+          "full_tokens": 82,
+          "purpose": "TLS handshakes by negotiated group (PQ hybrids by name, classical groups), classical-fallback rate, and handshake failures by class.",
+          "server": "vongola-mcp",
+          "tool": "tls_stats"
+        },
+        {
+          "display_tokens": 74,
+          "full_tokens": 74,
+          "purpose": "Per-upstream health (up/down/unknown) and upstream latency summary from the daemon's histogram.",
+          "server": "vongola-mcp",
+          "tool": "upstream_health"
+        }
+      ]
     },
     {
       "member": "wannier",

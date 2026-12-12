@@ -101,6 +101,118 @@ fn schema(props: &[(&str, Value)], required: &[&str]) -> serde_json::Map<String,
     map
 }
 
+/// Structured outputs (conventions audit §2, adopted per-consumer
+/// 2026-12-12): a tool declares an output schema — and its result
+/// carries `structuredContent` — only when a machine consumer is
+/// named for it. Gunsmith's named consumers are the fleet's own
+/// verification pipelines, which parse the two verify tools'
+/// payloads; every other tool stays text-only.
+fn output_schema_for(name: &str) -> Option<serde_json::Map<String, Value>> {
+    match name {
+        "card_verify" => Some(card_verify_output_schema()),
+        "skill_verify" => Some(skill_verify_output_schema()),
+        _ => None,
+    }
+}
+
+/// `card_verify` returns one of three branch shapes (live diff,
+/// CLI surface, unverifiable): the schema fixes the stable core
+/// (`member` + `verdict` are always present), types the fields
+/// each branch emits, and stays open where the branches diverge.
+fn card_verify_output_schema() -> serde_json::Map<String, Value> {
+    let mut map = serde_json::Map::new();
+    map.insert("type".to_string(), json!("object"));
+    map.insert(
+        "properties".to_string(),
+        json!({
+            "member": {"type": "string"},
+            "verdict": {"type": "string", "enum": ["agree", "cli-surface", "disagree", "unverifiable"]},
+            "reason": {"type": "string"},
+            "card_reasons": {"type": "array", "items": {"type": "string"}},
+            "interface": {"type": "string"},
+            "command": {"type": "string"},
+            "card_version": {"type": ["string", "null"]},
+            "declared_tools": {"type": ["array", "null"], "items": {"type": "string"}},
+            "probes": {"type": "array", "items": {"type": "object"}},
+            "session": {"type": "string"},
+            "transport": {"type": "string"},
+            "live": {
+                "type": "object",
+                "properties": {
+                    "server_name": {"type": "string"},
+                    "server_version": {"type": "string"},
+                    "protocol_version": {"type": "string"},
+                    "tools": {"type": "array", "items": {"type": "string"}}
+                },
+                "required": ["server_name", "server_version", "protocol_version", "tools"],
+                "additionalProperties": false
+            },
+            "diffs": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "field": {"type": "string"},
+                        "card": {"type": ["string", "null"]},
+                        "live": {"type": ["string", "null"]},
+                        "verdict": {"type": "string"}
+                    },
+                    "required": ["field", "verdict"],
+                    "additionalProperties": false
+                }
+            }
+        }),
+    );
+    map.insert("required".to_string(), json!(["member", "verdict"]));
+    map.insert("additionalProperties".to_string(), json!(true));
+    map
+}
+
+/// `skill_verify` returns one fixed shape (see `skills::verify`).
+fn skill_verify_output_schema() -> serde_json::Map<String, Value> {
+    let mut map = serde_json::Map::new();
+    map.insert("type".to_string(), json!("object"));
+    map.insert(
+        "properties".to_string(),
+        json!({
+            "skill": {"type": "string"},
+            "path": {"type": "string"},
+            "home": {"type": "string"},
+            "format_ok": {"type": "boolean"},
+            "issues": {"type": "array", "items": {"type": "string"}},
+            "referenced_tools": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "tool": {"type": "string"},
+                        "owners": {"type": "array", "items": {"type": "string"}}
+                    },
+                    "required": ["tool", "owners"],
+                    "additionalProperties": false
+                }
+            },
+            "unresolved_candidates": {"type": "array", "items": {"type": "string"}},
+            "verdict": {"type": "string", "enum": ["malformed", "well-formed"]}
+        }),
+    );
+    map.insert(
+        "required".to_string(),
+        json!([
+            "skill",
+            "path",
+            "home",
+            "format_ok",
+            "issues",
+            "referenced_tools",
+            "unresolved_candidates",
+            "verdict"
+        ]),
+    );
+    map.insert("additionalProperties".to_string(), json!(false));
+    map
+}
+
 fn tool_definitions() -> Vec<Tool> {
     let specs: Vec<(&str, &str, serde_json::Map<String, Value>)> = vec![
         (
@@ -197,6 +309,9 @@ fn tool_definitions() -> Vec<Tool> {
             tool.input_schema = Arc::new(input_schema);
             if name == "fleet_census" {
                 tool.meta = Some(app::tool_ui_meta());
+            }
+            if let Some(output_schema) = output_schema_for(name) {
+                tool.output_schema = Some(Arc::new(output_schema));
             }
             tool
         })
@@ -429,14 +544,23 @@ impl ServerHandler for GunsmithServer {
         _context: RequestContext<RoleServer>,
     ) -> Result<CallToolResponse, ErrorData> {
         let name = request.name.to_string();
+        let structured = output_schema_for(&name).is_some();
         let arguments = Value::Object(request.arguments.unwrap_or_default());
         let cfg = self.cfg.clone();
         let outcome = tokio::task::spawn_blocking(move || dispatch(&cfg, &name, &arguments)).await;
         match outcome {
-            Ok(Ok(payload)) => Ok(CallToolResult::success(vec![ContentBlock::text(
-                serde_json::to_string_pretty(&payload).unwrap_or_default(),
-            )])
-            .into()),
+            Ok(Ok(payload)) => {
+                let text = serde_json::to_string_pretty(&payload).unwrap_or_default();
+                let mut result = CallToolResult::success(vec![ContentBlock::text(text)]);
+                // Structured carriage only where the tool declares
+                // an output schema (see `output_schema_for`): the
+                // same payload rides as `structuredContent`; the
+                // text block is unchanged.
+                if structured {
+                    result.structured_content = Some(payload);
+                }
+                Ok(result.into())
+            }
             Ok(Err(failure)) if failure.is_params => {
                 Err(ErrorData::invalid_params(failure.message, None))
             }

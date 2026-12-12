@@ -115,13 +115,22 @@ fn tool_definitions() -> Vec<Tool> {
         ),
         (
             "card_verify",
-            "Verify one member's committed agent card against its live surface: connect with the fleet session discipline (discover-first where required, era-guard -32022 read correctly, _meta inside params), take the live tools/list, and diff field by field (identity, versions, invocation, tool set both directions). CLI members are reported by their CLI surface, never spoken to as servers.",
+            "Verify one member's committed agent card against its live surface: connect with the fleet session discipline (discover-first where required, era-guard -32022 read correctly, _meta inside params), take the live tools/list, and diff field by field (identity, versions, invocation, tool set both directions). A card declaring launch profiles (params.profiles) is verified against EVERY declared launch, each under its own invocation args. CLI members are reported by their CLI surface, never spoken to as servers.",
             schema(&[("member", s())], &["member"]),
         ),
         (
             "card_regenerate",
-            "Rebuild one member's agent card from its LIVE surface (derivation clause): writes the /opt/<name>/specs/agent-card.json (previous kept as a dated .bak), re-stamps server.json where the member ships one, and stages the repo copy in the member's mirror WITHOUT committing. Returns the field-level diff it made.",
-            schema(&[("member", s())], &["member"]),
+            "Rebuild one member's agent card from its LIVE surface (derivation clause): writes the /opt/<name>/specs/agent-card.json (previous kept as a dated .bak), re-stamps server.json where the member ships one, and stages the repo copy in the member's mirror WITHOUT committing. Returns the field-level diff it made. Optional `profiles` ([{name, args}]) names the member's launch profiles for a first profiled regeneration; afterwards the card carries its profiles forward and each regeneration re-fetches every declared launch.",
+            schema(
+                &[
+                    ("member", s()),
+                    (
+                        "profiles",
+                        json!({"type": "array", "items": {"type": "object"}}),
+                    ),
+                ],
+                &["member"],
+            ),
         ),
         (
             "skill_census",

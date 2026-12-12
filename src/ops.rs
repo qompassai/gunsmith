@@ -179,6 +179,66 @@ pub(crate) fn fetch_live(member: &Member) -> Result<client::LiveSurface, Failure
     })
 }
 
+/// Fetch one declared launch profile's live surface: the
+/// card's command (resolved as for the primary launch) under
+/// the profile's own args.
+fn fetch_with_args(member: &Member, args: &[String]) -> Result<client::LiveSurface, Failure> {
+    let (command, _) = card_invocation(member).ok_or_else(|| {
+        Failure::domain(
+            "GUN-NO-INVOCATION",
+            format!("{}'s card carries no invocation facts", member.name),
+        )
+    })?;
+    let command = resolve_invocation_command(member, &command);
+    client::fetch_stdio(&command, args, CLIENT_TIMEOUT).map_err(|e| {
+        Failure::domain(
+            "GUN-LIVE-FAILED",
+            format!("{}: {} ({})", member.name, e.message(), e.kind()),
+        )
+    })
+}
+
+/// The verify diffs for a member whose primary surface has
+/// been fetched: the single-launch field law, or — when the
+/// card declares launch profiles and is not socket-activated —
+/// every declared launch fetched under its own args and
+/// diffed against its own declaration
+/// ([`card::verify_profiles`]).
+pub(crate) fn verify_diffs_for(
+    member: &Member,
+    primary: &client::LiveSurface,
+) -> Result<Vec<card::FieldDiff>, Failure> {
+    let decls = member
+        .card
+        .value
+        .as_ref()
+        .map(card::declared_profiles)
+        .unwrap_or_default();
+    if decls.is_empty() || card_socket(member).is_some() {
+        return Ok(card::verify(member, primary));
+    }
+    let mut surfaces = Vec::new();
+    for d in &decls {
+        let live = if d.args == primary.invoked_args {
+            primary.clone()
+        } else {
+            fetch_with_args(member, &d.args)?
+        };
+        surfaces.push((d.clone(), live));
+    }
+    Ok(card::verify_profiles(member, primary, &surfaces))
+}
+
+/// Fetch a member's primary surface and diff its card against
+/// the live truth (profile-aware; see [`verify_diffs_for`]).
+pub(crate) fn verify_diffs(
+    member: &Member,
+) -> Result<(Vec<card::FieldDiff>, client::LiveSurface), Failure> {
+    let primary = fetch_live(member)?;
+    let diffs = verify_diffs_for(member, &primary)?;
+    Ok((diffs, primary))
+}
+
 pub(crate) fn member_json(m: &Member) -> Value {
     json!({
         "name": m.name,
@@ -267,10 +327,9 @@ pub fn card_verify(cfg: &Config, args: &Value) -> OpResult {
     if interface == "cli" {
         return Ok(cli_surface_report(&member));
     }
-    let live = fetch_live(&member)?;
-    let diffs = card::verify(&member, &live);
+    let (diffs, live) = verify_diffs(&member)?;
     let agree = card::agrees(&diffs);
-    Ok(json!({
+    let mut out = json!({
         "member": name,
         "verdict": if agree { "agree" } else { "disagree" },
         "session": live.session,
@@ -282,7 +341,22 @@ pub fn card_verify(cfg: &Config, args: &Value) -> OpResult {
             "tools": live.tools.iter().map(|t| &t.name).collect::<Vec<_>>(),
         },
         "diffs": diffs.iter().map(|d| d.to_json()).collect::<Vec<_>>(),
-    }))
+    });
+    let decls = member
+        .card
+        .value
+        .as_ref()
+        .map(card::declared_profiles)
+        .unwrap_or_default();
+    if !decls.is_empty() {
+        out["profiles"] = Value::Array(
+            decls
+                .iter()
+                .map(|d| json!({"name": d.name, "declared_tools": d.tools.len()}))
+                .collect(),
+        );
+    }
+    Ok(out)
 }
 
 /// CLI members are never spoken to as servers: their surface
@@ -390,7 +464,68 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
         .unwrap_or_else(|| "unknown".to_string());
     let date = crate::today();
     let generator = format!("gunsmith {}", env!("CARGO_PKG_VERSION"));
-    let new_card = card::build_card(&member, &live, &source_commit, &date, &generator);
+    // Launch profiles: named by the caller (a member's first
+    // profiled regeneration), else re-derived from the card's
+    // existing declarations — the card carries its launches
+    // forward, and each is re-fetched live here.
+    let mut specs: Vec<(String, Vec<String>)> = Vec::new();
+    if let Some(list) = args.get("profiles").and_then(Value::as_array) {
+        for entry in list {
+            let (Some(pname), Some(pargs)) = (
+                entry.get("name").and_then(Value::as_str),
+                entry.get("args").and_then(Value::as_array),
+            ) else {
+                continue;
+            };
+            specs.push((
+                pname.to_string(),
+                pargs
+                    .iter()
+                    .filter_map(Value::as_str)
+                    .map(str::to_string)
+                    .collect(),
+            ));
+        }
+    }
+    if specs.is_empty()
+        && let Some(card) = &member.card.value
+    {
+        specs = card::declared_profiles(card)
+            .into_iter()
+            .map(|d| (d.name, d.args))
+            .collect();
+    }
+    let profile_surfaces: Option<Vec<card::ProfileSurface>> = if specs.is_empty() {
+        None
+    } else {
+        // The card's own invocation is always one of the
+        // declared launches.
+        if !specs.iter().any(|(_, a)| *a == live.invoked_args) {
+            specs.insert(0, ("default".to_string(), live.invoked_args.clone()));
+        }
+        let mut surfaces = Vec::new();
+        for (pname, pargs) in &specs {
+            let surface = if *pargs == live.invoked_args {
+                live.clone()
+            } else {
+                fetch_with_args(&member, pargs)?
+            };
+            surfaces.push(card::ProfileSurface {
+                name: pname.clone(),
+                args: pargs.clone(),
+                surface,
+            });
+        }
+        Some(surfaces)
+    };
+    let new_card = card::build_card(
+        &member,
+        &live,
+        profile_surfaces.as_deref(),
+        &source_commit,
+        &date,
+        &generator,
+    );
 
     // Field-level account of what the regeneration changes.
     let old_declared = member

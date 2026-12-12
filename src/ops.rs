@@ -15,7 +15,7 @@ use crate::client;
 use crate::fleet::{self, Fleet, InstallState, Member};
 use crate::skills;
 
-pub const OWN_TOOLS: [&str; 13] = [
+pub const OWN_TOOLS: [&str; 14] = [
     "fleet_census",
     "fleet_member",
     "card_verify",
@@ -29,6 +29,7 @@ pub const OWN_TOOLS: [&str; 13] = [
     "catalogue_queue",
     "catalogue_enrol",
     "census_export",
+    "card_workflow",
 ];
 
 const CLIENT_TIMEOUT: Duration = Duration::from_secs(20);
@@ -775,6 +776,17 @@ pub fn catalogue_enrol(cfg: &Config, args: &Value) -> OpResult {
     crate::catalogue::enrol(cfg, args)
 }
 
+/// The card-generation workflow (the cardgen core): one
+/// action dispatch behind the `card_workflow` tool, the CLI's
+/// `cardgen` actions, and the card-studio App.
+pub fn card_workflow(cfg: &Config, args: &Value) -> OpResult {
+    crate::cardgen::workflow(cfg, args).map_err(|message| Failure {
+        code: "GUN-CARDGEN",
+        message,
+        is_params: false,
+    })
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -866,3 +878,4 @@ mod tests {
         assert_eq!(expand_home("~/x", None), "~/x");
     }
 }
+

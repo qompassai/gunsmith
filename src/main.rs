@@ -104,6 +104,7 @@ fn main() -> ExitCode {
                 ExitCode::FAILURE
             }
         },
+        Some("cardgen") => cardgen_main(cfg, &rest[1..]),
         Some(cmd) => cli(cfg, cmd, &rest[1..]),
     }
 }
@@ -402,4 +403,77 @@ async fn run(cfg: Config) -> std::io::Result<()> {
         pump.abort();
     }
     guard_result.and(serve_result)
+}
+
+/// The `cardgen` CLI: non-interactive workflow actions plus
+/// the interactive wizard (the TUI surface — a terminal flow
+/// over stdin/stdout; see cardgen::run_wizard).
+fn cardgen_main(cfg: Config, args: &[String]) -> ExitCode {
+    use std::io::Write;
+    let sub = args.first().map(String::as_str).unwrap_or("catalog");
+    let mut kv: std::collections::HashMap<String, String> = std::collections::HashMap::new();
+    let mut i = 1usize;
+    while i < args.len() {
+        if args[i].starts_with("--") && i + 1 < args.len() {
+            kv.insert(args[i][2..].to_string(), args[i + 1].clone());
+            i += 2;
+        } else {
+            i += 1;
+        }
+    }
+    if sub == "wizard" {
+        let draft = kv.get("draft").cloned().unwrap_or_else(|| "wizard".to_string());
+        let out = kv
+            .get("out")
+            .cloned()
+            .unwrap_or_else(|| "agent-card.json".to_string());
+        let date = kv
+            .get("date")
+            .cloned()
+            .unwrap_or_else(|| "2026-12-12".to_string());
+        let stdin = std::io::stdin();
+        let mut input = stdin.lock();
+        let stdout = std::io::stdout();
+        let mut output = stdout.lock();
+        let result = gunsmith::cardgen::run_wizard(
+            &cfg,
+            kv.get("path").map(String::as_str).unwrap_or("blank"),
+            kv.get("arg").map(String::as_str).unwrap_or(""),
+            &draft,
+            std::path::Path::new(&out),
+            &date,
+            &mut input,
+            &mut output,
+        );
+        let _ = output.flush();
+        return match result {
+            Ok(report) => {
+                println!("{}", serde_json::to_string_pretty(&report).unwrap_or_default());
+                ExitCode::SUCCESS
+            }
+            Err(e) => {
+                eprintln!("gunsmith cardgen wizard: {e}");
+                ExitCode::FAILURE
+            }
+        };
+    }
+    let mut payload = serde_json::json!({"action": sub});
+    for key in ["path", "template", "category", "draft", "field", "value", "out", "date"] {
+        if let Some(v) = kv.get(key) {
+            payload[key] = serde_json::json!(v);
+        }
+    }
+    match ops::card_workflow(&cfg, &payload) {
+        Ok(report) => {
+            println!("{}", serde_json::to_string_pretty(&report).unwrap_or_default());
+            ExitCode::SUCCESS
+        }
+        Err(failure) => {
+            eprintln!(
+                "{}",
+                serde_json::json!({"error": {"code": failure.code, "message": failure.message}})
+            );
+            ExitCode::FAILURE
+        }
+    }
 }

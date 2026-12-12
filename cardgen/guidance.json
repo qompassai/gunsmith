@@ -1,0 +1,318 @@
+{
+ "fields": [
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": "Meister"
+    },
+    {
+     "source": "gunsmith card (/opt/gunsmith/specs/agent-card.json)",
+     "value": "Gunsmith"
+    },
+    {
+     "source": "fathom card (/opt/fathom/specs/agent-card.json)",
+     "value": "Fathom"
+    }
+   ],
+   "field": "name",
+   "practice": "Use the server's own title exactly as server.json's title states it; the join invariant requires card name == server.json title. Capitalise the product name, never a person's name.",
+   "standard": "A2A v1.0: `name` is a REQUIRED string \u2014 the agent's human-readable name.",
+   "title": "Card name \u2014 the server's display title."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": "Qompass AI's SFW game maker: an MCP server (stdio transport, rmcp, MCP modern era 2026-07-28) holding authoring and project state for SFW games \u2014 scaffolding, cast and canon, systems and narrative authoring, asset routing, playtest, and release handoff \u2014 with a live lane gate that refuses NSFW and unclassified input before any authoring. This card is a discovery record and capability manifest for catalogues, registries, and client-config generators; Meister does not expose an A2A endpoint."
+    },
+    {
+     "source": "bespoke card (/opt/bespoke/specs/agent-card.json)",
+     "value": "Bespoke \u2014 the NTRanch fleet skill/agent-card manager: censuses the NTRanch-side /opt members, verifies agent cards against live tools/list, regenerates cards from the live surface, censuses the NSFW-side skill corpus, and carries the nanolize trim surface (skill_trim / tree_trim)."
+    }
+   ],
+   "field": "description",
+   "practice": "State what the server does today, from its real tool surface \u2014 never aspirational capabilities (agent-cards skill \u00a74). One paragraph; say the transport and implementation if they define the server.",
+   "standard": "A2A v1.0: `description` is a REQUIRED string describing the agent's capabilities.",
+   "title": "One-paragraph statement of what the server does."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": "0.7.0"
+    },
+    {
+     "source": "gunsmith card (/opt/gunsmith/specs/agent-card.json)",
+     "value": "0.6.0"
+    },
+    {
+     "source": "mesmer card (/opt/mesmer/specs/agent-card.json)",
+     "value": "0.2.0"
+    }
+   ],
+   "field": "version",
+   "practice": "The version of record is the published artifact / installed binary's version report \u2014 never copied from a stale server.json or Cargo.toml without checking which artifact is the truth (agent-cards skill \u00a75). Card version == server.json version (join invariant).",
+   "standard": "A2A v1.0: `version` is a REQUIRED string \u2014 the AGENT's version, unrelated to the protocol version. Do not put a protocol version here.",
+   "title": "The server's own version."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": "Qompass AI"
+    },
+    {
+     "source": "mesmer card (/opt/mesmer/specs/agent-card.json)",
+     "value": "NTRanch"
+    }
+   ],
+   "field": "provider.organization",
+   "practice": "The studio name only \u2014 `Qompass AI` or `Nice Thoughts Ranch` \u2014 never a personal name (D-489).",
+   "standard": "A2A v1.0: `provider` is an AgentProvider object; `organization` is its REQUIRED string when provider is present.",
+   "title": "The studio that provides the server."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": "https://qompass.ai"
+    },
+    {
+     "source": "mesmer card (/opt/mesmer/specs/agent-card.json)",
+     "value": "https://github.com/NTRanch"
+    }
+   ],
+   "field": "provider.url",
+   "practice": "The studio's canonical site root. \u00a79-extended comparison set: provider carries BOTH organization and url \u2014 a provider without url is incomplete under the fleet profile.",
+   "standard": "A2A v1.0: AgentProvider.url is a URL string for the provider's website.",
+   "title": "The provider's canonical web URL."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": "https://github.com/qompassai/meister"
+    },
+    {
+     "source": "fathom card (/opt/fathom/specs/agent-card.json)",
+     "value": "https://github.com/qompassai/fathom"
+    }
+   ],
+   "field": "documentationUrl",
+   "practice": "Point at the server's own repo or docs home \u2014 the place a client author would actually read. \u00a79-extended field: emit it on every new card.",
+   "standard": "A2A v1.0: `documentationUrl` is an optional URL string for the agent's documentation.",
+   "title": "Where the server's documentation lives."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": "/opt/meister/bin/meister"
+    },
+    {
+     "source": "mesmer card (/opt/mesmer/specs/agent-card.json)",
+     "value": "/opt/mesmer/bin/mesmer"
+    }
+   ],
+   "field": "url",
+   "practice": "Under the fleet's MCP-over-stdio custom binding, the card-level url carries the stdio command exactly as clients invoke it \u2014 the same value as supportedInterfaces[0].url and the extension's invocation.command (the binding's defined semantics). For a socket-activated server it is the unix:// socket URL.",
+   "standard": "A2A v1.0: `url` is the agent's primary endpoint URL; under a custom protocolBinding its meaning is the binding's to define (fleet profile \u00a71).",
+   "title": "The card-level primary URL for the agent."
+  },
+  {
+   "examples": [
+    {
+     "source": "gunsmith card (/opt/gunsmith/specs/agent-card.json)",
+     "value": "/opt/gunsmith/bin/gunsmith"
+    },
+    {
+     "source": "phlow card (/opt/phlow/specs/agent-card.json)",
+     "value": "/opt/phlow/bin/phlow"
+    }
+   ],
+   "field": "interface.command",
+   "practice": "Exactly as clients invoke it today \u2014 check diver's declared_servers.lua / client configs, do not guess a path. The join invariant requires interface url == invocation.command.",
+   "standard": "A2A v1.0: supportedInterfaces is REQUIRED with >= 1 entry; each entry's url is the endpoint for its protocolBinding.",
+   "title": "The invocation command (supportedInterfaces[0].url + invocation.command)."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": "https://qompass.ai/extensions/mcp-interface/v1"
+    },
+    {
+     "source": "mesmer card (/opt/mesmer/specs/agent-card.json)",
+     "value": "https://qompass.ai/extensions/mcp-interface/v1"
+    }
+   ],
+   "field": "interface.protocolBinding",
+   "practice": "Fleet stdio servers use https://qompass.ai/extensions/mcp-interface/v1 \u2014 never claim a core A2A binding (JSONRPC/GRPC/HTTP+JSON) that does not exist. Socket-activated servers use urn:ntranch:mcp-interface:socket-activated:v1. A breaking change to a binding MUST mint a new URI version.",
+   "standard": "A2A v1.0: protocolBinding names the transport protocol for the interface; custom bindings are declared by URI, the spec's own route for custom transports.",
+   "title": "The transport binding URI."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": "1.0"
+    }
+   ],
+   "field": "interface.protocolVersion",
+   "practice": "Major.Minor only \u2014 \"1.0\" for the fleet binding. Patch numbers MUST NOT appear in protocolVersion.",
+   "standard": "A2A v1.0: protocolVersion is the version of the named binding, in Major.Minor form.",
+   "title": "The binding's protocol version."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": "meister-surface"
+    },
+    {
+     "source": "fathom card (/opt/fathom/specs/agent-card.json)",
+     "value": "core-spine"
+    }
+   ],
+   "field": "skills.id",
+   "practice": "Kebab-case, stable across regenerations; one skill per tool group is the fleet convention. Gunsmith's build_card preserves existing group ids for surviving tools.",
+   "standard": "A2A v1.0: each AgentSkill REQUIRES id, name, description, and tags.",
+   "title": "A skill group's stable identifier."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": "meister surface"
+    },
+    {
+     "source": "fathom card (/opt/fathom/specs/agent-card.json)",
+     "value": "Core evidence spine (default profile: core)"
+    }
+   ],
+   "field": "skills.name",
+   "practice": "Short human name for the tool group, in the group's own terms.",
+   "standard": "A2A v1.0: AgentSkill.name is a REQUIRED human-readable string.",
+   "title": "A skill group's display name."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": "meister_canon_check: Run the canon census over a project: every claim recomputed from its source artifact and SHA-256 (D-713); any unverified claim fails the census closed with the full census in the error body; meister_lane_check: Run the lane gate over a candidate record envelope and return its verdict (allow, or refuse with the typed lane code); meister_project_inspect: Inspect one project record: engine shell, metadata, lane stamps, and cast and canon counts computed from the record set; meister_project_list: List projects, bounded: limit defaults to 25, maximum 100, with a continuation cursor (meister_canon_check, meister_lane_check, meister_project_inspect, meister_project_list)."
+    },
+    {
+     "source": "gunsmith card (/opt/gunsmith/specs/agent-card.json)",
+     "value": "Fleet census, card verification and regeneration, skill census and verification, drift reporting (card_regenerate, card_verify, drift_report, fleet_census, skill_census, skill_verify)."
+    }
+   ],
+   "field": "skills.description",
+   "practice": "State what the group does and name its tools in parentheses \u2014 gunsmith's generated form is `Prose (tool_a, tool_b).` Descriptions state real capabilities only.",
+   "standard": "A2A v1.0: AgentSkill.description is a REQUIRED string describing the skill.",
+   "title": "What the tool group does, with its tools named."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": [
+      "mcp"
+     ]
+    },
+    {
+     "source": "fathom card (/opt/fathom/specs/agent-card.json)",
+     "value": [
+      "mcp"
+     ]
+    }
+   ],
+   "field": "skills.tags",
+   "practice": "Every fleet skill carries at least `mcp`; add the category tag and group-specific tags sparingly \u2014 tags are discovery surface, not decoration.",
+   "standard": "A2A v1.0: AgentSkill.tags is a REQUIRED array of strings (keywords for discovery).",
+   "title": "Discovery tags for the group."
+  },
+  {
+   "examples": [],
+   "examples_note": "No fleet card carries skills.examples yet \u2014 the field is new with the \u00a79 extended set; the audit of record found zero examples in all 50 cards. The first examples are written by this workflow under the practice rule above. No example is shown here because none exists to copy; inventing one is exactly what the traceability gate forbids.",
+   "field": "skills.examples",
+   "practice": "\u00a79 rule: hand-write one real example per skill that maps to an actual user intent, naming a tool that exists on the server; skills with no user-intent mapping get none \u2014 no boilerplate.",
+   "standard": "A2A v1.0: AgentSkill.examples is an optional array of example prompts/utterances for the skill.",
+   "title": "Worked examples of asking for this group (\u00a79)."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": [
+      "application/json"
+     ]
+    },
+    {
+     "source": "bespoke card (/opt/bespoke/specs/agent-card.json)",
+     "value": [
+      "application/json"
+     ]
+    }
+   ],
+   "field": "defaultInputModes",
+   "practice": "Fleet profile: [\"application/json\"] unless the server genuinely takes another mode.",
+   "standard": "A2A v1.0: defaultInputModes is a REQUIRED array of MIME type strings.",
+   "title": "Input MIME types the server accepts."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": [
+      "application/json"
+     ]
+    },
+    {
+     "source": "gunsmith card (/opt/gunsmith/specs/agent-card.json)",
+     "value": [
+      "application/json"
+     ]
+    }
+   ],
+   "field": "defaultOutputModes",
+   "practice": "Fleet profile: [\"application/json\"] unless the server genuinely produces another mode.",
+   "standard": "A2A v1.0: defaultOutputModes is a REQUIRED array of MIME type strings.",
+   "title": "Output MIME types the server produces."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": "ai.qompass/meister"
+    },
+    {
+     "source": "mesmer card (/opt/mesmer/specs/agent-card.json)",
+     "value": "io.github.NTRanch/mesmer"
+    }
+   ],
+   "field": "capabilities",
+   "practice": "streaming and pushNotifications are false unless the server genuinely supports the A2A features they name. stateTransitionHistory does not exist in v1.0 \u2014 never emit it (its presence fails validation). The extensions[] entry mirrors the interface binding and carries invocation facts (implementation rmcp, registryName == server.json name).",
+   "standard": "A2A v1.0: capabilities is REQUIRED; its extensions[] entries declare protocol extensions with uri/required/params.",
+   "title": "Capability booleans and the MCP extension entry."
+  },
+  {
+   "examples": [
+    {
+     "source": "meister card (/opt/meister/specs/agent-card.json)",
+     "value": "ai.qompass/meister"
+    },
+    {
+     "source": "gunsmith card (/opt/gunsmith/specs/agent-card.json)",
+     "value": "ai.qompass/gunsmith"
+    }
+   ],
+   "field": "registryName",
+   "practice": "Exactly the server's server.json `name` \u2014 ai.qompass/<server> or io.github.NTRanch/<server>. The join invariant requires extension params.registryName == server.json name.",
+   "standard": "Fleet profile \u00a72: the capabilities.extensions[] entry for the MCP binding carries params.registryName naming the server in its registry.",
+   "title": "The server's registry name (extension params)."
+  }
+ ],
+ "source_note": "Practice notes derive from the estate agent-cards skill (local-agent-cards) and gunsmith's generator conventions; standard notes state the A2A v1.0 (v1.0.1) Agent Card shape; every example is copied from the named real card \u2014 none invented.",
+ "version": 1
+}

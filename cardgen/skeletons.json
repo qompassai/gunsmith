@@ -1,0 +1,587 @@
+{
+ "skeletons": [
+  {
+   "category": "app",
+   "default_tags": [
+    "mcp",
+    "app"
+   ],
+   "label": "Applications",
+   "provenance": {
+    "basis": "skill-group shapes copied from the named real cards where read; otherwise the fleet-profile single-surface shape, with the category's filed servers named",
+    "cards_read": [
+     "meister"
+    ],
+    "servers_filed": [
+     "ardor",
+     "broadside",
+     "meister",
+     "slipway",
+     "theodolite",
+     "torogao",
+     "wannier"
+    ]
+   },
+   "provider_organizations": [
+    "NTRanch",
+    "Qompass AI"
+   ],
+   "skill_groups": [
+    {
+     "description_template": "meister_canon_check: Run the canon census over a project: every claim recomputed from its source artifact and SHA-256 (D-713); any unverified claim fails the census closed with the full census in the error body; meister_lane_check: Run the lane gate over a candidate record envelope and return its verdict (allow, or refuse with the typed lane code); meister_project_inspect: Inspect one project record: engine shell, metadata, lane stamps, and cast and canon counts computed from the record set; meister_project_list: List projects, bounded: limit defaults to 25, maximum 100, with a continuation cursor (meister_canon_check, meister_lane_check, meister_project_inspect, meister_project_list).",
+     "examples": [],
+     "id": "meister-surface",
+     "name": "meister surface",
+     "tags": [
+      "mcp"
+     ]
+    }
+   ],
+   "subcategories": [
+    "web-app",
+    "game-app",
+    "mobile-app"
+   ]
+  },
+  {
+   "category": "animation",
+   "default_tags": [
+    "mcp",
+    "animation"
+   ],
+   "label": "Animation",
+   "provenance": {
+    "basis": "skill-group shapes copied from the named real cards where read; otherwise the fleet-profile single-surface shape, with the category's filed servers named",
+    "cards_read": [],
+    "servers_filed": [
+     "blender-gate",
+     "lumen",
+     "lumen",
+     "spina",
+     "tessitura",
+     "torogao"
+    ]
+   },
+   "provider_organizations": [
+    "NTRanch",
+    "Qompass AI"
+   ],
+   "skill_groups": [
+    {
+     "description_template": "Tools: <the Animation tools this server exposes, named in parentheses>.",
+     "examples": [],
+     "id": "animation-surface",
+     "name": "Animation surface",
+     "tags": [
+      "mcp",
+      "animation"
+     ]
+    }
+   ],
+   "subcategories": [
+    "3d",
+    "2d"
+   ]
+  },
+  {
+   "category": "research",
+   "default_tags": [
+    "mcp",
+    "research"
+   ],
+   "label": "Research",
+   "provenance": {
+    "basis": "skill-group shapes copied from the named real cards where read; otherwise the fleet-profile single-surface shape, with the category's filed servers named",
+    "cards_read": [],
+    "servers_filed": [
+     "bloch",
+     "buccaneer",
+     "eigenstyle",
+     "lupin",
+     "phaedrus",
+     "phaedrus"
+    ]
+   },
+   "provider_organizations": [
+    "Qompass AI"
+   ],
+   "skill_groups": [
+    {
+     "description_template": "Tools: <the Research tools this server exposes, named in parentheses>.",
+     "examples": [],
+     "id": "research-surface",
+     "name": "Research surface",
+     "tags": [
+      "mcp",
+      "research"
+     ]
+    }
+   ],
+   "subcategories": [
+    "literature",
+    "poster",
+    "opportunity",
+    "security"
+   ]
+  },
+  {
+   "category": "media",
+   "default_tags": [
+    "mcp",
+    "media"
+   ],
+   "label": "Media",
+   "provenance": {
+    "basis": "skill-group shapes copied from the named real cards where read; otherwise the fleet-profile single-surface shape, with the category's filed servers named",
+    "cards_read": [],
+    "servers_filed": [
+     "cartone",
+     "cartone",
+     "duenna",
+     "eigenstyle",
+     "neemu",
+     "sam3rs",
+     "torori",
+     "torori",
+     "yomitori"
+    ]
+   },
+   "provider_organizations": [
+    "NTRanch",
+    "Nice Thoughts Ranch",
+    "Qompass AI"
+   ],
+   "skill_groups": [
+    {
+     "description_template": "Tools: <the Media tools this server exposes, named in parentheses>.",
+     "examples": [],
+     "id": "media-surface",
+     "name": "Media surface",
+     "tags": [
+      "mcp",
+      "media"
+     ]
+    }
+   ],
+   "subcategories": [
+    "audio",
+    "voice",
+    "image",
+    "video",
+    "ocr"
+   ]
+  },
+  {
+   "category": "games",
+   "default_tags": [
+    "mcp",
+    "games"
+   ],
+   "label": "Game Production",
+   "provenance": {
+    "basis": "skill-group shapes copied from the named real cards where read; otherwise the fleet-profile single-surface shape, with the category's filed servers named",
+    "cards_read": [
+     "meister"
+    ],
+    "servers_filed": [
+     "ardor",
+     "blender-gate",
+     "boudoir",
+     "itchpack",
+     "lumen",
+     "meister",
+     "slipway",
+     "tackle",
+     "tessitura",
+     "torogao",
+     "wannier"
+    ]
+   },
+   "provider_organizations": [
+    "NTRanch",
+    "Qompass AI"
+   ],
+   "skill_groups": [
+    {
+     "description_template": "meister_canon_check: Run the canon census over a project: every claim recomputed from its source artifact and SHA-256 (D-713); any unverified claim fails the census closed with the full census in the error body; meister_lane_check: Run the lane gate over a candidate record envelope and return its verdict (allow, or refuse with the typed lane code); meister_project_inspect: Inspect one project record: engine shell, metadata, lane stamps, and cast and canon counts computed from the record set; meister_project_list: List projects, bounded: limit defaults to 25, maximum 100, with a continuation cursor (meister_canon_check, meister_lane_check, meister_project_inspect, meister_project_list).",
+     "examples": [],
+     "id": "meister-surface",
+     "name": "meister surface",
+     "tags": [
+      "mcp"
+     ]
+    }
+   ],
+   "subcategories": [
+    "making",
+    "assets",
+    "publishing"
+   ]
+  },
+  {
+   "category": "models",
+   "default_tags": [
+    "mcp",
+    "models"
+   ],
+   "label": "Models & AI",
+   "provenance": {
+    "basis": "skill-group shapes copied from the named real cards where read; otherwise the fleet-profile single-surface shape, with the category's filed servers named",
+    "cards_read": [],
+    "servers_filed": [
+     "cartone",
+     "gguf-radar",
+     "model-gate",
+     "netorare",
+     "rose",
+     "twilight",
+     "twilight"
+    ]
+   },
+   "provider_organizations": [
+    "NTRanch",
+    "Qompass AI"
+   ],
+   "skill_groups": [
+    {
+     "description_template": "Tools: <the Models & AI tools this server exposes, named in parentheses>.",
+     "examples": [],
+     "id": "models-surface",
+     "name": "Models & AI surface",
+     "tags": [
+      "mcp",
+      "models"
+     ]
+    }
+   ],
+   "subcategories": [
+    "serving",
+    "training",
+    "generation",
+    "intake"
+   ]
+  },
+  {
+   "category": "engineering",
+   "default_tags": [
+    "mcp",
+    "engineering"
+   ],
+   "label": "Engineering & Infrastructure",
+   "provenance": {
+    "basis": "skill-group shapes copied from the named real cards where read; otherwise the fleet-profile single-surface shape, with the category's filed servers named",
+    "cards_read": [],
+    "servers_filed": [
+     "ache",
+     "bacchetta",
+     "broadside",
+     "bunker",
+     "ghost",
+     "maglia",
+     "maglia",
+     "qudit",
+     "qxet",
+     "rose",
+     "signet",
+     "sinfonia",
+     "slipway",
+     "vongola"
+    ]
+   },
+   "provider_organizations": [
+    "NTRanch",
+    "Qompass AI"
+   ],
+   "skill_groups": [
+    {
+     "description_template": "Tools: <the Engineering & Infrastructure tools this server exposes, named in parentheses>.",
+     "examples": [],
+     "id": "engineering-surface",
+     "name": "Engineering & Infrastructure surface",
+     "tags": [
+      "mcp",
+      "engineering"
+     ]
+    }
+   ],
+   "subcategories": [
+    "network",
+    "security",
+    "storage",
+    "compute",
+    "hardware",
+    "build-deploy"
+   ]
+  },
+  {
+   "category": "agents",
+   "default_tags": [
+    "mcp",
+    "agents"
+   ],
+   "label": "Agents & MCP Tooling",
+   "provenance": {
+    "basis": "skill-group shapes copied from the named real cards where read; otherwise the fleet-profile single-surface shape, with the category's filed servers named",
+    "cards_read": [
+     "bespoke",
+     "gunsmith",
+     "phlow"
+    ],
+    "servers_filed": [
+     "beckett",
+     "bespoke",
+     "bloch",
+     "gunsmith",
+     "lua-scip",
+     "moonwalk",
+     "phlow",
+     "pratique",
+     "theodolite"
+    ]
+   },
+   "provider_organizations": [
+    "Qompass AI"
+   ],
+   "skill_groups": [
+    {
+     "description_template": "card_regenerate: Rebuild one member's agent card from its LIVE surface (card_regenerate, card_verify, drift_report, fleet_census, skill_census, skill_trim, skill_verify, tree_trim).",
+     "examples": [],
+     "id": "bespoke-surface",
+     "name": "bespoke surface",
+     "tags": [
+      "mcp"
+     ]
+    },
+    {
+     "description_template": "Fleet census, card verification and regeneration, skill census and verification, drift reporting (card_regenerate, card_verify, drift_report, fleet_census, skill_census, skill_verify).",
+     "examples": [],
+     "id": "gunsmith-surface",
+     "name": "Gunsmith surface",
+     "tags": [
+      "mcp"
+     ]
+    },
+    {
+     "description_template": "Run bounded planner-coder-reviewer workflows against the shared runtime and read their state (flow_run, flow_status).",
+     "examples": [],
+     "id": "agent-workflows",
+     "name": "Agent workflows",
+     "tags": [
+      "mcp"
+     ]
+    },
+    {
+     "description_template": "Run the operator-approved checks configured for a workflow and read their verdicts (flow_check).",
+     "examples": [],
+     "id": "operator-checks",
+     "name": "Operator checks",
+     "tags": [
+      "mcp"
+     ]
+    },
+    {
+     "description_template": "Publish, focus, align, and decide on the joint-attention coordination board shared by concurrent agents (flow_attention_alignment, flow_attention_decide, flow_attention_focus, flow_attention_publish).",
+     "examples": [],
+     "id": "joint-attention",
+     "name": "Joint attention",
+     "tags": [
+      "mcp"
+     ]
+    }
+   ],
+   "subcategories": [
+    "workflows",
+    "fleet",
+    "memory",
+    "code",
+    "rules"
+   ]
+  },
+  {
+   "category": "re",
+   "default_tags": [
+    "mcp",
+    "re"
+   ],
+   "label": "Reverse Engineering",
+   "provenance": {
+    "basis": "skill-group shapes copied from the named real cards where read; otherwise the fleet-profile single-surface shape, with the category's filed servers named",
+    "cards_read": [
+     "fathom"
+    ],
+    "servers_filed": [
+     "blender-gate",
+     "fathom",
+     "neemu",
+     "seahawk",
+     "tackle",
+     "yomitori"
+    ]
+   },
+   "provider_organizations": [
+    "NTRanch",
+    "Nice Thoughts Ranch",
+    "Qompass AI"
+   ],
+   "skill_groups": [
+    {
+     "description_template": "Served by every launch; a default launch (build_reconstruction_obligation_ledger, compare_artifacts, delete_reconstruction_proof, export_evidence_bundle, scan_serve_verdict, session_info, spec_record, verify_evidence_bundle, verify_reconstruction_proof).",
+     "examples": [],
+     "id": "core-spine",
+     "name": "Core evidence spine (default profile: core)",
+     "tags": [
+      "mcp"
+     ]
+    },
+    {
+     "description_template": "intake_cue_translation: Emit the fathom -> ardor translation cue (fathom-translation-cue/1) for a completed extraction: re-reads the extraction manifest, gates the named line (status OK + extract_rc 0, the \u00a73 sentence CLEARED of record, the placed tree present), fingerprints the placed tree, and writes the cue into the ardor cue spool; idempotent, and a differing cue at the same spool name is a CUE_CONFLICT refusal, never an overwrite; intake_declare: Build a corpus declaration (corpus-declaration/1: path + sha256 per item, provenance, named consumer) over a directory under a target root; the declaration is the scope every intake run answers to, and is written to `out` or to the server state's content-addressed declaration store; intake_preflight: Provision and verify the intake sandbox: host primitives, user namespaces, and the locked tool closure realised offline with sandbox-fallback pinned false; any failure is a named refusal and nothing runs; intake_screen: Run the screening pipeline over a declaration: hash-verified intake, the model gates of record, and sandboxed listing plus budgeted extraction into quarantine; per-item SCREEN_* verdicts, fail-closed, with the run record retained under the server state dir; intake_verify_declaration: Verify a declaration against the filesystem without screening: per item present / hash-ok / mismatch / missing; scan_gguf_artifact: Run the GGUF intake gate (the pinned gguf-radar) over one artefact: a fail-closed PASS / SUSPICIOUS / FAIL / ERROR verdict with the gate's per-file report; static analysis only, the artefact is never loaded; scan_model_artifact: Run the model-artefact intake gate (model_gate (intake_cue_translation, intake_declare, intake_preflight, intake_screen, intake_verify_declaration, scan_gguf_artifact, scan_model_artifact).",
+     "examples": [],
+     "id": "fathom-surface",
+     "name": "fathom surface",
+     "tags": [
+      "mcp"
+     ]
+    }
+   ],
+   "subcategories": [
+    "extraction",
+    "engines"
+   ]
+  },
+  {
+   "category": "verification",
+   "default_tags": [
+    "mcp",
+    "verification"
+   ],
+   "label": "Verification & Gates",
+   "provenance": {
+    "basis": "skill-group shapes copied from the named real cards where read; otherwise the fleet-profile single-surface shape, with the category's filed servers named",
+    "cards_read": [
+     "bespoke",
+     "gunsmith"
+    ],
+    "servers_filed": [
+     "bespoke",
+     "duenna",
+     "gguf-radar",
+     "gunsmith",
+     "model-gate"
+    ]
+   },
+   "provider_organizations": [
+    "NTRanch",
+    "Qompass AI"
+   ],
+   "skill_groups": [
+    {
+     "description_template": "card_regenerate: Rebuild one member's agent card from its LIVE surface (card_regenerate, card_verify, drift_report, fleet_census, skill_census, skill_trim, skill_verify, tree_trim).",
+     "examples": [],
+     "id": "bespoke-surface",
+     "name": "bespoke surface",
+     "tags": [
+      "mcp"
+     ]
+    },
+    {
+     "description_template": "Fleet census, card verification and regeneration, skill census and verification, drift reporting (card_regenerate, card_verify, drift_report, fleet_census, skill_census, skill_verify).",
+     "examples": [],
+     "id": "gunsmith-surface",
+     "name": "Gunsmith surface",
+     "tags": [
+      "mcp"
+     ]
+    }
+   ],
+   "subcategories": [
+    "intake",
+    "classification",
+    "fleet-verify"
+   ]
+  },
+  {
+   "category": "operations",
+   "default_tags": [
+    "mcp",
+    "operations"
+   ],
+   "label": "Operations & Field",
+   "provenance": {
+    "basis": "skill-group shapes copied from the named real cards where read; otherwise the fleet-profile single-surface shape, with the category's filed servers named",
+    "cards_read": [],
+    "servers_filed": [
+     "bacchetta",
+     "ontrack",
+     "qonfig"
+    ]
+   },
+   "provider_organizations": [
+    "Qompass AI"
+   ],
+   "skill_groups": [
+    {
+     "description_template": "Tools: <the Operations & Field tools this server exposes, named in parentheses>.",
+     "examples": [],
+     "id": "operations-surface",
+     "name": "Operations & Field surface",
+     "tags": [
+      "mcp",
+      "operations"
+     ]
+    }
+   ],
+   "subcategories": [
+    "routes",
+    "provisioning",
+    "config"
+   ]
+  },
+  {
+   "category": "nsfw",
+   "default_tags": [
+    "mcp",
+    "nsfw"
+   ],
+   "label": "NSFW (NTRanch)",
+   "provenance": {
+    "basis": "skill-group shapes copied from the named real cards where read; otherwise the fleet-profile single-surface shape, with the category's filed servers named",
+    "cards_read": [
+     "mesmer"
+    ],
+    "servers_filed": [
+     "ache",
+     "ardor",
+     "boudoir",
+     "mesmer",
+     "neemu",
+     "netorare",
+     "torori"
+    ]
+   },
+   "provider_organizations": [
+    "NTRanch"
+   ],
+   "skill_groups": [
+    {
+     "description_template": "canon_show: The closed effect taxonomy with evidence grades, bounds, grants, and encoding parameters; composite_deliver: Deliver one composite inside an active session: up to four layered theme packs in named roles (exactly one bed, at most one subliminal, at most one visual), judged once as a single delivery \u2014 one verdict, one disclosure record carrying every layer's full payload, one unit of the session cadence; consent_profile_amend: Amend a profile; consent_profile_create: Create a consent profile and open a session (the consent act; alert state only); consent_profile_get: A consent profile and its derived envelope; consent_revoke: Total revocation from any state: closes the session, deletes the profile, and records revocation; engagement_respond: Record the engagement trigger's listener fields on the active session: name, listen count, desired conditioning depth (1-10, judged against the profile ceiling), and optionally enjoyment plus 18+ and sex attestations; envelope_check: Preview the typed request against an active session, including its remaining cadence; playlist_create: Author a playlist on a consent profile: an ordered chain of entries, each played as a full session, with typed compounding (builds_on names strictly earlier entries; declared depth targets never decrease and step by at most canon's bound) and a declared end state the entries must actually reach; playlist_show: Show one stored playlist on a profile \u2014 its entries, compounding declarations, and end state \u2014 plus its run state (position and phase) when a run is active; playlist_start: Start a run of a stored playlist: every entry is judged fresh against the profile as it now stands, the run is disclosed, and entry 0's session opens (its handle is returned); session_close: Close one session by handle; session_open: Open a session on an existing consent profile and return its session handle; theme_pack_deliver: Deliver one theme pack inside an active session: the gate judges the pack's classes, grants, subliminal layer, and intensity bound, and the complete payload is written to the disclosure log before it is returned; theme_pack_show: Production theme packs: classes, terms, affirmation-set metadata, and each pack's full disclosure payload (canon_show, composite_deliver, consent_profile_amend, consent_profile_create, consent_profile_get, consent_revoke, engagement_respond, envelope_check, playlist_create, playlist_show, playlist_start, session_close, session_open, theme_pack_deliver, theme_pack_show).",
+     "examples": [],
+     "id": "mesmer-surface",
+     "name": "mesmer surface",
+     "tags": [
+      "mcp"
+     ]
+    }
+   ],
+   "subcategories": [
+    "making",
+    "templates",
+    "hypnosis",
+    "models",
+    "media",
+    "haptics"
+   ]
+  }
+ ],
+ "taxonomy_source": "mcp category selector catalog.json (vendored as cardgen/catalog.json); supersedes this filing on its landing",
+ "version": 1
+}

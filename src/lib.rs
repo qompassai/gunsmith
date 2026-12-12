@@ -16,6 +16,7 @@
 
 pub mod app;
 pub mod card;
+pub mod cardgen;
 pub mod catalogue;
 pub mod client;
 pub mod events;

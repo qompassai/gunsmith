@@ -1,0 +1,1289 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "app",
+      "label": "Applications",
+      "children": [
+        {
+          "id": "web-app",
+          "label": "Web App"
+        },
+        {
+          "id": "game-app",
+          "label": "Game App"
+        },
+        {
+          "id": "mobile-app",
+          "label": "Mobile App"
+        }
+      ]
+    },
+    {
+      "id": "animation",
+      "label": "Animation",
+      "children": [
+        {
+          "id": "3d",
+          "label": "3D"
+        },
+        {
+          "id": "2d",
+          "label": "2D"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "children": [
+        {
+          "id": "literature",
+          "label": "Literature & Papers"
+        },
+        {
+          "id": "poster",
+          "label": "Posters & Manuscripts"
+        },
+        {
+          "id": "opportunity",
+          "label": "Opportunity"
+        },
+        {
+          "id": "security",
+          "label": "Security Research"
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "label": "Media",
+      "children": [
+        {
+          "id": "audio",
+          "label": "Audio & Sound"
+        },
+        {
+          "id": "voice",
+          "label": "Voice"
+        },
+        {
+          "id": "image",
+          "label": "Image & Vision"
+        },
+        {
+          "id": "video",
+          "label": "Video"
+        },
+        {
+          "id": "ocr",
+          "label": "OCR & Text"
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "label": "Game Production",
+      "children": [
+        {
+          "id": "making",
+          "label": "Making"
+        },
+        {
+          "id": "assets",
+          "label": "Assets"
+        },
+        {
+          "id": "publishing",
+          "label": "Publishing"
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "label": "Models & AI",
+      "children": [
+        {
+          "id": "serving",
+          "label": "Serving"
+        },
+        {
+          "id": "training",
+          "label": "Training & Alignment"
+        },
+        {
+          "id": "generation",
+          "label": "Generation"
+        },
+        {
+          "id": "intake",
+          "label": "Intake Gates"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "label": "Engineering & Infrastructure",
+      "children": [
+        {
+          "id": "network",
+          "label": "Network"
+        },
+        {
+          "id": "security",
+          "label": "Security & PQ"
+        },
+        {
+          "id": "storage",
+          "label": "Storage & Cache"
+        },
+        {
+          "id": "compute",
+          "label": "Compute"
+        },
+        {
+          "id": "hardware",
+          "label": "Hardware"
+        },
+        {
+          "id": "build-deploy",
+          "label": "Build & Deploy"
+        }
+      ]
+    },
+    {
+      "id": "agents",
+      "label": "Agents & MCP Tooling",
+      "children": [
+        {
+          "id": "workflows",
+          "label": "Workflows"
+        },
+        {
+          "id": "fleet",
+          "label": "Fleet Management"
+        },
+        {
+          "id": "memory",
+          "label": "Memory"
+        },
+        {
+          "id": "code",
+          "label": "Code Intelligence"
+        },
+        {
+          "id": "rules",
+          "label": "Rules & Gates"
+        }
+      ]
+    },
+    {
+      "id": "re",
+      "label": "Reverse Engineering",
+      "children": [
+        {
+          "id": "extraction",
+          "label": "Extraction"
+        },
+        {
+          "id": "engines",
+          "label": "Engine Bridges"
+        }
+      ]
+    },
+    {
+      "id": "verification",
+      "label": "Verification & Gates",
+      "children": [
+        {
+          "id": "intake",
+          "label": "Intake"
+        },
+        {
+          "id": "classification",
+          "label": "Classification"
+        },
+        {
+          "id": "fleet-verify",
+          "label": "Fleet Verify"
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "label": "Operations & Field",
+      "children": [
+        {
+          "id": "routes",
+          "label": "Routes"
+        },
+        {
+          "id": "provisioning",
+          "label": "Provisioning"
+        },
+        {
+          "id": "config",
+          "label": "Configuration"
+        }
+      ]
+    },
+    {
+      "id": "nsfw",
+      "label": "NSFW (NTRanch)",
+      "children": [
+        {
+          "id": "making",
+          "label": "Making"
+        },
+        {
+          "id": "templates",
+          "label": "Templates"
+        },
+        {
+          "id": "hypnosis",
+          "label": "Hypnosis"
+        },
+        {
+          "id": "models",
+          "label": "Models"
+        },
+        {
+          "id": "media",
+          "label": "Media"
+        },
+        {
+          "id": "haptics",
+          "label": "Haptics"
+        }
+      ]
+    }
+  ],
+  "servers": [
+    {
+      "id": "ache",
+      "title": "Ache",
+      "registry": "io.github.NTRanch/ache",
+      "provider": "NTRanch",
+      "description": "ache: a unified haptics MCP server: Lovense + Buttplug.io behind one surface, gated by decide()",
+      "command": "/opt/ache/bin/ache",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "engineering",
+          "hardware"
+        ],
+        [
+          "nsfw",
+          "haptics"
+        ]
+      ]
+    },
+    {
+      "id": "ardor",
+      "title": "Ardor",
+      "registry": "io.github.NTRanch/ardor",
+      "provider": "NTRanch",
+      "description": "NTRanch maker MCP: authoring, safety gates, playtest QA and release handoffs for adult games/apps.",
+      "command": "/opt/ardor/bin/ardor",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "app",
+          "game-app"
+        ],
+        [
+          "games",
+          "making"
+        ],
+        [
+          "nsfw",
+          "making"
+        ]
+      ]
+    },
+    {
+      "id": "bacchetta",
+      "title": "Bacchetta",
+      "registry": "ai.qompass/bacchetta",
+      "provider": "Qompass AI",
+      "description": "Remote device provisioning MCP: inventory, diagnostics, operator-gated installs, full iOS MDM.",
+      "command": "/opt/bacchetta/bin/bacchetta",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "operations",
+          "provisioning"
+        ],
+        [
+          "engineering",
+          "hardware"
+        ]
+      ]
+    },
+    {
+      "id": "beckett",
+      "title": "Beckett",
+      "registry": "ai.qompass/beckett",
+      "provider": "Qompass AI",
+      "description": "Clean-room GDScript language server in Rust: a library core (beckett-core) that the estate's making tools embed in-process, plus a thin stdio LSP binary (beckett) that editors run. The dialect of record is Godot 4.7's GDScript. This identity enrolment is authored from the repo: beckett's surface is LSP over stdio, not MCP; the card is a discovery record, not an MCP endpoint declaration.",
+      "command": "/opt/beckett/bin/beckett",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "agents",
+          "code"
+        ]
+      ]
+    },
+    {
+      "id": "bespoke",
+      "title": "Bespoke",
+      "registry": "io.github.NTRanch/bespoke",
+      "provider": null,
+      "description": "Bespoke \u2014 the NTRanch fleet skill/agent-card manager: censuses the NTRanch-side /opt members, verifies agent cards against live tools/list, regenerates cards from the live surface, censuses the NSFW-side skill corpus, and carries the nanolize trim surface (skill_trim / tree_trim).",
+      "command": "/opt/bespoke/bin/bespoke",
+      "args": [
+        "serve"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "agents",
+          "fleet"
+        ],
+        [
+          "verification",
+          "fleet-verify"
+        ]
+      ]
+    },
+    {
+      "id": "blender-gate",
+      "title": "Blender Gate",
+      "registry": "ai.qompass/blender-gate",
+      "provider": "Qompass AI",
+      "description": "Live Blender MCP: read tools, a single-writer session lock, and an audited default-deny execute_code gate under lane law.",
+      "command": "/opt/blender-gate/bin/blender-gate",
+      "args": [
+        "serve"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "animation",
+          "3d"
+        ],
+        [
+          "games",
+          "assets"
+        ],
+        [
+          "re",
+          "engines"
+        ]
+      ]
+    },
+    {
+      "id": "bloch",
+      "title": "Bloch",
+      "registry": "ai.qompass/bloch",
+      "provider": "Qompass AI",
+      "description": "Fleet memory MCP: cross-repo memory, trackers, idea register, lessons and roadmaps under lane law.",
+      "command": "/opt/bloch/bin/bloch",
+      "args": [
+        "serve"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "agents",
+          "memory"
+        ],
+        [
+          "research",
+          "poster"
+        ]
+      ]
+    },
+    {
+      "id": "boudoir",
+      "title": "Boudoir",
+      "registry": "io.github.NTRanch/boudoir",
+      "provider": "NTRanch",
+      "description": "Boudoir: NTRanch NSFW template registry + resolution MCP, freeze-hashed.",
+      "command": "/opt/boudoir/bin/boudoir",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "games",
+          "making"
+        ],
+        [
+          "nsfw",
+          "templates"
+        ]
+      ]
+    },
+    {
+      "id": "broadside",
+      "title": "Broadside",
+      "registry": "ai.qompass/broadside",
+      "provider": "Qompass AI",
+      "description": "Deterministic build, verify, and deploy MCP for qompass.ai: signed JWKS, receipts, honeypot.",
+      "command": "/opt/broadside/bin/broadside-mcp",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "app",
+          "web-app"
+        ],
+        [
+          "engineering",
+          "build-deploy"
+        ]
+      ]
+    },
+    {
+      "id": "buccaneer",
+      "title": "Buccaneer",
+      "registry": "ai.qompass/buccaneer",
+      "provider": "Qompass AI",
+      "description": "Read-only HackerOne MCP server: public program/scope reads, disclosed-report search, and the account's own programs/reports behind credentials.",
+      "command": "/opt/buccaneer/bin/hackerone-mcp",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "research",
+          "security"
+        ]
+      ]
+    },
+    {
+      "id": "bunker",
+      "title": "Bunker",
+      "registry": "ai.qompass/bunker",
+      "provider": "Qompass AI",
+      "description": "Post-quantum-signed Nix binary cache and artefact server for the estate; bunker-mcp is its MCP face.",
+      "command": "/opt/bunker/bin/bunker-mcp",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "engineering",
+          "storage"
+        ]
+      ]
+    },
+    {
+      "id": "cartone",
+      "title": "Cartone",
+      "registry": "ai.qompass/cartone",
+      "provider": "Qompass AI",
+      "description": "Generation broker MCP: job queue and per-job cost ledger over image, video, and TTS routes.",
+      "command": "/opt/cartone/bin/cartone",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "media",
+          "image"
+        ],
+        [
+          "media",
+          "video"
+        ],
+        [
+          "models",
+          "generation"
+        ]
+      ]
+    },
+    {
+      "id": "duenna",
+      "title": "Duenna",
+      "registry": "io.github.NTRanch/duenna",
+      "provider": "NTRanch",
+      "description": "Duenna: media classification MCP \u2014 fathom-video classifier, rating + explicit-tag rule, fail closed",
+      "command": "/opt/duenna/bin/duenna",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "media",
+          "video"
+        ],
+        [
+          "verification",
+          "classification"
+        ]
+      ]
+    },
+    {
+      "id": "eigenstyle",
+      "title": "Eigenstyle",
+      "registry": "ai.qompass/eigenstyle",
+      "provider": "Qompass AI",
+      "description": "MCP server for a personal voice profile: corpus, fingerprint, and draft-checking tools.",
+      "command": "/opt/eigenstyle/bin/eigenstyle",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "media",
+          "voice"
+        ],
+        [
+          "research",
+          "poster"
+        ]
+      ]
+    },
+    {
+      "id": "fathom",
+      "title": "Fathom",
+      "registry": "ai.qompass/fathom",
+      "provider": "Qompass AI",
+      "description": "Reverse-engineering tools for agents over MCP/A2A, with evidence-carrying findings.",
+      "command": "/opt/fathom/bin/fathom",
+      "args": [
+        "serve"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "re",
+          "extraction"
+        ]
+      ]
+    },
+    {
+      "id": "gguf-radar",
+      "title": "GGUF Radar",
+      "registry": null,
+      "provider": "Qompass AI",
+      "description": "The estate's GGUF intake gate of record: a third-party static scanner (Root0ne/gguf-radar v0.1.4, source commit 9145f175) installed at /opt/gguf-radar. Every GGUF artefact is scanned before first load; exit 0 passes, exit 2 blocks (suspicious or malicious), exit 1 blocks (unreadable, fail-closed). Static analysis only; the artefact is never loaded.",
+      "command": "/opt/gguf-radar/bin/gguf-radar",
+      "args": [],
+      "transport": "cli",
+      "paths": [
+        [
+          "models",
+          "intake"
+        ],
+        [
+          "verification",
+          "intake"
+        ]
+      ]
+    },
+    {
+      "id": "ghost",
+      "title": "Ghost",
+      "registry": "ai.qompass/ghost",
+      "provider": "Qompass AI",
+      "description": "Control plane for the Ghost host: observe freely, act under the guard. Ghost speaks MCP over stdio (modern era only, 2026-07-28) through ghostd --serve, with mail, filter, and host operations gated by its approval flow. This card is a discovery record and capability manifest; Ghost does not expose an A2A endpoint.",
+      "command": "/opt/ghost/bin/ghostd",
+      "args": [
+        "--serve"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "engineering",
+          "hardware"
+        ]
+      ]
+    },
+    {
+      "id": "gunsmith",
+      "title": "Gunsmith",
+      "registry": "ai.qompass/gunsmith",
+      "provider": null,
+      "description": "The fleet skill/agent-card manager: censuses the /opt fleet, verifies each member agent card against its live tools/list, regenerates cards from the live surface, and censuses skills.",
+      "command": "/opt/gunsmith/bin/gunsmith",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "agents",
+          "fleet"
+        ],
+        [
+          "verification",
+          "fleet-verify"
+        ]
+      ]
+    },
+    {
+      "id": "itchpack",
+      "title": "itchpack",
+      "registry": "io.github.NTRanch/itchpack",
+      "provider": "NTRanch",
+      "description": "Packaging for itch.io: validate a pack spec, run the D-1364 policy gate over declared classes, stage store-ready packs with hash-verified manifests, and prepare the dashboard page payload. Packaging only \u2014 never uploads.",
+      "command": "/opt/itchpack/bin/itchpack-mcp",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "games",
+          "publishing"
+        ]
+      ]
+    },
+    {
+      "id": "lua-scip",
+      "title": "Lua SCIP",
+      "registry": null,
+      "provider": "Qompass AI",
+      "description": "A SCIP indexer for LuaCATS-annotated Lua, installed at /opt/lua-scip (Rust port scip-lua-rs 0.1.0, the implementation of record). It indexes a corpus of Lua (module tables, ---@class / ---@field / ---@param annotations, literal require bindings) and emits a real SCIP index (index.scip) plus JSON sidecars; only resolved symbols are emitted and every unresolved construct is counted under a reason code.",
+      "command": "/opt/lua-scip/bin/scip-lua",
+      "args": [],
+      "transport": "cli",
+      "paths": [
+        [
+          "agents",
+          "code"
+        ]
+      ]
+    },
+    {
+      "id": "lumen",
+      "title": "Lumen",
+      "registry": "ai.qompass/lumen",
+      "provider": "Qompass AI",
+      "description": "Cross-media conversion engine: 2D art, 3D models and engine formats, deterministic over MCP.",
+      "command": "/opt/lumen/bin/lumen",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "animation",
+          "3d"
+        ],
+        [
+          "animation",
+          "2d"
+        ],
+        [
+          "games",
+          "assets"
+        ]
+      ]
+    },
+    {
+      "id": "lupin",
+      "title": "Lupin",
+      "registry": "ai.qompass/lupin",
+      "provider": "Qompass AI",
+      "description": "Revenue-alignment MCP server: opportunity ledger, capability matching, Qompass/NTRanch lanes.",
+      "command": "/opt/lupin/bin/lupin",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "research",
+          "opportunity"
+        ]
+      ]
+    },
+    {
+      "id": "maglia",
+      "title": "Maglia",
+      "registry": "ai.qompass/maglia",
+      "provider": "Qompass AI",
+      "description": "Maglia is the Qompass AI estate's own multi-node post-quantum VPN: kernel WireGuard data plane, Rosenpass hybrid Classic McEliece + ML-KEM-768 key plane, and an estate-built coordination plane (maglia-coord) that distributes keys and policy but never sees traffic. This identity enrolment is authored from the repo: maglia-coord is a coordination server, not an MCP stdio server; the card is a discovery record carrying the /opt invocation of record.",
+      "command": "/opt/maglia/bin/maglia-coord",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "engineering",
+          "network"
+        ],
+        [
+          "engineering",
+          "security"
+        ]
+      ]
+    },
+    {
+      "id": "meister",
+      "title": "Meister",
+      "registry": "ai.qompass/meister",
+      "provider": "Qompass AI",
+      "description": "Qompass SFW game maker MCP: authoring and project state for SFW games, with a live lane gate.",
+      "command": "/opt/meister/bin/meister",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "app",
+          "game-app"
+        ],
+        [
+          "games",
+          "making"
+        ]
+      ]
+    },
+    {
+      "id": "mesmer",
+      "title": "mesmer",
+      "registry": "io.github.NTRanch/mesmer",
+      "provider": "NTRanch",
+      "description": "Mesmer: consent-gated hypnosis canon and delivery MCP \u2014 closed taxonomy, fail-closed sessions.",
+      "command": "/opt/mesmer/bin/mesmer",
+      "args": [],
+      "transport": "socket-activated",
+      "paths": [
+        [
+          "nsfw",
+          "hypnosis"
+        ]
+      ]
+    },
+    {
+      "id": "model-gate",
+      "title": "Model Gate",
+      "registry": null,
+      "provider": "Qompass AI",
+      "description": "The estate's model-artefact intake gate (model_gate.py v1.6): static analysis of safetensors, PyTorch pickle and zip checkpoints, raw pickles, ONNX, CTranslate2 and Parquet artefacts before first load, serving, or agent use. PASS loads; FAIL or SUSPICIOUS blocks and quarantines by move, never by delete. GGUF artefacts defer to gguf-radar. The gate never unpickles or loads the artefact.",
+      "command": "python3",
+      "args": [
+        "/opt/model-gate/bin/model_gate.py"
+      ],
+      "transport": "cli",
+      "paths": [
+        [
+          "models",
+          "intake"
+        ],
+        [
+          "verification",
+          "intake"
+        ]
+      ]
+    },
+    {
+      "id": "moonwalk",
+      "title": "Moonwalk",
+      "registry": "ai.qompass/moonwalk",
+      "provider": "Qompass AI",
+      "description": "Moonwalk is Qompass AI's Lua debugger: a Debug Adapter Protocol server for Lua 5.1-5.5 and LuaJIT, shipped with a native launcher and per-version runtimes. This identity enrolment is authored from the repo: moonwalk's surface is DAP, not MCP; the card is a discovery record carrying the /opt invocation of record.",
+      "command": "/opt/moonwalk/bin/moonwalk",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "agents",
+          "code"
+        ]
+      ]
+    },
+    {
+      "id": "neemu",
+      "title": "Neemu",
+      "registry": "io.github.NTRanch/neemu",
+      "provider": "NTRanch",
+      "description": "NTRanch media-extraction MCP: screened works to faces, dialogue, acts, and torori voice cues.",
+      "command": "/opt/neemu/bin/neemu",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "re",
+          "extraction"
+        ],
+        [
+          "media",
+          "video"
+        ],
+        [
+          "nsfw",
+          "media"
+        ]
+      ]
+    },
+    {
+      "id": "netorare",
+      "title": "Netorare",
+      "registry": "io.github.NTRanch/netorare",
+      "provider": "NTRanch",
+      "description": "Netorare: NTRanch NSFW fleet model-alignment MCP \u2014 abliteration, fine-tuning, LoRA, skills, and tool-call alignment behind named gates.",
+      "command": "/opt/netorare/bin/netorare",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "models",
+          "training"
+        ],
+        [
+          "nsfw",
+          "models"
+        ]
+      ]
+    },
+    {
+      "id": "ontrack",
+      "title": "OnTrack",
+      "registry": "ai.qompass/ontrack",
+      "provider": "Qompass AI",
+      "description": "OnTrack route optimization over MCP: parse stop lists, geocode stops, build distance matrices, optimize routes, and export route CSVs, with a live MCP Apps status board.",
+      "command": "/opt/ontrack/bin/ontrack-mcp",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "operations",
+          "routes"
+        ]
+      ]
+    },
+    {
+      "id": "phaedrus",
+      "title": "Phaedrus",
+      "registry": "ai.qompass/phaedrus",
+      "provider": "Qompass AI",
+      "description": "Research-feed MCP server: literature-watch findings, watchlist, and revenue-candidate drafts.",
+      "command": "/opt/phaedrus/bin/phaedrus",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "research",
+          "literature"
+        ],
+        [
+          "research",
+          "poster"
+        ]
+      ]
+    },
+    {
+      "id": "phlow",
+      "title": "Phlow MCP Server",
+      "registry": "ai.qompass/phlow",
+      "provider": "Qompass AI",
+      "description": "MCP server for the phlow agent runtime: bounded planner-coder-reviewer agent workflows.",
+      "command": "/opt/phlow/bin/phlow",
+      "args": [
+        "serve"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "agents",
+          "workflows"
+        ]
+      ]
+    },
+    {
+      "id": "pratique",
+      "title": "Pratique",
+      "registry": "io.github.qompassai/pratique",
+      "provider": "Qompass AI",
+      "description": "Pratique: an enforcement gate for rule packs. One process loads exactly one rule pack; a pure decide() core evaluates text and asset subjects against the pack's checks; every decision is written to the pack's own append-only audit log.",
+      "command": "/opt/pratique/bin/pratique",
+      "args": [
+        "--pack",
+        "/opt/pratique/specs/packs/qompass",
+        "serve"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "agents",
+          "rules"
+        ]
+      ]
+    },
+    {
+      "id": "qonfig",
+      "title": "Qonfig",
+      "registry": "ai.qompass/qonfig",
+      "provider": "Qompass AI",
+      "description": "Qonfig: dotfile manager \u2014 parse, validate, plan, and apply link/clean/create/shell configs (YAML, JSON, JSONC), with MCP + A2A faces and a 3D TUI.",
+      "command": "/opt/qonfig/bin/qonfig",
+      "args": [
+        "serve"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "operations",
+          "config"
+        ]
+      ]
+    },
+    {
+      "id": "qudit",
+      "title": "Qudit",
+      "registry": "ai.qompass/qudit",
+      "provider": "Qompass AI",
+      "description": "MCP server for qudit, the Qompass AI PC/laptop builder: parts catalog and laptop repairability lookup, build-script validation against the compatibility engine, and build-sheet generation. The same binary serves an A2A face (a2a-serve) over loopback HTTP.",
+      "command": "/opt/qudit/bin/qudit-mcp",
+      "args": [
+        "--catalog",
+        "/opt/qudit/config/catalog"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "engineering",
+          "hardware"
+        ]
+      ]
+    },
+    {
+      "id": "qxet",
+      "title": "Qxet",
+      "registry": "ai.qompass/qxet",
+      "provider": "Qompass AI",
+      "description": "Content-addressed store for large binary artifacts: FastCDC chunking, SHA-256-addressed deduplicated chunks, hash-verified fail-closed reads. MCP server (modern era only, 2026-07-28) with an A2A face; the qxet CLI surface is preserved whole in qxet-cli.",
+      "command": "/opt/qxet/bin/qxet-serve",
+      "args": [
+        "mcp"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "engineering",
+          "storage"
+        ]
+      ]
+    },
+    {
+      "id": "rose",
+      "title": "Rose",
+      "registry": null,
+      "provider": "Qompass AI",
+      "description": "Rose is the estate's local model runner (an Ollama-lineage Go build): it serves local models over its runner API and manages the local model library. The /opt build reports version 0.0.0 (the build carries no version stamp); the deployed rose-serve unit runs the mirror tree build, not this /opt binary. Rose is not an MCP server and exposes no A2A endpoint; this card is its capability manifest.",
+      "command": "/opt/rose/bin/rose",
+      "args": [],
+      "transport": "cli",
+      "paths": [
+        [
+          "models",
+          "serving"
+        ],
+        [
+          "engineering",
+          "compute"
+        ]
+      ]
+    },
+    {
+      "id": "sam3rs",
+      "title": "Sam3rs",
+      "registry": null,
+      "provider": "Qompass AI",
+      "description": "The estate's adopted SAM 3 segmentation seat: the sam3rs build (upstream commit 0ff21ce, Apache-2.0; model weights are Meta's under the SAM License) installed whole at /opt/sam3rs. The seat binary runs promptable segmentation over images; the seat home carries the broker, selfcheck and proof scripts of record. Always run it with CUDA_DEVICE_ORDER=PCI_BUS_ID and verify the device by name.",
+      "command": "/opt/sam3rs/bin/seat",
+      "args": [],
+      "transport": "cli",
+      "paths": [
+        [
+          "media",
+          "image"
+        ]
+      ]
+    },
+    {
+      "id": "seahawk",
+      "title": "Seahawk",
+      "registry": "ai.qompass/seahawk",
+      "provider": "Qompass AI",
+      "description": "Broker for Unreal Engine's built-in MCP server: token auth, execute default-deny, op log. Lab-only.",
+      "command": "/opt/seahawk/bin/seahawk",
+      "args": [
+        "/home/phaedrus/.config/seahawk/seahawk.toml"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "re",
+          "engines"
+        ]
+      ]
+    },
+    {
+      "id": "signet",
+      "title": "Signet",
+      "registry": "ai.qompass/signet",
+      "provider": "Qompass AI",
+      "description": "Post-quantum file encryption and attestation tooling: hybrid X25519 + ML-KEM-768 envelope files, an offline passphrase-wrapped CA issuing short-lived principal certs, and signed attestations bound to a pure policy gate. signetd serves over a local unix socket from environment-only configuration. This identity enrolment is authored from the repo; the card is a discovery record carrying the /opt invocation of record.",
+      "command": "/opt/signet/bin/signetd",
+      "args": [],
+      "transport": "unix-socket",
+      "paths": [
+        [
+          "engineering",
+          "security"
+        ]
+      ]
+    },
+    {
+      "id": "sinfonia",
+      "title": "sinfonia",
+      "registry": "ai.qompass/sinfonia",
+      "provider": "Qompass AI",
+      "description": "Sinfonia \u2014 a symphony of GPUs. Contract core for the estate wireless GPU platform: device capabilities, the frame-return codec ladder, validated session requests, and deterministic host admission for API-remoted rendering (Mesa Venus/Zink), scoped CUDA shims, and NVENC/Quick Sync frame return.",
+      "command": "/opt/sinfonia/bin/sinfonia",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "engineering",
+          "compute"
+        ]
+      ]
+    },
+    {
+      "id": "slipway",
+      "title": "Slipway",
+      "registry": "ai.qompass/slipway",
+      "provider": "Qompass AI",
+      "description": "Android build/sign/verify/install/release MCP server with measured certification gates.",
+      "command": "/opt/slipway/bin/slipway",
+      "args": [
+        "--config",
+        "/opt/slipway/config/config.toml"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "app",
+          "mobile-app"
+        ],
+        [
+          "games",
+          "publishing"
+        ],
+        [
+          "engineering",
+          "build-deploy"
+        ]
+      ]
+    },
+    {
+      "id": "spina",
+      "title": "Spina",
+      "registry": "ai.qompass/spina",
+      "provider": "Qompass AI",
+      "description": "Clean-room Spine skeleton/animation transcoder to the estate rig format and torogao-motion-clip/2. MCP server (modern era only, 2026-07-28) with an A2A face; the CLI surface (census/transcode/verify/oracle/selftest) is preserved whole.",
+      "command": "/opt/spina/bin/spina",
+      "args": [
+        "mcp"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "animation",
+          "2d"
+        ]
+      ]
+    },
+    {
+      "id": "tackle",
+      "title": "Tackle",
+      "registry": "ai.qompass/tackle",
+      "provider": "Qompass AI",
+      "description": "Tackle - live game-editor broker as an MCP stdio server (U1 read core, U2 write core)",
+      "command": "/opt/tackle/bin/tackle",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "games",
+          "making"
+        ],
+        [
+          "re",
+          "engines"
+        ]
+      ]
+    },
+    {
+      "id": "tessitura",
+      "title": "Tessitura",
+      "registry": "ai.qompass/tessitura",
+      "provider": "Qompass AI",
+      "description": "Clean-room Rust rebuild of the estate's parametric character builder: a foundry spec goes in, a gated character build comes out - per build a .blend, a .glb, and a build_record.json, each pinned to the sha256 of its spec bytes, verified before any build work starts. This identity enrolment is authored from the repo: tessitura's surface is a CLI builder, not an MCP stdio server; the card is a discovery record carrying the /opt invocation of record.",
+      "command": "/opt/tessitura/bin/tessitura",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "animation",
+          "3d"
+        ],
+        [
+          "games",
+          "assets"
+        ]
+      ]
+    },
+    {
+      "id": "theodolite",
+      "title": "Theodolite",
+      "registry": "ai.qompass/theodolite",
+      "provider": "Qompass AI",
+      "description": "Headless LSP bridge MCP server: pinned language-server sessions as bounded read tools, plus an MCP Apps session + diagnostics board (ui://theodolite/session-board).",
+      "command": "/opt/theodolite/bin/theodolite",
+      "args": [
+        "--config",
+        "~/.local/share/theodolite/bridge.toml"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "agents",
+          "code"
+        ],
+        [
+          "app",
+          "web-app"
+        ]
+      ]
+    },
+    {
+      "id": "torogao",
+      "title": "Torogao",
+      "registry": "io.github.NTRanch/torogao",
+      "provider": "NTRanch",
+      "description": "Torogao CLI tools: registry, MCP/A2A servers, scenes, writer, tutorials, toolbox, and conversion.",
+      "command": "/opt/torogao/bin/torogao",
+      "args": [
+        "mcp"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "animation",
+          "3d"
+        ],
+        [
+          "app",
+          "game-app"
+        ],
+        [
+          "games",
+          "making"
+        ]
+      ]
+    },
+    {
+      "id": "torori",
+      "title": "Torori",
+      "registry": "io.github.NTRanch/torori",
+      "provider": "NTRanch",
+      "description": "NTRanch sound MCP: catalogue, library lane, pair validation, cue bundles, voice and DSP SFX lanes.",
+      "command": "/opt/torori/bin/torori",
+      "args": [
+        "--profile",
+        "full"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "media",
+          "audio"
+        ],
+        [
+          "media",
+          "voice"
+        ],
+        [
+          "nsfw",
+          "media"
+        ]
+      ]
+    },
+    {
+      "id": "twilight",
+      "title": "twilight",
+      "registry": "ai.qompass/twilight",
+      "provider": null,
+      "description": "A local-engines front desk for the SFW fleet: detects and drives local model engines, and aligns fine-tuning and abliteration tracks for the lumen-side pipelines under intake, provenance, and measurement gates.",
+      "command": "/opt/twilight/bin/twilight",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "models",
+          "serving"
+        ],
+        [
+          "models",
+          "training"
+        ]
+      ]
+    },
+    {
+      "id": "vongola",
+      "title": "Vongola",
+      "registry": "ai.qompass/vongola",
+      "provider": "Qompass AI",
+      "description": "Read-only operator instrumentation for the vongola TLS gateway.",
+      "command": "/opt/vongola/bin/vongola-mcp",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "engineering",
+          "network"
+        ]
+      ]
+    },
+    {
+      "id": "wannier",
+      "title": "Wannier",
+      "registry": "io.github.qompassai/wannier",
+      "provider": "Qompass AI",
+      "description": "Wannier: Qompass SFW template registry + scaffolding MCP, freeze-hashed. Boudoir's twin.",
+      "command": "/opt/wannier/bin/wannier",
+      "args": [
+        "serve"
+      ],
+      "transport": "stdio",
+      "paths": [
+        [
+          "app",
+          "web-app"
+        ],
+        [
+          "games",
+          "making"
+        ]
+      ]
+    },
+    {
+      "id": "yomitori",
+      "title": "yomitori",
+      "registry": "io.github.NTRanch/yomitori",
+      "provider": "Nice Thoughts Ranch",
+      "description": "Fleet OCR + translate MCP server (working name yomitori, pending Owner ratification). Tools: ocr_image, ocr_batch (locally configured OCR engines; results always UNVERIFIED), translate (locally configured per-language translate engines ja/zh, or a named refusal). Local commands only; no network endpoints in config. This card is a discovery record and capability manifest; the server does not expose an A2A endpoint.",
+      "command": "/home/phaedrus/.local/share/yomitori/bin/yomitori",
+      "args": [],
+      "transport": "stdio",
+      "paths": [
+        [
+          "media",
+          "ocr"
+        ],
+        [
+          "re",
+          "extraction"
+        ]
+      ]
+    }
+  ]
+}

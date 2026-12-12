@@ -31,6 +31,7 @@ use rmcp::model::{
     CustomResult, ErrorCode, ExtensionCapabilities, Implementation, InitializeResult,
     ListResourcesResult, ListToolsResult, PaginatedRequestParams, ProtocolVersion,
     ReadResourceRequestParams, ReadResourceResult, ResourceContents, ServerCapabilities, Tool,
+    ToolAnnotations,
 };
 use rmcp::service::RequestContext;
 use rmcp::{ErrorData, RoleServer, ServerHandler};
@@ -101,56 +102,90 @@ fn schema(props: &[(&str, Value)], required: &[&str]) -> serde_json::Map<String,
     map
 }
 
+/// Annotation hints in fleet order: (read_only, destructive, idempotent, open_world).
+type AnnotationHints = (bool, bool, bool, bool);
+
+/// One tool spec: (name, title, description, hints, input_schema).
+type ToolSpec = (
+    &'static str,
+    &'static str,
+    &'static str,
+    AnnotationHints,
+    serde_json::Map<String, Value>,
+);
+
+const READ_HINTS: AnnotationHints = (true, false, true, false);
+
 fn tool_definitions() -> Vec<Tool> {
-    let specs: Vec<(&str, &str, serde_json::Map<String, Value>)> = vec![
+    let specs: Vec<ToolSpec> = vec![
         (
             "fleet_census",
+            "Fleet census",
             "Call the fleet roll: every member from the manifest + /opt layout, with install state (installed | dir-empty | no-dir), binary list, server.json facts, and file-level card state (present | stale-suspect | missing | malformed | disagreeing) with reasons.",
+            READ_HINTS,
             schema(&[], &[]),
         ),
         (
             "fleet_member",
+            "Fleet member",
             "One member's full census detail on demand: the complete per-member object (roster source, manifest facts, bins, card facts with reasons, server.json facts) that fleet_census now summarizes index-first. Detail for one member is this call away; the census itself stays a routing view.",
+            READ_HINTS,
             schema(&[("member", s())], &["member"]),
         ),
         (
             "card_verify",
+            "Card verify",
             "Verify one member's committed agent card against its live surface: connect with the fleet session discipline (discover-first where required, era-guard -32022 read correctly, _meta inside params), take the live tools/list, and diff field by field (identity, versions, invocation, tool set both directions). CLI members are reported by their CLI surface, never spoken to as servers.",
+            READ_HINTS,
             schema(&[("member", s())], &["member"]),
         ),
         (
             "card_regenerate",
+            "Card regenerate",
             "Rebuild one member's agent card from its LIVE surface (derivation clause): writes the /opt/<name>/specs/agent-card.json (previous kept as a dated .bak), re-stamps server.json where the member ships one, and stages the repo copy in the member's mirror WITHOUT committing. Returns the field-level diff it made.",
+            (false, false, true, false),
             schema(&[("member", s())], &["member"]),
         ),
         (
             "skill_census",
+            "Skill census",
             "Census every skill in scope (the estate custom-skills corpus + fleet repos' skills/ dirs): name, home, path, and Agent Skills format verdict with issues.",
+            READ_HINTS,
             schema(&[], &[]),
         ),
         (
             "skill_verify",
+            "Skill verify",
             "Verify one skill by name: Agent Skills format facts plus the surfaces it names — fleet tools it references (resolved to their owning members) and backticked tool-like tokens that resolve to nothing (candidate dead references).",
+            READ_HINTS,
             schema(&[("skill", s())], &["skill"]),
         ),
         (
             "surface_index",
+            "Surface index",
             "The T3 manifest view over one member's LIVE tool surface: a compact name index (server, tool, one-line purpose, full-schema and display-schema token costs) plus the token-budget report (full tools/list total vs index total, measured with the named counter). The resident artefact for context budgets; full schemas are fetched whole via surface_fetch. A member serving zero tools renders an empty index with a note, never an omission.",
+            READ_HINTS,
             schema(&[("member", s())], &["member"]),
         ),
         (
             "surface_fetch",
+            "Surface fetch",
             "Fetch one named tool's schema from a member's live surface: `full` is the tool object exactly as the live surface carries it (the validation target, always), `display` is a simplified rendering for reading only ($ref elided with a marker, examples stripped, enums of 5+ values elided with a count, long descriptions truncated and marked). Fetching a tool the member does not serve is a typed refusal naming what is served.",
+            READ_HINTS,
             schema(&[("member", s()), ("tool", s())], &["member", "tool"]),
         ),
         (
             "catalogue_status",
+            "Catalogue status",
             "The template catalogue's read side: every wannier catalogue entry with its pinned ref, the update queue (each entry carrying the CELL-SHAPE §7 gates a landing must evidence — the gate-handoff shape lanes consume), the enrolment ledger's count and tail, and the writer-lock state.",
+            READ_HINTS,
             schema(&[], &[]),
         ),
         (
             "catalogue_queue",
+            "Catalogue queue",
             "Queue a supersession for one catalogue entry (evaluate → queue; nothing in the catalogue tree changes). Kinds: pin-bump, payload-change, source-update, docs-pack, header-licence — each carries its required §7 gates. `evidence` names the census finding behind the update. A proposed_ref equal to the current ref is refused as an in-place edit (GUN-CAT-INPLACE).",
+            (false, false, false, false),
             schema(
                 &[
                     ("cell", s()),
@@ -164,7 +199,9 @@ fn tool_definitions() -> Vec<Tool> {
         ),
         (
             "catalogue_enrol",
+            "Catalogue enrol",
             "Land a queued supersession: the catalogue entry's ref moves to `new_ref` as a ref-move commit in the wannier tree, with an enrolment-ledger entry. Requires evidence for every gate the queue entry names (GUN-CAT-GATE-EVIDENCE), a catalogue still at the queued base ref (GUN-CAT-STALE-BASE), and a new_ref carrying the cell's wannier.yml (GUN-CAT-REF-INVALID). Gunsmith never runs a gate itself.",
+            (false, false, false, false),
             schema(
                 &[
                     ("queue_id", s()),
@@ -179,27 +216,46 @@ fn tool_definitions() -> Vec<Tool> {
         ),
         (
             "census_export",
+            "Census export",
             "Emit the census as one snapshot document (format gunsmith-census-export/1): the snapshot envelope (generated_at, census tool + version, source_snapshot_id = sha256 over the canonical entries), the fleet census, per-member card_verify verdicts and surface_index budgets, each member's server.json of record verbatim, the skill census with per-skill verify verdicts, and pairwise tool-overlap findings (Jaccard over live tools/list names, threshold named in the document). Read-side only; a member that cannot be probed live is carried with its failure named, never dropped. `generated_at` may be pinned for a reproducible export.",
+            READ_HINTS,
             schema(&[("generated_at", s())], &[]),
         ),
         (
             "drift_report",
+            "Drift report",
             "Every disagreement as one list: card file-level disagreements and staleness, repo-standard tier gaps in member mirrors, malformed skills; with `live: true`, a live card_verify per installed MCP member is folded in.",
+            READ_HINTS,
             schema(&[("live", b())], &[]),
         ),
     ];
     specs
         .into_iter()
-        .map(|(name, description, input_schema)| {
-            let mut tool = Tool::default();
-            tool.name = name.into();
-            tool.description = Some(description.into());
-            tool.input_schema = Arc::new(input_schema);
-            if name == "fleet_census" {
-                tool.meta = Some(app::tool_ui_meta());
-            }
-            tool
-        })
+        .map(
+            |(
+                name,
+                title,
+                description,
+                (read_only, destructive, idempotent, open_world),
+                input_schema,
+            )| {
+                let mut tool = Tool::default();
+                tool.name = name.into();
+                tool.description = Some(description.into());
+                tool.input_schema = Arc::new(input_schema);
+                tool.annotations = Some(ToolAnnotations::from_raw(
+                    Some(title.to_owned()),
+                    Some(read_only),
+                    Some(destructive),
+                    Some(idempotent),
+                    Some(open_world),
+                ));
+                if name == "fleet_census" {
+                    tool.meta = Some(app::tool_ui_meta());
+                }
+                tool
+            },
+        )
         .collect()
 }
 

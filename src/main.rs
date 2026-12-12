@@ -6,7 +6,7 @@
 //!   open with `server/discover`, legacy `initialize` contact
 //!   is refused at the era guard with `-32022`.
 //! - `gunsmith census | member <member> | verify <member> |
-//!   regenerate <member> | skills | skill-verify <skill> |
+//!   regenerate <member> [--profiles <file.json>] | skills | skill-verify <skill> |
 //!   skills-list [--cursor C] | skills-get <uri> |
 //!   drift [--live] | surface <member> | fetch <member> <tool> |
 //!   events | events-poll <event-name> [--member M] [--cursor C]
@@ -113,7 +113,7 @@ fn usage_fail(message: &str) -> ExitCode {
     eprintln!(
         "usage: gunsmith [--opt-root D] [--manifest F] [--skills-root D] [--mirror-root D] \
          [--catalogue-root D] [--data-dir D] \
-         [serve | tui | census | member <member> | verify <member> | regenerate <member> | skills | \
+         [serve | tui | census | member <member> | verify <member> | regenerate <member> [--profiles FILE] | skills | \
          skill-verify <skill> | skills-list [--cursor C] | skills-get <uri> | \
          drift [--live] | surface <member> | fetch <member> <tool> | \
          events | events-poll <event-name> [--member M] [--cursor C] [--max-events N] \
@@ -137,7 +137,40 @@ fn cli(cfg: Config, cmd: &str, args: &[String]) -> ExitCode {
             None => return usage_fail("verify needs a member name"),
         },
         "regenerate" => match args.first() {
-            Some(member) => ops::card_regenerate(&cfg, &serde_json::json!({"member": member})),
+            Some(member) => {
+                let mut payload = serde_json::json!({"member": member});
+                // Optional `--profiles <file.json>`: a JSON array
+                // of {"name", "args"} launch profiles, for a
+                // member's first profiled regeneration (after
+                // that, the card carries its profiles forward).
+                let mut j = 1;
+                let mut bad = false;
+                while j < args.len() {
+                    if args[j] == "--profiles" {
+                        match args.get(j + 1).and_then(|path| {
+                            std::fs::read_to_string(path).ok().and_then(|text| {
+                                serde_json::from_str::<serde_json::Value>(&text).ok()
+                            })
+                        }) {
+                            Some(v) => payload["profiles"] = v,
+                            None => {
+                                return usage_fail(
+                                    "regenerate --profiles needs a readable JSON file",
+                                );
+                            }
+                        }
+                        j += 2;
+                    } else {
+                        eprintln!("gunsmith: regenerate: unknown argument {}", args[j]);
+                        bad = true;
+                        break;
+                    }
+                }
+                if bad {
+                    return usage_fail("regenerate takes [--profiles <file.json>]");
+                }
+                ops::card_regenerate(&cfg, &payload)
+            }
             None => return usage_fail("regenerate needs a member name"),
         },
         "skills" => ops::skill_census(&cfg),

@@ -131,9 +131,11 @@ fn build_export(cfg: &Config, generated_at: &str) -> OpResult {
 
 /// One member's export entry: its census detail, its
 /// `server.json` of record verbatim (or null), its card verdict,
-/// and its surface budget. Live probing happens exactly once
-/// per member; both the verdict and the budget derive from
-/// that one surface, as do the A4 tool sets.
+/// and its surface budget. The budget and the A4 tool sets
+/// derive from the member's primary (default-launch) surface;
+/// the verdict derives from that surface and — for a card
+/// declaring launch profiles — from every declared launch,
+/// exactly as `card_verify` judges it.
 fn member_entry(
     member: &fleet::Member,
     live_tools: &mut BTreeMap<String, BTreeSet<String>>,
@@ -160,24 +162,38 @@ fn member_entry(
                     member.name.clone(),
                     live.tools.iter().map(|t| t.name.clone()).collect(),
                 );
-                let diffs = card::verify(member, &live);
-                let agree = card::agrees(&diffs);
-                let mut view = crate::view::member_view(&live);
-                view["member"] = json!(member.name);
-                surface_index = view;
-                json!({
-                    "member": member.name,
-                    "verdict": if agree { "agree" } else { "disagree" },
-                    "session": live.session,
-                    "transport": live.transport,
-                    "live": {
-                        "server_name": live.server_name,
-                        "server_version": live.server_version,
-                        "protocol_version": live.protocol_version,
-                        "tools": live.tools.iter().map(|t| &t.name).collect::<Vec<_>>(),
-                    },
-                    "diffs": diffs.iter().map(|d| d.to_json()).collect::<Vec<_>>(),
-                })
+                match ops::verify_diffs_for(member, &live) {
+                    Ok(diffs) => {
+                        let agree = card::agrees(&diffs);
+                        let mut view = crate::view::member_view(&live);
+                        view["member"] = json!(member.name);
+                        surface_index = view;
+                        json!({
+                            "member": member.name,
+                            "verdict": if agree { "agree" } else { "disagree" },
+                            "session": live.session,
+                            "transport": live.transport,
+                            "live": {
+                                "server_name": live.server_name,
+                                "server_version": live.server_version,
+                                "protocol_version": live.protocol_version,
+                                "tools": live.tools.iter().map(|t| &t.name).collect::<Vec<_>>(),
+                            },
+                            "diffs": diffs.iter().map(|d| d.to_json()).collect::<Vec<_>>(),
+                        })
+                    }
+                    Err(failure) => {
+                        surface_error = json!({
+                            "code": failure.code,
+                            "message": failure.message,
+                        });
+                        json!({
+                            "member": member.name,
+                            "verdict": "error",
+                            "error": {"code": failure.code, "message": failure.message},
+                        })
+                    }
+                }
             }
             Err(failure) => {
                 surface_error = json!({

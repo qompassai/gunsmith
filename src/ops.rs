@@ -76,19 +76,11 @@ fn find_member(facts: &Fleet, name: &str) -> Result<Member, Failure> {
 /// The invocation a member's card declares: (command, args).
 fn card_invocation(member: &Member) -> Option<(String, Vec<String>)> {
     let params = card::extension_params(member.card.value.as_ref()?)?;
-    let inv = params.get("invocation")?;
-    let command = inv.get("command")?.as_str()?.to_string();
-    let args = inv
-        .get("args")
-        .and_then(Value::as_array)
-        .map(|a| {
-            a.iter()
-                .filter_map(Value::as_str)
-                .map(str::to_string)
-                .collect()
-        })
-        .unwrap_or_default();
-    Some((command, args))
+    let inv = params.invocation.as_ref()?;
+    if inv.command.is_empty() {
+        return None;
+    }
+    Some((inv.command.clone(), inv.args.clone()))
 }
 
 /// Resolve a card's invocation command to the binary that will
@@ -139,11 +131,7 @@ fn expand_home(command: &str, home: Option<&Path>) -> String {
 
 fn card_socket(member: &Member) -> Option<String> {
     let params = card::extension_params(member.card.value.as_ref()?)?;
-    params
-        .get("invocation")
-        .and_then(|i| i.get("socket"))
-        .and_then(Value::as_str)
-        .map(str::to_string)
+    params.invocation.as_ref().and_then(|i| i.socket.clone())
 }
 
 /// Fetch a member's live surface by its card's own invocation
@@ -251,7 +239,7 @@ pub(crate) fn member_json(m: &Member) -> Value {
             "state": m.card.state,
             "reasons": m.card.reasons,
             "interface": m.card.interface,
-            "version": m.card.value.as_ref().and_then(|c| c.get("version")).and_then(Value::as_str),
+            "version": m.card.value.as_ref().and_then(|c| c.version_opt()),
             "declared_tools": m.card.value.as_ref().map(|c| card::declared_tools(c).len()),
         },
         "server_json": {
@@ -272,7 +260,7 @@ fn member_summary(m: &Member) -> Value {
         "install_state": m.install_state.as_str(),
         "card": {
             "state": m.card.state,
-            "version": m.card.value.as_ref().and_then(|c| c.get("version")).and_then(Value::as_str),
+            "version": m.card.value.as_ref().and_then(|c| c.version_opt()),
             "declared_tools": m.card.value.as_ref().map(|c| card::declared_tools(c).len()),
         },
         "server_json": {
@@ -387,7 +375,7 @@ pub(crate) fn cli_surface_report(member: &Member) -> Value {
         "verdict": "cli-surface",
         "interface": "cli",
         "command": command,
-        "card_version": member.card.value.as_ref().and_then(|c| c.get("version")).and_then(Value::as_str),
+        "card_version": member.card.value.as_ref().and_then(|c| c.version_opt()),
         "declared_tools": member.card.value.as_ref().map(|c| card::declared_tools(c).into_iter().collect::<Vec<_>>()),
         "probes": probes,
     })
@@ -537,8 +525,8 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
     let new_declared = card::declared_tools(&new_card);
     let diff = json!({
         "version": {
-            "from": member.card.value.as_ref().and_then(|c| c.get("version")).and_then(Value::as_str),
-            "to": new_card.get("version").and_then(Value::as_str),
+            "from": member.card.value.as_ref().and_then(|c| c.version_opt()),
+            "to": new_card.version_opt(),
         },
         "tools_added": new_declared.difference(&old_declared).collect::<Vec<_>>(),
         "tools_removed": old_declared.difference(&new_declared).collect::<Vec<_>>(),
@@ -558,15 +546,14 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
         std::fs::copy(&card_path, &bak)
             .map_err(|e| Failure::domain("GUN-IO", format!("backup card: {e}")))?;
     }
-    write_json_pretty(&card_path, &new_card)?;
+    let new_card_value = new_card.to_value();
+    write_json_pretty(&card_path, &new_card_value)?;
 
     // server.json: re-stamp where the member ships one.
     let mut server_json_written = false;
     if let (Some(sj), Some(rn)) = (
         &member.server_json,
-        new_card
-            .pointer("/capabilities/extensions/0/params/registryName")
-            .and_then(Value::as_str),
+        card::extension_params(&new_card).and_then(|p| p.registry_name.as_deref()),
     ) {
         let stamped = card::stamp_server_json(sj, &live, rn, &source_commit, &date, &generator);
         if let Some(path) = &member.server_json_path {
@@ -587,7 +574,7 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
             std::fs::create_dir_all(parent)
                 .map_err(|e| Failure::domain("GUN-IO", format!("mkdir .well-known: {e}")))?;
         }
-        write_json_pretty(&target, &new_card)?;
+        write_json_pretty(&target, &new_card_value)?;
         staged = Some(target.display().to_string());
     }
 
@@ -600,7 +587,7 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
         "server_json_restamped": server_json_written,
         "staged_repo_card": staged,
         "diff": diff,
-        "card": new_card,
+        "card": new_card_value,
     }))
 }
 

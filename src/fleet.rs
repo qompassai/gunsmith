@@ -54,7 +54,7 @@ pub struct CardFacts {
     /// present | stale-suspect | missing | malformed | disagreeing
     pub state: String,
     pub reasons: Vec<String>,
-    pub value: Option<Value>,
+    pub value: Option<crate::card::AgentCard>,
     /// stdio | cli | socket-activated | … (from the card)
     pub interface: Option<String>,
 }
@@ -281,7 +281,7 @@ fn card_facts(opt_dir: &Path, bins: &[String], server_json: &Option<Value>) -> C
             interface: None,
         };
     }
-    let value = match read_json(&path) {
+    let raw = match read_json(&path) {
         Ok(v) => v,
         Err(e) => {
             return CardFacts {
@@ -293,25 +293,38 @@ fn card_facts(opt_dir: &Path, bins: &[String], server_json: &Option<Value>) -> C
             };
         }
     };
+    // The card is held in its typed form (the schema of
+    // record): JSON that parses but does not fit the card
+    // model is malformed as a card.
+    let value = match crate::card::AgentCard::from_value(&raw) {
+        Ok(c) => c,
+        Err(e) => {
+            return CardFacts {
+                path: Some(path),
+                state: "malformed".to_string(),
+                reasons: vec![format!("card does not fit the typed card model: {e}")],
+                value: None,
+                interface: None,
+            };
+        }
+    };
     let mut reasons: Vec<String> = Vec::new();
     let mut disagreeing = false;
     let params = crate::card::extension_params(&value);
     let interface = params
-        .and_then(|p| p.get("invocation"))
-        .and_then(|i| i.get("transport"))
-        .and_then(Value::as_str)
-        .map(str::to_string)
-        .or_else(|| {
-            params
-                .and_then(|p| p.get("interface"))
-                .and_then(Value::as_str)
-                .map(str::to_string)
-        });
+        .and_then(|p| p.invocation.as_ref())
+        .and_then(|i| {
+            if i.transport.is_empty() {
+                None
+            } else {
+                Some(i.transport.clone())
+            }
+        })
+        .or_else(|| params.and_then(|p| p.interface.clone()));
     // Invocation paths named in the card must exist.
     if let Some(cmd) = params
-        .and_then(|p| p.get("invocation"))
-        .and_then(|i| i.get("command"))
-        .and_then(Value::as_str)
+        .and_then(|p| p.invocation.as_ref())
+        .map(|i| i.command.as_str())
     {
         for tok in cmd.split_whitespace() {
             if tok.starts_with('/') && !Path::new(tok).exists() {
@@ -321,7 +334,7 @@ fn card_facts(opt_dir: &Path, bins: &[String], server_json: &Option<Value>) -> C
         }
     }
     // Card version vs server.json version (the join invariant).
-    if let (Some(cv), Some(sj)) = (value.get("version").and_then(Value::as_str), server_json)
+    if let (Some(cv), Some(sj)) = (value.version_opt(), server_json)
         && let Some(sv) = sj.get("version").and_then(Value::as_str)
         && cv != sv
     {
@@ -329,12 +342,8 @@ fn card_facts(opt_dir: &Path, bins: &[String], server_json: &Option<Value>) -> C
         reasons.push(format!("card version {cv} != server.json version {sv}"));
     }
     // Registry name vs server.json name.
-    if let (Some(rn), Some(sj)) = (
-        params
-            .and_then(|p| p.get("registryName"))
-            .and_then(Value::as_str),
-        server_json,
-    ) && let Some(sn) = sj.get("name").and_then(Value::as_str)
+    if let (Some(rn), Some(sj)) = (params.and_then(|p| p.registry_name.as_deref()), server_json)
+        && let Some(sn) = sj.get("name").and_then(Value::as_str)
         && rn != sn
     {
         disagreeing = true;

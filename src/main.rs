@@ -14,7 +14,8 @@
 //!   catalogue | catalogue-queue <cell> <kind> <evidence>
 //!   [--summary TEXT] [--proposed-ref SHA] |
 //!   catalogue-enrol <queue-id> <new-ref> --gate <gate>=<evidence>... |
-//!   census-export [--out FILE] [--generated-at TS]`:
+//!   census-export [--out FILE] [--generated-at TS] |
+//!   task-census-export [--cron-dir DIR] --out FILE [--generated-at TS]`:
 //!   the CLI, printing the same JSON the tools return.
 //! - `gunsmith tui`: the ratatui roll-call.
 //!
@@ -25,6 +26,7 @@
 
 #![forbid(unsafe_code)]
 
+use std::path::PathBuf;
 use std::process::ExitCode;
 use std::sync::Arc;
 
@@ -121,7 +123,8 @@ fn usage_fail(message: &str) -> ExitCode {
          [--max-age-ms N] | \
          catalogue | catalogue-queue <cell> <kind> <evidence> [--summary TEXT] \
          [--proposed-ref SHA] | catalogue-enrol <queue-id> <new-ref> \
-         [--gate <gate>=<evidence>]... | census-export [--out FILE] [--generated-at TS]]"
+         [--gate <gate>=<evidence>]... | census-export [--out FILE] [--generated-at TS] | \
+         task-census-export [--cron-dir DIR] --out FILE [--generated-at TS]]"
     );
     ExitCode::from(2)
 }
@@ -294,6 +297,68 @@ fn cli(cfg: Config, cmd: &str, args: &[String]) -> ExitCode {
                 },
                 Err(e) => Err(e),
             }
+        }
+        "task-census-export" => {
+            // The folded cron-task census export keeps the
+            // Python exporter's own interface and voice: --out
+            // is required, the document lands byte-identical,
+            // the summary line and the FAIL shape are the
+            // original's — a drop-in replacement, so this arm
+            // returns its ExitCode directly rather than riding
+            // the JSON payload path.
+            let mut cron_dir: Option<String> = None;
+            let mut out: Option<String> = None;
+            let mut generated_at: Option<String> = None;
+            let mut j = 0;
+            while j < args.len() {
+                match args[j].as_str() {
+                    "--cron-dir" => {
+                        let Some(v) = args.get(j + 1) else {
+                            return usage_fail("--cron-dir needs a value");
+                        };
+                        cron_dir = Some(v.clone());
+                        j += 2;
+                    }
+                    "--out" => {
+                        let Some(v) = args.get(j + 1) else {
+                            return usage_fail("--out needs a value");
+                        };
+                        out = Some(v.clone());
+                        j += 2;
+                    }
+                    "--generated-at" => {
+                        let Some(v) = args.get(j + 1) else {
+                            return usage_fail("--generated-at needs a value");
+                        };
+                        generated_at = Some(v.clone());
+                        j += 2;
+                    }
+                    other => {
+                        return usage_fail(&format!("unknown task-census-export flag: {other}"));
+                    }
+                }
+            }
+            let Some(out) = out else {
+                return usage_fail("task-census-export needs an --out FILE");
+            };
+            let cron_dir = cron_dir
+                .map(PathBuf::from)
+                .unwrap_or_else(|| cfg.home.join("workspace").join("cron.d"));
+            let generated_at = generated_at.unwrap_or_else(gunsmith::now_utc);
+            return match gunsmith::taskexport::task_census_export(
+                &cron_dir,
+                &PathBuf::from(&out),
+                &generated_at,
+            ) {
+                Ok(outcome) => {
+                    println!("{}", outcome.summary_line);
+                    ExitCode::SUCCESS
+                }
+                Err(failure) => {
+                    eprintln!("export-cron-tasks: FAIL: {}", failure.message);
+                    ExitCode::FAILURE
+                }
+            };
         }
         "catalogue" => ops::catalogue_status(&cfg),
         "catalogue-queue" => {

@@ -187,6 +187,28 @@ fn tool_definitions() -> Vec<Tool> {
             ),
         ),
         (
+            "card_workflow",
+            "The interactive agent-card generation workflow (the cardgen core): actions catalog | templates | categories | guidance | start | set | show | review | finish over a shared draft file. Three entry paths — a completed template card of record, a category skeleton (the selector taxonomy), or a completely new card walked field by field with a toggleable guidance panel (estate best practices, the A2A standard, examples from named real cards). finish validates, renders, and validates the finished card before writing it. The card-studio App (ui://gunsmith/card-studio) renders the same workflow for hosts that support io.modelcontextprotocol/ui; this tool's text results are complete without it.",
+            schema(
+                &[
+                    ("action", s()),
+                    ("path", s()),
+                    ("template", s()),
+                    ("category", s()),
+                    ("draft", s()),
+                    ("field", s()),
+                    ("value", s()),
+                    ("out", s()),
+                    ("date", s()),
+                    (
+                        "fields",
+                        json!({"type": "object", "additionalProperties": {"type": "string"}}),
+                    ),
+                ],
+                &["action"],
+            ),
+        ),
+        (
             "census_export",
             "Emit the census as one snapshot document (format gunsmith-census-export/1): the snapshot envelope (generated_at, census tool + version, source_snapshot_id = sha256 over the canonical entries), the fleet census, per-member card_verify verdicts and surface_index budgets, each member's server.json of record verbatim, the skill census with per-skill verify verdicts, and pairwise tool-overlap findings (Jaccard over live tools/list names, threshold named in the document). Read-side only; a member that cannot be probed live is carried with its failure named, never dropped. `generated_at` may be pinned for a reproducible export.",
             schema(&[("generated_at", s())], &[]),
@@ -206,6 +228,9 @@ fn tool_definitions() -> Vec<Tool> {
             tool.input_schema = Arc::new(input_schema);
             if name == "fleet_census" {
                 tool.meta = Some(app::tool_ui_meta());
+            }
+            if name == "card_workflow" {
+                tool.meta = Some(app::studio_tool_ui_meta());
             }
             tool
         })
@@ -237,6 +262,7 @@ fn dispatch(cfg: &Config, name: &str, args: &Value) -> ops::OpResult {
         "catalogue_queue" => ops::catalogue_queue(cfg, args),
         "catalogue_enrol" => ops::catalogue_enrol(cfg, args),
         "census_export" => crate::export::census_export(cfg, args),
+        "card_workflow" => ops::card_workflow(cfg, args),
         _ => Err(ops::Failure {
             code: "GUN-PARAMS",
             message: format!("unknown tool: {name}"),
@@ -369,6 +395,7 @@ impl ServerHandler for GunsmithServer {
             Ok(Ok((mut resources, next_cursor))) => {
                 if first_page {
                     resources.insert(0, app::dashboard_resource());
+                    resources.insert(1, app::studio_resource());
                 }
                 Ok(ListResourcesResult {
                     resources,
@@ -404,19 +431,31 @@ impl ServerHandler for GunsmithServer {
                 )),
             };
         }
-        if request.uri != app::DASHBOARD_URI {
+        if request.uri != app::DASHBOARD_URI && request.uri != app::CARD_STUDIO_URI {
             return Err(ErrorData::invalid_params(
                 format!("unknown resource: {}", request.uri),
                 None,
             ));
         }
+        let uri = request.uri.clone();
         let cfg = self.cfg.clone();
-        let outcome = tokio::task::spawn_blocking(move || app::render_dashboard(&cfg)).await;
+        let outcome = tokio::task::spawn_blocking(move || {
+            if uri == app::CARD_STUDIO_URI {
+                app::render_card_studio(&cfg)
+            } else {
+                app::render_dashboard(&cfg)
+            }
+        })
+        .await;
         match outcome {
             Ok(Ok(html)) => {
                 Ok(
                     ReadResourceResult::new(vec![ResourceContents::TextResourceContents {
-                        uri: app::DASHBOARD_URI.to_string(),
+                        uri: if request.uri == app::CARD_STUDIO_URI {
+                            app::CARD_STUDIO_URI.to_string()
+                        } else {
+                            app::DASHBOARD_URI.to_string()
+                        },
                         mime_type: Some(app::APP_MIME_TYPE.to_string()),
                         text: html,
                         meta: Some(app::resource_ui_meta()),

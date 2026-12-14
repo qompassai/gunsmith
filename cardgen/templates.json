@@ -1,0 +1,548 @@
+{
+ "templates": [
+  {
+   "card": {
+    "capabilities": {
+     "extensions": [
+      {
+       "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
+       "params": {
+        "generatedFrom": {
+         "date": "2026-12-11",
+         "generator": "gunsmith 0.6.0",
+         "sourceCommit": "91a9680"
+        },
+        "implementation": "rmcp",
+        "interface": "mcp",
+        "invocation": {
+         "args": [],
+         "command": "/opt/meister/bin/meister",
+         "protocolEra": "2026-07-28",
+         "transport": "stdio"
+        },
+        "registryName": "ai.qompass/meister",
+        "tools": [
+         "meister_canon_check",
+         "meister_lane_check",
+         "meister_project_inspect",
+         "meister_project_list"
+        ]
+       },
+       "required": false,
+       "uri": "https://qompass.ai/extensions/mcp-interface/v1"
+      }
+     ],
+     "pushNotifications": false,
+     "streaming": false
+    },
+    "defaultInputModes": [
+     "application/json"
+    ],
+    "defaultOutputModes": [
+     "application/json"
+    ],
+    "description": "Qompass AI's SFW game maker: an MCP server (stdio transport, rmcp, MCP modern era 2026-07-28) holding authoring and project state for SFW games \u2014 scaffolding, cast and canon, systems and narrative authoring, asset routing, playtest, and release handoff \u2014 with a live lane gate that refuses NSFW and unclassified input before any authoring. This card is a discovery record and capability manifest for catalogues, registries, and client-config generators; Meister does not expose an A2A endpoint.",
+    "documentationUrl": "https://github.com/qompassai/meister",
+    "name": "Meister",
+    "provider": {
+     "organization": "Qompass AI",
+     "url": "https://qompass.ai"
+    },
+    "skills": [
+     {
+      "description": "meister_canon_check: Run the canon census over a project: every claim recomputed from its source artifact and SHA-256 (D-713); any unverified claim fails the census closed with the full census in the error body; meister_lane_check: Run the lane gate over a candidate record envelope and return its verdict (allow, or refuse with the typed lane code); meister_project_inspect: Inspect one project record: engine shell, metadata, lane stamps, and cast and canon counts computed from the record set; meister_project_list: List projects, bounded: limit defaults to 25, maximum 100, with a continuation cursor (meister_canon_check, meister_lane_check, meister_project_inspect, meister_project_list).",
+      "id": "meister-surface",
+      "name": "meister surface",
+      "tags": [
+       "mcp"
+      ]
+     }
+    ],
+    "supportedInterfaces": [
+     {
+      "protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
+      "protocolVersion": "1.0",
+      "url": "/opt/meister/bin/meister"
+     }
+    ],
+    "version": "0.7.0"
+   },
+   "id": "template-meister",
+   "name": "Meister card (completed template)",
+   "source": {
+    "card": "/opt/meister/specs/agent-card.json (installed card of record, read 2026-12-12)",
+    "member": "meister"
+   }
+  },
+  {
+   "card": {
+    "capabilities": {
+     "extensions": [
+      {
+       "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
+       "params": {
+        "generatedFrom": {
+         "date": "2026-12-11",
+         "generator": "gunsmith 0.6.0",
+         "sourceCommit": "97d8e94"
+        },
+        "implementation": "rmcp",
+        "interface": "mcp",
+        "invocation": {
+         "args": [],
+         "command": "/opt/gunsmith/bin/gunsmith",
+         "protocolEra": "2026-07-28",
+         "transport": "stdio"
+        },
+        "registryName": "ai.qompass/gunsmith",
+        "tools": [
+         "card_regenerate",
+         "card_verify",
+         "catalogue_enrol",
+         "catalogue_queue",
+         "catalogue_status",
+         "census_export",
+         "drift_report",
+         "fleet_census",
+         "fleet_member",
+         "skill_census",
+         "skill_verify",
+         "surface_fetch",
+         "surface_index"
+        ]
+       },
+       "required": false,
+       "uri": "https://qompass.ai/extensions/mcp-interface/v1"
+      }
+     ],
+     "pushNotifications": false,
+     "streaming": false
+    },
+    "defaultInputModes": [
+     "application/json"
+    ],
+    "defaultOutputModes": [
+     "application/json"
+    ],
+    "description": "The fleet skill/agent-card manager: censuses the /opt fleet, verifies each member agent card against its live tools/list, regenerates cards from the live surface, and censuses skills.",
+    "documentationUrl": "https://github.com/qompassai/gunsmith",
+    "name": "Gunsmith",
+    "provider": {
+     "name": "Qompass AI",
+     "url": "https://qompass.ai"
+    },
+    "skills": [
+     {
+      "description": "Fleet census, card verification and regeneration, skill census and verification, drift reporting (card_regenerate, card_verify, drift_report, fleet_census, skill_census, skill_verify).",
+      "id": "gunsmith-surface",
+      "name": "Gunsmith surface",
+      "tags": [
+       "mcp"
+      ]
+     },
+     {
+      "description": "fleet_member: One member's full census detail on demand: the complete per-member object (fleet_member, surface_fetch, surface_index).",
+      "id": "gunsmith-surface",
+      "name": "gunsmith surface",
+      "tags": [
+       "mcp"
+      ]
+     },
+     {
+      "description": "catalogue_enrol: Land a queued supersession: the catalogue entry's ref moves to `new_ref` as a ref-move commit in the wannier tree, with an enrolment-ledger entry; catalogue_queue: Queue a supersession for one catalogue entry (catalogue_enrol, catalogue_queue, catalogue_status).",
+      "id": "gunsmith-surface",
+      "name": "gunsmith surface",
+      "tags": [
+       "mcp"
+      ]
+     },
+     {
+      "description": "census_export: Emit the census as one snapshot document (census_export).",
+      "id": "gunsmith-surface",
+      "name": "gunsmith surface",
+      "tags": [
+       "mcp"
+      ]
+     }
+    ],
+    "supportedInterfaces": [
+     {
+      "protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
+      "protocolVersion": "1.0",
+      "url": "/opt/gunsmith/bin/gunsmith"
+     }
+    ],
+    "version": "0.6.0"
+   },
+   "id": "template-gunsmith",
+   "name": "Gunsmith card (completed template)",
+   "source": {
+    "card": "/opt/gunsmith/specs/agent-card.json (installed card of record, read 2026-12-12)",
+    "member": "gunsmith"
+   }
+  },
+  {
+   "card": {
+    "capabilities": {
+     "extensions": [
+      {
+       "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
+       "params": {
+        "generatedFrom": {
+         "date": "2026-12-11",
+         "generator": "bespoke 0.4.0",
+         "sourceCommit": "486a4b1"
+        },
+        "implementation": "rmcp",
+        "interface": "mcp",
+        "invocation": {
+         "args": [
+          "serve"
+         ],
+         "command": "/opt/bespoke/bin/bespoke",
+         "protocolEra": "2026-07-28",
+         "transport": "stdio"
+        },
+        "registryName": "io.github.NTRanch/bespoke",
+        "tools": [
+         "card_regenerate",
+         "card_verify",
+         "catalogue_enrol",
+         "catalogue_queue",
+         "catalogue_status",
+         "drift_report",
+         "fleet_census",
+         "skill_census",
+         "skill_trim",
+         "skill_verify",
+         "tree_trim"
+        ]
+       },
+       "required": false,
+       "uri": "https://qompass.ai/extensions/mcp-interface/v1"
+      }
+     ],
+     "pushNotifications": false,
+     "streaming": false
+    },
+    "defaultInputModes": [
+     "application/json"
+    ],
+    "defaultOutputModes": [
+     "application/json"
+    ],
+    "description": "Bespoke \u2014 the NTRanch fleet skill/agent-card manager: censuses the NTRanch-side /opt members, verifies agent cards against live tools/list, regenerates cards from the live surface, censuses the NSFW-side skill corpus, and carries the nanolize trim surface (skill_trim / tree_trim).",
+    "name": "Bespoke",
+    "skills": [
+     {
+      "description": "card_regenerate: Rebuild one member's agent card from its LIVE surface (card_regenerate, card_verify, drift_report, fleet_census, skill_census, skill_trim, skill_verify, tree_trim).",
+      "id": "bespoke-surface",
+      "name": "bespoke surface",
+      "tags": [
+       "mcp"
+      ]
+     },
+     {
+      "description": "catalogue_enrol: Land a queued supersession: the catalogue entry's freeze-hash pin moves to the hash of its document at `new_ref`, as a pin-move commit in the boudoir tree, with an enrolment-ledger entry; catalogue_queue: Queue a supersession for one boudoir catalogue entry (catalogue_enrol, catalogue_queue, catalogue_status).",
+      "id": "bespoke-surface",
+      "name": "bespoke surface",
+      "tags": [
+       "mcp"
+      ]
+     }
+    ],
+    "supportedInterfaces": [
+     {
+      "protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
+      "protocolVersion": "1.0",
+      "url": "/opt/bespoke/bin/bespoke"
+     }
+    ],
+    "version": "0.4.0"
+   },
+   "id": "template-bespoke",
+   "name": "Bespoke card (completed template)",
+   "source": {
+    "card": "/opt/bespoke/specs/agent-card.json (installed card of record, read 2026-12-12)",
+    "member": "bespoke"
+   }
+  },
+  {
+   "card": {
+    "capabilities": {
+     "extensions": [
+      {
+       "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
+       "params": {
+        "generatedFrom": {
+         "date": "2026-12-11",
+         "generator": "gunsmith 0.6.0",
+         "sourceCommit": "f2591b3"
+        },
+        "implementation": "rmcp",
+        "interface": "mcp",
+        "invocation": {
+         "args": [
+          "serve"
+         ],
+         "command": "/opt/fathom/bin/fathom",
+         "protocolEra": "2026-07-28",
+         "transport": "stdio"
+        },
+        "registryName": "ai.qompass/fathom",
+        "tools": [
+         "build_reconstruction_obligation_ledger",
+         "compare_artifacts",
+         "delete_reconstruction_proof",
+         "export_evidence_bundle",
+         "intake_cue_translation",
+         "intake_declare",
+         "intake_preflight",
+         "intake_screen",
+         "intake_verify_declaration",
+         "scan_gguf_artifact",
+         "scan_model_artifact",
+         "scan_serve_verdict",
+         "session_info",
+         "spec_record",
+         "verify_evidence_bundle",
+         "verify_reconstruction_proof"
+        ]
+       },
+       "required": false,
+       "uri": "https://qompass.ai/extensions/mcp-interface/v1"
+      }
+     ],
+     "pushNotifications": false,
+     "streaming": false
+    },
+    "defaultInputModes": [
+     "application/json"
+    ],
+    "defaultOutputModes": [
+     "application/json"
+    ],
+    "description": "Clean-room reverse-engineering MCP server with a 208-tool catalog: artifact census and inspection across native, managed, JavaScript, game, and art/video providers, the Ghidra read/write program-analysis surface, and observe- and execute-class capture, with evidence-carrying findings, a reconstruction-proof ledger, and a policy engine classifying every tool read, observe, or execute. Serving is profile-scoped (D-910): a default launch serves the 9-tool core profile (providers core and spec); the named packs (art, games, ghidra, js, managed, media, observe, web) each add their providers and combine freely; the full profile serves the complete 208-tool catalog. Each skill below declares one profile group's tools. This card is a discovery record and capability manifest for catalogues, registries, and client-config generators; the interface declared here is Fathom's MCP over stdio.",
+    "documentationUrl": "https://github.com/qompassai/fathom",
+    "name": "Fathom",
+    "provider": {
+     "organization": "Qompass AI",
+     "url": "https://qompass.ai"
+    },
+    "skills": [
+     {
+      "description": "Served by every launch; a default launch (build_reconstruction_obligation_ledger, compare_artifacts, delete_reconstruction_proof, export_evidence_bundle, scan_serve_verdict, session_info, spec_record, verify_evidence_bundle, verify_reconstruction_proof).",
+      "id": "core-spine",
+      "name": "Core evidence spine (default profile: core)",
+      "tags": [
+       "mcp"
+      ]
+     },
+     {
+      "description": "intake_cue_translation: Emit the fathom -> ardor translation cue (fathom-translation-cue/1) for a completed extraction: re-reads the extraction manifest, gates the named line (status OK + extract_rc 0, the \u00a73 sentence CLEARED of record, the placed tree present), fingerprints the placed tree, and writes the cue into the ardor cue spool; idempotent, and a differing cue at the same spool name is a CUE_CONFLICT refusal, never an overwrite; intake_declare: Build a corpus declaration (corpus-declaration/1: path + sha256 per item, provenance, named consumer) over a directory under a target root; the declaration is the scope every intake run answers to, and is written to `out` or to the server state's content-addressed declaration store; intake_preflight: Provision and verify the intake sandbox: host primitives, user namespaces, and the locked tool closure realised offline with sandbox-fallback pinned false; any failure is a named refusal and nothing runs; intake_screen: Run the screening pipeline over a declaration: hash-verified intake, the model gates of record, and sandboxed listing plus budgeted extraction into quarantine; per-item SCREEN_* verdicts, fail-closed, with the run record retained under the server state dir; intake_verify_declaration: Verify a declaration against the filesystem without screening: per item present / hash-ok / mismatch / missing; scan_gguf_artifact: Run the GGUF intake gate (the pinned gguf-radar) over one artefact: a fail-closed PASS / SUSPICIOUS / FAIL / ERROR verdict with the gate's per-file report; static analysis only, the artefact is never loaded; scan_model_artifact: Run the model-artefact intake gate (model_gate (intake_cue_translation, intake_declare, intake_preflight, intake_screen, intake_verify_declaration, scan_gguf_artifact, scan_model_artifact).",
+      "id": "fathom-surface",
+      "name": "fathom surface",
+      "tags": [
+       "mcp"
+      ]
+     }
+    ],
+    "supportedInterfaces": [
+     {
+      "protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
+      "protocolVersion": "1.0",
+      "url": "/opt/fathom/bin/fathom"
+     }
+    ],
+    "version": "0.2.0"
+   },
+   "id": "template-fathom",
+   "name": "Fathom card (completed template)",
+   "source": {
+    "card": "/opt/fathom/specs/agent-card.json (installed card of record, read 2026-12-12)",
+    "member": "fathom"
+   }
+  },
+  {
+   "card": {
+    "capabilities": {
+     "extensions": [
+      {
+       "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
+       "params": {
+        "generatedFrom": {
+         "date": "2026-12-12",
+         "generator": "bespoke 0.4.0",
+         "sourceCommit": "5f1af47"
+        },
+        "implementation": "rmcp",
+        "interface": "mcp",
+        "invocation": {
+         "args": [],
+         "command": "/opt/mesmer/bin/mesmer",
+         "protocolEra": "2026-07-28",
+         "socket": "/run/user/1000/mesmer.sock",
+         "transport": "socket-activated"
+        },
+        "registryName": "io.github.NTRanch/mesmer",
+        "tools": [
+         "canon_show",
+         "composite_deliver",
+         "consent_profile_amend",
+         "consent_profile_create",
+         "consent_profile_get",
+         "consent_revoke",
+         "engagement_respond",
+         "envelope_check",
+         "playlist_create",
+         "playlist_show",
+         "playlist_start",
+         "session_close",
+         "session_open",
+         "theme_pack_deliver",
+         "theme_pack_show"
+        ]
+       },
+       "required": false,
+       "uri": "https://qompass.ai/extensions/mcp-interface/v1"
+      }
+     ],
+     "pushNotifications": false,
+     "streaming": false
+    },
+    "defaultInputModes": [
+     "application/json"
+    ],
+    "defaultOutputModes": [
+     "application/json"
+    ],
+    "description": "Consent-gated hypnosis canon and delivery MCP server: a closed effect taxonomy with evidence grades, server-owned consent sessions, fail-closed disclose-before-deliver, two production theme packs (bimbo glamour; subliminal submissive training), and the canon engagement and replay triggers on every delivery.",
+    "name": "mesmer",
+    "provider": {
+     "organization": "NTRanch",
+     "url": "https://github.com/NTRanch"
+    },
+    "skills": [
+     {
+      "description": "canon_show: The closed effect taxonomy with evidence grades, bounds, grants, and encoding parameters; composite_deliver: Deliver one composite inside an active session: up to four layered theme packs in named roles (exactly one bed, at most one subliminal, at most one visual), judged once as a single delivery \u2014 one verdict, one disclosure record carrying every layer's full payload, one unit of the session cadence; consent_profile_amend: Amend a profile; consent_profile_create: Create a consent profile and open a session (the consent act; alert state only); consent_profile_get: A consent profile and its derived envelope; consent_revoke: Total revocation from any state: closes the session, deletes the profile, and records revocation; engagement_respond: Record the engagement trigger's listener fields on the active session: name, listen count, desired conditioning depth (1-10, judged against the profile ceiling), and optionally enjoyment plus 18+ and sex attestations; envelope_check: Preview the typed request against an active session, including its remaining cadence; playlist_create: Author a playlist on a consent profile: an ordered chain of entries, each played as a full session, with typed compounding (builds_on names strictly earlier entries; declared depth targets never decrease and step by at most canon's bound) and a declared end state the entries must actually reach; playlist_show: Show one stored playlist on a profile \u2014 its entries, compounding declarations, and end state \u2014 plus its run state (position and phase) when a run is active; playlist_start: Start a run of a stored playlist: every entry is judged fresh against the profile as it now stands, the run is disclosed, and entry 0's session opens (its handle is returned); session_close: Close one session by handle; session_open: Open a session on an existing consent profile and return its session handle; theme_pack_deliver: Deliver one theme pack inside an active session: the gate judges the pack's classes, grants, subliminal layer, and intensity bound, and the complete payload is written to the disclosure log before it is returned; theme_pack_show: Production theme packs: classes, terms, affirmation-set metadata, and each pack's full disclosure payload (canon_show, composite_deliver, consent_profile_amend, consent_profile_create, consent_profile_get, consent_revoke, engagement_respond, envelope_check, playlist_create, playlist_show, playlist_start, session_close, session_open, theme_pack_deliver, theme_pack_show).",
+      "id": "mesmer-surface",
+      "name": "mesmer surface",
+      "tags": [
+       "mcp"
+      ]
+     }
+    ],
+    "supportedInterfaces": [
+     {
+      "protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
+      "protocolVersion": "1.0",
+      "url": "/opt/mesmer/bin/mesmer"
+     }
+    ],
+    "version": "0.2.0"
+   },
+   "id": "template-mesmer",
+   "name": "mesmer card (completed template)",
+   "source": {
+    "card": "/opt/mesmer/specs/agent-card.json (installed card of record, read 2026-12-12)",
+    "member": "mesmer"
+   }
+  },
+  {
+   "card": {
+    "capabilities": {
+     "extensions": [
+      {
+       "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
+       "params": {
+        "generatedFrom": {
+         "date": "2026-12-11",
+         "generator": "gunsmith 0.6.0",
+         "sourceCommit": "bffd2e1"
+        },
+        "implementation": "rmcp",
+        "interface": "mcp",
+        "invocation": {
+         "args": [
+          "serve"
+         ],
+         "command": "/opt/phlow/bin/phlow",
+         "protocolEra": "2026-07-28",
+         "transport": "stdio"
+        },
+        "registryName": "ai.qompass/phlow",
+        "tools": [
+         "flow_attention_alignment",
+         "flow_attention_decide",
+         "flow_attention_focus",
+         "flow_attention_publish",
+         "flow_check",
+         "flow_run",
+         "flow_status"
+        ]
+       },
+       "required": false,
+       "uri": "https://qompass.ai/extensions/mcp-interface/v1"
+      }
+     ],
+     "pushNotifications": false,
+     "streaming": false
+    },
+    "defaultInputModes": [
+     "application/json"
+    ],
+    "defaultOutputModes": [
+     "application/json"
+    ],
+    "description": "MCP server for the phlow agent runtime: bounded planner-coder-reviewer agent workflows under one shared safe runtime for CLI, TUI, and MCP, with operator-approved checks and a joint-attention coordination board for concurrent agents. The MCP face (stdio, the declared interface) is the primary surface. The same binary also serves an A2A face (phlow a2a-serve, activated by PHLOW_A2A_PORT or --a2a-port, off otherwise) where an inbound task runs the same bounded workflow only after operator approval at the serving terminal; unapproved tasks wait in the A2A input-required state (TASK_STATE_INPUT_REQUIRED). This card is a discovery record and capability manifest for catalogues, registries, and client-config generators.",
+    "documentationUrl": "https://github.com/qompassai/phlow",
+    "name": "Phlow MCP Server",
+    "provider": {
+     "organization": "Qompass AI",
+     "url": "https://qompass.ai"
+    },
+    "skills": [
+     {
+      "description": "Run bounded planner-coder-reviewer workflows against the shared runtime and read their state (flow_run, flow_status).",
+      "id": "agent-workflows",
+      "name": "Agent workflows",
+      "tags": [
+       "mcp"
+      ]
+     },
+     {
+      "description": "Run the operator-approved checks configured for a workflow and read their verdicts (flow_check).",
+      "id": "operator-checks",
+      "name": "Operator checks",
+      "tags": [
+       "mcp"
+      ]
+     },
+     {
+      "description": "Publish, focus, align, and decide on the joint-attention coordination board shared by concurrent agents (flow_attention_alignment, flow_attention_decide, flow_attention_focus, flow_attention_publish).",
+      "id": "joint-attention",
+      "name": "Joint attention",
+      "tags": [
+       "mcp"
+      ]
+     }
+    ],
+    "supportedInterfaces": [
+     {
+      "protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
+      "protocolVersion": "1.0",
+      "url": "/opt/phlow/bin/phlow"
+     }
+    ],
+    "version": "0.1.3"
+   },
+   "id": "template-phlow",
+   "name": "Phlow MCP Server card (completed template)",
+   "source": {
+    "card": "/opt/phlow/specs/agent-card.json (installed card of record, read 2026-12-12)",
+    "member": "phlow"
+   }
+  }
+ ],
+ "version": 1
+}

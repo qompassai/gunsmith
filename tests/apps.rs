@@ -271,7 +271,13 @@ fn apps_session_negotiates_fetches_and_falls_back() {
     let resources = frame["result"]["resources"]
         .as_array()
         .expect("resources array");
-    assert_eq!(resources.len(), 1, "exactly the dashboard resource");
+    assert_eq!(
+        resources.len(),
+        2,
+        "the dashboard + the card-studio resources (the studio is the Owner-ordered second surface, 2026-12-12)"
+    );
+    assert_eq!(resources[1]["uri"], app::CARD_STUDIO_URI);
+    assert_eq!(resources[1]["mimeType"], app::APP_MIME_TYPE);
     let resource = &resources[0];
     assert_eq!(resource["uri"], app::DASHBOARD_URI);
     assert_eq!(resource["mimeType"], app::APP_MIME_TYPE);
@@ -297,6 +303,28 @@ fn apps_session_negotiates_fetches_and_falls_back() {
     );
     assert!(html.contains("id=\"census-data\""), "payload block present");
 
+    // The card-studio App: rendered from the cardgen
+    // catalogue + guidance artefact at read time.
+    let frame = a.rpc(
+        "resources/read",
+        json!({"uri": app::CARD_STUDIO_URI, "_meta": meta(ui_caps.clone())}),
+    );
+    let contents = frame["result"]["contents"]
+        .as_array()
+        .expect("studio contents array");
+    assert_eq!(contents.len(), 1);
+    assert_eq!(contents[0]["uri"], app::CARD_STUDIO_URI);
+    let studio = contents[0]["text"].as_str().expect("studio html");
+    assert!(studio.contains("Agent-card studio"), "studio page renders");
+    assert!(
+        studio.contains("template-meister"),
+        "studio payload carries the template catalogue"
+    );
+    assert!(
+        studio.contains("best practice"),
+        "studio page carries the guidance panel"
+    );
+
     let frame = a.rpc("tools/list", json!({"_meta": meta(ui_caps.clone())}));
     let tools = frame["result"]["tools"].as_array().expect("tools array");
     let census_tool = tools
@@ -307,6 +335,15 @@ fn apps_session_negotiates_fetches_and_falls_back() {
         census_tool["_meta"]["ui"]["resourceUri"],
         app::DASHBOARD_URI,
         "the tool links its App resource"
+    );
+    let workflow_tool = tools
+        .iter()
+        .find(|t| t["name"] == "card_workflow")
+        .expect("card_workflow served");
+    assert_eq!(
+        workflow_tool["_meta"]["ui"]["resourceUri"],
+        app::CARD_STUDIO_URI,
+        "card_workflow links the card-studio App"
     );
 
     let census_a = a.call_census(&ui_caps);

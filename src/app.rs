@@ -257,6 +257,304 @@ render(initial);
 </html>
 "##;
 
+/// The card-studio Apps resource URI.
+pub const CARD_STUDIO_URI: &str = "ui://gunsmith/card-studio";
+
+/// The tool-level `_meta` linking `card_workflow` to the
+/// card-studio App resource.
+pub fn studio_tool_ui_meta() -> MetaObject {
+    let mut meta = MetaObject::new();
+    meta.insert(
+        "ui".to_string(),
+        json!({"resourceUri": CARD_STUDIO_URI}),
+    );
+    meta
+}
+
+/// The card-studio as a listable resource.
+pub fn studio_resource() -> Resource {
+    let mut resource = Resource::new(CARD_STUDIO_URI, "card-studio");
+    resource.title = Some("Agent-card studio".to_string());
+    resource.description = Some(
+        "The interactive agent-card generation workflow: three entry paths \
+         (completed template, category skeleton, completely new card), a \
+         field-by-field walk for the new-card path with a toggleable \
+         guidance panel (estate best practices, the A2A standard, examples \
+         from named real cards), and a validated finish through the \
+         card_workflow tool."
+            .to_string(),
+    );
+    resource.mime_type = Some(APP_MIME_TYPE.to_string());
+    resource.meta = Some(resource_ui_meta());
+    resource
+}
+
+/// Render the card-studio HTML from the live cardgen
+/// catalogue, guidance artefact, and template cards.
+pub fn render_card_studio(_cfg: &Config) -> Result<String, Failure> {
+    let payload = json!({
+        "catalog": crate::cardgen::catalog(),
+        "guidance": crate::cardgen::guidance(),
+        "templates": crate::cardgen::templates(),
+        "generated_by": "cardgen card-studio (MCP Apps)",
+    });
+    let raw = serde_json::to_string(&payload).unwrap_or_else(|_| "{}".to_string());
+    let safe = raw.replace('<', "\\u003c");
+    Ok(STUDIO_PAGE.replace("__STUDIO_PAYLOAD__", &safe))
+}
+
+const STUDIO_PAGE: &str = r##"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent-card studio</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 1rem; color: #1a1a1a; }
+  h1 { font-size: 1.15rem; margin: 0 0 .25rem; }
+  .sub { color: #555; font-size: .85rem; margin-bottom: .75rem; }
+  .paths { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: .8rem; }
+  button { border: 1px solid #999; background: #f4f4f4; border-radius: 6px; padding: .35rem .7rem; cursor: pointer; }
+  button.on { background: #dbeafe; border-color: #2563eb; }
+  .row { display: flex; gap: 1rem; align-items: flex-start; }
+  .entry { flex: 1 1 55%; }
+  .guide { flex: 1 1 45%; border: 1px solid #bbb; border-radius: 6px; padding: .6rem .8rem; font-size: .85rem; background: #fafafa; }
+  .guide h3 { margin: .1rem 0 .4rem; font-size: .95rem; }
+  .guide .ex { color: #333; margin-top: .3rem; }
+  label { display: block; font-weight: 600; margin: .6rem 0 .2rem; }
+  input[type=text], textarea, select { width: 100%; padding: .35rem; border: 1px solid #aaa; border-radius: 4px; }
+  textarea { min-height: 3rem; }
+  .nav { margin-top: .8rem; display: flex; gap: .5rem; }
+  pre { background: #111; color: #d6ffd6; padding: .7rem; border-radius: 6px; overflow: auto; font-size: .78rem; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<h1>Agent-card studio</h1>
+<div class="sub">Three paths, one validated finish. Drafts are shared files: a card started here can be finished with the CLI wizard (<code>cardgen wizard</code>) and vice versa.</div>
+<div class="paths" id="paths">
+  <button data-path="template">Completed template</button>
+  <button data-path="category">New card by category</button>
+  <button data-path="blank" class="on">Completely new card</button>
+</div>
+<div id="picker"></div>
+<div class="row">
+  <div class="entry">
+    <div id="fieldbox"></div>
+    <div class="nav">
+      <button id="prev">Back</button>
+      <button id="next">Next</button>
+      <button id="guideToggle">Guidance: on</button>
+      <button id="finish">Finish — validate &amp; render</button>
+    </div>
+    <div id="skills"></div>
+  </div>
+  <div class="guide" id="guide"></div>
+</div>
+<h2>Result</h2>
+<pre id="result">No card yet. Without a host bridge this page is the catalogue + guidance view; finishing runs through the card_workflow tool (host) or the CLI wizard.</pre>
+<script type="application/json" id="studio-data">__STUDIO_PAYLOAD__</script>
+<script>
+"use strict";
+function esc(s) {
+  return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+    return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c];
+  });
+}
+var DATA = JSON.parse(document.getElementById("studio-data").textContent);
+var GUIDE = {};
+(DATA.guidance.fields || []).forEach(function (g) { GUIDE[g.field] = g; });
+var WALK = DATA.catalog.walk_fields.filter(function (f) { return f !== "capabilities"; });
+var state = { path: "blank", fields: {}, skills: [], idx: 0, guidance: true, template: null, category: null };
+
+function seedFromCard(card) {
+  var p = (card.capabilities && card.capabilities.extensions && card.capabilities.extensions[0] && card.capabilities.extensions[0].params) || {};
+  var iface = (card.supportedInterfaces || [{}])[0];
+  state.fields = {
+    "name": card.name || "", "description": card.description || "", "version": card.version || "",
+    "provider.organization": (card.provider || {}).organization || "",
+    "provider.url": (card.provider || {}).url || "",
+    "documentationUrl": card.documentationUrl || "", "url": card.url || "",
+    "interface.command": iface.url || "",
+    "interface.protocolBinding": iface.protocolBinding || "",
+    "interface.protocolVersion": iface.protocolVersion || "1.0",
+    "registryName": p.registryName || "",
+    "defaultInputModes": (card.defaultInputModes || ["application/json"]).join(", "),
+    "defaultOutputModes": (card.defaultOutputModes || ["application/json"]).join(", ")
+  };
+  state.skills = (card.skills || []).map(function (sk) {
+    return { id: sk.id || "", name: sk.name || "", description: sk.description || "",
+             tags: (sk.tags || ["mcp"]).join(", "), examples: (sk.examples || []).join("\n") };
+  });
+}
+function seedFromSkeleton(sk) {
+  var orgs = sk.provider_organizations || [];
+  state.fields = {
+    "provider.organization": orgs.length ? orgs[0] : "",
+    "provider.url": orgs[0] === "Nice Thoughts Ranch" ? "https://github.com/NTRanch" : "https://qompass.ai",
+    "interface.protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
+    "interface.protocolVersion": "1.0",
+    "defaultInputModes": "application/json", "defaultOutputModes": "application/json"
+  };
+  state.skills = (sk.skill_groups || []).map(function (g) {
+    return { id: g.id || "", name: g.name || "", description: g.description_template || "",
+             tags: (g.tags || ["mcp"]).join(", "), examples: (g.examples || []).join("\n") };
+  });
+}
+function renderPicker() {
+  var box = document.getElementById("picker");
+  box.innerHTML = "";
+  if (state.path === "template") {
+    var sel = document.createElement("select");
+    (DATA.templates || []).forEach(function (t) {
+      var o = document.createElement("option");
+      o.value = t.id; o.textContent = t.name + " — from " + t.source.member;
+      sel.appendChild(o);
+    });
+    sel.addEventListener("change", function () {
+      var t = (DATA.templates || []).filter(function (x) { return x.id === sel.value; })[0];
+      if (t) { state.template = t.id; seedFromCard(t.card); state.idx = 0; renderField(); renderSkills(); }
+    });
+    box.appendChild(sel);
+    if (sel.value) sel.dispatchEvent(new Event("change"));
+  } else if (state.path === "category") {
+    var sel2 = document.createElement("select");
+    (DATA.catalog.skeletons || []).forEach(function (sk) {
+      var o = document.createElement("option");
+      o.value = sk.category; o.textContent = sk.label + " (" + sk.category + ")";
+      sel2.appendChild(o);
+    });
+    sel2.addEventListener("change", function () {
+      var sk = (DATA.catalog.skeletons || []).filter(function (x) { return x.category === sel2.value; })[0];
+      if (sk) { state.category = sk.category; seedFromSkeleton(sk); state.idx = 0; renderField(); renderSkills(); }
+    });
+    box.appendChild(sel2);
+    if (sel2.value) sel2.dispatchEvent(new Event("change"));
+  }
+}
+function renderGuide(field) {
+  var g = GUIDE[field];
+  var box = document.getElementById("guide");
+  box.classList.toggle("hidden", !state.guidance);
+  if (!g) { box.innerHTML = "<h3>" + esc(field) + "</h3>No guidance recorded."; return; }
+  var html = "<h3>" + esc(field) + "</h3>" +
+    "<div><strong>Best practice:</strong> " + esc(g.practice) + "</div>" +
+    "<div><strong>Standard (A2A):</strong> " + esc(g.standard) + "</div>";
+  (g.examples || []).forEach(function (e) {
+    html += '<div class="ex"><strong>Example</strong> (' + esc(e.source) + "): " + esc(JSON.stringify(e.value)) + "</div>";
+  });
+  if (g.examples_note) html += '<div class="ex">' + esc(g.examples_note) + "</div>";
+  box.innerHTML = html;
+}
+function renderField() {
+  var field = WALK[state.idx];
+  var box = document.getElementById("fieldbox");
+  box.innerHTML = "";
+  var label = document.createElement("label");
+  label.textContent = "Field " + (state.idx + 1) + " of " + WALK.length + " — " + field;
+  var input = document.createElement(field === "description" ? "textarea" : "input");
+  if (input.tagName === "INPUT") input.type = "text";
+  input.id = "field-input";
+  input.value = state.fields[field] || "";
+  input.addEventListener("input", function () { state.fields[field] = input.value; });
+  box.appendChild(label);
+  box.appendChild(input);
+  renderGuide(field);
+}
+function renderSkills() {
+  var box = document.getElementById("skills");
+  box.innerHTML = "<h2>Skill groups</h2>";
+  state.skills.forEach(function (sk, i) {
+    ["id", "name", "description", "tags", "examples"].forEach(function (sub) {
+      var label = document.createElement("label");
+      label.textContent = "skills." + i + "." + sub;
+      var input = document.createElement(sub === "description" || sub === "examples" ? "textarea" : "input");
+      if (input.tagName === "INPUT") input.type = "text";
+      input.value = sk[sub] || "";
+      input.addEventListener("input", function () { state.skills[i][sub] = input.value; });
+      input.addEventListener("focus", function () { renderGuide("skills." + sub); });
+      box.appendChild(label);
+      box.appendChild(input);
+    });
+  });
+  var add = document.createElement("button");
+  add.textContent = "Add a skill group";
+  add.addEventListener("click", function () {
+    state.skills.push({ id: "", name: "", description: "", tags: "mcp", examples: "" });
+    renderSkills();
+  });
+  box.appendChild(add);
+}
+document.querySelectorAll("#paths button").forEach(function (b) {
+  b.addEventListener("click", function () {
+    document.querySelectorAll("#paths button").forEach(function (x) { x.classList.remove("on"); });
+    b.classList.add("on");
+    state.path = b.getAttribute("data-path");
+    state.fields = {}; state.skills = [{ id: "", name: "", description: "", tags: "mcp", examples: "" }];
+    state.idx = 0;
+    renderPicker(); renderField(); renderSkills();
+  });
+});
+document.getElementById("prev").addEventListener("click", function () {
+  if (state.idx > 0) { state.idx--; renderField(); }
+});
+document.getElementById("next").addEventListener("click", function () {
+  if (state.idx < WALK.length - 1) { state.idx++; renderField(); }
+});
+document.getElementById("guideToggle").addEventListener("click", function () {
+  state.guidance = !state.guidance;
+  this.textContent = "Guidance: " + (state.guidance ? "on" : "off");
+  renderGuide(WALK[state.idx]);
+});
+// MCP Apps bridge (SEP-1865): with a host, Finish drives the
+// card_workflow tool (start with the entered fields, then
+// finish) and shows the validated card. Without a host the
+// embedded catalogue + guidance stand and the CLI wizard is
+// the finishing path — named on the page, not hidden.
+var bridge = null;
+(function () {
+  if (window.parent === window) return;
+  var nextId = 1, pending = {};
+  window.addEventListener("message", function (ev) {
+    var msg = ev.data;
+    if (!msg || msg.jsonrpc !== "2.0") return;
+    if (msg.id != null && pending[msg.id]) { var d = pending[msg.id]; delete pending[msg.id]; d(msg.result); }
+  });
+  function send(method, params) {
+    return new Promise(function (resolve) {
+      var id = nextId++; pending[id] = resolve;
+      window.parent.postMessage({ jsonrpc: "2.0", id: id, method: method, params: params }, "*");
+    });
+  }
+  bridge = { call: function (name, args) { return send("tools/call", { name: name, arguments: args }); } };
+  send("ui/initialize", { protocolVersion: "2026-01-26", appInfo: { name: "card-studio", version: "1" }, appCapabilities: {} });
+})();
+document.getElementById("finish").addEventListener("click", function () {
+  var out = document.getElementById("result");
+  if (!bridge) { out.textContent = "No host bridge: finish this draft with the CLI wizard or the card_workflow tool. Draft fields entered so far are shown in this page only."; return; }
+  var fields = {};
+  Object.keys(state.fields).forEach(function (k) { fields[k] = state.fields[k]; });
+  state.skills.forEach(function (sk, i) {
+    ["id", "name", "description", "tags", "examples"].forEach(function (sub) {
+      fields["skills." + i + "." + sub] = sk[sub] || "";
+    });
+  });
+  var draftId = "studio-" + Date.now();
+  bridge.call("card_workflow", { action: "start", path: state.path, template: state.template || "", category: state.category || "", draft: draftId, fields: fields })
+    .then(function () { return bridge.call("card_workflow", { action: "finish", draft: draftId }); })
+    .then(function (result) {
+      var content = (result && result.content) || [];
+      for (var i = 0; i < content.length; i++) {
+        if (content[i].type === "text") out.textContent = content[i].text;
+      }
+    })
+    .catch(function () { out.textContent = "The host did not answer the card_workflow calls; the CLI wizard remains the finishing path."; });
+});
+renderPicker(); renderField(); renderSkills();
+</script>
+</body>
+</html>
+"##;
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -287,3 +585,18 @@ mod tests {
         assert_eq!(settings["mimeTypes"], json!([APP_MIME_TYPE]));
     }
 }
+
+// ----------------------------------------------------------------
+// The card-studio App (SEP-1865, second surface): the
+// interactive agent-card generation workflow rendered as a
+// ui:// App. The Owner ordered this GUI explicitly
+// (2026-12-12), which is its fit argument beside the census
+// dashboard: generation is a workflow a human drives, not a
+// view. The page renders from the cardgen catalogue +
+// guidance artefact at read time; when a host bridge answers
+// it drives the `card_workflow` tool (start/set/finish)
+// through the host. The tool's text results are complete
+// without the App — the same draft files are readable and
+// finishable from the CLI wizard — so the App is an
+// enhancement, never the only path to the workflow.
+

@@ -105,7 +105,7 @@ fn tool_definitions() -> Vec<Tool> {
     let specs: Vec<(&str, &str, serde_json::Map<String, Value>)> = vec![
         (
             "fleet_census",
-            "Call the fleet roll: every member from the manifest + /opt layout, with install state (installed | dir-empty | no-dir), binary list, server.json facts, and file-level card state (present | stale-suspect | missing | malformed | disagreeing) with reasons.",
+            "Call the fleet roll: every member from the manifest + /opt layout, with install state (installed | dir-empty | no-dir), binary list, server.json facts, and file-level card state (present | stale-suspect | missing | malformed | disagreeing) with reasons. The roll is gunsmith's card census — the fleet-manifest roster plus card-bearing /opt installs — not the qompass.ai registry's membership list: the roll also carries card-holding servers the registry does not list, and registry membership itself is the registry snapshot's entries (registry/snapshot.json in the qompass.ai repo), never this roll.",
             schema(&[], &[]),
         ),
         (
@@ -210,7 +210,7 @@ fn tool_definitions() -> Vec<Tool> {
         ),
         (
             "census_export",
-            "Emit the census as one snapshot document (format gunsmith-census-export/1): the snapshot envelope (generated_at, census tool + version, source_snapshot_id = sha256 over the canonical entries), the fleet census, per-member card_verify verdicts and surface_index budgets, each member's server.json of record verbatim, the skill census with per-skill verify verdicts, and pairwise tool-overlap findings (Jaccard over live tools/list names, threshold named in the document). Read-side only; a member that cannot be probed live is carried with its failure named, never dropped. `generated_at` may be pinned for a reproducible export.",
+            "Emit the census as one snapshot document (format gunsmith-census-export/1): the snapshot envelope (generated_at, census tool + version, source_snapshot_id = sha256 over the canonical entries), the fleet census (gunsmith's card census, not the qompass.ai registry's membership list — membership is the registry snapshot's entries), per-member card_verify verdicts and surface_index budgets, each member's server.json of record verbatim, the skill census with per-skill verify verdicts, and pairwise tool-overlap findings (Jaccard over live tools/list names, threshold named in the document). Read-side only; a member that cannot be probed live is carried with its failure named, never dropped. `generated_at` may be pinned for a reproducible export.",
             schema(&[("generated_at", s())], &[]),
         ),
         (

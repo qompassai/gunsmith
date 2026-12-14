@@ -23,8 +23,12 @@ against the reference.
   drift [--live] | surface <member> | fetch <member> <tool> |
   catalogue | catalogue-queue <cell> <kind> <evidence> |
   catalogue-enrol <queue-id> <new-ref> --gate <gate>=<evidence>... |
-  census-export [--out FILE] [--generated-at TS]`
-  — the CLI, printing the same JSON the tools return.
+  census-export [--out FILE] [--generated-at TS] |
+  task-census-export [--cron-dir DIR] --out FILE
+  [--generated-at TS]`
+  — the CLI, printing the same JSON the tools return
+  (`task-census-export` is the one exception: it keeps the
+  folded Python exporter's own summary line, below).
 - `gunsmith tui` — the ratatui roll-call: members, drift, and
   skills on one screen, with live verify on the selected
   member.
@@ -54,6 +58,22 @@ with a pinned `--generated-at`, two exports of the same census
 state are byte-identical. It is a general export of record
 for any consumer, and read-side only: gunsmith exports the
 census, it writes nothing anywhere.
+
+**The task census export** (`task-census-export` CLI):
+the cron task definitions under `~/workspace/cron.d` in
+the same envelope discipline, format
+`cron-task-census-export/1` — per definition, its
+frontmatter facts, content hash, Bloch label, and a
+well-formedness verdict sharing one issue list between
+the census and verify blocks. Folded into gunsmith from
+the registry task-surface lane's `export-cron-tasks.py`
+(Owner ruling, 2026-12-14): the document is
+byte-compatible with that exporter (same layout, same
+`source_snapshot_id` derivation, same summary line and
+failure shape), and the registry's task snapshot adapter
+consumes it unchanged. CLI-only — it is not an MCP tool,
+so the live tool surface, and the agent card that
+answers to it, does not move.
 
 **The catalogue write path** (v0.3.0, gunsmith ↔ wannier):
 the `catalogue_*` tools make wannier's template catalogue a

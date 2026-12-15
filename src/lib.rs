@@ -14,6 +14,7 @@
 
 #![forbid(unsafe_code)]
 
+pub mod adapt;
 pub mod app;
 pub mod card;
 pub mod cardgen;

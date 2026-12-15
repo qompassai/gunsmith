@@ -15,11 +15,13 @@ against the reference.
   `server/discover`, legacy contact is refused at the era
   guard). Tools: `fleet_census`, `fleet_member`,
   `card_verify`, `card_regenerate`, `skill_census`,
-  `skill_verify`, `drift_report`, `surface_index`,
-  `surface_fetch`, `catalogue_status`, `catalogue_queue`,
-  `catalogue_enrol`, `census_export`.
+  `skill_verify`, `adapt_verify`, `drift_report`,
+  `surface_index`, `surface_fetch`, `catalogue_status`,
+  `catalogue_queue`, `catalogue_enrol`, `census_export`,
+  `card_workflow`.
 - `gunsmith census | member <member> | verify <member> |
   regenerate <member> | skills | skill-verify <skill> |
+  adapt-verify <skill> [--record FILE --source-key KEY] |
   drift [--live] | surface <member> | fetch <member> <tool> |
   catalogue | catalogue-queue <cell> <kind> <evidence> |
   catalogue-enrol <queue-id> <new-ref> --gate <gate>=<evidence>... |

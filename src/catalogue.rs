@@ -12,6 +12,14 @@
 //!   gates it requires; gate *execution* stays with lanes.
 //!   Enrolment demands evidence for every required gate
 //!   (`GUN-CAT-GATE-EVIDENCE`) but never runs a gate itself.
+//! - **Adapt gate.** `payload-change` and `source-update`
+//!   landings additionally require the `adapt-check` gate:
+//!   its evidence is a sealed adapt-check run over the cell
+//!   (the ADAPT-CHECK spec, `crate::adapt`), and a NOT-YET
+//!   verdict — or evidence carrying no verdict line at all —
+//!   refuses the landing (`GUN-CAT-ADAPT-FAILED`). Absent
+//!   evidence refuses as any missing gate
+//!   (`GUN-CAT-GATE-EVIDENCE`).
 //! - **Single writer.** Every mutating operation takes the
 //!   writer lock first; a second live writer is refused
 //!   (`GUN-CAT-WRITER-LOCK`). A lock whose holder is gone (or
@@ -54,6 +62,40 @@ pub const GATES: [&str; 6] = [
     "docs-complete",
 ];
 
+/// The ADAPT-CHECK gate id (adapt-check/1, `crate::adapt`):
+/// not a §7 gate — the §7 set is the template-done battery;
+/// this is the landing gate the adapt-validation placement
+/// adds beside it. Same id in both twins.
+pub const ADAPT_GATE: &str = "adapt-check";
+
+/// The payload-change landing set: all six §7 gates plus
+/// the adapt gate.
+const GATES_PAYLOAD: [&str; 7] = [
+    "render",
+    "build-tests",
+    "lint",
+    "wannier-verify",
+    "snippet-compile",
+    "docs-complete",
+    ADAPT_GATE,
+];
+
+/// The source-update landing set: its four §7 gates plus
+/// the adapt gate.
+const GATES_SOURCE_UPDATE: [&str; 5] = [
+    "render",
+    "build-tests",
+    "lint",
+    "wannier-verify",
+    ADAPT_GATE,
+];
+
+/// Every gate id enrolment evidence may be keyed by: the
+/// §7 six plus the adapt gate.
+fn gate_known(gate: &str) -> bool {
+    GATES.contains(&gate) || gate == ADAPT_GATE
+}
+
 /// The change kinds the manager may queue. Each maps to the
 /// §7 gates a landing must evidence (see [`required_gates`]).
 pub const CHANGE_KINDS: [&str; 5] = [
@@ -70,11 +112,12 @@ const TEXT_FIELD_CHARS_MAX: usize = 4096;
 const QUEUE_ENTRIES_MAX: usize = 1024;
 const LEDGER_BYTES_MAX: u64 = 16 << 20;
 
-/// The §7 gates a change of `kind` must evidence at enrolment.
+/// The gates a change of `kind` must evidence at enrolment.
 /// `None` for an unknown kind. The mapping is the manager's
 /// whole judgement surface: mechanical drift fixes
 /// (header-licence) carry the lightest set; a payload change
-/// carries all six.
+/// carries all six §7 gates plus the adapt gate; a source
+/// update carries its four plus the adapt gate.
 pub fn required_gates(kind: &str) -> Option<&'static [&'static str]> {
     match kind {
         "pin-bump" => Some(&[
@@ -84,8 +127,8 @@ pub fn required_gates(kind: &str) -> Option<&'static [&'static str]> {
             "wannier-verify",
             "snippet-compile",
         ]),
-        "payload-change" => Some(&GATES),
-        "source-update" => Some(&["render", "build-tests", "lint", "wannier-verify"]),
+        "payload-change" => Some(&GATES_PAYLOAD),
+        "source-update" => Some(&GATES_SOURCE_UPDATE),
         "docs-pack" => Some(&["snippet-compile", "docs-complete"]),
         "header-licence" => Some(&["wannier-verify", "docs-complete"]),
         _ => None,
@@ -619,13 +662,66 @@ pub fn queue(cfg: &Config, args: &Value) -> OpResult {
     Ok(json!({"queued": queued, "writer_lock_note": lock_note}))
 }
 
+/// The adapt gate's evidence check. The evidence for
+/// `adapt-check` is a sealed adapt-check run over the cell —
+/// the checker's own output shape, whose verdict line
+/// decides: `VERDICT: ADAPTED` passes; `VERDICT: NOT-YET`
+/// refuses naming the failing checks the run named; no
+/// verdict line at all means the evidence is not a run and
+/// refuses the same way (`GUN-CAT-ADAPT-FAILED`).
+fn check_adapt_evidence(queue_id: &str, evidence: &str) -> Result<(), Failure> {
+    for line in evidence.lines() {
+        let line = line.trim();
+        let Some(rest) = line.strip_prefix("VERDICT:") else {
+            continue;
+        };
+        let rest = rest.trim();
+        if rest == "ADAPTED" {
+            return Ok(());
+        }
+        if let Some(failing) = rest.strip_prefix("NOT-YET") {
+            let failing = failing
+                .trim()
+                .trim_start_matches(['—', '-', ':'])
+                .trim()
+                .strip_prefix("failing:")
+                .map(str::trim)
+                .unwrap_or("");
+            return Err(Failure::domain(
+                "GUN-CAT-ADAPT-FAILED",
+                if failing.is_empty() {
+                    format!("queue entry {queue_id}: the adapt-check run over the cell is NOT-YET")
+                } else {
+                    format!(
+                        "queue entry {queue_id}: the adapt-check run over the cell is NOT-YET — failing: {failing}"
+                    )
+                },
+            ));
+        }
+        return Err(Failure::domain(
+            "GUN-CAT-ADAPT-FAILED",
+            format!(
+                "queue entry {queue_id}: unrecognised adapt-check verdict `{rest}`; the evidence must be a sealed adapt-check run"
+            ),
+        ));
+    }
+    Err(Failure::domain(
+        "GUN-CAT-ADAPT-FAILED",
+        format!(
+            "queue entry {queue_id}: the adapt-check evidence carries no verdict line; the evidence must be a sealed adapt-check run over the cell"
+        ),
+    ))
+}
+
 /// catalogue_enrol — the gated landing. Validates, in order:
 /// the queue entry is still queued; the catalogue still sits
 /// at the entry's base ref (`GUN-CAT-STALE-BASE`); the new
 /// ref actually moves the entry (`GUN-CAT-INPLACE`); every
 /// required §7 gate carries evidence
-/// (`GUN-CAT-GATE-EVIDENCE`); the new ref is a commit in the
-/// tree carrying the cell's `wannier.yml` — the
+/// (`GUN-CAT-GATE-EVIDENCE`); where the adapt gate is
+/// required, its evidence is a sealed adapt-check run whose
+/// verdict is ADAPTED (`GUN-CAT-ADAPT-FAILED`); the new ref
+/// is a commit in the tree carrying the cell's `wannier.yml` — the
 /// `check_catalogue` condition (`GUN-CAT-REF-INVALID`). Only
 /// then: the ref-move commit in the catalogue tree, the
 /// enrolment-ledger append, the queue entry marked landed.
@@ -695,9 +791,9 @@ pub fn enrol(cfg: &Config, args: &Value) -> OpResult {
     }
     let mut evidence_map: BTreeMap<String, String> = BTreeMap::new();
     for (gate, evidence) in evidence_obj {
-        if !GATES.contains(&gate.as_str()) {
+        if !gate_known(gate) {
             return Err(Failure::params(format!(
-                "unknown gate `{gate}` in gate_evidence; gates: {}",
+                "unknown gate `{gate}` in gate_evidence; gates: {}, {ADAPT_GATE}",
                 GATES.join(", ")
             )));
         }
@@ -725,6 +821,18 @@ pub fn enrol(cfg: &Config, args: &Value) -> OpResult {
                 missing.join(", ")
             ),
         ));
+    }
+    // The adapt gate: when required, its evidence must be a
+    // sealed adapt-check run whose verdict is ADAPTED. A
+    // NOT-YET verdict refuses naming the failing checks the
+    // run named; evidence with no verdict line is not a run
+    // and refuses the same way.
+    if required.iter().any(|gate| gate == ADAPT_GATE) {
+        let evidence = evidence_map
+            .get(ADAPT_GATE)
+            .map(String::as_str)
+            .unwrap_or("");
+        check_adapt_evidence(&queue_id, evidence)?;
     }
     if !commit_exists(&cfg.catalogue_root, &new_ref) {
         return Err(Failure::domain(
@@ -845,13 +953,49 @@ cells:
             let gates = required_gates(kind).expect("known kind");
             assert!(!gates.is_empty());
             for gate in gates {
-                assert!(GATES.contains(gate), "{gate} is a §7 gate");
+                assert!(
+                    GATES.contains(gate) || *gate == ADAPT_GATE,
+                    "{gate} is a §7 gate or the adapt gate"
+                );
             }
         }
         assert!(required_gates("in-place").is_none());
+        // A payload change carries all six §7 gates plus the
+        // adapt gate; a source update carries the adapt gate
+        // too; the mechanical kinds do not.
         assert_eq!(
             required_gates("payload-change").map(|g| g.len()),
-            Some(GATES.len())
+            Some(GATES.len() + 1)
         );
+        assert!(
+            required_gates("payload-change")
+                .expect("known kind")
+                .contains(&ADAPT_GATE)
+        );
+        assert!(
+            required_gates("source-update")
+                .expect("known kind")
+                .contains(&ADAPT_GATE)
+        );
+        assert!(
+            !required_gates("pin-bump")
+                .expect("known kind")
+                .contains(&ADAPT_GATE)
+        );
+    }
+
+    #[test]
+    fn adapt_evidence_verdict_line_decides() {
+        assert!(check_adapt_evidence("q1", "checks…\nVERDICT: ADAPTED\n").is_ok());
+        let not_yet = check_adapt_evidence(
+            "q1",
+            "VERDICT: NOT-YET — failing: AC-08 ADAPT-NO-BLOCH-LABEL\n",
+        )
+        .expect_err("a NOT-YET run refuses");
+        assert_eq!(not_yet.code, "GUN-CAT-ADAPT-FAILED");
+        assert!(not_yet.message.contains("AC-08"), "{}", not_yet.message);
+        let no_line = check_adapt_evidence("q1", "ran the checks, all good")
+            .expect_err("evidence without a verdict line refuses");
+        assert_eq!(no_line.code, "GUN-CAT-ADAPT-FAILED");
     }
 }

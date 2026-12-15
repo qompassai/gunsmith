@@ -1,4 +1,4 @@
-//! The thirteen operations, shared verbatim by the MCP server, the
+//! The fifteen operations, shared verbatim by the MCP server, the
 //! CLI, and the TUI. Domain failures carry stable `GUN-*` codes
 //! as error content; malformed arguments are params failures
 //! (surfaced as `-32602` by the server face).
@@ -15,13 +15,14 @@ use crate::client;
 use crate::fleet::{self, Fleet, InstallState, Member};
 use crate::skills;
 
-pub const OWN_TOOLS: [&str; 14] = [
+pub const OWN_TOOLS: [&str; 15] = [
     "fleet_census",
     "fleet_member",
     "card_verify",
     "card_regenerate",
     "skill_census",
     "skill_verify",
+    "adapt_verify",
     "drift_report",
     "surface_index",
     "surface_fetch",
@@ -682,6 +683,46 @@ pub fn skill_verify(cfg: &Config, args: &Value) -> OpResult {
     Ok(skills::verify(cfg, facts))
 }
 
+/// adapt_verify — one skill against the ADAPT-CHECK spec
+/// (adapt-check/1): the ten artefact-facing checks (AC-01…
+/// AC-10) whose verdicts also ride `census_export`. The
+/// record of record for the licence checks is an explicit
+/// input — `record` (a file path) and `source_key` (the key
+/// naming the record's section for this artefact's source),
+/// given together or not at all; it is lane-carried input,
+/// never read from the census roots (PLACEMENT.md). Without
+/// it, AC-03 SKIPs by name and AC-05 falls back to the
+/// licence the artefact states.
+pub fn adapt_verify(cfg: &Config, args: &Value) -> OpResult {
+    let needle = args
+        .get("skill")
+        .and_then(Value::as_str)
+        .ok_or_else(|| Failure::params("argument `skill` must be a string".to_string()))?;
+    let record = match (
+        args.get("record").and_then(Value::as_str),
+        args.get("source_key").and_then(Value::as_str),
+    ) {
+        (None, None) => None,
+        (Some(path), Some(key)) => Some(crate::adapt::load_record(Path::new(path), key)?),
+        _ => {
+            return Err(Failure::params(
+                "arguments `record` and `source_key` must be given together".to_string(),
+            ));
+        }
+    };
+    let all = skills::census(cfg);
+    let facts = all
+        .iter()
+        .find(|s| s.name == needle || s.path.display().to_string() == needle)
+        .ok_or_else(|| {
+            Failure::domain(
+                "GUN-NO-SUCH-SKILL",
+                format!("no skill named {needle} in scope"),
+            )
+        })?;
+    Ok(crate::adapt::verify_skill(cfg, facts, record.as_ref()))
+}
+
 /// drift_report — every disagreement as one list. File-level
 /// by default; `live: true` folds in a card_verify per
 /// installed MCP member.
@@ -1013,4 +1054,3 @@ mod tests {
         assert_eq!(expand_home("~/x", None), "~/x");
     }
 }
-

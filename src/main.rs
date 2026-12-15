@@ -7,6 +7,7 @@
 //!   is refused at the era guard with `-32022`.
 //! - `gunsmith census | member <member> | verify <member> |
 //!   regenerate <member> [--profiles <file.json>] | skills | skill-verify <skill> |
+//!   adapt-verify <skill> [--record FILE --source-key KEY] |
 //!   skills-list [--cursor C] | skills-get <uri> |
 //!   drift [--live] | surface <member> | fetch <member> <tool> |
 //!   events | events-poll <event-name> [--member M] [--cursor C]
@@ -117,7 +118,8 @@ fn usage_fail(message: &str) -> ExitCode {
         "usage: gunsmith [--opt-root D] [--manifest F] [--skills-root D] [--mirror-root D] \
          [--catalogue-root D] [--data-dir D] \
          [serve | tui | census | member <member> | verify <member> | regenerate <member> [--profiles FILE] | skills | \
-         skill-verify <skill> | skills-list [--cursor C] | skills-get <uri> | \
+         skill-verify <skill> | adapt-verify <skill> [--record FILE --source-key KEY] | \
+         skills-list [--cursor C] | skills-get <uri> | \
          drift [--live] | surface <member> | fetch <member> <tool> | \
          events | events-poll <event-name> [--member M] [--cursor C] [--max-events N] \
          [--max-age-ms N] | \
@@ -181,6 +183,27 @@ fn cli(cfg: Config, cmd: &str, args: &[String]) -> ExitCode {
         "skill-verify" => match args.first() {
             Some(skill) => ops::skill_verify(&cfg, &serde_json::json!({"skill": skill})),
             None => return usage_fail("skill-verify needs a skill name"),
+        },
+        "adapt-verify" => match args.first() {
+            Some(skill) => {
+                let mut payload = serde_json::json!({"skill": skill});
+                let mut j = 1;
+                while j < args.len() {
+                    let Some(v) = args.get(j + 1) else {
+                        return usage_fail(&format!("{} needs a value", args[j]));
+                    };
+                    match args[j].as_str() {
+                        "--record" => payload["record"] = serde_json::json!(v),
+                        "--source-key" => payload["source_key"] = serde_json::json!(v),
+                        other => {
+                            return usage_fail(&format!("unknown adapt-verify flag: {other}"));
+                        }
+                    }
+                    j += 2;
+                }
+                ops::adapt_verify(&cfg, &payload)
+            }
+            None => return usage_fail("adapt-verify needs a skill name"),
         },
         "skills-list" => {
             let mut payload = serde_json::json!({});
@@ -520,7 +543,10 @@ fn cardgen_main(cfg: Config, args: &[String]) -> ExitCode {
         }
     }
     if sub == "wizard" {
-        let draft = kv.get("draft").cloned().unwrap_or_else(|| "wizard".to_string());
+        let draft = kv
+            .get("draft")
+            .cloned()
+            .unwrap_or_else(|| "wizard".to_string());
         let out = kv
             .get("out")
             .cloned()
@@ -546,7 +572,10 @@ fn cardgen_main(cfg: Config, args: &[String]) -> ExitCode {
         let _ = output.flush();
         return match result {
             Ok(report) => {
-                println!("{}", serde_json::to_string_pretty(&report).unwrap_or_default());
+                println!(
+                    "{}",
+                    serde_json::to_string_pretty(&report).unwrap_or_default()
+                );
                 ExitCode::SUCCESS
             }
             Err(e) => {
@@ -556,14 +585,19 @@ fn cardgen_main(cfg: Config, args: &[String]) -> ExitCode {
         };
     }
     let mut payload = serde_json::json!({"action": sub});
-    for key in ["path", "template", "category", "draft", "field", "value", "out", "date"] {
+    for key in [
+        "path", "template", "category", "draft", "field", "value", "out", "date",
+    ] {
         if let Some(v) = kv.get(key) {
             payload[key] = serde_json::json!(v);
         }
     }
     match ops::card_workflow(&cfg, &payload) {
         Ok(report) => {
-            println!("{}", serde_json::to_string_pretty(&report).unwrap_or_default());
+            println!(
+                "{}",
+                serde_json::to_string_pretty(&report).unwrap_or_default()
+            );
             ExitCode::SUCCESS
         }
         Err(failure) => {

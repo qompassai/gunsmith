@@ -3,7 +3,9 @@
 //! join inputs — fleet census, per-member `card_verify`
 //! verdicts, `surface_index` budgets, each member's
 //! `server.json` of record **verbatim**, the skill census, and
-//! per-skill `skill_verify` verdicts — plus the ADDENDUM A4
+//! per-skill `skill_verify` verdicts — plus the ADAPT-CHECK
+//! verdicts (`adapt`) for skills in gunsmith's Bloch scope,
+//! and the ADDENDUM A4
 //! near-duplicate / overlap findings over live tool surfaces.
 //!
 //! This is a general gunsmith capability, not a registry feed
@@ -31,6 +33,7 @@ use std::collections::{BTreeMap, BTreeSet};
 use serde_json::{Value, json};
 
 use crate::Config;
+use crate::adapt;
 use crate::card;
 use crate::fleet;
 use crate::hash;
@@ -76,6 +79,22 @@ fn build_export(cfg: &Config, generated_at: &str) -> OpResult {
 
     let universe = skills::tool_universe(cfg);
     for facts in &skills::census(cfg) {
+        // Adapt verdicts ride the export for skills in this
+        // twin's Bloch scope (sfw — `adapt::LABEL_SCOPE`) and
+        // for unlabelled skills: an unlabelled skill fails
+        // AC-08 in both twins, which is correct — labelling
+        // precedes routing. nsfw-labelled skills carry no
+        // adapt block here; bespoke reports them, and the
+        // snapshot's `adapt_scope` names the scope so the
+        // absence is interpretable, never silent. No record
+        // of record rides the export (it is lane-carried
+        // input): AC-03 SKIPs by name, AC-05 falls back to
+        // the stated licence.
+        let adapt_verdict = adapt::verify_facts(facts, &cfg.skills_roots, None);
+        let adapt_block = match adapt_verdict.bloch_label.as_deref() {
+            Some(adapt::LABEL_SCOPE) | None => adapt_verdict.json,
+            Some(_) => Value::Null,
+        };
         entries.push(json!({
             "kind": "skill",
             "name": facts.name,
@@ -89,6 +108,7 @@ fn build_export(cfg: &Config, generated_at: &str) -> OpResult {
                 "description_len": facts.description_len,
             },
             "verify": skills::verify_with_universe(facts, &universe),
+            "adapt": adapt_block,
         }));
     }
     if entries.len() > EXPORT_ENTRIES_MAX {
@@ -114,6 +134,7 @@ fn build_export(cfg: &Config, generated_at: &str) -> OpResult {
             "generated_at": generated_at,
             "census_tool": "gunsmith",
             "census_version": env!("CARGO_PKG_VERSION"),
+            "adapt_scope": adapt::LABEL_SCOPE,
             "source_snapshot_id": source_snapshot_id,
         },
         "fleet_census": fleet_section,

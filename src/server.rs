@@ -1,4 +1,4 @@
-//! The rmcp server: gunsmith's thirteen tools over [`crate::ops`],
+//! The rmcp server: gunsmith's fifteen tools over [`crate::ops`],
 //! plus two extension surfaces: the Events extension's poll-mode
 //! methods (`events/list`, `events/poll`) over [`crate::events`],
 //! and the Skills extension's delivery surface (`skills/list`,
@@ -51,11 +51,16 @@ const INSTRUCTIONS: &str = "Gunsmith — the fleet skill/agent-card manager. It 
     simplified rendering, card_regenerate \
     rebuilds a card from the live surface (the one consequential write; the repo copy \
     is staged, never committed), skill_census and skill_verify cover the estate's \
-    skills (format + the surfaces they name), drift_report lists every \
+    skills (format + the surfaces they name), adapt_verify runs the ADAPT-CHECK \
+    spec (adapt-check/1) over one skill — provenance, licence against the record \
+    of record, adaptation basis, study markers, attribution, validation note, \
+    Bloch label, resolvable references, record reference — with named ADAPT-* \
+    failures, drift_report lists every \
     disagreement as one roll of failures. \
     census_export emits the whole census as one hash-identified snapshot document \
     (gunsmith-census-export/1: fleet census + card verdicts + surface budgets + \
     members' server.json documents verbatim + skill census + skill verify verdicts \
+    + adapt verdicts for skills in gunsmith's Bloch scope (sfw + unlabelled) \
     + tool-overlap findings) — a general export of record, read-side only. The \
     fleet_census tool also carries an MCP Apps dashboard (the census \
     rendered as a ui:// App resource) for hosts that support \
@@ -63,7 +68,8 @@ const INSTRUCTIONS: &str = "Gunsmith — the fleet skill/agent-card manager. It 
     catalogue_* tools carry the \
     template-manager write path for the wannier catalogue: catalogue_status \
     reads entries, queue, and enrolment ledger; catalogue_queue queues a \
-    supersession with the CELL-SHAPE gates it requires; catalogue_enrol lands \
+    supersession with the CELL-SHAPE gates it requires (payload-change and \
+    source-update also require the adapt-check gate); catalogue_enrol lands \
     it once every required gate carries lane evidence (supersession only — \
     in-place edits are refused by construction). Gunsmith holds no member state; its sources \
     of record are the fleet manifest, the members' cards, and the members themselves. \
@@ -143,6 +149,14 @@ fn tool_definitions() -> Vec<Tool> {
             schema(&[("skill", s())], &["skill"]),
         ),
         (
+            "adapt_verify",
+            "Run the ADAPT-CHECK spec (adapt-check/1) over one skill: ten artefact-facing checks (AC-01 source-named … AC-10 record-reference) with named ADAPT-* failures and an ADAPTED / NOT-YET verdict. `record` + `source_key` (given together) supply the evaluation record of record for the licence checks (AC-03/AC-05); without them AC-03 SKIPs, named, never assumed. Verdicts also ride census_export for skills in gunsmith's Bloch scope (sfw + unlabelled).",
+            schema(
+                &[("skill", s()), ("record", s()), ("source_key", s())],
+                &["skill"],
+            ),
+        ),
+        (
             "surface_index",
             "The T3 manifest view over one member's LIVE tool surface: a compact name index (server, tool, one-line purpose, full-schema and display-schema token costs) plus the token-budget report (full tools/list total vs index total, measured with the named counter). The resident artefact for context budgets; full schemas are fetched whole via surface_fetch. A member serving zero tools renders an empty index with a note, never an omission.",
             schema(&[("member", s())], &["member"]),
@@ -159,7 +173,7 @@ fn tool_definitions() -> Vec<Tool> {
         ),
         (
             "catalogue_queue",
-            "Queue a supersession for one catalogue entry (evaluate → queue; nothing in the catalogue tree changes). Kinds: pin-bump, payload-change, source-update, docs-pack, header-licence — each carries its required §7 gates. `evidence` names the census finding behind the update. A proposed_ref equal to the current ref is refused as an in-place edit (GUN-CAT-INPLACE).",
+            "Queue a supersession for one catalogue entry (evaluate → queue; nothing in the catalogue tree changes). Kinds: pin-bump, payload-change, source-update, docs-pack, header-licence — each carries its required §7 gates; payload-change and source-update also carry the adapt-check gate. `evidence` names the census finding behind the update. A proposed_ref equal to the current ref is refused as an in-place edit (GUN-CAT-INPLACE).",
             schema(
                 &[
                     ("cell", s()),
@@ -173,7 +187,7 @@ fn tool_definitions() -> Vec<Tool> {
         ),
         (
             "catalogue_enrol",
-            "Land a queued supersession: the catalogue entry's ref moves to `new_ref` as a ref-move commit in the wannier tree, with an enrolment-ledger entry. Requires evidence for every gate the queue entry names (GUN-CAT-GATE-EVIDENCE), a catalogue still at the queued base ref (GUN-CAT-STALE-BASE), and a new_ref carrying the cell's wannier.yml (GUN-CAT-REF-INVALID). Gunsmith never runs a gate itself.",
+            "Land a queued supersession: the catalogue entry's ref moves to `new_ref` as a ref-move commit in the wannier tree, with an enrolment-ledger entry. Requires evidence for every gate the queue entry names (GUN-CAT-GATE-EVIDENCE), a catalogue still at the queued base ref (GUN-CAT-STALE-BASE), and a new_ref carrying the cell's wannier.yml (GUN-CAT-REF-INVALID). Where the adapt-check gate is required, its evidence must be a sealed adapt-check run whose verdict is ADAPTED (GUN-CAT-ADAPT-FAILED). Gunsmith never runs a gate itself.",
             schema(
                 &[
                     ("queue_id", s()),
@@ -255,6 +269,7 @@ fn dispatch(cfg: &Config, name: &str, args: &Value) -> ops::OpResult {
         "card_regenerate" => ops::card_regenerate(cfg, args),
         "skill_census" => ops::skill_census(cfg),
         "skill_verify" => ops::skill_verify(cfg, args),
+        "adapt_verify" => ops::adapt_verify(cfg, args),
         "drift_report" => ops::drift_report(cfg, args),
         "surface_index" => ops::surface_index(cfg, args),
         "surface_fetch" => ops::surface_fetch(cfg, args),

@@ -2,6 +2,10 @@
 
 All notable changes to gunsmith are recorded here.
 
+## 0.8.0 — 2026-12-15
+
+- The ADAPT-CHECK build (adapt-validation lane placement, Owner ruling 2026-12-15): new `adapt_verify` op / tool / CLI verb (`adapt-verify`) running the adapt-check/1 spec over one skill — ten artefact-facing checks (AC-01 source-named … AC-10 record-reference) with named `ADAPT-*` failures and an ADAPTED / NOT-YET verdict; `record` + `source_key` supply the evaluation record of record for the licence checks (lane-carried input; without them AC-03 SKIPs by name). The verdicts ride `census_export`: each skill entry in gunsmith's Bloch scope (sfw + unlabelled) carries an `adapt` block, and the snapshot names `adapt_scope`. New catalogue gate `adapt-check`: `payload-change` and `source-update` landings require it, and enrolment refuses a NOT-YET (or verdict-less) adapt run with `GUN-CAT-ADAPT-FAILED`; absent evidence refuses as any missing gate. The checker artefact stays skill-carried (2026-12-09 precedent); the twins host the op and the gate. Gunsmith's own agent card re-cut from the probed surface: fifteen tools (the previous card listed thirteen — it had already drifted past `card_workflow`).
+
 ## 0.7.0 — 2026-12-12
 
 - Launch-profile cards: a card may declare `params.profiles` — one entry per launch shape, each with its own invocation args and the exact tool set that launch serves. `declared_tools` reads the union of the profile sets; `card_verify` enumerates every declared launch and diffs its own set (plus a consistency diff of `params.tools` against the profiles union); `card_regenerate` re-fetches every declared launch and rebuilds the union, the per-launch sets, the profile groupings, and the description from the measured surfaces. First profiled regeneration names the profiles via the op's `profiles` argument or the CLI's `--profiles <file.json>`; afterwards the card carries them forward. Commissioned by the fathom card cure (Owner ruling 2026-12-12): the card must reflect the server's current tools, not only its default launch's.

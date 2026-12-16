@@ -8,6 +8,7 @@
 //! - `gunsmith census | member <member> | verify <member> |
 //!   regenerate <member> [--profiles <file.json>] | skills | skill-verify <skill> |
 //!   adapt-verify <skill> [--record FILE --source-key KEY] | artifact-register <card.json> | artifact-verify <id> | artifact-gates <id> [--receipt FILE] | artifact-reconcile [ROOT ...] |
+//!   task-contract <contract.json> | task-run <task-id> |
 //!   skills-list [--cursor C] | skills-get <uri> |
 //!   drift [--live] | surface <member> | fetch <member> <tool> |
 //!   events | events-poll <event-name> [--member M] [--cursor C]
@@ -134,6 +135,7 @@ fn usage_fail(message: &str) -> ExitCode {
          [--catalogue-root D] [--data-dir D] \
          [serve | tui | census | member <member> | verify <member> | regenerate <member> [--profiles FILE] | skills | \
          skill-verify <skill> | adapt-verify <skill> [--record FILE --source-key KEY] | artifact-register <card.json> | artifact-verify <id> | artifact-gates <id> [--receipt FILE] | artifact-reconcile [ROOT ...] | \
+         task-contract <contract.json> | task-run <task-id> | \
          skills-list [--cursor C] | skills-get <uri> | \
          drift [--live] | surface <member> | fetch <member> <tool> | \
          events | events-poll <event-name> [--member M] [--cursor C] [--max-events N] \
@@ -283,6 +285,28 @@ fn cli(cfg: Config, cmd: &str, args: &[String]) -> ExitCode {
                 args.iter().map(|a| serde_json::json!(a)).collect();
             ops::artifact_reconcile(&cfg, &serde_json::json!({"roots": roots}))
         }
+        "task-contract" => match args.first() {
+            Some(file) => match std::fs::read_to_string(file) {
+                Ok(text) => match serde_json::from_str::<serde_json::Value>(&text) {
+                    Ok(contract) => {
+                        ops::task_contract_check(&cfg, &serde_json::json!({"contract": contract}))
+                    }
+                    Err(e) => {
+                        return usage_fail(&format!(
+                            "task-contract: {file} is not valid JSON: {e}"
+                        ));
+                    }
+                },
+                Err(e) => {
+                    return usage_fail(&format!("task-contract: cannot read {file}: {e}"));
+                }
+            },
+            None => return usage_fail("task-contract needs a contract JSON file"),
+        },
+        "task-run" => match args.first() {
+            Some(id) => ops::task_run_check(&cfg, &serde_json::json!({"task_id": id})),
+            None => return usage_fail("task-run needs a task id"),
+        },
         "skills-list" => {
             let mut payload = serde_json::json!({});
             let mut j = 0;

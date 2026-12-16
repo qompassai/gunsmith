@@ -1,4 +1,4 @@
-//! The fifteen operations, shared verbatim by the MCP server, the
+//! The twenty-one operations, shared verbatim by the MCP server, the
 //! CLI, and the TUI. Domain failures carry stable `GUN-*` codes
 //! as error content; malformed arguments are params failures
 //! (surfaced as `-32602` by the server face).
@@ -15,7 +15,7 @@ use crate::client;
 use crate::fleet::{self, Fleet, InstallState, Member};
 use crate::skills;
 
-pub const OWN_TOOLS: [&str; 19] = [
+pub const OWN_TOOLS: [&str; 21] = [
     "fleet_census",
     "fleet_member",
     "card_verify",
@@ -27,6 +27,8 @@ pub const OWN_TOOLS: [&str; 19] = [
     "artifact_card_verify",
     "artifact_gate_status",
     "artifact_reconcile",
+    "task_contract_check",
+    "task_run_check",
     "drift_report",
     "surface_index",
     "surface_fetch",
@@ -1133,4 +1135,26 @@ pub fn artifact_gate_status(cfg: &Config, args: &Value) -> OpResult {
 /// which blocks acceptance.
 pub fn artifact_reconcile(cfg: &Config, args: &Value) -> OpResult {
     crate::registry::reconcile(&cfg.data_dir, args)
+}
+
+/// task_contract_check — validate one task contract
+/// (task-contract/1) against the V1 registry: declared
+/// inputs registered at their declared digests, outputs
+/// in closed-world classes, gate coverage, producer and
+/// resource bounds declared. A passing contract is
+/// stored under its task id; a failing one is stored
+/// nowhere.
+pub fn task_contract_check(cfg: &Config, args: &Value) -> OpResult {
+    crate::taskgate::contract_check(&cfg.data_dir, args)
+}
+
+/// task_run_check — join the finished state to the
+/// stored contract for a task id: every output
+/// registered with the contract's class, root and
+/// producer, inside its resource bounds, no
+/// unregistered emitted child beside it, and ADMITTED
+/// under the V1 receipt machinery. Verdict: accepted |
+/// partial | blocked — never a bare "done".
+pub fn task_run_check(cfg: &Config, args: &Value) -> OpResult {
+    crate::taskgate::run_check(&cfg.data_dir, args)
 }

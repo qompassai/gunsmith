@@ -65,6 +65,15 @@ const INSTRUCTIONS: &str = "Gunsmith — the fleet skill/agent-card manager. It 
     record still verifies against current bytes), and \
     artifact_reconcile scans roots for unregistered output, which \
     blocks acceptance. Admission is derived, never stored. \
+    The task_* tools are the V3 task/run gate over the same store: \
+    task_contract_check validates a task-contract/1 declaration \
+    (inputs registered at their declared digests, produced classes, \
+    producer, output paths, gate IDs, resource bounds, review holds) \
+    and stores it on a pass; task_run_check joins the finished \
+    outputs to the stored contract — class, root, producer, bounds, \
+    no unregistered emitted child, and admission under the receipt \
+    machinery — and derives accepted | partial | blocked. A task is \
+    never accepted on a lifecycle 'done'. \
     drift_report lists every \
     disagreement as one roll of failures. \
     census_export emits the whole census as one hash-identified snapshot document \
@@ -234,6 +243,19 @@ fn tool_definitions() -> Vec<Tool> {
             ),
         ),
         (
+            "task_contract_check",
+            "Validate one task contract (task-contract/1) against the V1 registry: spec and lane-qualified task_id; producer identity/revision declared; every declared input already registered at its declared digest; outputs declared with lane-qualified ids, roots, and closed-world classes; the contract's gate_ids covering every output class's required gates; positive resource_bounds (max_output_files / max_output_bytes per output); review_holds a list of names. A passing contract is stored in the registry store under its task id and returned with its contract_digest; a failing contract is stored nowhere. Receipts for the gates a contract names are still earned through artifact_gate_status — this check validates and files the declaration, it forges no evidence.",
+            schema(
+                &[("contract", json!({"type": "object"}))],
+                &["contract"],
+            ),
+        ),
+        (
+            "task_run_check",
+            "Join the finished state to the stored contract for `task_id`, live from current bytes: declared inputs still registered at their contract digests; every declared output registered with the contract's class, root and producer, inside the contract's resource bounds, with no unregistered emitted child beside its root, and ADMITTED under the V1 receipt machinery (receipts re-validated against current bytes, toolchain, and their sealed digest-bound evidence records). Verdict: accepted | partial (only review holds outstanding) | blocked (every deficit named per output). A lifecycle 'done' is not acceptance; a task whose outputs were never registered is blocked — the C2 uncited-done shape.",
+            schema(&[("task_id", s())], &["task_id"]),
+        ),
+        (
             "surface_index",
             "The T3 manifest view over one member's LIVE tool surface: a compact name index (server, tool, one-line purpose, full-schema and display-schema token costs) plus the token-budget report (full tools/list total vs index total, measured with the named counter). The resident artefact for context budgets; full schemas are fetched whole via surface_fetch. A member serving zero tools renders an empty index with a note, never an omission.",
             schema(&[("member", s())], &["member"]),
@@ -351,6 +373,8 @@ fn dispatch(cfg: &Config, name: &str, args: &Value) -> ops::OpResult {
         "artifact_card_verify" => ops::artifact_card_verify(cfg, args),
         "artifact_gate_status" => ops::artifact_gate_status(cfg, args),
         "artifact_reconcile" => ops::artifact_reconcile(cfg, args),
+        "task_contract_check" => ops::task_contract_check(cfg, args),
+        "task_run_check" => ops::task_run_check(cfg, args),
         "drift_report" => ops::drift_report(cfg, args),
         "surface_index" => ops::surface_index(cfg, args),
         "surface_fetch" => ops::surface_fetch(cfg, args),

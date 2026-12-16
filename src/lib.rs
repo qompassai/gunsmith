@@ -33,6 +33,7 @@ pub mod server;
 pub mod skills;
 pub mod skillserve;
 pub mod taskexport;
+pub mod taskgate;
 pub mod tui;
 pub mod view;
 

@@ -946,6 +946,9 @@ mod tests {
                 "description": "Fixture server."
             })),
             server_json_path: None,
+            root: None,
+            colocated: Vec::new(),
+            specs_dir: std::path::PathBuf::from("/opt/fathom/specs"),
         }
     }
 

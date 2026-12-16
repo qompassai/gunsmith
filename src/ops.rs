@@ -253,6 +253,8 @@ pub(crate) fn member_json(m: &Member) -> Value {
         "roster_source": m.roster_source,
         "manifest_commit": m.manifest_commit,
         "manifest_note": m.manifest_note,
+        "root": m.root,
+        "colocated": m.colocated,
         "install_state": m.install_state.as_str(),
         "bins": m.bins,
         "card": {
@@ -277,6 +279,7 @@ pub(crate) fn member_json(m: &Member) -> Value {
 fn member_summary(m: &Member) -> Value {
     json!({
         "name": m.name,
+        "root": m.root,
         "install_state": m.install_state.as_str(),
         "card": {
             "state": m.card.state,
@@ -309,6 +312,8 @@ pub fn fleet_census(cfg: &Config) -> OpResult {
         "manifest_found": facts.manifest_found,
         "opt_root": cfg.opt_root.display().to_string(),
         "member_count": facts.members.len(),
+        "root_count": facts.members.iter().filter(|m| m.root.is_none()).count(),
+        "colocated_count": facts.members.iter().filter(|m| m.root.is_some()).count(),
         "card_states": by_state,
         "members": members,
         "detail": detail,
@@ -466,7 +471,14 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
         ));
     }
     let live = fetch_live(&member)?;
-    let mirror = fleet::find_mirror(cfg, name);
+    // A co-located member's repo of record is its root's repo:
+    // mirror resolution falls back to the root's name.
+    let mirror = fleet::find_mirror(cfg, name).or_else(|| {
+        member
+            .root
+            .as_deref()
+            .and_then(|r| fleet::find_mirror(cfg, r))
+    });
     let source_commit = mirror_source_commit(mirror.as_deref())
         .or_else(|| member.manifest_commit.clone())
         .unwrap_or_else(|| "unknown".to_string());
@@ -553,8 +565,10 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
         "tools_total": new_declared.len(),
     });
 
-    // Write the /opt specs copy (backup first).
-    let specs_dir = member.opt_dir.join("specs");
+    // Write the /opt specs copy (backup first). The specs
+    // dir is the member's own: <root>/specs for a root
+    // member, <root>/specs/<name> for a co-located server.
+    let specs_dir = member.specs_dir.clone();
     std::fs::create_dir_all(&specs_dir)
         .map_err(|e| Failure::domain("GUN-IO", format!("mkdir specs: {e}")))?;
     let card_path = specs_dir.join("agent-card.json");
@@ -581,16 +595,28 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
             write_json_pretty(path, &stamped)?;
             server_json_written = true;
         }
-        // Stage the repo copy beside the staged card.
+        // Stage the repo copy beside the staged card: the
+        // root's own at the repo root, a co-located server's
+        // under its .well-known/<name>/ home.
         if let Some(m) = &mirror {
-            let _ = write_json_pretty(&m.join("server.json"), &stamped);
+            let target = match &member.root {
+                None => m.join("server.json"),
+                Some(_) => m.join(".well-known").join(name).join("server.json"),
+            };
+            if let Some(parent) = target.parent() {
+                let _ = std::fs::create_dir_all(parent);
+            }
+            let _ = write_json_pretty(&target, &stamped);
         }
     }
 
     // Stage the repo-side card (no git operations at all).
     let mut staged: Option<String> = None;
     if let Some(m) = &mirror {
-        let target = m.join(".well-known").join("agent-card.json");
+        let target = match &member.root {
+            None => m.join(".well-known").join("agent-card.json"),
+            Some(_) => m.join(".well-known").join(name).join("agent-card.json"),
+        };
         if let Some(parent) = target.parent() {
             std::fs::create_dir_all(parent)
                 .map_err(|e| Failure::domain("GUN-IO", format!("mkdir .well-known: {e}")))?;
@@ -1050,6 +1076,9 @@ mod tests {
             },
             server_json: None,
             server_json_path: None,
+            root: None,
+            colocated: Vec::new(),
+            specs_dir: opt_dir.join("specs"),
         };
         (member, root)
     }

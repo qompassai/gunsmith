@@ -256,6 +256,25 @@ fn tool_definitions() -> Vec<Tool> {
             schema(&[("task_id", s())], &["task_id"]),
         ),
         (
+            "extension_conformance_check",
+            "V5 protocol and installed-surface conformance: spawn one target — a fleet member by card invocation, or an explicit command — and run the extension-conformance/1 checks (protocol kind, discover identity, protocol version, paginated tools/list against the card, tool schemas, launch profiles, config invocation, executable digest, card agreement, known-extension gate), plus the advertised extensions' lifecycles: SEP-2663 tasks in full (declared creation, unguessable ids, terminal poll with inline result/error, cancel behaviour, unknown ids, undeclared synchronous shape, session binding, resume where claimed), events poll, skills list/get, UI declaration, and a fixture-gated read-only no-write witness with a write positive control. An unknown advertised extension BLOCKS conformance. Verdict: conformant | non-conformant | partial | not-mcp. The check owns and kills only the processes it spawns; socket-invoked members are read through the live surface with process-owning legs skipped by name.",
+            schema(
+                &[
+                    ("member", s()),
+                    ("command", s()),
+                    ("args", json!({"type": "array", "items": {"type": "string"}})),
+                    ("env", json!({"type": "object"})),
+                    ("cwd", s()),
+                    ("card", json!({"type": "object"})),
+                    ("server_json", json!({"type": "object"})),
+                    ("fixture", json!({"type": "object"})),
+                    ("timeout_ms", json!({"type": "integer"})),
+                    ("poll_budget_ms", json!({"type": "integer"})),
+                ],
+                &[],
+            ),
+        ),
+        (
             "surface_index",
             "The T3 manifest view over one member's LIVE tool surface: a compact name index (server, tool, one-line purpose, full-schema and display-schema token costs) plus the token-budget report (full tools/list total vs index total, measured with the named counter). The resident artefact for context budgets; full schemas are fetched whole via surface_fetch. A member serving zero tools renders an empty index with a note, never an omission.",
             schema(&[("member", s())], &["member"]),
@@ -375,6 +394,7 @@ fn dispatch(cfg: &Config, name: &str, args: &Value) -> ops::OpResult {
         "artifact_reconcile" => ops::artifact_reconcile(cfg, args),
         "task_contract_check" => ops::task_contract_check(cfg, args),
         "task_run_check" => ops::task_run_check(cfg, args),
+        "extension_conformance_check" => ops::extension_conformance_check(cfg, args),
         "drift_report" => ops::drift_report(cfg, args),
         "surface_index" => ops::surface_index(cfg, args),
         "surface_fetch" => ops::surface_fetch(cfg, args),

@@ -22,6 +22,7 @@ pub mod catalogue;
 pub mod client;
 pub mod events;
 pub mod export;
+pub mod extconf;
 pub mod fileconfig;
 pub mod fleet;
 pub mod guard;

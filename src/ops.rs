@@ -15,7 +15,7 @@ use crate::client;
 use crate::fleet::{self, Fleet, InstallState, Member};
 use crate::skills;
 
-pub const OWN_TOOLS: [&str; 21] = [
+pub const OWN_TOOLS: [&str; 22] = [
     "fleet_census",
     "fleet_member",
     "card_verify",
@@ -29,6 +29,7 @@ pub const OWN_TOOLS: [&str; 21] = [
     "artifact_reconcile",
     "task_contract_check",
     "task_run_check",
+    "extension_conformance_check",
     "drift_report",
     "surface_index",
     "surface_fetch",
@@ -67,7 +68,7 @@ impl Failure {
 
 pub type OpResult = Result<Value, Failure>;
 
-fn find_member(facts: &Fleet, name: &str) -> Result<Member, Failure> {
+pub(crate) fn find_member(facts: &Fleet, name: &str) -> Result<Member, Failure> {
     facts
         .members
         .iter()
@@ -82,7 +83,7 @@ fn find_member(facts: &Fleet, name: &str) -> Result<Member, Failure> {
 }
 
 /// The invocation a member's card declares: (command, args).
-fn card_invocation(member: &Member) -> Option<(String, Vec<String>)> {
+pub(crate) fn card_invocation(member: &Member) -> Option<(String, Vec<String>)> {
     let params = card::extension_params(member.card.value.as_ref()?)?;
     let inv = params.get("invocation")?;
     let command = inv.get("command")?.as_str()?.to_string();
@@ -113,7 +114,7 @@ fn card_invocation(member: &Member) -> Option<(String, Vec<String>)> {
 /// rewrites the card from the surface this resolution reached.
 /// Multi-word commands (interpreter + script) are the card's
 /// own business and pass through untouched.
-fn resolve_invocation_command(member: &Member, command: &str) -> String {
+pub(crate) fn resolve_invocation_command(member: &Member, command: &str) -> String {
     if command.contains(char::is_whitespace) {
         return command.to_string();
     }
@@ -145,7 +146,7 @@ fn expand_home(command: &str, home: Option<&Path>) -> String {
     command.to_string()
 }
 
-fn card_socket(member: &Member) -> Option<String> {
+pub(crate) fn card_socket(member: &Member) -> Option<String> {
     let params = card::extension_params(member.card.value.as_ref()?)?;
     params
         .get("invocation")
@@ -1186,4 +1187,15 @@ pub fn task_contract_check(cfg: &Config, args: &Value) -> OpResult {
 /// partial | blocked — never a bare "done".
 pub fn task_run_check(cfg: &Config, args: &Value) -> OpResult {
     crate::taskgate::run_check(&cfg.data_dir, args)
+}
+
+/// extension_conformance_check — V5: probe one target
+/// (a fleet member by card invocation, or an explicit
+/// command) against the extension-conformance/1 receipt:
+/// surface checks plus the advertised extensions'
+/// lifecycles. Unknown advertised extensions block
+/// conformance. The check owns the processes it spawns;
+/// receipts are reported, never registered.
+pub fn extension_conformance_check(cfg: &Config, args: &Value) -> OpResult {
+    crate::extconf::check(cfg, args)
 }

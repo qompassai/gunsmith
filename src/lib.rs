@@ -27,6 +27,8 @@ pub mod fleet;
 pub mod guard;
 pub mod hash;
 pub mod ops;
+pub mod registry;
+pub mod seal;
 pub mod server;
 pub mod skills;
 pub mod skillserve;

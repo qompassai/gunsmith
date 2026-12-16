@@ -15,7 +15,7 @@ use crate::client;
 use crate::fleet::{self, Fleet, InstallState, Member};
 use crate::skills;
 
-pub const OWN_TOOLS: [&str; 15] = [
+pub const OWN_TOOLS: [&str; 19] = [
     "fleet_census",
     "fleet_member",
     "card_verify",
@@ -23,6 +23,10 @@ pub const OWN_TOOLS: [&str; 15] = [
     "skill_census",
     "skill_verify",
     "adapt_verify",
+    "artifact_register",
+    "artifact_card_verify",
+    "artifact_gate_status",
+    "artifact_reconcile",
     "drift_report",
     "surface_index",
     "surface_fetch",
@@ -684,7 +688,7 @@ pub fn skill_verify(cfg: &Config, args: &Value) -> OpResult {
 }
 
 /// adapt_verify — one skill against the ADAPT-CHECK spec
-/// (adapt-check/1): the ten artefact-facing checks (AC-01…
+/// (adapt-check/2): the artefact-facing checks (AC-01…
 /// AC-10) whose verdicts also ride `census_export`. The
 /// record of record for the licence checks is an explicit
 /// input — `record` (a file path) and `source_key` (the key
@@ -710,6 +714,45 @@ pub fn adapt_verify(cfg: &Config, args: &Value) -> OpResult {
             ));
         }
     };
+    let providers = match args.get("providers") {
+        None => Vec::new(),
+        Some(Value::Array(list)) => {
+            let mut out = Vec::new();
+            for entry in list {
+                let provider = entry
+                    .get("provider")
+                    .and_then(Value::as_str)
+                    .ok_or_else(|| {
+                        Failure::params(
+                            "each `providers` entry must carry a `provider` string".to_string(),
+                        )
+                    })?;
+                let tools = entry
+                    .get("tools")
+                    .and_then(Value::as_array)
+                    .map(|ts| {
+                        ts.iter()
+                            .filter_map(|t| t.as_str().map(str::to_string))
+                            .collect::<Vec<String>>()
+                    })
+                    .unwrap_or_default();
+                out.push(crate::adapt::ProviderList {
+                    provider: provider.to_string(),
+                    profile: entry
+                        .get("profile")
+                        .and_then(Value::as_str)
+                        .map(str::to_string),
+                    tools,
+                });
+            }
+            out
+        }
+        Some(_) => {
+            return Err(Failure::params(
+                "argument `providers` must be an array of {provider, profile?, tools}".to_string(),
+            ));
+        }
+    };
     let all = skills::census(cfg);
     let facts = all
         .iter()
@@ -720,7 +763,12 @@ pub fn adapt_verify(cfg: &Config, args: &Value) -> OpResult {
                 format!("no skill named {needle} in scope"),
             )
         })?;
-    Ok(crate::adapt::verify_skill(cfg, facts, record.as_ref()))
+    Ok(crate::adapt::verify_skill_ctx(
+        cfg,
+        facts,
+        record.as_ref(),
+        &providers,
+    ))
 }
 
 /// drift_report — every disagreement as one list. File-level
@@ -1053,4 +1101,36 @@ mod tests {
         assert_eq!(expand_home("bare", Some(home)), "bare");
         assert_eq!(expand_home("~/x", None), "~/x");
     }
+}
+
+/// artifact_register — file one typed artefact card in
+/// the V1 registry (artifact-registry/1): class, lane
+/// label, content manifest over the artefact root, and
+/// the class's required gates. Unknown classes and
+/// unlabelled cards register as QUARANTINED; the other
+/// lane's label is refused (GUN-REG-LANE).
+pub fn artifact_register(cfg: &Config, args: &Value) -> OpResult {
+    crate::registry::register(&cfg.data_dir, args)
+}
+
+/// artifact_card_verify — recompute one registered card
+/// against the artefact's current bytes.
+pub fn artifact_card_verify(cfg: &Config, args: &Value) -> OpResult {
+    crate::registry::card_verify(&cfg.data_dir, args)
+}
+
+/// artifact_gate_status — one card's required gates and
+/// their live receipt states; with `submit`, record a
+/// receipt first (its evidence record must verify under
+/// record-seal/1 and bind the artefact at the attested
+/// manifest digest).
+pub fn artifact_gate_status(cfg: &Config, args: &Value) -> OpResult {
+    crate::registry::gate_status(&cfg.data_dir, args)
+}
+
+/// artifact_reconcile — discovery against the registry:
+/// unregistered child output and missing roots, either of
+/// which blocks acceptance.
+pub fn artifact_reconcile(cfg: &Config, args: &Value) -> OpResult {
+    crate::registry::reconcile(&cfg.data_dir, args)
 }

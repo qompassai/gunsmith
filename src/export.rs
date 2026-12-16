@@ -90,7 +90,11 @@ fn build_export(cfg: &Config, generated_at: &str) -> OpResult {
         // of record rides the export (it is lane-carried
         // input): AC-03 SKIPs by name, AC-05 falls back to
         // the stated licence.
-        let adapt_verdict = adapt::verify_facts(facts, &cfg.skills_roots, None);
+        let ctx = adapt::AdaptContext {
+            home: cfg.home.clone(),
+            providers: Vec::new(),
+        };
+        let adapt_verdict = adapt::verify_facts_ctx(facts, &cfg.skills_roots, None, &ctx);
         let adapt_block = match adapt_verdict.bloch_label.as_deref() {
             Some(adapt::LABEL_SCOPE) | None => adapt_verdict.json,
             Some(_) => Value::Null,

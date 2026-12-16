@@ -20,8 +20,10 @@
 //!   the CLI, printing the same JSON the tools return.
 //! - `gunsmith tui`: the ratatui roll-call.
 //!
-//! Fleet roots resolve from the environment (see
-//! `gunsmith::Config`) or flags: `--opt-root`, `--manifest`,
+//! Fleet roots resolve from flags, the environment, or the XDG
+//! config file `$XDG_CONFIG_HOME/gunsmith/gunsmith.toml` (see
+//! `gunsmith::Config`), in that precedence. Flags: `--config`,
+//! `--opt-root`, `--manifest`,
 //! `--skills-root` (repeatable), `--mirror-root` (repeatable),
 //! `--catalogue-root`, `--data-dir`.
 
@@ -46,7 +48,20 @@ const DUPLEX_BUFFER_BYTES: usize = 1024 * 1024;
 
 fn main() -> ExitCode {
     let argv: Vec<String> = std::env::args().skip(1).collect();
-    let mut cfg = Config::from_env();
+    // `--config <file>` names the config file instead of the XDG
+    // path; it is consumed here, before Config resolution, and is
+    // not a command argument.
+    let mut argv: Vec<String> = argv;
+    let mut config_path: Option<std::path::PathBuf> = None;
+    if let Some(pos) = argv.iter().position(|a| a == "--config") {
+        let Some(v) = argv.get(pos + 1).cloned() else {
+            return usage_fail("--config needs a value");
+        };
+        config_path = Some(v.into());
+        argv.drain(pos..=pos + 1);
+    }
+    let argv = argv;
+    let mut cfg = Config::from_env_with(config_path.as_deref());
     let mut rest: Vec<String> = Vec::new();
     let mut i = 0;
     while i < argv.len() {
@@ -115,7 +130,7 @@ fn main() -> ExitCode {
 fn usage_fail(message: &str) -> ExitCode {
     eprintln!("gunsmith: {message}");
     eprintln!(
-        "usage: gunsmith [--opt-root D] [--manifest F] [--skills-root D] [--mirror-root D] \
+        "usage: gunsmith [--config F] [--opt-root D] [--manifest F] [--skills-root D] [--mirror-root D] \
          [--catalogue-root D] [--data-dir D] \
          [serve | tui | census | member <member> | verify <member> | regenerate <member> [--profiles FILE] | skills | \
          skill-verify <skill> | adapt-verify <skill> [--record FILE --source-key KEY] | \

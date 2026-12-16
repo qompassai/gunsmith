@@ -22,6 +22,7 @@ pub mod catalogue;
 pub mod client;
 pub mod events;
 pub mod export;
+pub mod fileconfig;
 pub mod fleet;
 pub mod guard;
 pub mod hash;
@@ -64,24 +65,53 @@ impl Config {
     /// Resolve from environment + defaults. Flags are applied by
     /// the caller after this.
     pub fn from_env() -> Config {
+        Self::from_env_with(None)
+    }
+
+    /// Resolve with the XDG config file layer (see
+    /// [`fileconfig`]): environment > config file > compiled-in
+    /// default, per setting. `explicit` names a `--config` file
+    /// instead of the XDG path. A malformed config file panics
+    /// with the loader's message — the process refuses to start
+    /// rather than silently ignore an operator-written config.
+    pub fn from_env_with(explicit: Option<&std::path::Path>) -> Config {
+        let file = match fileconfig::load(explicit) {
+            Ok(file) => file,
+            Err(message) => panic!("{message}"),
+        };
         let home = std::env::var("HOME")
             .map(PathBuf::from)
             .unwrap_or_else(|_| PathBuf::from("."));
         let opt_root = std::env::var("GUNSMITH_OPT_ROOT")
             .map(PathBuf::from)
-            .unwrap_or_else(|_| PathBuf::from("/opt"));
-        let manifest_path = resolve_manifest(&home, &opt_root);
-        let mirror_roots = vec![
-            home.join(".GH").join("Qompass"),
-            home.join(".GH").join("NTRanch"),
-        ];
-        let skills_roots = vec![home.join("workspace").join("custom-skills")];
+            .ok()
+            .or(file.opt_root)
+            .unwrap_or_else(|| PathBuf::from("/opt"));
+        let manifest_path = match std::env::var("GUNSMITH_MANIFEST") {
+            Ok(p) if !p.is_empty() => PathBuf::from(p),
+            _ => file
+                .manifest_path
+                .unwrap_or_else(|| resolve_manifest(&home, &opt_root)),
+        };
+        let mirror_roots = file.mirror_roots.unwrap_or_else(|| {
+            vec![
+                home.join(".GH").join("Qompass"),
+                home.join(".GH").join("NTRanch"),
+            ]
+        });
+        let skills_roots = file
+            .skills_roots
+            .unwrap_or_else(|| vec![home.join("workspace").join("custom-skills")]);
         let catalogue_root = std::env::var("GUNSMITH_CATALOGUE_ROOT")
             .map(PathBuf::from)
-            .unwrap_or_else(|_| home.join(".GH").join("Qompass").join("wannier"));
+            .ok()
+            .or(file.catalogue_root)
+            .unwrap_or_else(|| home.join(".GH").join("Qompass").join("wannier"));
         let data_dir = std::env::var("GUNSMITH_DATA_DIR")
             .map(PathBuf::from)
-            .unwrap_or_else(|_| {
+            .ok()
+            .or(file.data_dir)
+            .unwrap_or_else(|| {
                 std::env::var("XDG_DATA_HOME")
                     .map(PathBuf::from)
                     .unwrap_or_else(|_| home.join(".local").join("share"))

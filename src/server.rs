@@ -348,6 +348,11 @@ fn tool_definitions() -> Vec<Tool> {
             schema(&[("generated_at", s())], &[]),
         ),
         (
+            "xdg_conformance_check",
+            "Run the XDG sandbox probe (xdg-standard/1 S5) against one member's installed binary: fresh HOME, scratch XDG bases, a trap CWD; enumerate every write and compare against the card's `paths` block. Receipt spec xdg-conformance/1; verdicts conformant / drifted / quarantined (CWD writer) / undeclared (no paths block — UNKNOWN, not a failure).",
+            schema(&[("member", s())], &["member"]),
+        ),
+        (
             "drift_report",
             "Every disagreement as one list: card file-level disagreements and staleness, repo-standard tier gaps in member mirrors, malformed skills; with `live: true`, a live card_verify per installed MCP member is folded in.",
             schema(&[("live", b())], &[]),
@@ -404,6 +409,7 @@ fn dispatch(cfg: &Config, name: &str, args: &Value) -> ops::OpResult {
         "catalogue_queue" => ops::catalogue_queue(cfg, args),
         "catalogue_enrol" => ops::catalogue_enrol(cfg, args),
         "census_export" => crate::export::census_export(cfg, args),
+        "xdg_conformance_check" => ops::xdg_conformance_check(cfg, args),
         "card_workflow" => ops::card_workflow(cfg, args),
         _ => Err(ops::Failure {
             code: "GUN-PARAMS",

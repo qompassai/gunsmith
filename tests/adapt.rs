@@ -426,7 +426,7 @@ fn census_export_carries_adapt_verdicts_in_scope() {
 /// of record for the branch (the card re-cut is cut from
 /// the same probe at landing).
 #[test]
-fn built_binary_serves_nineteen_tools_with_adapt_verify() {
+fn built_binary_serves_twentythree_tools_with_adapt_verify() {
     let out = gunsmith::client::fetch_stdio(
         env!("CARGO_BIN_EXE_gunsmith"),
         &[],
@@ -434,7 +434,7 @@ fn built_binary_serves_nineteen_tools_with_adapt_verify() {
     )
     .expect("the built binary answers a session");
     let names: Vec<&str> = out.tools.iter().map(|t| t.name.as_str()).collect();
-    assert_eq!(names.len(), 22, "tools: {names:?}");
+    assert_eq!(names.len(), 23, "tools: {names:?}");
     assert!(names.contains(&"adapt_verify"), "tools: {names:?}");
     assert_eq!(out.server_name, "gunsmith");
 }

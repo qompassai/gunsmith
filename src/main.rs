@@ -155,7 +155,15 @@ fn usage_fail(message: &str) -> ExitCode {
          catalogue | catalogue-queue <cell> <kind> <evidence> [--summary TEXT] \
          [--proposed-ref SHA] | catalogue-enrol <queue-id> <new-ref> \
          [--gate <gate>=<evidence>]... | census-export [--out FILE] [--generated-at TS] | \
-         task-census-export [--cron-dir DIR] --out FILE [--generated-at TS]]"
+         task-census-export [--cron-dir DIR] --out FILE [--generated-at TS] | \
+         skill-ingest (--source K --root D | --registry-snapshot F) | \
+         skill-reconcile --hatch-root D --primo-root D --registry-snapshot F | \
+         skill-eval <skill> | skill-validate <skill> [--scan-report F] | \
+         skill-benchmark record <skill> <report.json> | \
+         skill-sign <skill> <published-dir> | skill-verify-signature <skill> <published-dir> | \
+         skill-export [--export-dir D] | skill-transition <skill> <state> [--reason T] | \
+         registry-verify [--export-dir D] | skill-access-bundles [--export-dir D] | \
+         plugin-scaffold --target T --name N --out D]"
     );
     ExitCode::from(2)
 }
@@ -570,6 +578,247 @@ fn cli(cfg: Config, cmd: &str, args: &[String]) -> ExitCode {
                     "gate_evidence": evidence,
                 }),
             )
+        }
+        "skill-ingest" => {
+            // skill-ingest --source hatch|primo-home <root> |
+            // skill-ingest --registry-snapshot <file>
+            let mut payload = serde_json::json!({});
+            let mut j = 0;
+            while j < args.len() {
+                let Some(v) = args.get(j + 1) else {
+                    return usage_fail(&format!("{} needs a value", args[j]));
+                };
+                match args[j].as_str() {
+                    "--source" => payload["source_key"] = serde_json::json!(v),
+                    "--root" => payload["root"] = serde_json::json!(v),
+                    "--registry-snapshot" => {
+                        payload["registry_snapshot"] = serde_json::json!(v)
+                    }
+                    other => {
+                        return usage_fail(&format!("unknown skill-ingest flag: {other}"))
+                    }
+                }
+                j += 2;
+            }
+            if payload.get("registry_snapshot").is_none()
+                && (payload.get("source_key").is_none() || payload.get("root").is_none())
+            {
+                return usage_fail(
+                    "skill-ingest needs --source <key> --root <dir>, or --registry-snapshot <file>",
+                );
+            }
+            ops::skill_ingest(&cfg, &payload)
+        }
+        "skill-reconcile" => {
+            let mut payload = serde_json::json!({});
+            let mut j = 0;
+            while j < args.len() {
+                let Some(v) = args.get(j + 1) else {
+                    return usage_fail(&format!("{} needs a value", args[j]));
+                };
+                match args[j].as_str() {
+                    "--hatch-root" => payload["hatch_root"] = serde_json::json!(v),
+                    "--primo-root" => payload["primo_root"] = serde_json::json!(v),
+                    "--registry-snapshot" => {
+                        payload["registry_snapshot"] = serde_json::json!(v)
+                    }
+                    other => {
+                        return usage_fail(&format!("unknown skill-reconcile flag: {other}"))
+                    }
+                }
+                j += 2;
+            }
+            ops::skill_reconcile(&cfg, &payload)
+        }
+        "skill-eval" => match args.first() {
+            Some(skill) => ops::skill_eval(&cfg, &serde_json::json!({"skill": skill})),
+            None => return usage_fail("skill-eval needs a skill name"),
+        },
+        "skill-validate" => match args.first() {
+            Some(skill) => {
+                let mut payload = serde_json::json!({"skill": skill});
+                let mut j = 1;
+                while j < args.len() {
+                    let Some(v) = args.get(j + 1) else {
+                        return usage_fail(&format!("{} needs a value", args[j]));
+                    };
+                    match args[j].as_str() {
+                        "--scan-report" => match std::fs::read_to_string(v) {
+                            Ok(text) => match serde_json::from_str::<serde_json::Value>(&text) {
+                                Ok(report) => payload["scan_report"] = report,
+                                Err(e) => {
+                                    return usage_fail(&format!(
+                                        "skill-validate: {v} is not valid JSON: {e}"
+                                    ));
+                                }
+                            },
+                            Err(e) => {
+                                return usage_fail(&format!(
+                                    "skill-validate: cannot read {v}: {e}"
+                                ));
+                            }
+                        },
+                        other => {
+                            return usage_fail(&format!(
+                                "unknown skill-validate flag: {other}"
+                            ));
+                        }
+                    }
+                    j += 2;
+                }
+                ops::skill_validate(&cfg, &payload)
+            }
+            None => return usage_fail("skill-validate needs a skill name"),
+        },
+        "skill-benchmark" => {
+            let (Some("record"), Some(skill), Some(file)) = (
+                args.first().map(String::as_str),
+                args.get(1),
+                args.get(2),
+            ) else {
+                return usage_fail("skill-benchmark needs: record <skill> <report.json>");
+            };
+            let text = match std::fs::read_to_string(file) {
+                Ok(text) => text,
+                Err(e) => {
+                    return usage_fail(&format!("skill-benchmark: cannot read {file}: {e}"));
+                }
+            };
+            match serde_json::from_str::<serde_json::Value>(&text) {
+                Ok(report) => ops::skill_benchmark_record(
+                    &cfg,
+                    &serde_json::json!({"skill": skill, "report": report}),
+                ),
+                Err(e) => {
+                    return usage_fail(&format!(
+                        "skill-benchmark: {file} is not valid JSON: {e}"
+                    ));
+                }
+            }
+        }
+        "skill-sign" => match (args.first(), args.get(1)) {
+            (Some(skill), Some(dir)) => ops::skill_sign(
+                &cfg,
+                &serde_json::json!({"skill": skill, "published_dir": dir}),
+            ),
+            _ => return usage_fail("skill-sign needs a skill name and a published dir"),
+        },
+        "skill-verify-signature" => match (args.first(), args.get(1)) {
+            (Some(skill), Some(dir)) => ops::skill_verify_signature(
+                &cfg,
+                &serde_json::json!({"skill": skill, "published_dir": dir}),
+            ),
+            _ => {
+                return usage_fail(
+                    "skill-verify-signature needs a skill name and a published dir",
+                );
+            }
+        },
+        "skill-export" => {
+            let mut payload = serde_json::json!({});
+            let mut j = 0;
+            while j < args.len() {
+                let Some(v) = args.get(j + 1) else {
+                    return usage_fail(&format!("{} needs a value", args[j]));
+                };
+                match args[j].as_str() {
+                    "--export-dir" => payload["export_dir"] = serde_json::json!(v),
+                    other => {
+                        return usage_fail(&format!("unknown skill-export flag: {other}"))
+                    }
+                }
+                j += 2;
+            }
+            ops::skill_export(&cfg, &payload)
+        }
+        "skill-transition" => match (args.first(), args.get(1)) {
+            (Some(skill), Some(to)) => {
+                let mut payload = serde_json::json!({"skill": skill, "to": to});
+                let mut j = 2;
+                while j < args.len() {
+                    let Some(v) = args.get(j + 1) else {
+                        return usage_fail(&format!("{} needs a value", args[j]));
+                    };
+                    match args[j].as_str() {
+                        "--reason" => payload["reason"] = serde_json::json!(v),
+                        other => {
+                            return usage_fail(&format!(
+                                "unknown skill-transition flag: {other}"
+                            ));
+                        }
+                    }
+                    j += 2;
+                }
+                ops::skill_transition(&cfg, &payload)
+            }
+            _ => return usage_fail("skill-transition needs a skill name and a target state"),
+        },
+        "registry-verify" => {
+            let mut payload = serde_json::json!({});
+            let mut j = 0;
+            while j < args.len() {
+                let Some(v) = args.get(j + 1) else {
+                    return usage_fail(&format!("{} needs a value", args[j]));
+                };
+                match args[j].as_str() {
+                    "--export-dir" => payload["export_dir"] = serde_json::json!(v),
+                    other => {
+                        return usage_fail(&format!(
+                            "unknown registry-verify flag: {other}"
+                        ));
+                    }
+                }
+                j += 2;
+            }
+            ops::registry_verify(&cfg, &payload)
+        }
+        "skill-access-bundles" => {
+            let mut payload = serde_json::json!({});
+            let mut j = 0;
+            while j < args.len() {
+                let Some(v) = args.get(j + 1) else {
+                    return usage_fail(&format!("{} needs a value", args[j]));
+                };
+                match args[j].as_str() {
+                    "--export-dir" => payload["export_dir"] = serde_json::json!(v),
+                    other => {
+                        return usage_fail(&format!(
+                            "unknown skill-access-bundles flag: {other}"
+                        ));
+                    }
+                }
+                j += 2;
+            }
+            ops::skill_access_bundles(&cfg, &payload)
+        }
+        "plugin-scaffold" => {
+            let mut payload = serde_json::json!({});
+            let mut j = 0;
+            while j < args.len() {
+                let Some(v) = args.get(j + 1) else {
+                    return usage_fail(&format!("{} needs a value", args[j]));
+                };
+                match args[j].as_str() {
+                    "--target" => payload["target"] = serde_json::json!(v),
+                    "--name" => payload["name"] = serde_json::json!(v),
+                    "--out" => payload["out_dir"] = serde_json::json!(v),
+                    other => {
+                        return usage_fail(&format!(
+                            "unknown plugin-scaffold flag: {other}"
+                        ));
+                    }
+                }
+                j += 2;
+            }
+            if payload.get("target").is_none()
+                || payload.get("name").is_none()
+                || payload.get("out_dir").is_none()
+            {
+                return usage_fail(
+                    "plugin-scaffold needs --target <surface> --name <name> --out <dir>",
+                );
+            }
+            ops::plugin_scaffold(&cfg, &payload)
         }
         other => return usage_fail(&format!("unknown command: {other}")),
     };

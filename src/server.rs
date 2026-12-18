@@ -348,6 +348,84 @@ fn tool_definitions() -> Vec<Tool> {
             schema(&[("generated_at", s())], &[]),
         ),
         (
+            "skill_ingest",
+            "Ingest a skill tree root into the skill-record store under a source key (hatch | primo-home), or the registry snapshot when `registry_snapshot` names it: creates or refreshes one record per skill, runs the eval leg, and refuses the other lane's content labels per skill, named, in code (Bloch lane law). Card regeneration is the export leg's act, never ingest's.",
+            schema(
+                &[("source_key", s()), ("root", s()), ("registry_snapshot", s())],
+                &[],
+            ),
+        ),
+        (
+            "skill_reconcile",
+            "The registry-of-record drift report: enumerate the three sources of record (hatch tree root, primo-home tree root, registry snapshot) and compare against the record store — in-source-not-in-store, in-store-not-in-source, SKILL.md hash drift per source pair, label disagreements (named, never silently resolved), and the registry-only repo-tree class.",
+            schema(
+                &[("hatch_root", s()), ("primo_root", s()), ("registry_snapshot", s())],
+                &["hatch_root", "primo_root", "registry_snapshot"],
+            ),
+        ),
+        (
+            "skill_eval",
+            "Run the D4 evals structural checker over one recorded skill's tree and record the outcome into its record (dataset presence, case and negative counts, estate minimum, sufficiency structure). Drives the eval-recorded transition when the minimum is met and the record is validated. Below-bar and absent outcomes are recorded states, not errors.",
+            schema(&[("skill", s())], &["skill"]),
+        ),
+        (
+            "skill_validate",
+            "The validation pipeline for one recorded skill, in order: the Agent Skills format gate; card validation of the freshly generated estate-skill-card/2 against the Rust-side mirror of validate_card.py; the audit state recorded as-is; and an optional SkillSpector scan report (`scan_report`) recorded as evidence under the constant posture evidence-for-human-ruling — its score gates nothing. Drives the validated transition when format and card pass.",
+            schema(
+                &[("skill", s()), ("scan_report", json!({"type": "object"}))],
+                &["skill"],
+            ),
+        ),
+        (
+            "skill_benchmark_record",
+            "Record one bounded-pilot runner report for a skill: the Wilson half-width is recomputed in code from the report's per-arm counts (the report's own arithmetic is never trusted), the run is stored, and the benchmark state follows the full sufficiency bar (>=10 cases, >=1 negative, >=10 paired, Wilson half-width <= 0.20). A report claiming `measured` below the bar is refused named; a below-bar run records `provisional`.",
+            schema(
+                &[("skill", s()), ("report", json!({"type": "object"}))],
+                &["skill", "report"],
+            ),
+        ),
+        (
+            "skill_sign",
+            "Sign one record's published directory form with the configured throwaway pilot chain (OpenSSF model-signing 1.1.1, certificate method, EC chain, via the flake-pinned dev shell of record). The anchor reads `pilot` unless the chain's root fingerprint is registered in the twin's config — no registration exists, so `estate-root` cannot be emitted. Sets the signature block except verified_date, which only a verify run stamps.",
+            schema(&[("skill", s()), ("published_dir", s())], &["skill", "published_dir"]),
+        ),
+        (
+            "skill_verify_signature",
+            "Verify one record's published directory form against the configured anchor chain with the pinned model_signing verify leg, and restamp the record's verified_date only from this run's result.",
+            schema(&[("skill", s()), ("published_dir", s())], &["skill", "published_dir"]),
+        ),
+        (
+            "skill_export",
+            "The registry build: regenerate every active record's estate-skill-card/2 from the record store (cards exist only as generated here, D5), assemble the published directory forms, and emit the registry index (qompass-skill-index/2), the skills snapshot, and the llms.txt state data into `export_dir` (default: the twin's data dir's skill-export). Publication is this act: a signed record in the export transitions to published.",
+            schema(&[("export_dir", s())], &[]),
+        ),
+        (
+            "skill_transition",
+            "Move one record along the lifecycle chain (recorded -> validated -> eval-recorded -> benchmark-recorded -> signed -> published) with the transition's prerequisite enforced in code; superseded and revoked are reachable from any state and require a reason. Publication is refused here — it is an export act.",
+            schema(
+                &[("skill", s()), ("to", s()), ("reason", s())],
+                &["skill", "to"],
+            ),
+        ),
+        (
+            "registry_verify",
+            "The registry-verify gate set over an export dir: snapshot presence, index format, per-record card agreement, snapshot/index/feed counts — drift classes named (GUN-REGV-*); zero drift passes.",
+            schema(&[("export_dir", s())], &[]),
+        ),
+        (
+            "skill_access_bundles",
+            "Emit the surface-access bundles for every surface entitled to this twin's registry (Claude Code, Codex, OpenCode, OpenShell, phlow, GrokBot-Azoth, local models) into the export dir's bundles/, generated from the record store. The Azoth bundle is SFW-only, and any record carrying a foreign content label refuses the bundle in code. Installation of the bundles is Lane C's act; this tool only generates them.",
+            schema(&[("export_dir", s())], &[]),
+        ),
+        (
+            "plugin_scaffold",
+            "Scaffold a working plugin skeleton for one target (claude-code | codex | opencode | phlow) in the target format read firsthand from the live primo surfaces, register it as a plugin record in the store, and run its eval leg. Plugin records carry the same eval/validate/card/signature legs as skills, plus the estate.plugin card block.",
+            schema(
+                &[("target", s()), ("name", s()), ("out_dir", s())],
+                &["target", "name", "out_dir"],
+            ),
+        ),
+        (
             "drift_report",
             "Every disagreement as one list: card file-level disagreements and staleness, repo-standard tier gaps in member mirrors, malformed skills; with `live: true`, a live card_verify per installed MCP member is folded in.",
             schema(&[("live", b())], &[]),
@@ -405,6 +483,18 @@ fn dispatch(cfg: &Config, name: &str, args: &Value) -> ops::OpResult {
         "catalogue_enrol" => ops::catalogue_enrol(cfg, args),
         "census_export" => crate::export::census_export(cfg, args),
         "card_workflow" => ops::card_workflow(cfg, args),
+        "skill_ingest" => ops::skill_ingest(cfg, args),
+        "skill_reconcile" => ops::skill_reconcile(cfg, args),
+        "skill_eval" => ops::skill_eval(cfg, args),
+        "skill_validate" => ops::skill_validate(cfg, args),
+        "skill_benchmark_record" => ops::skill_benchmark_record(cfg, args),
+        "skill_sign" => ops::skill_sign(cfg, args),
+        "skill_verify_signature" => ops::skill_verify_signature(cfg, args),
+        "skill_export" => ops::skill_export(cfg, args),
+        "skill_transition" => ops::skill_transition(cfg, args),
+        "registry_verify" => ops::registry_verify(cfg, args),
+        "skill_access_bundles" => ops::skill_access_bundles(cfg, args),
+        "plugin_scaffold" => ops::plugin_scaffold(cfg, args),
         _ => Err(ops::Failure {
             code: "GUN-PARAMS",
             message: format!("unknown tool: {name}"),

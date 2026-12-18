@@ -15,7 +15,7 @@ use crate::client;
 use crate::fleet::{self, Fleet, InstallState, Member};
 use crate::skills;
 
-pub const OWN_TOOLS: [&str; 22] = [
+pub const OWN_TOOLS: [&str; 34] = [
     "fleet_census",
     "fleet_member",
     "card_verify",
@@ -38,6 +38,18 @@ pub const OWN_TOOLS: [&str; 22] = [
     "catalogue_enrol",
     "census_export",
     "card_workflow",
+    "skill_ingest",
+    "skill_reconcile",
+    "skill_eval",
+    "skill_validate",
+    "skill_benchmark_record",
+    "skill_sign",
+    "skill_verify_signature",
+    "skill_export",
+    "skill_transition",
+    "registry_verify",
+    "skill_access_bundles",
+    "plugin_scaffold",
 ];
 
 const CLIENT_TIMEOUT: Duration = Duration::from_secs(20);
@@ -1220,4 +1232,248 @@ pub fn task_run_check(cfg: &Config, args: &Value) -> OpResult {
 /// receipts are reported, never registered.
 pub fn extension_conformance_check(cfg: &Config, args: &Value) -> OpResult {
     crate::extconf::check(cfg, args)
+}
+
+// ------------------------------------------------------------------
+// The twin registry-of-record workflow (DESIGN §§2–8): the
+// skill-record store verbs. Every wrapper is a thin face over
+// crate::skillstore; the store lives in the twin's data dir
+// beside the artefact registry. SkillError codes ride
+// through as domain failures, unchanged.
+// ------------------------------------------------------------------
+
+use crate::skillstore::{self, SkillError};
+
+fn skill_err(e: SkillError) -> Failure {
+    Failure::domain(e.code, e.message)
+}
+
+fn arg_str<'a>(args: &'a Value, key: &str) -> Result<&'a str, Failure> {
+    args.get(key)
+        .and_then(Value::as_str)
+        .ok_or_else(|| Failure::params(format!("argument `{key}` must be a string")))
+}
+
+fn export_dir_of(cfg: &Config, args: &Value) -> PathBuf {
+    args.get("export_dir")
+        .and_then(Value::as_str)
+        .map(PathBuf::from)
+        .unwrap_or_else(|| cfg.data_dir.join("skill-export"))
+}
+
+/// skill_ingest — ingest a skill tree root under a source
+/// key (`hatch` | `primo-home`), or the registry snapshot
+/// when `registry_snapshot` names it (DESIGN §3). The other
+/// lane's labels are refused per skill, named, in code.
+pub fn skill_ingest(cfg: &Config, args: &Value) -> OpResult {
+    let date = crate::today();
+    let mut store = skillstore::load_store(&cfg.data_dir).map_err(skill_err)?;
+    let out = if let Some(snapshot) = args.get("registry_snapshot").and_then(Value::as_str) {
+        skillstore::ingest_registry_snapshot(&mut store, Path::new(snapshot), &date)
+    } else {
+        let source_key = arg_str(args, "source_key")?;
+        let root = arg_str(args, "root")?;
+        skillstore::ingest_root(&mut store, source_key, Path::new(root), &date)
+    }
+    .map_err(skill_err)?;
+    skillstore::save_store(&cfg.data_dir, &mut store).map_err(skill_err)?;
+    Ok(out)
+}
+
+/// skill_reconcile — the four-way drift report: the three
+/// sources of record against the store (DESIGN §3).
+pub fn skill_reconcile(cfg: &Config, args: &Value) -> OpResult {
+    let store = skillstore::load_store(&cfg.data_dir).map_err(skill_err)?;
+    Ok(skillstore::reconcile(
+        &store,
+        Path::new(arg_str(args, "hatch_root")?),
+        Path::new(arg_str(args, "primo_root")?),
+        Path::new(arg_str(args, "registry_snapshot")?),
+    ))
+}
+
+/// skill_eval — run the D4 structural checker over one
+/// recorded skill's tree, record the outcome, and drive
+/// the eval-recorded transition when the bar is met and
+/// the record is validated (DESIGN §5.1).
+pub fn skill_eval(cfg: &Config, args: &Value) -> OpResult {
+    let name = arg_str(args, "skill")?;
+    let date = crate::today();
+    let mut store = skillstore::load_store(&cfg.data_dir).map_err(skill_err)?;
+    let report = skillstore::eval_record(&mut store, name, &date).map_err(skill_err)?;
+    let state = store["records"]
+        .as_array()
+        .and_then(|rs| rs.iter().find(|r| r["name"] == json!(name)))
+        .map(|r| r["lifecycle"]["state"].as_str().unwrap_or("").to_string())
+        .unwrap_or_default();
+    if report["estate_minimum_met"] == json!(true) && state == "validated" {
+        skillstore::transition(
+            &mut store,
+            name,
+            "eval-recorded",
+            "skill-eval",
+            "estate minimum met (D4)",
+            &date,
+        )
+        .map_err(skill_err)?;
+    }
+    skillstore::save_store(&cfg.data_dir, &mut store).map_err(skill_err)?;
+    Ok(report)
+}
+
+/// skill_validate — the validation pipeline for one
+/// recorded skill (DESIGN §5.3): format gate, card
+/// validation, audit state as-is, and an optional
+/// SkillSpector scan report recorded as evidence (its
+/// score gates nothing).
+pub fn skill_validate(cfg: &Config, args: &Value) -> OpResult {
+    let name = arg_str(args, "skill")?;
+    let date = crate::today();
+    let mut store = skillstore::load_store(&cfg.data_dir).map_err(skill_err)?;
+    let out = skillstore::validate_record(
+        &mut store,
+        name,
+        args.get("scan_report"),
+        &date,
+    )
+    .map_err(skill_err)?;
+    skillstore::save_store(&cfg.data_dir, &mut store).map_err(skill_err)?;
+    Ok(out)
+}
+
+/// skill_benchmark_record — ingest one pilot-runner
+/// report: the Wilson half-width is recomputed in code
+/// from the per-arm counts, the run is recorded, and the
+/// benchmark state follows the sufficiency bar — a
+/// `measured` marking below the bar is refused named
+/// (DESIGN §§4–5.2).
+pub fn skill_benchmark_record(cfg: &Config, args: &Value) -> OpResult {
+    let name = arg_str(args, "skill")?;
+    let report = args
+        .get("report")
+        .ok_or_else(|| Failure::params("argument `report` must be an object".to_string()))?;
+    let date = crate::today();
+    let mut store = skillstore::load_store(&cfg.data_dir).map_err(skill_err)?;
+    let out = skillstore::record_benchmark(&mut store, name, report, &date).map_err(skill_err)?;
+    let state = store["records"]
+        .as_array()
+        .and_then(|rs| rs.iter().find(|r| r["name"] == json!(name)))
+        .map(|r| r["lifecycle"]["state"].as_str().unwrap_or("").to_string())
+        .unwrap_or_default();
+    if state == "eval-recorded" {
+        skillstore::transition(
+            &mut store,
+            name,
+            "benchmark-recorded",
+            "skill-benchmark",
+            "benchmark run recorded",
+            &date,
+        )
+        .map_err(skill_err)?;
+    }
+    skillstore::save_store(&cfg.data_dir, &mut store).map_err(skill_err)?;
+    Ok(out)
+}
+
+/// skill_sign — sign one record's published directory
+/// form with the configured pilot chain (DESIGN §6).
+pub fn skill_sign(cfg: &Config, args: &Value) -> OpResult {
+    let name = arg_str(args, "skill")?;
+    let published = arg_str(args, "published_dir")?;
+    let mut store = skillstore::load_store(&cfg.data_dir).map_err(skill_err)?;
+    let out = skillstore::sign_record(&mut store, &cfg.data_dir, name, Path::new(published))
+        .map_err(skill_err)?;
+    skillstore::save_store(&cfg.data_dir, &mut store).map_err(skill_err)?;
+    Ok(out)
+}
+
+/// skill_verify_signature — verify one record's signature
+/// against the configured anchor chain; `verified_date`
+/// is restamped only from this run's result (DESIGN §6).
+pub fn skill_verify_signature(cfg: &Config, args: &Value) -> OpResult {
+    let name = arg_str(args, "skill")?;
+    let published = arg_str(args, "published_dir")?;
+    let date = crate::today();
+    let mut store = skillstore::load_store(&cfg.data_dir).map_err(skill_err)?;
+    let out = skillstore::verify_signature(
+        &mut store,
+        &cfg.data_dir,
+        name,
+        Path::new(published),
+        &date,
+    )
+    .map_err(skill_err)?;
+    skillstore::save_store(&cfg.data_dir, &mut store).map_err(skill_err)?;
+    Ok(out)
+}
+
+/// skill_export — the registry build (DESIGN §5.4):
+/// regenerate every active record's card from the store
+/// and emit index, snapshot, published forms and the
+/// llms.txt state data into the export dir.
+pub fn skill_export(cfg: &Config, args: &Value) -> OpResult {
+    let date = crate::today();
+    let export_dir = export_dir_of(cfg, args);
+    let mut store = skillstore::load_store(&cfg.data_dir).map_err(skill_err)?;
+    let out = skillstore::export_store(&mut store, &export_dir, &date).map_err(skill_err)?;
+    skillstore::save_store(&cfg.data_dir, &mut store).map_err(skill_err)?;
+    Ok(out)
+}
+
+/// skill_transition — a lifecycle transition with its
+/// prerequisites enforced in code (DESIGN §4);
+/// supersede/revoke require a reason; publication is an
+/// export act and is refused here.
+pub fn skill_transition(cfg: &Config, args: &Value) -> OpResult {
+    let name = arg_str(args, "skill")?;
+    let to = arg_str(args, "to")?;
+    let reason = args.get("reason").and_then(Value::as_str).unwrap_or("");
+    let date = crate::today();
+    let mut store = skillstore::load_store(&cfg.data_dir).map_err(skill_err)?;
+    let out = skillstore::transition(&mut store, name, to, "skill-transition", reason, &date)
+        .map_err(skill_err)?;
+    skillstore::save_store(&cfg.data_dir, &mut store).map_err(skill_err)?;
+    Ok(out)
+}
+
+/// registry_verify — the registry-verify gate set over
+/// an export (DESIGN §5.5): snapshot/index/feed/count
+/// drift classes named; zero drift passes.
+pub fn registry_verify(cfg: &Config, args: &Value) -> OpResult {
+    let export_dir = export_dir_of(cfg, args);
+    let store = skillstore::load_store(&cfg.data_dir).map_err(skill_err)?;
+    Ok(skillstore::registry_verify(&store, &export_dir))
+}
+
+/// skill_access_bundles — emit the surface-access bundles
+/// for every surface entitled to this twin's registry
+/// (DESIGN §7), generated from the store. The Azoth
+/// bundle is SFW-only; a foreign-label record refuses the
+/// bundle in code.
+pub fn skill_access_bundles(cfg: &Config, args: &Value) -> OpResult {
+    let export_dir = export_dir_of(cfg, args);
+    let store = skillstore::load_store(&cfg.data_dir).map_err(skill_err)?;
+    skillstore::export_bundles(&store, &export_dir).map_err(skill_err)
+}
+
+/// plugin_scaffold — scaffold a plugin skeleton for one
+/// target in the live-read format of record, register it
+/// as a plugin record, and run its eval leg (DESIGN §8).
+pub fn plugin_scaffold(cfg: &Config, args: &Value) -> OpResult {
+    let target = arg_str(args, "target")?;
+    let name = arg_str(args, "name")?;
+    let out_dir = arg_str(args, "out_dir")?;
+    let date = crate::today();
+    let scaffold = skillstore::scaffold_plugin(target, name, Path::new(out_dir)).map_err(skill_err)?;
+    let mut store = skillstore::load_store(&cfg.data_dir).map_err(skill_err)?;
+    let registered = skillstore::register_plugin(
+        &mut store,
+        name,
+        Path::new(out_dir),
+        &[target.to_string()],
+        &date,
+    )
+    .map_err(skill_err)?;
+    skillstore::save_store(&cfg.data_dir, &mut store).map_err(skill_err)?;
+    Ok(json!({"scaffold": scaffold, "registered": registered}))
 }

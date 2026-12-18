@@ -954,6 +954,11 @@ pub fn validate_card(card: &Value) -> Vec<String> {
                         &["measured", "provisional", "none"],
                     );
                 }
+                for field in ["verdict", "date", "report_ref"] {
+                    if let Some(v) = eval.get(field) {
+                        check_str(&mut problems, &format!("estate.eval.{field}"), v);
+                    }
+                }
             } else {
                 problems.push("estate.eval: expected object".to_string());
             }
@@ -1530,9 +1535,15 @@ pub fn export_card(record: &Value, date: &str) -> SkillResult<(Value, bool)> {
         .as_array()
         .and_then(|r| r.last())
     {
-        card["estate"]["eval"]["verdict"] = run["verdict"].clone();
-        card["estate"]["eval"]["date"] = run["date"].clone();
-        card["estate"]["eval"]["report_ref"] = run["report_ref"].clone();
+        // Only non-null run fields enter the card: the schema
+        // requires these fields, when present, to be strings
+        // (validate_card.py checks a present key's type,
+        // null included).
+        for field in ["verdict", "date", "report_ref"] {
+            if !run[field].is_null() {
+                card["estate"]["eval"][field] = run[field].clone();
+            }
+        }
     }
     card["estate"]["signature"]["oms"] = record["signature"]["oms"].clone();
     if record["signature"]["oms"] == json!("present") {

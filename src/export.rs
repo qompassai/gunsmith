@@ -99,6 +99,21 @@ fn build_export(cfg: &Config, generated_at: &str) -> OpResult {
             Some(adapt::LABEL_SCOPE) | None => adapt_verdict.json,
             Some(_) => Value::Null,
         };
+        let dir = facts.path.parent().map(|p| p.to_path_buf());
+        let evals = dir
+            .as_ref()
+            .map(|d| crate::evals::check_evals(d, &facts.name))
+            .unwrap_or(Value::Null);
+        // The card rides the hashed content, so nothing about
+        // this run may leak into it (the export's determinism
+        // contract: the timestamp is envelope, not content) —
+        // generation-neutral served_from, epoch audit date.
+        let (card, card_truncated) = crate::skillcard::build_card(
+            facts,
+            "gunsmith-census-export",
+            crate::skillcard::AUDIT_DATE_EPOCH,
+            None,
+        );
         entries.push(json!({
             "kind": "skill",
             "name": facts.name,
@@ -113,6 +128,9 @@ fn build_export(cfg: &Config, generated_at: &str) -> OpResult {
             },
             "verify": skills::verify_with_universe(facts, &universe),
             "adapt": adapt_block,
+            "evals": evals,
+            "card": card,
+            "card_files_truncated": card_truncated,
         }));
     }
     if entries.len() > EXPORT_ENTRIES_MAX {

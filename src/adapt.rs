@@ -381,15 +381,36 @@ fn frontmatter_of(text: &str) -> &str {
     }
 }
 
+/// Byte cap on the provenance block: the search reads at
+/// most this many bytes of the paragraph.
+const PROVENANCE_BLOCK_BYTES_MAX: usize = 1600;
+
 /// The paragraph that first mentions "provenance" (to the
 /// end of the paragraph), the estate's usual place for the
 /// licence statement.
 fn provenance_block(corpus: &str) -> Option<String> {
-    let lower = corpus.to_lowercase();
-    let idx = lower.find("provenance")?;
+    // Match ASCII case-insensitively in the ORIGINAL bytes.
+    // A lowercased copy cannot lend its offsets: Unicode
+    // lowercasing changes byte lengths (e.g. 'İ' gains a
+    // byte), so an index taken from the copy can split or
+    // misread the original.
+    let idx = corpus
+        .as_bytes()
+        .windows(b"provenance".len())
+        .position(|window| window.eq_ignore_ascii_case(b"provenance"))?;
     let tail = &corpus[idx..];
-    let end = tail.find("\n\n").unwrap_or(tail.len().min(1600));
-    Some(tail[..end.min(1600)].to_string())
+    let mut end = tail
+        .find("\n\n")
+        .unwrap_or(tail.len())
+        .min(PROVENANCE_BLOCK_BYTES_MAX);
+    // The cap is a byte bound; back it off to a char boundary
+    // so the cut can never split a multi-byte character (the
+    // census-export panic of record: '§' at bytes 1599..1601
+    // of the tail, rc=101 at this function).
+    while !tail.is_char_boundary(end) {
+        end -= 1;
+    }
+    Some(tail[..end].to_string())
 }
 
 /// The licence the artefact states, by the spec's search
@@ -1747,5 +1768,48 @@ mod tests {
             json!(true)
         );
         let _ = fs::remove_dir_all(&dir);
+    }
+}
+
+#[cfg(test)]
+mod provenance_utf8_regression {
+    //! Regression battery for the census-export panic of
+    //! record (2026-12-17): provenance_block cut its tail at
+    //! byte 1600 with no char-boundary check and took its
+    //! match index from a lowercased copy. The live trigger
+    //! was local-firebase-firestore/SKILL.md — '§' at bytes
+    //! 1599..1601 of the tail ("-SF §4"), rc=101.
+    use super::provenance_block;
+
+    #[test]
+    fn cut_never_splits_a_multibyte_char() {
+        for ch in ['§', '€', '\u{10000}'] {
+            // The character starts at byte 1599 of the tail,
+            // so the 1600 cap falls inside it for every width.
+            let input = format!("provenance{}{ch} end", "a".repeat(1589));
+            let block = provenance_block(&input).expect("provenance found");
+            assert_eq!(block.len(), 1599, "char {ch} backed off to its start");
+            assert!(input.starts_with(&block));
+        }
+    }
+
+    #[test]
+    fn match_offsets_come_from_the_original_bytes() {
+        // 'İ' lowercases to a longer sequence; an index taken
+        // from a lowercased copy lands one byte late here and
+        // splits the original.
+        let input = "İ PROVENANCE MIT\n\nnext";
+        assert_eq!(provenance_block(input).as_deref(), Some("PROVENANCE MIT"));
+    }
+
+    #[test]
+    fn ascii_controls_unchanged() {
+        assert_eq!(
+            provenance_block("x provenance MIT\n\nnext").as_deref(),
+            Some("provenance MIT")
+        );
+        assert_eq!(provenance_block("no licence paragraph here"), None);
+        let input = format!("provenance{}", "a".repeat(1700));
+        assert_eq!(provenance_block(&input).expect("block").len(), 1600);
     }
 }

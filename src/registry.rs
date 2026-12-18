@@ -593,6 +593,64 @@ fn opt_str(args: &Value, key: &str) -> Option<String> {
     args.get(key).and_then(Value::as_str).map(str::to_string)
 }
 
+/// The producer a registration declares, resolved in the
+/// order of record: the flat `producer_identity` /
+/// `producer_revision` args (the caller's explicit statement
+/// — lane-close-check's shape) win when either is present;
+/// otherwise the card body's own `producer`, as an
+/// {identity, revision} object or an `identity@revision`
+/// string (the shapes a card file carries). Register once
+/// read only the flat args, so every card filed from a card
+/// file stored an empty producer (`@`) and task-run refused
+/// it as the wrong producer (RECORD-P0, 2026-12-17).
+fn resolved_producer(args: &Value) -> (String, String) {
+    let flat_identity = opt_str(args, "producer_identity");
+    let flat_revision = opt_str(args, "producer_revision");
+    if flat_identity.is_some() || flat_revision.is_some() {
+        return (
+            flat_identity.unwrap_or_default(),
+            flat_revision.unwrap_or_default(),
+        );
+    }
+    match args.get("producer") {
+        Some(Value::Object(_)) => {
+            let producer = args.get("producer").cloned().unwrap_or(json!({}));
+            (
+                producer
+                    .get("identity")
+                    .and_then(Value::as_str)
+                    .unwrap_or_default()
+                    .to_string(),
+                producer
+                    .get("revision")
+                    .and_then(Value::as_str)
+                    .unwrap_or_default()
+                    .to_string(),
+            )
+        }
+        Some(Value::String(text)) => match text.rsplit_once('@') {
+            Some((identity, revision)) => (identity.to_string(), revision.to_string()),
+            None => (text.clone(), String::new()),
+        },
+        _ => (String::new(), String::new()),
+    }
+}
+
+/// One required string field of a gate receipt, the error
+/// naming the condition that actually failed: an absent or
+/// null field is "missing"; a present non-string is "must
+/// be a string". The parser of record drew the second
+/// message for both, and for a third case besides — a
+/// present string field hidden one envelope level down
+/// (RECORD-P0, 2026-12-17).
+fn submit_str<'a>(submit: &'a Value, key: &str) -> Result<&'a str, Failure> {
+    match submit.get(key) {
+        None | Some(Value::Null) => Err(Failure::params(format!("`submit.{key}` is missing"))),
+        Some(Value::String(text)) => Ok(text),
+        Some(_) => Err(Failure::params(format!("`submit.{key}` must be a string"))),
+    }
+}
+
 /// artifact_register — register one artefact card (or
 /// re-register an id, which supersedes its card; receipts
 /// earned against the old bytes go stale on their own).
@@ -623,6 +681,7 @@ pub fn register(store_dir: &Path, args: &Value) -> Result<Value, Failure> {
     }
     let root_path = PathBuf::from(&root);
     let manifest = manifest_of(&root_path)?;
+    let (producer_identity, producer_revision) = resolved_producer(args);
     let toolchain_digest = match opt_str(args, "toolchain_path") {
         Some(path) => match fs::read(&path) {
             Ok(bytes) => sha256_hex(&bytes),
@@ -633,14 +692,7 @@ pub fn register(store_dir: &Path, args: &Value) -> Result<Value, Failure> {
                 ));
             }
         },
-        None => sha256_hex(
-            format!(
-                "{}@{}",
-                opt_str(args, "producer_identity").unwrap_or_default(),
-                opt_str(args, "producer_revision").unwrap_or_default()
-            )
-            .as_bytes(),
-        ),
+        None => sha256_hex(format!("{producer_identity}@{producer_revision}").as_bytes()),
     };
     let gates: Vec<Value> = required_gates(&class)
         .map(|g| g.iter().map(|g| json!(g)).collect())
@@ -654,8 +706,8 @@ pub fn register(store_dir: &Path, args: &Value) -> Result<Value, Failure> {
         "origin": opt_str(args, "origin").unwrap_or_default(),
         "owner": opt_str(args, "owner").unwrap_or_default(),
         "producer": {
-            "identity": opt_str(args, "producer_identity").unwrap_or_default(),
-            "revision": opt_str(args, "producer_revision").unwrap_or_default(),
+            "identity": producer_identity,
+            "revision": producer_revision,
         },
         "root": root,
         "manifest_digest": manifest.digest,
@@ -768,10 +820,17 @@ pub fn gate_status(store_dir: &Path, args: &Value) -> Result<Value, Failure> {
             )
         })?;
     if let Some(submit) = args.get("submit") {
-        let gate = submit
-            .get("gate")
-            .and_then(Value::as_str)
-            .ok_or_else(|| Failure::params("`submit.gate` must be a string".to_string()))?;
+        // The receipt of record is the bare receipt object.
+        // A submission wrapped one level deep — an object
+        // whose only payload is its own `submit` object, the
+        // args envelope filed as the receipt — is unwrapped,
+        // not refused: the wrapper is a filing shape, not a
+        // different receipt.
+        let submit = match submit.get("submit") {
+            Some(inner) if submit.get("gate").is_none() && inner.is_object() => inner,
+            _ => submit,
+        };
+        let gate = submit_str(submit, "gate")?;
         let class = card.get("class").and_then(Value::as_str).unwrap_or("");
         let known = required_gates(class)
             .map(|g| g.contains(&gate))
@@ -782,16 +841,8 @@ pub fn gate_status(store_dir: &Path, args: &Value) -> Result<Value, Failure> {
                 format!("gate '{gate}' is not a required gate of class '{class}'"),
             ));
         }
-        let manifest_digest = submit
-            .get("manifest_digest")
-            .and_then(Value::as_str)
-            .ok_or_else(|| {
-                Failure::params("`submit.manifest_digest` must be a string".to_string())
-            })?;
-        let record_path = submit
-            .get("record_path")
-            .and_then(Value::as_str)
-            .ok_or_else(|| Failure::params("`submit.record_path` must be a string".to_string()))?;
+        let manifest_digest = submit_str(submit, "manifest_digest")?;
+        let record_path = submit_str(submit, "record_path")?;
         let bytes = fs::read(record_path).map_err(|e| {
             Failure::domain(
                 "GUN-REG-RECEIPT",

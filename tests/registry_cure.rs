@@ -185,11 +185,17 @@ fn body_producer_run_is_accepted_end_to_end() {
 }
 
 #[test]
-fn envelope_receipt_earns_the_gate() {
+fn wrapped_envelope_is_refused_and_teaches() {
     // The CLI files the receipt file's JSON under `submit`;
     // a file carrying the args envelope therefore arrives
-    // double-wrapped. The wrapped shape earns the gate
-    // exactly as the bare shape does.
+    // double-wrapped. This lane's cure of record (RECORD-P0)
+    // unwrapped that shape silently; the lockstep ruling
+    // (gunsmith-scan-port-20261217, adopting the bespoke
+    // twin's refuse-and-teach) refuses it instead: the
+    // refusal names the layer mistake and restates the
+    // whole envelope, and the SAME receipt filed bare —
+    // the correction the error alone teaches — then earns
+    // the gate exactly as before.
     let dir = fixture("envelope");
     let cfg = cfg_for(&dir);
     let root = dir.join("work/out");
@@ -212,7 +218,19 @@ fn envelope_receipt_earns_the_gate() {
     receipt["population"] = json!(1);
     receipt["examined"] = json!(1);
     receipt["target_nonempty"] = json!(true);
-    let status = submit(&cfg, &id, json!({ "submit": receipt })).expect("envelope receipt");
+    let err = submit(&cfg, &id, json!({ "submit": receipt.clone() }))
+        .expect_err("wrapped envelope refuses");
+    assert!(
+        err.message.contains("wrapped in a further \"submit\" key"),
+        "{}",
+        err.message
+    );
+    assert!(
+        err.message.contains("Minimal well-formed receipt"),
+        "{}",
+        err.message
+    );
+    let status = submit(&cfg, &id, receipt).expect("bare receipt");
     assert_eq!(status["status"], json!("admitted"), "{status}");
     let _ = fs::remove_dir_all(&dir);
 }

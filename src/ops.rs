@@ -713,7 +713,17 @@ pub fn skill_verify(cfg: &Config, args: &Value) -> OpResult {
                 format!("no skill named {needle} in scope"),
             )
         })?;
-    Ok(skills::verify(cfg, facts))
+    let mut out = skills::verify(cfg, facts);
+    let dir = facts.path.parent().map(|p| p.to_path_buf());
+    out["evals"] = dir
+        .as_ref()
+        .map(|d| crate::evals::check_evals(d, &facts.name))
+        .unwrap_or(Value::Null);
+    let (card, card_truncated) =
+        crate::skillcard::build_card(facts, "gunsmith-skill-verify", &crate::today(), None);
+    out["card"] = card;
+    out["card_files_truncated"] = json!(card_truncated);
+    Ok(out)
 }
 
 /// adapt_verify — one skill against the ADAPT-CHECK spec

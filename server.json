@@ -6,9 +6,9 @@
         "agentCard": ".well-known/agent-card.json"
       },
       "ai.qompass/gunsmith/generated-from": {
-        "date": "2026-12-16",
+        "date": "2026-12-18",
         "generator": "gunsmith 0.13.0",
-        "sourceCommit": "e07a83e"
+        "sourceCommit": "5c34867"
       }
     }
   },

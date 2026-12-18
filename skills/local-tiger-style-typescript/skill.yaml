@@ -1,0 +1,10 @@
+name: local_tiger_style_typescript
+title: Local tiger style typescript
+description: 'Write or review TypeScript code in the Owner''s Tiger Style: safety-first TypeScript standard with explicit contracts, assertions, bounded work, and disciplined ownership. Applies whenever TypeScript is written, regenerated, refactored, reviewed, or debugged under the strict profile TypeScript 7.0+ (native compiler; 6.0 retained only as the API sidecar for tooling) and a current ES target (ES2025-era; set target/rootDir/types explicitly), for Node services and Deno projects alike. Toolchain pairing: ts_ls (against the 6.x API, or TypeScript 7''s bundled native language server; deno_ls for Deno) for LSP, biome for formatting and linting, the Node DAP adapter for debugging. Covers contract-first design, strict null handling, exhaustive switches, bounded async work, and half-adversarial test splits. Catches any-casts, unhandled promises, and non-exhaustive narrowing. See references/TIGER_STYLE_TYPESCRIPT.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

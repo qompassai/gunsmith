@@ -1,0 +1,10 @@
+name: local_light_show_publish
+title: Local light show publish
+description: 'Publish the Owner''s Light Show game (ai.qompass.lightshow) to Google Play, F-Droid, and Windows: the release build, artifact-level verification, signing split, and the F-Droid channel split. Use when asked to publish, release, ship, or check the release readiness of light-show / the game on any of the three channels.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

@@ -1,0 +1,10 @@
+name: local_weather_systems
+title: Local weather systems
+description: 'Treat weather as a deterministic state system, not a pile of effects: a frustum-anchored rain volume, a storm that is the same rain leaned and driven harder, lightning on its own light with thunder scheduled by distance, snow that blows into blizzards and settles into ground cover, wet ground as a ground-state consequence, and seamless looping ambience. Trigger when a scene needs clear, rain, storm, or snow as a named state a viewer or a title can turn — or when weather is being added as separate one-off effects that share nothing.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

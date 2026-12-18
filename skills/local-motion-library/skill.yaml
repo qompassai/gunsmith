@@ -1,0 +1,10 @@
+name: local_motion_library
+title: Local motion library
+description: Grow an estate library of measured motion moves from studied reference films and clips, then recombine them into original work — the move-library data model (name, technique family, measured parameters, job tags, full provenance), the study-measure-recombine workflow feeding the animation-grammar atlas and the reference-frame intake pattern, the 45-family / 10-principle / 8-operator taxonomy, and a zero-dependency Rust checker that refuses moves with missing provenance, no real measurement, or an unknown family by name. Explicitly not an MCP tool.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

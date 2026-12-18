@@ -1,0 +1,10 @@
+name: local_tiger_style_php
+title: Local tiger style php
+description: 'Write or review PHP code in the Owner''s Tiger Style: safety-first PHP standard with explicit contracts, assertions, bounded work, and disciplined ownership. Use when writing, regenerating, refactoring, reviewing, or debugging PHP - especially CLIs, services, and web backends. Toolchain pairing: intelephense for LSP (diagnostics, completions), php-cs-fixer or Pint for formatting, Xdebug + php-debug for DAP debugging, PHPStan/Psalm for static analysis. Covers contract-first design, strict_types discipline, exception discipline, superglobal hygiene, bounded I/O and retries, and half-adversarial test splits. Trigger keywords: strict_types, PDO, prepared statements, unserialize, superglobals, fibers, composer, PSR-4, Xdebug. See references/TIGER_STYLE_PHP.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

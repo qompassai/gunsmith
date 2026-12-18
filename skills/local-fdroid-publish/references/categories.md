@@ -1,0 +1,125 @@
+# F-Droid 2.0 categories (116)
+
+Source: fdroiddata `config/categories.yml` (fetched 2026-09-28). The `Categories` field in a metadata recipe MUST use one of these names verbatim.
+
+- **Action Game** — Action, sport, racing and platformer games
+- **AI Chat** — AI assistants, chatbots, and large language model (LLM) interfaces
+- **Alarm Clock** — Set an alarm on a time
+- **Ambient Sound** — Play ambient sound, noise
+- **App Manager** — Manage, organize, and control installed apps, intents, permissions
+- **App Store & Updater** — Discover, install, and update apps from software repositories
+- **Audiobook** — Audiobook manager and player
+- **Battery** — Monitor and optimize battery life, power usage, and charging
+- **Board Game** — Board game, chess, go, tic-tac-toe
+- **Bookmark** — Save, organize, and manage favorite links and reading lists
+- **Browser** — Web browsers for surfing the internet and viewing websites
+- **Calculator** — Arithmetic, scientific, and mathematical calculation tools
+- **Calendar & Agenda** — Schedule events, reminders, appointments, and daily planners
+- **Camera** — Camera, IP camera viewer and video recorder
+- **Card Game** — Card game, solitaire
+- **Cast** — Cast, UPnP, DLNA, FCast, AirPlay, Miracast
+- **Casual Game** — Simple casual game
+- **Clock** — Tell the current time
+- **Cloud Storage & File Sync** — Backup, sync, and access files remotely via cloud services
+- **Code & Forge** — Git, source code hosting, forge
+- **Contact** — Address book, phonebook, and people management apps
+- **Covid** — Trace covid
+- **Dice** — Random selector
+- **Diet** — Nutrition, calorie, food management and tracker
+- **DNS & Hosts** — Configure DNS resolvers, ad blocking, hosts file, and domain routing
+- **Download** — Downloader, download manager, and torrent client
+- **Draw** — Sketching, painting, illustration, and digital art canvas apps
+- **Ebook Reader** — Read ebooks, EPUB, PDF, and digital books and publications
+- **Educational Game** — Learn in game, quiz
+- **Email** — Mail clients for sending, receiving, and managing email messages
+- **Emergency Action** — Panic, emergency action
+- **Emulator** — Emulator running game and program
+- **File Encryption & Vault** — Encrypt, lock, and hide private files and folders
+- **File Manager** — File manager and explorer
+- **File Transfer** — Share and transfer files via FTP, LAN, Bluetooth, or peer-to-peer (p2p)
+- **Finance Manager** — Track expenses, budgets, income, and personal financial accounts
+- **Firewall** — Block unwanted network traffic and control app's internet access
+- **Flashlight** — Torch and LED flash light apps
+- **Forum** — Discussion boards, community threads, and Q&A platforms
+- **Gallery** — Browse, view, and organize photos, images, and videos
+- **Game Helper** — Game helper, assistant, companion, score board, timer
+- **Habit Tracker** — Build routines, track daily goals, and monitor personal streaks
+- **Health Manager** — Manager weight, heart rate, blood pressure, menstruation and other health metrics
+- **Icon Pack** — Custom icon sets to style and theme app icons
+- **Inventory** — Track, catalog, and manage physical items and stock
+- **Keyboard & IME** — Custom keyboards, input methods, autocorrect, and typing apps
+- **Launcher** — Home screen replacements and desktop environment apps
+- **Local Media Player** — Play offline audio and video files stored on your device
+- **Location Tracker & Sharer** — Share and monitor real-time GPS location with others
+- **Lyrics** — View and search lyrics
+- **Market & Price** — Price, exchange rate, stock
+- **Medication** — Medication, pill, drug reminder and manager
+- **Meditation** — Meditation, mindfulness, breathing practice
+- **Mental Health** — Mood tracker
+- **Messaging** — Instant messaging, chat, and SMS communication apps
+- **Music Practice Tool** — Tuners, metronomes, chord tools, and instrument practice aids
+- **Network Analyzer** — Diagnose Wi-Fi, scan networks, and monitor connection performance
+- **News** — Latest headlines, articles, RSS feeds, and news aggregators
+- **Note** — Notepads, memos, and quick note-taking and organization apps
+- **Notification** — Notification manager, logger, redirector, enhancer
+- **OCR** — Document scanner, optical character recognition
+- **Online Media Player** — Stream music, videos, and live content from the internet
+- **Party Game** — Multi-player, party game
+- **Pass Wallet** — Store boarding passes, tickets, loyalty cards, and coupons
+- **Password & 2FA** — Password managers, authenticators, OTP, TOTP, HOTP, U2F, FIDO and two-factor security tools
+- **Phone & SMS** — Dialers, call managers, and text messaging utilities
+- **Platformer Game** — Platformer, side scrolling game
+- **Podcast** — Subscribe to, stream, and download podcast audio episodes and shows
+- **Public Transport** — Bus, train, metro, and transit schedules and journey planners
+- **Push** — Push messages
+- **Puzzle Game** — Puzzle, sudoku, memory game
+- **Radio** — Stream live FM/AM radio stations and internet radio broadcasts
+- **Recipe Manager** — Store, organize, and discover cooking recipes and meal ideas
+- **Recorder** — Audio, screen, call recorder
+- **Religion** — Prayer times, holy texts, devotionals, and spiritual practice apps
+- **Role-Playing Game** — RPG, rogue-like
+- **Remote Access** — Control desktops, servers, and devices remotely via RDP, VNC, or SSH
+- **Remote Controller** — IR and smart home remotes for TVs, AC units, and other devices
+- **Schedule** — Schedule for conference and event
+- **Shooter Game** — Shooting target
+- **Strategy Game** — Strategy, simulation
+- **Shopping List** — Grocery lists, to-buy trackers, and collaborative shopping apps
+- **Social Network** — Social media, microblogging, and online community platforms
+- **Speech Recognizer** — Speech recognizer, speech to text, voice input, transcription and recognition
+- **Sport Game** — Sport Games
+- **Sports & Health** — Fitness tracking, wellness, sports scores, and health monitoring
+- **Stopwatch** — Measure progress, elapsed, lap timer
+- **Task** — To-do lists, task managers, and productivity and GTD tools
+- **Text Encryption** — Encrypt text
+- **Text Editor** — Plain text editors, Markdown editors, and writing tools
+- **Text to Speech** — TTS tools
+- **Time Tracker** — Track time usage on activities and screen time
+- **Timer** — Interval timing, timekeeping, countdown
+- **Translation & Dictionary** — Translate languages, look up words, and access vocabulary references
+- **Unit Convertor** — Convert between units of length, weight, temperature, currency, and more
+- **Visual Novel** — Visual Novel, galgame, story game
+- **Voice & Video Chat** — Audio and video calling, conferencing, and VoIP communication apps
+- **Volume** — Manage volume setting
+- **VPN & Proxy** — Encrypt traffic, bypass restrictions (circumvention) and anonymize your connection
+- **Wallet** — Digital wallets for payments, cards, and cryptocurrency management
+- **Wallpaper** — Home screen and lock screen background and live wallpaper apps
+- **Weather** — Forecasts, radar, temperature, and atmospheric condition apps
+- **Word Game** — Word puzzle game, crossword, word guessing
+- **Workout** — Exercise routines, gym tracking, running, and fitness training apps
+
+## Meta categories (12, F-Droid 2.0)
+
+These group related categories in the 2.0 Discover screen. Use a concrete category above for the recipe; meta categories are navigation aids.
+
+- Connectivity
+- Development
+- Graphics
+- Internet
+- Navigation
+- Reading
+- Science & Education
+- Security
+- System
+- Theming
+- Writing
+- Multimedia (bare entry in source: name only)

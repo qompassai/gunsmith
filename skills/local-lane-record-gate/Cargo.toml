@@ -1,0 +1,18 @@
+[package]
+name = "lane_record_check"
+version = "0.1.0"
+edition = "2024"
+description = "Record-gate checker: a lane is complete only when its record exists at the brief-named path carrying its gate verdicts (PRESENT / MISSING / HOLLOW)."
+license = "Apache-2.0"
+
+[lib]
+name = "lane_record_check"
+path = "src/lib.rs"
+
+[[bin]]
+name = "lane_record_check"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
+overflow-checks = true

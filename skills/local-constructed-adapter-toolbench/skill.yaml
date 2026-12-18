@@ -1,0 +1,10 @@
+name: local_constructed_adapter_toolbench
+title: Constructed Adapter Toolbench
+description: Build closed-form (zero-gradient) adapters from captured hidden states — ridge-solved lm_head detector LoRAs, CAA diff-of-means probes with permuted-label nulls, FP64 Woodbury null-space rank-1 updates — each banked with a construction record and admitted only through a byte-exact rebuild gate (zero-dependency Rust, no state). Explicitly not an MCP tool.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

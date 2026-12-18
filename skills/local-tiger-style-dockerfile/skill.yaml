@@ -1,0 +1,10 @@
+name: local_tiger_style_dockerfile
+title: Local tiger style dockerfile
+description: 'Write or review Dockerfiles in the Owner''s Tiger Style: safety-first container build standard with digest-pinned inputs, multi-stage builds, and least-privilege runtime images. Use when writing, regenerating, refactoring, reviewing, or debugging Dockerfiles (Containerfiles) - especially images that ship, CI build definitions, and supply-chain-sensitive artifacts. Toolchain pairing: docker-language-server for LSP (BuildKit/Buildx linting, hover), hadolint as the lint gate, no dedicated formatter - style is convention enforced by hadolint and review. Covers digest pinning (never :latest), reproducibility, BuildKit secret and cache mounts, non-root numeric users, .dockerignore as a security boundary, and half-adversarial image testing (secret-leakage scans of history and layers, CVE gates with trivy/grype). Trigger keywords: Dockerfile, Containerfile, base image, digest pin, multi-stage, BuildKit, buildx, hadolint, layers, non-root, secret mount, dockerignore. See references/TIGER_STYLE_DOCKERFILE.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

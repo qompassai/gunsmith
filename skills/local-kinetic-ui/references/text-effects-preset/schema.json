@@ -1,0 +1,1493 @@
+{
+ "format": "text-effects-preset/1",
+ "title": "TextPro Free preset/parameter model (estate re-authoring)",
+ "provenance": {
+  "source_artefact": "TextPro Free v1.0.2 (Lazurite), GPL-3.0",
+  "extraction": "parameter state read from the six shipped preset .blend files with the estate Blender build, autoexec disabled; no code, font, texture or graph topology crosses",
+  "reference_preset": "BASIC (fullest material set; schema reference defaults are its values)"
+ },
+ "sections": [
+  {
+   "id": "text",
+   "label": "Text & Layout",
+   "addon_panel": "Content / Font / Alignment / Spacing & Kerning",
+   "parameters": [
+    "text.geometry",
+    "text.string",
+    "text.size",
+    "text.extrude",
+    "text.character_spacing",
+    "text.word_spacing",
+    "text.text_box_width",
+    "text.line_spacing",
+    "text.switch",
+    "text.realize_all",
+    "text.rotation",
+    "text.translation",
+    "text.scale"
+   ]
+  },
+  {
+   "id": "base",
+   "label": "Base Text (Fill)",
+   "addon_panel": "Fill",
+   "parameters": [
+    "base.base_text",
+    "base.scale",
+    "base.position",
+    "base.base_mat",
+    "base.thikness"
+   ]
+  },
+  {
+   "id": "duplicate",
+   "label": "Duplicate",
+   "addon_panel": "Duplicate",
+   "parameters": [
+    "duplicate.scale",
+    "duplicate.duplicate",
+    "duplicate.spacing"
+   ]
+  },
+  {
+   "id": "waves",
+   "label": "Waves (Wiggle)",
+   "addon_panel": "Wiggle",
+   "parameters": [
+    "waves.waves",
+    "waves.waves_2",
+    "waves.bump_waves",
+    "waves.animate_waves"
+   ]
+  },
+  {
+   "id": "inset",
+   "label": "Inner Stroke (Inset)",
+   "addon_panel": "Inner Stroke",
+   "parameters": [
+    "inset.inset",
+    "inset.position",
+    "inset.inset_mat",
+    "inset.duplicate",
+    "inset.duplicate_scale_y",
+    "inset.smooth"
+   ]
+  },
+  {
+   "id": "neon",
+   "label": "Neon",
+   "addon_panel": "Neon",
+   "parameters": [
+    "neon.neon",
+    "neon.position",
+    "neon.radius",
+    "neon.count",
+    "neon.neon_mat"
+   ]
+  },
+  {
+   "id": "outline",
+   "label": "Outline (Offset Path)",
+   "addon_panel": "Outline",
+   "parameters": [
+    "outline.offset_path",
+    "outline.offset_path_2",
+    "outline.scale",
+    "outline.position",
+    "outline.high_quality",
+    "outline.scale_2"
+   ]
+  },
+  {
+   "id": "remesh",
+   "label": "Remesh (Finishing)",
+   "addon_panel": "Finishing",
+   "parameters": [
+    "remesh.remesh",
+    "remesh.x",
+    "remesh.level",
+    "remesh.inset_remesh"
+   ]
+  },
+  {
+   "id": "logo",
+   "label": "Logo Elements",
+   "addon_panel": "Logo Elements System",
+   "parameters": [
+    "logo.object",
+    "logo.logo_text",
+    "logo.text"
+   ]
+  },
+  {
+   "id": "timer",
+   "label": "Timer",
+   "addon_panel": "Timer",
+   "parameters": [
+    "timer.timer",
+    "timer.frame_sec",
+    "timer.decimals",
+    "timer.position",
+    "timer.length"
+   ]
+  },
+  {
+   "id": "trim",
+   "label": "Path Trim (Path Anim)",
+   "addon_panel": "Path Anim",
+   "parameters": [
+    "trim.trim",
+    "trim.start_neon",
+    "trim.end_neon",
+    "trim.start_inset",
+    "trim.end_inset",
+    "trim.start_wires",
+    "trim.end_wires",
+    "trim.invert"
+   ]
+  },
+  {
+   "id": "wires",
+   "label": "Wires",
+   "addon_panel": "Wires",
+   "parameters": [
+    "wires.wires",
+    "wires.pins",
+    "wires.bevel",
+    "wires.steps",
+    "wires.radius",
+    "wires.scale",
+    "wires.wires_2",
+    "wires.resample",
+    "wires.resolution",
+    "wires.scale_2",
+    "wires.position"
+   ]
+  },
+  {
+   "id": "pins",
+   "label": "Pins",
+   "addon_panel": "Pins",
+   "parameters": [
+    "pins.menu",
+    "pins.extrude",
+    "pins.resolution"
+   ]
+  },
+  {
+   "id": "clone",
+   "label": "Clone",
+   "addon_panel": "Clone",
+   "parameters": [
+    "clone.clone",
+    "clone.clone_menu",
+    "clone.circle_res",
+    "clone.circle_radius",
+    "clone.spiral_res",
+    "clone.spiral",
+    "clone.start_radius",
+    "clone.end_radius",
+    "clone.height",
+    "clone.scale",
+    "clone.rotation",
+    "clone.angle",
+    "clone.random",
+    "clone.seed",
+    "clone.random_size"
+   ]
+  },
+  {
+   "id": "leds",
+   "label": "LEDs",
+   "addon_panel": "LEDs",
+   "parameters": [
+    "leds.leds",
+    "leds.grid",
+    "leds.shape_radius",
+    "leds.rotation_z",
+    "leds.extrude",
+    "leds.shape_res",
+    "leds.random",
+    "leds.scale",
+    "leds.details",
+    "leds.detail_roughness",
+    "leds.phase_offset",
+    "leds.position",
+    "leds.waves_map"
+   ]
+  },
+  {
+   "id": "bump_bevel",
+   "label": "Bump & Bevel",
+   "addon_panel": "Bump & Bevel",
+   "parameters": [
+    "bump_bevel.socket",
+    "bump_bevel.to_min",
+    "bump_bevel.resolution",
+    "bump_bevel.density",
+    "bump_bevel.angle",
+    "bump_bevel.switch"
+   ]
+  },
+  {
+   "id": "bevel",
+   "label": "Bevel",
+   "addon_panel": "Bevel",
+   "parameters": [
+    "bevel.bevel",
+    "bevel.bevel_resolution"
+   ]
+  }
+ ],
+ "parameters": {
+  "text.geometry": {
+   "id": "text.geometry",
+   "index": 0,
+   "name": "Geometry",
+   "section": "text",
+   "type": "structural",
+   "min": null,
+   "max": null,
+   "reference_default": null
+  },
+  "text.string": {
+   "id": "text.string",
+   "index": 1,
+   "name": "String",
+   "section": "text",
+   "type": "string",
+   "min": null,
+   "max": null,
+   "reference_default": "HELLO WORLD"
+  },
+  "text.size": {
+   "id": "text.size",
+   "index": 2,
+   "name": "Size",
+   "section": "text",
+   "type": "float",
+   "min": 0.0,
+   "max": null,
+   "reference_default": 1.0
+  },
+  "text.extrude": {
+   "id": "text.extrude",
+   "index": 3,
+   "name": "Extrude",
+   "section": "text",
+   "type": "float",
+   "min": 0.0,
+   "max": null,
+   "reference_default": 0.10000000149011612
+  },
+  "text.character_spacing": {
+   "id": "text.character_spacing",
+   "index": 4,
+   "name": "Character Spacing",
+   "section": "text",
+   "type": "float",
+   "min": -3.402820018375656e+38,
+   "max": null,
+   "reference_default": 1.0
+  },
+  "text.word_spacing": {
+   "id": "text.word_spacing",
+   "index": 5,
+   "name": "Word Spacing",
+   "section": "text",
+   "type": "float",
+   "min": -3.402820018375656e+38,
+   "max": 3.402820018375656e+38,
+   "reference_default": 0.8999999761581421
+  },
+  "text.text_box_width": {
+   "id": "text.text_box_width",
+   "index": 6,
+   "name": "Text Box Width",
+   "section": "text",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": false
+  },
+  "text.line_spacing": {
+   "id": "text.line_spacing",
+   "index": 7,
+   "name": "Line Spacing",
+   "section": "text",
+   "type": "float",
+   "min": -3.402820018375656e+38,
+   "max": 3.402820018375656e+38,
+   "reference_default": 1.0
+  },
+  "text.switch": {
+   "id": "text.switch",
+   "index": 8,
+   "name": "Switch",
+   "section": "text",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": true
+  },
+  "text.realize_all": {
+   "id": "text.realize_all",
+   "index": 9,
+   "name": "Realize All",
+   "section": "text",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": true
+  },
+  "text.rotation": {
+   "id": "text.rotation",
+   "index": 10,
+   "name": "Rotation",
+   "section": "text",
+   "type": "rotation_euler",
+   "min": null,
+   "max": null,
+   "reference_default": [
+    1.5707963705062866,
+    0.0,
+    0.0
+   ]
+  },
+  "text.translation": {
+   "id": "text.translation",
+   "index": 11,
+   "name": "Translation",
+   "section": "text",
+   "type": "vector3",
+   "min": null,
+   "max": null,
+   "reference_default": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "text.scale": {
+   "id": "text.scale",
+   "index": 12,
+   "name": "Scale",
+   "section": "text",
+   "type": "vector3",
+   "min": null,
+   "max": null,
+   "reference_default": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "base.base_text": {
+   "id": "base.base_text",
+   "index": 13,
+   "name": "Base Text",
+   "section": "base",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": true
+  },
+  "base.scale": {
+   "id": "base.scale",
+   "index": 14,
+   "name": "Scale",
+   "section": "base",
+   "type": "float",
+   "min": null,
+   "max": null,
+   "reference_default": 1.0
+  },
+  "base.position": {
+   "id": "base.position",
+   "index": 15,
+   "name": "Position",
+   "section": "base",
+   "type": "vector3",
+   "min": null,
+   "max": null,
+   "reference_default": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "base.base_mat": {
+   "id": "base.base_mat",
+   "index": 16,
+   "name": "Base Mat",
+   "section": "base",
+   "type": "material_ref",
+   "min": null,
+   "max": null,
+   "reference_default": null
+  },
+  "base.thikness": {
+   "id": "base.thikness",
+   "index": 17,
+   "name": "Thikness",
+   "section": "base",
+   "type": "float",
+   "min": 0.0010000000474974513,
+   "max": 10000.0,
+   "reference_default": 0.10000000149011612
+  },
+  "duplicate.scale": {
+   "id": "duplicate.scale",
+   "index": 18,
+   "name": "Scale",
+   "section": "duplicate",
+   "type": "float",
+   "min": 0.0,
+   "max": null,
+   "reference_default": 1.100000023841858
+  },
+  "duplicate.duplicate": {
+   "id": "duplicate.duplicate",
+   "index": 19,
+   "name": "Duplicate",
+   "section": "duplicate",
+   "type": "int",
+   "min": 1,
+   "max": 10000,
+   "reference_default": 3
+  },
+  "duplicate.spacing": {
+   "id": "duplicate.spacing",
+   "index": 20,
+   "name": "Spacing",
+   "section": "duplicate",
+   "type": "float",
+   "min": null,
+   "max": null,
+   "reference_default": 0.20000000298023224
+  },
+  "waves.waves": {
+   "id": "waves.waves",
+   "index": 21,
+   "name": "Waves",
+   "section": "waves",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": false
+  },
+  "waves.waves_2": {
+   "id": "waves.waves_2",
+   "index": 22,
+   "name": "Waves",
+   "section": "waves",
+   "type": "float",
+   "min": 0.0,
+   "max": 1000.0,
+   "reference_default": 0.40000012516975403
+  },
+  "waves.bump_waves": {
+   "id": "waves.bump_waves",
+   "index": 23,
+   "name": "Bump Waves",
+   "section": "waves",
+   "type": "float",
+   "min": -10000.0,
+   "max": 10000.0,
+   "reference_default": 1.0
+  },
+  "waves.animate_waves": {
+   "id": "waves.animate_waves",
+   "index": 24,
+   "name": "Animate Waves",
+   "section": "waves",
+   "type": "float",
+   "min": null,
+   "max": null,
+   "reference_default": 0.0
+  },
+  "inset.inset": {
+   "id": "inset.inset",
+   "index": 25,
+   "name": "Inset",
+   "section": "inset",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": false
+  },
+  "inset.position": {
+   "id": "inset.position",
+   "index": 26,
+   "name": "Position",
+   "section": "inset",
+   "type": "vector3",
+   "min": null,
+   "max": null,
+   "reference_default": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "inset.inset_mat": {
+   "id": "inset.inset_mat",
+   "index": 27,
+   "name": "Inset Mat",
+   "section": "inset",
+   "type": "material_ref",
+   "min": null,
+   "max": null,
+   "reference_default": null
+  },
+  "inset.duplicate": {
+   "id": "inset.duplicate",
+   "index": 28,
+   "name": "Duplicate",
+   "section": "inset",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": false
+  },
+  "inset.duplicate_scale_y": {
+   "id": "inset.duplicate_scale_y",
+   "index": 29,
+   "name": "Duplicate scale Y",
+   "section": "inset",
+   "type": "float",
+   "min": 0.0,
+   "max": 3.402820018375656e+38,
+   "reference_default": 0.0
+  },
+  "inset.smooth": {
+   "id": "inset.smooth",
+   "index": 30,
+   "name": "Smooth",
+   "section": "inset",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": true
+  },
+  "neon.neon": {
+   "id": "neon.neon",
+   "index": 31,
+   "name": "Neon",
+   "section": "neon",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": false
+  },
+  "neon.position": {
+   "id": "neon.position",
+   "index": 32,
+   "name": "Position",
+   "section": "neon",
+   "type": "vector3",
+   "min": null,
+   "max": null,
+   "reference_default": [
+    0.0,
+    0.0,
+    0.09999999403953552
+   ]
+  },
+  "neon.radius": {
+   "id": "neon.radius",
+   "index": 33,
+   "name": "Radius",
+   "section": "neon",
+   "type": "float",
+   "min": 0.0020000000949949026,
+   "max": null,
+   "reference_default": 0.009999999776482582
+  },
+  "neon.count": {
+   "id": "neon.count",
+   "index": 34,
+   "name": "Count",
+   "section": "neon",
+   "type": "int",
+   "min": 1,
+   "max": 10,
+   "reference_default": 2
+  },
+  "neon.neon_mat": {
+   "id": "neon.neon_mat",
+   "index": 35,
+   "name": "Neon Mat",
+   "section": "neon",
+   "type": "material_ref",
+   "min": null,
+   "max": null,
+   "reference_default": null
+  },
+  "outline.offset_path": {
+   "id": "outline.offset_path",
+   "index": 36,
+   "name": "Offset Path",
+   "section": "outline",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": false
+  },
+  "outline.offset_path_2": {
+   "id": "outline.offset_path_2",
+   "index": 37,
+   "name": "Offset Path",
+   "section": "outline",
+   "type": "float",
+   "min": 0.10000000149011612,
+   "max": null,
+   "reference_default": 0.5
+  },
+  "outline.scale": {
+   "id": "outline.scale",
+   "index": 38,
+   "name": "Scale",
+   "section": "outline",
+   "type": "float",
+   "min": null,
+   "max": null,
+   "reference_default": 0.20000000298023224
+  },
+  "outline.position": {
+   "id": "outline.position",
+   "index": 39,
+   "name": "Position",
+   "section": "outline",
+   "type": "vector3",
+   "min": null,
+   "max": null,
+   "reference_default": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "outline.high_quality": {
+   "id": "outline.high_quality",
+   "index": 40,
+   "name": "High Quality",
+   "section": "outline",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": false
+  },
+  "outline.scale_2": {
+   "id": "outline.scale_2",
+   "index": 41,
+   "name": "Scale",
+   "section": "outline",
+   "type": "float",
+   "min": null,
+   "max": null,
+   "reference_default": 1.0
+  },
+  "remesh.remesh": {
+   "id": "remesh.remesh",
+   "index": 42,
+   "name": "Remesh",
+   "section": "remesh",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": false
+  },
+  "remesh.x": {
+   "id": "remesh.x",
+   "index": 43,
+   "name": "X",
+   "section": "remesh",
+   "type": "float",
+   "min": -10000.0,
+   "max": 10000.0,
+   "reference_default": 0.0
+  },
+  "remesh.level": {
+   "id": "remesh.level",
+   "index": 44,
+   "name": "Level",
+   "section": "remesh",
+   "type": "int",
+   "min": 0,
+   "max": 6,
+   "reference_default": 4
+  },
+  "remesh.inset_remesh": {
+   "id": "remesh.inset_remesh",
+   "index": 45,
+   "name": "Inset remesh",
+   "section": "remesh",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": true
+  },
+  "logo.object": {
+   "id": "logo.object",
+   "index": 46,
+   "name": "Object",
+   "section": "logo",
+   "type": "object_ref",
+   "min": null,
+   "max": null,
+   "reference_default": null
+  },
+  "logo.logo_text": {
+   "id": "logo.logo_text",
+   "index": 47,
+   "name": "LOGO/TEXT",
+   "section": "logo",
+   "type": "menu",
+   "min": null,
+   "max": null,
+   "reference_default": "TEXT",
+   "observed_values": [
+    "TEXT"
+   ]
+  },
+  "logo.text": {
+   "id": "logo.text",
+   "index": 48,
+   "name": "Text",
+   "section": "logo",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": true
+  },
+  "timer.timer": {
+   "id": "timer.timer",
+   "index": 49,
+   "name": "Timer",
+   "section": "timer",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": true
+  },
+  "timer.frame_sec": {
+   "id": "timer.frame_sec",
+   "index": 50,
+   "name": "Frame/Sec",
+   "section": "timer",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": false
+  },
+  "timer.decimals": {
+   "id": "timer.decimals",
+   "index": 51,
+   "name": "Decimals",
+   "section": "timer",
+   "type": "int",
+   "min": 0,
+   "max": 2147483647,
+   "reference_default": 0
+  },
+  "timer.position": {
+   "id": "timer.position",
+   "index": 52,
+   "name": "Position",
+   "section": "timer",
+   "type": "int",
+   "min": 0,
+   "max": 100,
+   "reference_default": 0
+  },
+  "timer.length": {
+   "id": "timer.length",
+   "index": 53,
+   "name": "Length",
+   "section": "timer",
+   "type": "int",
+   "min": 0,
+   "max": 100,
+   "reference_default": 10
+  },
+  "trim.trim": {
+   "id": "trim.trim",
+   "index": 54,
+   "name": "Trim",
+   "section": "trim",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": false
+  },
+  "trim.start_neon": {
+   "id": "trim.start_neon",
+   "index": 55,
+   "name": "Start Neon",
+   "section": "trim",
+   "type": "float",
+   "min": 0.0,
+   "max": 1.0,
+   "reference_default": 0.0
+  },
+  "trim.end_neon": {
+   "id": "trim.end_neon",
+   "index": 56,
+   "name": "End Neon",
+   "section": "trim",
+   "type": "float",
+   "min": 0.0,
+   "max": 1.0,
+   "reference_default": 1.0
+  },
+  "trim.start_inset": {
+   "id": "trim.start_inset",
+   "index": 57,
+   "name": "Start Inset",
+   "section": "trim",
+   "type": "float",
+   "min": 0.0,
+   "max": 1.0,
+   "reference_default": 0.0
+  },
+  "trim.end_inset": {
+   "id": "trim.end_inset",
+   "index": 58,
+   "name": "End Inset",
+   "section": "trim",
+   "type": "float",
+   "min": 0.0,
+   "max": 1.0,
+   "reference_default": 1.0
+  },
+  "trim.start_wires": {
+   "id": "trim.start_wires",
+   "index": 59,
+   "name": "Start wires",
+   "section": "trim",
+   "type": "float",
+   "min": 0.0,
+   "max": 1.0,
+   "reference_default": 0.0
+  },
+  "trim.end_wires": {
+   "id": "trim.end_wires",
+   "index": 60,
+   "name": "End wires",
+   "section": "trim",
+   "type": "float",
+   "min": 0.0,
+   "max": 1.0,
+   "reference_default": 1.0
+  },
+  "trim.invert": {
+   "id": "trim.invert",
+   "index": 61,
+   "name": "Invert",
+   "section": "trim",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": false
+  },
+  "wires.wires": {
+   "id": "wires.wires",
+   "index": 62,
+   "name": "Wires",
+   "section": "wires",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": true
+  },
+  "wires.pins": {
+   "id": "wires.pins",
+   "index": 63,
+   "name": "Pins",
+   "section": "wires",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": true
+  },
+  "wires.bevel": {
+   "id": "wires.bevel",
+   "index": 64,
+   "name": "Bevel",
+   "section": "wires",
+   "type": "float",
+   "min": 0.0,
+   "max": null,
+   "reference_default": 0.0
+  },
+  "wires.steps": {
+   "id": "wires.steps",
+   "index": 65,
+   "name": "Steps",
+   "section": "wires",
+   "type": "int",
+   "min": 1,
+   "max": 1000,
+   "reference_default": 1
+  },
+  "wires.radius": {
+   "id": "wires.radius",
+   "index": 66,
+   "name": "Radius",
+   "section": "wires",
+   "type": "float",
+   "min": 0.0,
+   "max": null,
+   "reference_default": 0.004000000189989805
+  },
+  "wires.scale": {
+   "id": "wires.scale",
+   "index": 67,
+   "name": "Scale",
+   "section": "wires",
+   "type": "float",
+   "min": -10000.0,
+   "max": 10000.0,
+   "reference_default": 1.0
+  },
+  "wires.wires_2": {
+   "id": "wires.wires_2",
+   "index": 68,
+   "name": "Wires",
+   "section": "wires",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": false
+  },
+  "wires.resample": {
+   "id": "wires.resample",
+   "index": 69,
+   "name": "Resample",
+   "section": "wires",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": false
+  },
+  "wires.resolution": {
+   "id": "wires.resolution",
+   "index": 70,
+   "name": "Resolution",
+   "section": "wires",
+   "type": "int",
+   "min": 1,
+   "max": 100000,
+   "reference_default": 18
+  },
+  "wires.scale_2": {
+   "id": "wires.scale_2",
+   "index": 71,
+   "name": "Scale",
+   "section": "wires",
+   "type": "float",
+   "min": -10000.0,
+   "max": 10000.0,
+   "reference_default": 1.0
+  },
+  "wires.position": {
+   "id": "wires.position",
+   "index": 72,
+   "name": "Position",
+   "section": "wires",
+   "type": "vector3",
+   "min": null,
+   "max": null,
+   "reference_default": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pins.menu": {
+   "id": "pins.menu",
+   "index": 73,
+   "name": "Menu",
+   "section": "pins",
+   "type": "menu",
+   "min": null,
+   "max": null,
+   "reference_default": "Box",
+   "observed_values": [
+    "Box"
+   ]
+  },
+  "pins.extrude": {
+   "id": "pins.extrude",
+   "index": 74,
+   "name": "Extrude",
+   "section": "pins",
+   "type": "float",
+   "min": null,
+   "max": null,
+   "reference_default": -0.009999999776482582
+  },
+  "pins.resolution": {
+   "id": "pins.resolution",
+   "index": 75,
+   "name": "Resolution",
+   "section": "pins",
+   "type": "int",
+   "min": 3,
+   "max": 512,
+   "reference_default": 3
+  },
+  "clone.clone": {
+   "id": "clone.clone",
+   "index": 76,
+   "name": "Clone",
+   "section": "clone",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": true
+  },
+  "clone.clone_menu": {
+   "id": "clone.clone_menu",
+   "index": 77,
+   "name": "Clone menu",
+   "section": "clone",
+   "type": "menu",
+   "min": null,
+   "max": null,
+   "reference_default": "Circle",
+   "observed_values": [
+    "Circle"
+   ]
+  },
+  "clone.circle_res": {
+   "id": "clone.circle_res",
+   "index": 78,
+   "name": "Circle Res",
+   "section": "clone",
+   "type": "int",
+   "min": 3,
+   "max": 512,
+   "reference_default": 3
+  },
+  "clone.circle_radius": {
+   "id": "clone.circle_radius",
+   "index": 79,
+   "name": "Circle Radius",
+   "section": "clone",
+   "type": "float",
+   "min": 0.0,
+   "max": null,
+   "reference_default": 0.699999988079071
+  },
+  "clone.spiral_res": {
+   "id": "clone.spiral_res",
+   "index": 80,
+   "name": "Spiral Res",
+   "section": "clone",
+   "type": "int",
+   "min": 1,
+   "max": 1024,
+   "reference_default": 6
+  },
+  "clone.spiral": {
+   "id": "clone.spiral",
+   "index": 81,
+   "name": "Spiral",
+   "section": "clone",
+   "type": "float",
+   "min": 0.0,
+   "max": null,
+   "reference_default": 1.4000000953674316
+  },
+  "clone.start_radius": {
+   "id": "clone.start_radius",
+   "index": 82,
+   "name": "Start Radius",
+   "section": "clone",
+   "type": "float",
+   "min": null,
+   "max": null,
+   "reference_default": 1.0
+  },
+  "clone.end_radius": {
+   "id": "clone.end_radius",
+   "index": 83,
+   "name": "End Radius",
+   "section": "clone",
+   "type": "float",
+   "min": null,
+   "max": null,
+   "reference_default": 1.0
+  },
+  "clone.height": {
+   "id": "clone.height",
+   "index": 84,
+   "name": "Height",
+   "section": "clone",
+   "type": "float",
+   "min": null,
+   "max": null,
+   "reference_default": 2.0
+  },
+  "clone.scale": {
+   "id": "clone.scale",
+   "index": 85,
+   "name": "Scale",
+   "section": "clone",
+   "type": "float",
+   "min": -10000.0,
+   "max": 10000.0,
+   "reference_default": 1.0
+  },
+  "clone.rotation": {
+   "id": "clone.rotation",
+   "index": 86,
+   "name": "Rotation",
+   "section": "clone",
+   "type": "rotation_euler",
+   "min": null,
+   "max": null,
+   "reference_default": [
+    0.0,
+    0.0,
+    4.204497814178467
+   ]
+  },
+  "clone.angle": {
+   "id": "clone.angle",
+   "index": 87,
+   "name": "Angle",
+   "section": "clone",
+   "type": "float",
+   "min": null,
+   "max": null,
+   "reference_default": 0.0
+  },
+  "clone.random": {
+   "id": "clone.random",
+   "index": 88,
+   "name": "Random",
+   "section": "clone",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": true
+  },
+  "clone.seed": {
+   "id": "clone.seed",
+   "index": 89,
+   "name": "Seed",
+   "section": "clone",
+   "type": "int",
+   "min": -2147483648,
+   "max": 2147483647,
+   "reference_default": 0
+  },
+  "clone.random_size": {
+   "id": "clone.random_size",
+   "index": 90,
+   "name": "Random size",
+   "section": "clone",
+   "type": "float",
+   "min": 0.0,
+   "max": 1.0,
+   "reference_default": 0.5
+  },
+  "leds.leds": {
+   "id": "leds.leds",
+   "index": 91,
+   "name": "LEDs",
+   "section": "leds",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": true
+  },
+  "leds.grid": {
+   "id": "leds.grid",
+   "index": 92,
+   "name": "Grid",
+   "section": "leds",
+   "type": "int",
+   "min": 0,
+   "max": 6,
+   "reference_default": 6
+  },
+  "leds.shape_radius": {
+   "id": "leds.shape_radius",
+   "index": 93,
+   "name": "Shape Radius",
+   "section": "leds",
+   "type": "float",
+   "min": 0.0,
+   "max": null,
+   "reference_default": 0.019999999552965164
+  },
+  "leds.rotation_z": {
+   "id": "leds.rotation_z",
+   "index": 94,
+   "name": "Rotation Z",
+   "section": "leds",
+   "type": "float",
+   "min": -10000.0,
+   "max": 10000.0,
+   "reference_default": 0.0
+  },
+  "leds.extrude": {
+   "id": "leds.extrude",
+   "index": 95,
+   "name": "Extrude",
+   "section": "leds",
+   "type": "float",
+   "min": null,
+   "max": null,
+   "reference_default": 0.07999999821186066
+  },
+  "leds.shape_res": {
+   "id": "leds.shape_res",
+   "index": 96,
+   "name": "Shape Res",
+   "section": "leds",
+   "type": "int",
+   "min": 3,
+   "max": 64,
+   "reference_default": 32
+  },
+  "leds.random": {
+   "id": "leds.random",
+   "index": 97,
+   "name": "Random",
+   "section": "leds",
+   "type": "float",
+   "min": 0.0010000000474974513,
+   "max": 10000.0,
+   "reference_default": 1.0
+  },
+  "leds.scale": {
+   "id": "leds.scale",
+   "index": 98,
+   "name": "Scale",
+   "section": "leds",
+   "type": "float",
+   "min": -1000.0,
+   "max": 1000.0,
+   "reference_default": 1.0
+  },
+  "leds.details": {
+   "id": "leds.details",
+   "index": 99,
+   "name": "Details",
+   "section": "leds",
+   "type": "float",
+   "min": -1000.0,
+   "max": 1000.0,
+   "reference_default": 0.0
+  },
+  "leds.detail_roughness": {
+   "id": "leds.detail_roughness",
+   "index": 100,
+   "name": "Detail Roughness",
+   "section": "leds",
+   "type": "float",
+   "min": 0.0,
+   "max": 10.0,
+   "reference_default": 0.0
+  },
+  "leds.phase_offset": {
+   "id": "leds.phase_offset",
+   "index": 101,
+   "name": "Phase Offset",
+   "section": "leds",
+   "type": "float",
+   "min": -1000.0,
+   "max": 1000.0,
+   "reference_default": 45.19999694824219
+  },
+  "leds.position": {
+   "id": "leds.position",
+   "index": 102,
+   "name": "Position",
+   "section": "leds",
+   "type": "vector3",
+   "min": -10000.0,
+   "max": 10000.0,
+   "reference_default": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "leds.waves_map": {
+   "id": "leds.waves_map",
+   "index": 103,
+   "name": "Waves Map",
+   "section": "leds",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": false
+  },
+  "bump_bevel.socket": {
+   "id": "bump_bevel.socket",
+   "index": 104,
+   "name": "Socket",
+   "section": "bump_bevel",
+   "type": "vector3",
+   "min": null,
+   "max": null,
+   "reference_default": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "bump_bevel.to_min": {
+   "id": "bump_bevel.to_min",
+   "index": 105,
+   "name": "To Min",
+   "section": "bump_bevel",
+   "type": "float",
+   "min": 0.0,
+   "max": 1.0,
+   "reference_default": 0.5
+  },
+  "bump_bevel.resolution": {
+   "id": "bump_bevel.resolution",
+   "index": 106,
+   "name": "Resolution",
+   "section": "bump_bevel",
+   "type": "int",
+   "min": 0,
+   "max": 6,
+   "reference_default": 5
+  },
+  "bump_bevel.density": {
+   "id": "bump_bevel.density",
+   "index": 107,
+   "name": "Density",
+   "section": "bump_bevel",
+   "type": "float",
+   "min": 100.0,
+   "max": 500.0,
+   "reference_default": 500.0
+  },
+  "bump_bevel.angle": {
+   "id": "bump_bevel.angle",
+   "index": 108,
+   "name": "Angle",
+   "section": "bump_bevel",
+   "type": "float",
+   "min": 0.0,
+   "max": 3.1415927410125732,
+   "reference_default": 0.5235987901687622
+  },
+  "bump_bevel.switch": {
+   "id": "bump_bevel.switch",
+   "index": 109,
+   "name": "Switch",
+   "section": "bump_bevel",
+   "type": "bool",
+   "min": null,
+   "max": null,
+   "reference_default": true
+  },
+  "bevel.bevel": {
+   "id": "bevel.bevel",
+   "index": 110,
+   "name": "Bevel",
+   "section": "bevel",
+   "type": "float",
+   "min": 0.0,
+   "max": 100.0,
+   "reference_default": 0.0
+  },
+  "bevel.bevel_resolution": {
+   "id": "bevel.bevel_resolution",
+   "index": 111,
+   "name": "Bevel Resolution",
+   "section": "bevel",
+   "type": "int",
+   "min": 0,
+   "max": 16,
+   "reference_default": 0
+  }
+ },
+ "content_parameters": {
+  "text": {
+   "type": "string",
+   "default": "",
+   "source": "object ID property sna_text_input"
+  },
+  "use_caps": {
+   "type": "bool",
+   "default": false,
+   "source": "object ID property sna_use_caps"
+  },
+  "reverse_text": {
+   "type": "bool",
+   "default": false,
+   "source": "object ID property sna_reverse_text"
+  },
+  "hv_toggle": {
+   "type": "bool",
+   "default": false,
+   "source": "object ID property sna_hv_toggle"
+  }
+ },
+ "finishing_parameters": {
+  "weighted_normal": {
+   "mode": {
+    "type": "enum",
+    "items": [
+     "FACE_AREA",
+     "CORNER_ANGLE",
+     "FACE_AREA_WITH_ANGLE"
+    ]
+   },
+   "weight": {
+    "type": "int",
+    "min": 1,
+    "max": 100,
+    "default": 50
+   },
+   "thresh": {
+    "type": "float",
+    "min": 0.0,
+    "max": 10.0,
+    "default": 0.009999999776482582
+   },
+   "keep_sharp": {
+    "type": "bool",
+    "default": false
+   },
+   "use_face_influence": {
+    "type": "bool",
+    "default": false
+   },
+   "note": "identical in all six presets (shared finishing step, values in each instance)"
+  }
+ },
+ "material_space": {
+  "roles": {
+   "Base Color": "base_color",
+   "Inner Stroke": "inner_stroke",
+   "Neon": "neon",
+   "Outine": "outline",
+   "Wires": "wires",
+   "Pins": "pins",
+   "LEDs": "leds"
+  },
+  "encoding": "per material: deviations from the fresh-node defaults of the estate Blender build, keyed by node name then input/prop name; a node absent from deviations equals its fresh defaults",
+  "node_template": "22 nodes, one shared name set across all 16 preset materials",
+  "note": "'Outine' is the artefact's own spelling of the outline role's material prefix"
+ },
+ "exclusions": [
+  "GN and material graph topology/links (implementation; clean-room boundary under GPL-3)",
+  "font binaries and author-machine font paths (assets / provenance; font_ref carries the font NAME only)",
+  "the 53 .tif textures and thumbnail images (assets)",
+  "sna_is_editing_text, sna_formatted_preview, sna_origin_preset (session / derived / provenance state)",
+  "object transform z-offsets (author file-layout artefact; recorded per instance under structure.object_location)"
+ ]
+}

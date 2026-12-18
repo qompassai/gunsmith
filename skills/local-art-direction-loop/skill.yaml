@@ -1,0 +1,10 @@
+name: local_art_direction_loop
+title: Local art direction loop
+description: 'Iteratively art-direct AI-generated artwork to a keeper: establish style-authority references, chain focused edits via media.generate_image snapshot resumption, keep a recorded keeper chain (path + snapshot ID + SHA-256), and present every version phone-readable. Trigger when the Owner asks to create, refine, or iterate on title art, key art, or any generated image.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

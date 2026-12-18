@@ -1,0 +1,10 @@
+name: local_tiger_style_astro
+title: Local tiger style astro
+description: 'Write or review Astro code in the Owner''s Tiger Style: safety-first Astro standard with explicit contracts, bounded build work, and disciplined ownership. Use when writing, regenerating, refactoring, reviewing, or debugging Astro - especially content sites, docs, and hybrid apps where pages must ship zero JavaScript by default and every byte of client code is a deliberate island. Toolchain pairing: the Astro language server for LSP (Diver''s astro config, which requires the project''s TypeScript library to be resolvable), prettierd/prettier for formatting with the project''s prettier-plugin-astro (Prettier cannot parse .astro without it), and astro check as the type/diagnostics gate once @astrojs/check and typescript are project dependencies; no DAP is catalogued for Astro in Diver. Covers frontmatter contract discipline, content-collection schema validation, island and hydration budgets, request-state isolation in server endpoints, set:html injection discipline, and half-adversarial test splits. Trigger keywords: Astro, islands, content collections, frontmatter, getStaticPaths, astro check, prettier-plugin-astro, set:html. See references/TIGER_STYLE_ASTRO.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

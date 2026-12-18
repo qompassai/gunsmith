@@ -1,0 +1,10 @@
+name: local_tiger_style_wgsl
+title: Local tiger style wgsl
+description: 'Write or review WGSL shaders in the Owner''s Tiger Style: safety-first shader standard with explicit contracts, backend portability (Vulkan/Metal/D3D12/GLES3), uniform alignment discipline, and Bevy integration. Use when writing, regenerating, refactoring, or reviewing WGSL — especially Bevy custom materials, visual effects, and shader portability work. See references/TIGER_STYLE_WGSL.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

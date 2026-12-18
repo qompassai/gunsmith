@@ -1,0 +1,10 @@
+name: local_mcp_tool_annotations
+title: Local mcp tool annotations
+description: 'Profile and cure MCP tool annotations on estate MCP servers: the four hints (readOnlyHint, destructiveHint, idempotentHint, openWorldHint) with spec meanings and defaults when omitted (readOnly false, destructive true, idempotent false, openWorld true), deriving each tool true profile from its handler (filesystem writes and overwrites, network reach, repeat-call effects), the fleet failure shapes (blanket write profiles marking deletes non-destructive, posture formulas whose idempotent rule degenerates, read-only tools that write), and the caveat that annotations are hints, never guarantees. Use when annotating MCP tools, auditing or curing a server annotation profile, or writing a capability doc §3 table.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

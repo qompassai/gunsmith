@@ -1,0 +1,10 @@
+name: local_tiger_style_hlsl
+title: Local tiger style hlsl
+description: 'Write or review HLSL and ShaderLab for Unity URP in the Owner''s Tiger Style: safety-first shader authoring with the Properties block as public contract, SRP Batcher compatibility (UnityPerMaterial CBUFFER discipline) as a checked contract, bounded GPU work, and half/float precision discipline. Shader authoring only; driving the Unity CLI/Editor belongs to local-tiger-style-unity. Use when writing, regenerating, refactoring, or reviewing .shader/.hlsl files, URP toon or custom-lighting shaders, Shader Graph custom-function HLSL, or reading studied Unity-game shaders under static-only RE rules. See references/TIGER_STYLE_HLSL.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

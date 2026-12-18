@@ -1,0 +1,10 @@
+name: local_tiger_style_vimdoc
+title: Local tiger style vimdoc
+description: 'Write or review Vim help files (vimdoc) in the Owner''s Tiger Style: safety-first standard for plugin documentation with a verified tag graph, bounded width, and deterministic indexes. Use when writing, regenerating, reviewing, or debugging doc/*.txt help files, help tags, or plugin documentation for Vim or Neovim. Toolchain pairing: vimdoc-language-server for LSP (catalogued in Diver; binary not installed on the reference machine at verification time), :helptags in Vim/Neovim as the index gate; no formatter is catalogued for vimdoc - the 78-column format and the modeline discipline in this guide are the format. No DAP - a document format has no debugger. Covers tag grammar and namespacing, the link graph as an assertion system, section anatomy, code blocks, the tw=78 modeline footer, Neovim''s strict vimdoc subset, and half-adversarial test splits (duplicate tags, dead links, width violations). Trigger keywords: vimdoc, help file, doc/*.txt, helptags, *tag*, |link|, ft=help. See references/TIGER_STYLE_VIMDOC.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

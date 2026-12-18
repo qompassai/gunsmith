@@ -1,0 +1,10 @@
+name: local_rtic
+title: Local rtic
+description: 'Work on RTIC 2.4.0 embedded applications in the estate shape: a framework-free no_std core crate and a surface crate that alone pins rtic at =2.4.0 (thumbv7-backend), owns the #[rtic::app] module for the lm3s6965 device class, and shares the core store as an RTIC resource between producer/consumer tasks using the documented .lock() pattern. Covers the core types and entry points, the SRP model, the error model, the feature graph, and checked procedures for creating an embedded app from the ardor scaffold / wannier cell, adding a task, and upgrading the pinned version. Use when writing or reviewing an RTIC app, a #[task], a shared resource, or an embedded build gate.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

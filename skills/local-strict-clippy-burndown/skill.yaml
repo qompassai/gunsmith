@@ -1,0 +1,10 @@
+name: local_strict_clippy_burndown
+title: Local strict clippy burndown
+description: Drive a Rust workspace to strict clippy green (`-D warnings`, all targets, all features) incrementally and reviewably — one full-workspace force-warn scan, a compact per-lint tracker, curative fixes by lint class, one lint per commit. Use when a workspace has accumulated clippy debt, when a repo's clippy gate is red or has named residual diagnostics, or when starting a new Rust workspace that should begin strict. Estate-adapted (Tiger Style fix policy, IDE gate, per-repo baselines) from the rust-ui/ui SOP pattern. Pairs with tiger-style-rust.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

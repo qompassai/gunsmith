@@ -1,0 +1,10 @@
+name: local_distance_trail_emitter
+title: Local distance trail emitter
+description: 'The general form of every estate trail: emit motes per unit of distance travelled, not on a timer, so spacing is constant at any driver speed. Covers sub-segment placement, the ring-buffer ordering trap, emitter lag, coasting, plane-relative scatter, camera-anchored 3D trails and the rare idle breath. Trigger for cursor wisps, sparks, embers, magic trails or comet tails.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

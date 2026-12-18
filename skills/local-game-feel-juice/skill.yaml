@@ -1,0 +1,10 @@
+name: local_game_feel_juice
+title: Local game feel juice
+description: 'Add game-feel juice that makes 2D animation feel detailed and alive: squash & stretch, anticipation into overshoot, particle bursts, screen flash, trauma-based screenshake, tumbling physics debris, hit-stop, and radial warp streaks. Trigger when the Owner asks for more ''feel'', impact, celebration/fanfare effects, or wants to replicate the detailed animation style of the Claude Dreaming video (Dream in Code).'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

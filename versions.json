@@ -1,0 +1,2206 @@
+{
+  "format": "gunsmith-versions/1",
+  "registry_format": "qompass-skill-index/2",
+  "skills": [
+    {
+      "name": "api-and-interface-design",
+      "path": "skills/api-and-interface-design",
+      "content_digest": "sha256:801b902e9543728149e45496f178f8d1beeb0fdb5d662e399979cf02c2417c04"
+    },
+    {
+      "name": "github-personal",
+      "path": "skills/github-personal",
+      "content_digest": "sha256:e41f4361533329843235e2bfdd8e702b8b6e52f7e73b074c4e7649ab2343bfe5"
+    },
+    {
+      "name": "local-acp-diver",
+      "path": "skills/local-acp-diver",
+      "content_digest": "sha256:9530bdde2c932ebb1ae403f7d62484d681b9f7f3219dbbc259cc68583fa4cd04"
+    },
+    {
+      "name": "local-actix",
+      "path": "skills/local-actix",
+      "content_digest": "sha256:3b0efd857692e242221c51fe54c44d1870cacacf30efde352db4bde52ec0860d"
+    },
+    {
+      "name": "local-advertising-campaigns",
+      "path": "skills/local-advertising-campaigns",
+      "content_digest": "sha256:b72f202a6e0fdd5765b9040620ce49e4c65e46ddf51ad59ec26491d718289feb"
+    },
+    {
+      "name": "local-agent-authority-record",
+      "path": "skills/local-agent-authority-record",
+      "content_digest": "sha256:76290eeae822a84b07247a8e937e3123bcb85a4e30dcda3975fd591cee993ae9"
+    },
+    {
+      "name": "local-agent-cards",
+      "path": "skills/local-agent-cards",
+      "content_digest": "sha256:ccd3559578a24a2e0575ec035907b566fc852cdac2ee9e782cc763c49c7a8d3a"
+    },
+    {
+      "name": "local-agent-file-intake",
+      "path": "skills/local-agent-file-intake",
+      "content_digest": "sha256:68efa802af769e3b7849a08852137168500df3d33441ab0bb050b076bc6f15aa"
+    },
+    {
+      "name": "local-agent-guardrails",
+      "path": "skills/local-agent-guardrails",
+      "content_digest": "sha256:fb24fd51df0d475f980d95956b5453db26381e8d0300d8d55456f11199cf38b4"
+    },
+    {
+      "name": "local-agentscript-dev",
+      "path": "skills/local-agentscript-dev",
+      "content_digest": "sha256:89eef3cae23b505712f79746ec8647cf03b2bc54c92ec78aceaf1d0e8d9d865a"
+    },
+    {
+      "name": "local-ai-surface-ux-eval",
+      "path": "skills/local-ai-surface-ux-eval",
+      "content_digest": "sha256:c6257e190cb6a11fe680421e8b6ebd3ee159e4092db68d6525757dcb502ae3dc"
+    },
+    {
+      "name": "local-ambient-life",
+      "path": "skills/local-ambient-life",
+      "content_digest": "sha256:297f9728e5e6eefeff4c45c7bf665ee6426b4a9777f32502d1cb63d958c4123c"
+    },
+    {
+      "name": "local-animate-a-character",
+      "path": "skills/local-animate-a-character",
+      "content_digest": "sha256:8b7034c96e6dee02c9cf617966840945143c4ccb52b1b0a5d288305563f1b335"
+    },
+    {
+      "name": "local-animation-authoring",
+      "path": "skills/local-animation-authoring",
+      "content_digest": "sha256:48e35a1e421f2ad94129fc46b2b81aa149289b12f67e59ebab48d3bae4bf21d6"
+    },
+    {
+      "name": "local-art-direction-loop",
+      "path": "skills/local-art-direction-loop",
+      "content_digest": "sha256:03a756ab4c5fdc1cc46179d0d31c9f2298876d6d2e6f82dbe24be8fea017fe24"
+    },
+    {
+      "name": "local-assetripper-rung",
+      "path": "skills/local-assetripper-rung",
+      "content_digest": "sha256:ec8e9c0728bc883b0266e57aeca205ce5f7db2ba26d6e02ec528a23b75007f9e"
+    },
+    {
+      "name": "local-asvs-review",
+      "path": "skills/local-asvs-review",
+      "content_digest": "sha256:71aed0a7d319d9b03629f28c3d16ddbd3447dbe1f41188faa38229ecd04b5ad3"
+    },
+    {
+      "name": "local-audit-calendar",
+      "path": "skills/local-audit-calendar",
+      "content_digest": "sha256:cabec02b7818eda4c2f6529d233aa828fee432d070074f259fb557c30a9a6ca2"
+    },
+    {
+      "name": "local-axum",
+      "path": "skills/local-axum",
+      "content_digest": "sha256:0bd2dfc7a498f0f7ba8dce489427cfe540a25315c124a8745c027c297d0f6d17"
+    },
+    {
+      "name": "local-azure-hipaa-baseline",
+      "path": "skills/local-azure-hipaa-baseline",
+      "content_digest": "sha256:56bb97a56d7696c292d0f229113a69bdfc9973e98caff8c0974521e70c0ffcee"
+    },
+    {
+      "name": "local-bacchetta",
+      "path": "skills/local-bacchetta",
+      "content_digest": "sha256:7c5c5a06646e5f8d9cf11f92af2e467092075042bb69dc51c378c01bda769d46"
+    },
+    {
+      "name": "local-bevy",
+      "path": "skills/local-bevy",
+      "content_digest": "sha256:8fc59dd204905d7a5da1d503617789cfe12622ac0131ae617bac5fc7c681cb3e"
+    },
+    {
+      "name": "local-blast-radius",
+      "path": "skills/local-blast-radius",
+      "content_digest": "sha256:85dea94ddd7b91106aaab48ae7774761b5a975fe37e6f4b27bafb04f45dbd811"
+    },
+    {
+      "name": "local-blender-authoring-loop",
+      "path": "skills/local-blender-authoring-loop",
+      "content_digest": "sha256:176c8a65d6a68cf7956afee8cc432b9c9ddaf1cdfedf6080fa72b7255dad1bbf"
+    },
+    {
+      "name": "local-blender-rigify",
+      "path": "skills/local-blender-rigify",
+      "content_digest": "sha256:119629f7ce1020324c1377b3fa7d1b1563408e6f2fb6aaa227606e6288bc84c5"
+    },
+    {
+      "name": "local-bloch",
+      "path": "skills/local-bloch",
+      "content_digest": "sha256:0a3a314918e509f1b7cc69946a26c1cbc7c4ba1c57c4feb7abae5cf257f970f2"
+    },
+    {
+      "name": "local-boundary-card",
+      "path": "skills/local-boundary-card",
+      "content_digest": "sha256:3e9fa4cc9e1dea5b3b89a97b93b8670c75de3e7ac3fac081eec393dbe979c36d"
+    },
+    {
+      "name": "local-brainstorming",
+      "path": "skills/local-brainstorming",
+      "content_digest": "sha256:77884ea7ac1626d92ffaca2c08214f3f1a0e5256e83ff3199f1aadf554e74942"
+    },
+    {
+      "name": "local-bundle-native-reader",
+      "path": "skills/local-bundle-native-reader",
+      "content_digest": "sha256:1f28ed2282ebc16e537349d6d748fbfbec808a6cc849941a4bf590fa336bae93"
+    },
+    {
+      "name": "local-bunker",
+      "path": "skills/local-bunker",
+      "content_digest": "sha256:1395a6d5db1c47f99be2aed0c1a62e1d98d8f1cb51f110198854d04ec41f5326"
+    },
+    {
+      "name": "local-business-brief",
+      "path": "skills/local-business-brief",
+      "content_digest": "sha256:a528a3787452a07fa754c9888f78dc9bc692d4f987bd94a6a9a2685c2e033295"
+    },
+    {
+      "name": "local-business-finance",
+      "path": "skills/local-business-finance",
+      "content_digest": "sha256:3685ccf4c49eeba013efff0735d0a7fa790daa150bce8c641fbd27d1b098c2ac"
+    },
+    {
+      "name": "local-cccl",
+      "path": "skills/local-cccl",
+      "content_digest": "sha256:b11dd7e8c263c325ee02a70c31719ecc201c8a531c3e0d1489860267d4316cc2"
+    },
+    {
+      "name": "local-census-reconcile",
+      "path": "skills/local-census-reconcile",
+      "content_digest": "sha256:1c81379009ba59a3116e0a531dc4f74ff3076970df4e8c43c273ab3a40deb977"
+    },
+    {
+      "name": "local-character-art-production",
+      "path": "skills/local-character-art-production",
+      "content_digest": "sha256:6ce5f4937f6d2a251e8c7d443be5416f0d5af923da05faa33ff3928a064a728f"
+    },
+    {
+      "name": "local-chunked-transcription",
+      "path": "skills/local-chunked-transcription",
+      "content_digest": "sha256:9e154f1c5422b1be271c6aaf26bde2bce510203e3f2bb6acc67739cd49f03f19"
+    },
+    {
+      "name": "local-clap",
+      "path": "skills/local-clap",
+      "content_digest": "sha256:c54f8905bfe00cf201bc25150d992a562cc71b284ea491845e236cb1aba100d7"
+    },
+    {
+      "name": "local-cli-for-agents",
+      "path": "skills/local-cli-for-agents",
+      "content_digest": "sha256:e07ed8c2270883f74282ceaf7cf453ceeef80045e86df600e8c02bcfdbaa5aad"
+    },
+    {
+      "name": "local-clip-export",
+      "path": "skills/local-clip-export",
+      "content_digest": "sha256:12ff8cb0272493d44e44fe1f35d46ebd11312b05795724a49c5dbf85308c6da8"
+    },
+    {
+      "name": "local-companion-idle-animation",
+      "path": "skills/local-companion-idle-animation",
+      "content_digest": "sha256:7825aed32061afbb89b63d10afec6fd2ad3d673e1b68febc7c2b89fd99529f97"
+    },
+    {
+      "name": "local-compliance-scoping",
+      "path": "skills/local-compliance-scoping",
+      "content_digest": "sha256:2bc3005bdff2cd2050b32f80f2a16abbf490864789583125f8beff36ab083e34"
+    },
+    {
+      "name": "local-compute-sanitizer-diagnose-cuda-bugs",
+      "path": "skills/local-compute-sanitizer-diagnose-cuda-bugs",
+      "content_digest": "sha256:17946ecd00f105c920900efb76886f2133e5ac7e2f5ceeb6808187a104ed9d5c"
+    },
+    {
+      "name": "local-constructed-adapter-toolbench",
+      "path": "skills/local-constructed-adapter-toolbench",
+      "content_digest": "sha256:2e80a38ee08715747ecfde75cb5c619318f5ec56f05b69d8d7e8f1267265c673"
+    },
+    {
+      "name": "local-crates-publish",
+      "path": "skills/local-crates-publish",
+      "content_digest": "sha256:b4f67efeb5dbf5f8d55f45a00fd0ebf0389ebe5339f322d30e431053ac7e79b8"
+    },
+    {
+      "name": "local-create-formal-verification-skill",
+      "path": "skills/local-create-formal-verification-skill",
+      "content_digest": "sha256:ab1d38b1da332c225fac50b7e266ecc8d1dc445e192d6e79286a20db42ffeb1c"
+    },
+    {
+      "name": "local-create-verification-skill",
+      "path": "skills/local-create-verification-skill",
+      "content_digest": "sha256:0fb3fe63c02860cef03821f9f5bf72d3efc7e5542268b2c84bc7d3416d7d29c0"
+    },
+    {
+      "name": "local-cross-target-build",
+      "path": "skills/local-cross-target-build",
+      "content_digest": "sha256:199cbe4a4eaf7d7dbda698c7725e6b613b2824893c94cb3eed219eee2c1caa61"
+    },
+    {
+      "name": "local-cubism-inochi2d-authoring",
+      "path": "skills/local-cubism-inochi2d-authoring",
+      "content_digest": "sha256:b6d00f9f2ae32300c656ee41ec2fc6e73ffe1afa938f4a9151f88a66615992bc"
+    },
+    {
+      "name": "local-cuda-python",
+      "path": "skills/local-cuda-python",
+      "content_digest": "sha256:63f0b8ca4b0fd867362dd330e891ac6279a600f76adea34b2d1be254f38265bb"
+    },
+    {
+      "name": "local-customer-outreach",
+      "path": "skills/local-customer-outreach",
+      "content_digest": "sha256:34d0802448b831cdb4c042a2f0bd598611d26951eb989fe0c2a899f05444fe4c"
+    },
+    {
+      "name": "local-data-designer",
+      "path": "skills/local-data-designer",
+      "content_digest": "sha256:47b8dcd3ea3fdaba6e92922c56fb581673fad1fc8388a067924c43a94e1d7dc7"
+    },
+    {
+      "name": "local-depth-mapped-layers",
+      "path": "skills/local-depth-mapped-layers",
+      "content_digest": "sha256:53ddb77fbc3039ae2c62bae859504e3a10cac95f28acd817a0a68ee915df24be"
+    },
+    {
+      "name": "local-design-dna",
+      "path": "skills/local-design-dna",
+      "content_digest": "sha256:cb9d1e970ca09653e5a6c4a1e551c992e6589b92bd415eea36e51d2a11ade370"
+    },
+    {
+      "name": "local-design-drift-check",
+      "path": "skills/local-design-drift-check",
+      "content_digest": "sha256:67890ec5ee916ae761b128dc3ec8e82a0ff1ca601419c2f4b379f59e53a82f0d"
+    },
+    {
+      "name": "local-design-lock",
+      "path": "skills/local-design-lock",
+      "content_digest": "sha256:dc0f98a89b3c17db85a768cb3e14377e3f1b0293abcc2a944e1c9a09e3161197"
+    },
+    {
+      "name": "local-desperado",
+      "path": "skills/local-desperado",
+      "content_digest": "sha256:4bb09b577bb75f45cdaeb7738fc23f1ac168d44bf12284f78a31539f8430b398"
+    },
+    {
+      "name": "local-device-data",
+      "path": "skills/local-device-data",
+      "content_digest": "sha256:c19c1b578fc7d00ba1b12af60b38a3c3c47d2bcaff5b70920719b927c3e63e67"
+    },
+    {
+      "name": "local-diagnosing-sessions",
+      "path": "skills/local-diagnosing-sessions",
+      "content_digest": "sha256:abe784e439f94ca2b7ed2ab7e158b5a1708588572843f8a5cce16f966c9fb4fa"
+    },
+    {
+      "name": "local-dimensional-attribution",
+      "path": "skills/local-dimensional-attribution",
+      "content_digest": "sha256:fabb941423bfd5460860878c51fdc7c5ad7de62485c2451c37e5b1b92675d0f0"
+    },
+    {
+      "name": "local-dioxus",
+      "path": "skills/local-dioxus",
+      "content_digest": "sha256:efe743fed6fdaf89be35a553c3613377aea00fb07bc0f7cd49cbae56609aa08d"
+    },
+    {
+      "name": "local-distance-trail-emitter",
+      "path": "skills/local-distance-trail-emitter",
+      "content_digest": "sha256:35c54e1af5171176271698631d41ee11ebbb33e6d8664403c5a8c0015001414f"
+    },
+    {
+      "name": "local-distilly-profiles",
+      "path": "skills/local-distilly-profiles",
+      "content_digest": "sha256:e21271b4217151c4ad16c19624320f1c9c10718846d76f382a8007803649e835"
+    },
+    {
+      "name": "local-diver-docs",
+      "path": "skills/local-diver-docs",
+      "content_digest": "sha256:2c71a5664a2d11b98d2e2fc2a74cb7c4e5e26aec79d9f366da23458a555daad8"
+    },
+    {
+      "name": "local-diver-lsp-config",
+      "path": "skills/local-diver-lsp-config",
+      "content_digest": "sha256:d6c50d3498288ccc881d99e729d291ed81c6d540c64735840d2e50dcca6a25ca"
+    },
+    {
+      "name": "local-documents",
+      "path": "skills/local-documents",
+      "content_digest": "sha256:cee636a4f715f9bc8ce73a0d9bc2fcacd39ff02d82bacbe8027e8372a9a13754"
+    },
+    {
+      "name": "local-domain-checker",
+      "path": "skills/local-domain-checker",
+      "content_digest": "sha256:297dad3f3c406eff461b92ce1262464e53ad164dab0321329d6fed4581929b14"
+    },
+    {
+      "name": "local-dream-transitions",
+      "path": "skills/local-dream-transitions",
+      "content_digest": "sha256:dc32a3c18216559d33767a0dd805b5b8de726ec0baeeb1e68306e185635a6cf1"
+    },
+    {
+      "name": "local-edge-llm-benchmark-accuracy",
+      "path": "skills/local-edge-llm-benchmark-accuracy",
+      "content_digest": "sha256:4aa91368f961fcab74edc71ffec87136818df4e537b314881141b8773c6a35ce"
+    },
+    {
+      "name": "local-edge-llm-benchmark-performance",
+      "path": "skills/local-edge-llm-benchmark-performance",
+      "content_digest": "sha256:d55d45ca1c475a42d35bca888d3d3ad8b2ebe693bf427e83d16e50ebaae3adc0"
+    },
+    {
+      "name": "local-egui",
+      "path": "skills/local-egui",
+      "content_digest": "sha256:0b9631ba6d8b75b33e8e93c8ba0c5a8917e7588a0c6ea2d719d701eea589078d"
+    },
+    {
+      "name": "local-eigenstyle",
+      "path": "skills/local-eigenstyle",
+      "content_digest": "sha256:5a9783e6e0c292903169d33939ab97460ff0dfe7737f2bc6c088a986872e0c37"
+    },
+    {
+      "name": "local-email-management",
+      "path": "skills/local-email-management",
+      "content_digest": "sha256:6d5131260e2a8a4ca2165c6aebe23aad56884b3a22d0f25b65ddcadc11c98ab7"
+    },
+    {
+      "name": "local-embassy",
+      "path": "skills/local-embassy",
+      "content_digest": "sha256:2dc3dec0447a2c048f0a0d39005f057252ea9861022345832a0924b374401737"
+    },
+    {
+      "name": "local-engine-capture-traps",
+      "path": "skills/local-engine-capture-traps",
+      "content_digest": "sha256:37d7023f1af75f776c5c975221d09e9acd12373526cacf1434bd1abbddede611"
+    },
+    {
+      "name": "local-entra-identity-baseline",
+      "path": "skills/local-entra-identity-baseline",
+      "content_digest": "sha256:2053ca88322c8c6744e5d35ff96ed80554b4d80ac541a5857528c04f6b0659f1"
+    },
+    {
+      "name": "local-environments",
+      "path": "skills/local-environments",
+      "content_digest": "sha256:6704a3e26ce86608ac3ec1a681ff77d37f39ee21fe61a6cb6c491717486bd0a7"
+    },
+    {
+      "name": "local-ethos-orchestrate",
+      "path": "skills/local-ethos-orchestrate",
+      "content_digest": "sha256:bf9c99bb054b3eb1df527c9b53674505ba33fc92a2bfe421bd2b94c94b1fc11b"
+    },
+    {
+      "name": "local-event-tickets",
+      "path": "skills/local-event-tickets",
+      "content_digest": "sha256:dd5f17d21691cc0dd0f8e394293f924c7276ad8d71d96739969cce4c96f27a74"
+    },
+    {
+      "name": "local-experience-booking",
+      "path": "skills/local-experience-booking",
+      "content_digest": "sha256:fc677bede79625366ee632463678a3c5ee55398ce391cae9619b83f71fcdf438"
+    },
+    {
+      "name": "local-f3d-verdict-render",
+      "path": "skills/local-f3d-verdict-render",
+      "content_digest": "sha256:f29050cc6be8a41e67e7ab5c8d9296f0aabec7f00750755082118c41c2354744"
+    },
+    {
+      "name": "local-face-plausibility-gate",
+      "path": "skills/local-face-plausibility-gate",
+      "content_digest": "sha256:d28d59e2196ea2683d8be03a2b7b1628e8b2893129422444da5df71d46bb6f9b"
+    },
+    {
+      "name": "local-face-state-measurement",
+      "path": "skills/local-face-state-measurement",
+      "content_digest": "sha256:c5736abe51518ab7b08392995c44f19710adc838df51789770abdce63389124f"
+    },
+    {
+      "name": "local-falling-leaves",
+      "path": "skills/local-falling-leaves",
+      "content_digest": "sha256:75eedf5b1d1c1f2adfe2b0bccc3065883a8e1ede068aecd48c56bf8b5f73f6cb"
+    },
+    {
+      "name": "local-fathom",
+      "path": "skills/local-fathom",
+      "content_digest": "sha256:6fc804a8d768f2d93b7f040a1311a809519e9f5ccdb71a78a0a32d8697fb10f3"
+    },
+    {
+      "name": "local-fathom-dyn-census",
+      "path": "skills/local-fathom-dyn-census",
+      "content_digest": "sha256:e0fa9bca5a40d72fc97a3fc62f1f0177066f47c3bbe779f76d0aa8f95edb96c7"
+    },
+    {
+      "name": "local-fathom-game-extract",
+      "path": "skills/local-fathom-game-extract",
+      "content_digest": "sha256:5c20f9682d0821b373fb09e469c178dc1d11c28f653748bcba3d4ed25b88f93b"
+    },
+    {
+      "name": "local-fathom-packed-metadata",
+      "path": "skills/local-fathom-packed-metadata",
+      "content_digest": "sha256:a4371111afe103509ed398de7f3730dd0db51fc2e728cfe293c2d2745b949d58"
+    },
+    {
+      "name": "local-fdroid-publish",
+      "path": "skills/local-fdroid-publish",
+      "content_digest": "sha256:36c5d90000bca10efd183978e71b6c970244b19d015d9ca4d878abdb1625a893"
+    },
+    {
+      "name": "local-file-hosting",
+      "path": "skills/local-file-hosting",
+      "content_digest": "sha256:8dcf515a9ed0e8f957052ae6264f0ffac9736f32bd1bc0fde1831e7684413367"
+    },
+    {
+      "name": "local-financial-planning",
+      "path": "skills/local-financial-planning",
+      "content_digest": "sha256:c52165b7520470e6dd1e42b2858b591ab377fc2f8bfe9f2ff07b972cfbb88aab"
+    },
+    {
+      "name": "local-firebase-ai-logic-basics",
+      "path": "skills/local-firebase-ai-logic-basics",
+      "content_digest": "sha256:c88d492471569b9a72f3fd382e358347573bd8323836d3d45e1c917cc6f13668"
+    },
+    {
+      "name": "local-firebase-basics",
+      "path": "skills/local-firebase-basics",
+      "content_digest": "sha256:8b4daa5535d67463c44df48f5cf6cf583d1763d7a2a478225297c0934133a4e8"
+    },
+    {
+      "name": "local-firebase-firestore",
+      "path": "skills/local-firebase-firestore",
+      "content_digest": "sha256:cfdfae95cd3b3cfcf0d2a71077c6ffdcd87d1acae37de0feb58ca17b83526993"
+    },
+    {
+      "name": "local-firebase-security-rules-auditor",
+      "path": "skills/local-firebase-security-rules-auditor",
+      "content_digest": "sha256:5266fdd0a083af4a99d86e6ca690415cdf1c0f65272b1ff671d7ca10d4476026"
+    },
+    {
+      "name": "local-firestore-rules-creation",
+      "path": "skills/local-firestore-rules-creation",
+      "content_digest": "sha256:5bf407c3f1ad1f3ba28bb9d57ce385ffc92c72d9f3fa7d8064d302f498e5291e"
+    },
+    {
+      "name": "local-first-weeks-verification",
+      "path": "skills/local-first-weeks-verification",
+      "content_digest": "sha256:329a33dcf0234198e496d3a39953ec59c6630d28a40e457a192c36878c07671f"
+    },
+    {
+      "name": "local-fitness-tracking",
+      "path": "skills/local-fitness-tracking",
+      "content_digest": "sha256:3585fa9ddca99379441e90b94c25da7be88b705ed0dda620f6a8b12d59e924e1"
+    },
+    {
+      "name": "local-flake-foundry",
+      "path": "skills/local-flake-foundry",
+      "content_digest": "sha256:706994dd933fa2b5956137a88cbb110ff4635b2c2117993bf8836b10e0a6dd58"
+    },
+    {
+      "name": "local-flake-input-bumps",
+      "path": "skills/local-flake-input-bumps",
+      "content_digest": "sha256:d4bb0bd313feedd3e5ffc1205d8e68d88d4479c98b75a37d17d8d61e0edd1a9d"
+    },
+    {
+      "name": "local-flight-booking",
+      "path": "skills/local-flight-booking",
+      "content_digest": "sha256:a5187693f04ad51a47b5eae46dd9acbc12f0fb5c6891eb321c24faf4ef12a527"
+    },
+    {
+      "name": "local-flight-tracking",
+      "path": "skills/local-flight-tracking",
+      "content_digest": "sha256:8517239447e4d98be26c4b4306ec5b92329e09c96ad59626022d90e53e732861"
+    },
+    {
+      "name": "local-flow-agent",
+      "path": "skills/local-flow-agent",
+      "content_digest": "sha256:c48211ca428dbf2d0aaeb3d80b454f41f18a1569457403a6626042090081aa10"
+    },
+    {
+      "name": "local-food-ordering",
+      "path": "skills/local-food-ordering",
+      "content_digest": "sha256:0a12b5c97cec0666d600c319c688d10f38a8bbb4cd29a773a6d31bfe53913980"
+    },
+    {
+      "name": "local-forget",
+      "path": "skills/local-forget",
+      "content_digest": "sha256:cf858d97b40921b5fba453388985e6ecaaed5f6266ff77f3856206956dec06f2"
+    },
+    {
+      "name": "local-form-design",
+      "path": "skills/local-form-design",
+      "content_digest": "sha256:3ed135d2846e71e62f413803e1d3c18d098b7bf1f8ec60a839521b0eba9dae88"
+    },
+    {
+      "name": "local-frame-exact-capture",
+      "path": "skills/local-frame-exact-capture",
+      "content_digest": "sha256:3a5f6b0da5a36e65ea2e86059c836e4b961c1051b513eae97d5c201dbae1af3f"
+    },
+    {
+      "name": "local-framework-chooser",
+      "path": "skills/local-framework-chooser",
+      "content_digest": "sha256:e8a6ff19e5f25a03fc7d7bd19e9b70f130a5ca7c7d1d22ff36f8b90528c15604"
+    },
+    {
+      "name": "local-fyrox",
+      "path": "skills/local-fyrox",
+      "content_digest": "sha256:3237cdbbd17cf36cf46eee50445e1cb9af369df2ce44d5253e6a1e7bb85870c1"
+    },
+    {
+      "name": "local-game-feel-juice",
+      "path": "skills/local-game-feel-juice",
+      "content_digest": "sha256:8770c9ec5724a16564d054d00ef4734076ecfca62d00e6fb3cad6bfc2786d147"
+    },
+    {
+      "name": "local-game-intake",
+      "path": "skills/local-game-intake",
+      "content_digest": "sha256:354ec8aa2e505f95bca094832fcd9fd3c053c929701b3becb944630aa8d75b67"
+    },
+    {
+      "name": "local-game-lessons-harvest",
+      "path": "skills/local-game-lessons-harvest",
+      "content_digest": "sha256:18cf7501e386eacd4ecd1bca22876dd2e6121bf0ee27de7deac8c7c32ad02e1e"
+    },
+    {
+      "name": "local-gate-stack-conformance",
+      "path": "skills/local-gate-stack-conformance",
+      "content_digest": "sha256:d4f8a6e2918454edd72bb68370a076b2a2921073e3fd065c89f1f504d34d0f5b"
+    },
+    {
+      "name": "local-generate-podcast",
+      "path": "skills/local-generate-podcast",
+      "content_digest": "sha256:b7735571cb194afcb77089a932c645e6b2ab58249493c5c4f7d8bd4f6e3a70a0"
+    },
+    {
+      "name": "local-gguf-radar",
+      "path": "skills/local-gguf-radar",
+      "content_digest": "sha256:e927550f911c318608969dfb054640fecc7df66dc467afd38e63e90c482cc3c7"
+    },
+    {
+      "name": "local-git-wip-guard",
+      "path": "skills/local-git-wip-guard",
+      "content_digest": "sha256:30283b733db5e9f221b638d1af6138768e02111adde67618160995597dd634fe"
+    },
+    {
+      "name": "local-glass",
+      "path": "skills/local-glass",
+      "content_digest": "sha256:f3cbda03db9288659d0c3007c0cfd3f8e837a88b22a68e7b209a9b7c00fd123f"
+    },
+    {
+      "name": "local-glsl-studies",
+      "path": "skills/local-glsl-studies",
+      "content_digest": "sha256:6bf478c04749e4c913fa9cf353b44159954bd525ee395fc960afebae56e75cdd"
+    },
+    {
+      "name": "local-godot-animation-convert",
+      "path": "skills/local-godot-animation-convert",
+      "content_digest": "sha256:8bb96271cc0d2a0f9eca3c70bb64c67d060b5a815b0cf25eb1fab57b435f2918"
+    },
+    {
+      "name": "local-godot-composition",
+      "path": "skills/local-godot-composition",
+      "content_digest": "sha256:d75cb5121f21b0d2c361269c2e378fd071d1e93931f15202318441ac417f1163"
+    },
+    {
+      "name": "local-godot-genre-party",
+      "path": "skills/local-godot-genre-party",
+      "content_digest": "sha256:0dcbb68a139bd8112ad97f3934821384ea10e2eb4c6690897125813fc2b8173c"
+    },
+    {
+      "name": "local-godot-genre-survival",
+      "path": "skills/local-godot-genre-survival",
+      "content_digest": "sha256:b678213c1f545a04c08fbe75005820ffa74d8acdbcc06e609d3de2578877f00d"
+    },
+    {
+      "name": "local-godot-genre-tower-defense",
+      "path": "skills/local-godot-genre-tower-defense",
+      "content_digest": "sha256:ce92ca7419d722ccb071a04335af6dd988845cf7e07eee2e95e77dc15950b03a"
+    },
+    {
+      "name": "local-godot-mcp-scene-builder",
+      "path": "skills/local-godot-mcp-scene-builder",
+      "content_digest": "sha256:7010f81116d4004b541e6d17e189abd948235c1fedb0f7f23911d64861dd1779"
+    },
+    {
+      "name": "local-godot-performance-optimization",
+      "path": "skills/local-godot-performance-optimization",
+      "content_digest": "sha256:1d5a799c375dafc1c0ceed5d06c9aa87e4ca88caaf6e34a39da21d1f02ca5b55"
+    },
+    {
+      "name": "local-godot-pipeline",
+      "path": "skills/local-godot-pipeline",
+      "content_digest": "sha256:53c9bb75e84696212d2b17ccb97b12ef03d60b34f4e4489e800557b80f2b5f9a"
+    },
+    {
+      "name": "local-godot-resource-data-patterns",
+      "path": "skills/local-godot-resource-data-patterns",
+      "content_digest": "sha256:22fab67b062f53ce487d6817bf8a29b28351b72819c11c1d21e02b5837536381"
+    },
+    {
+      "name": "local-godot-shaders-basics",
+      "path": "skills/local-godot-shaders-basics",
+      "content_digest": "sha256:fff4cf09f0f3819ca36109832c661e384a53c1a123fdfc5a1ba3788fdc9e8d07"
+    },
+    {
+      "name": "local-godot-signal-architecture",
+      "path": "skills/local-godot-signal-architecture",
+      "content_digest": "sha256:0808af746f873e8c7ae6a0c48a1a9d8d04f99788c569394faae5f537bbb507c5"
+    },
+    {
+      "name": "local-gpui",
+      "path": "skills/local-gpui",
+      "content_digest": "sha256:d215257b4979addc5a4b34ba9859cf89b5acb6808fd4185c9849d3cba2bcf895"
+    },
+    {
+      "name": "local-groceries",
+      "path": "skills/local-groceries",
+      "content_digest": "sha256:830f110ea029d710b4561b3c2cdc54370631b2ae29660817c2d7b4863a4b7892"
+    },
+    {
+      "name": "local-groom-cloth-first",
+      "path": "skills/local-groom-cloth-first",
+      "content_digest": "sha256:260c74921d017a69ce91b7f78627b4e72daf521af8e9ab905af3f505a8263cdf"
+    },
+    {
+      "name": "local-gumroad-census-tools",
+      "path": "skills/local-gumroad-census-tools",
+      "content_digest": "sha256:efd9911ed889795ad3b3d2ca28767e3c4e83ba4b323030734dbd9febc02d0146"
+    },
+    {
+      "name": "local-gunsmith-registry",
+      "path": "skills/local-gunsmith-registry",
+      "content_digest": "sha256:1d5270d229c01fc5da754b6975ddb089977f3612e9d5c9699ebb82814b35e692"
+    },
+    {
+      "name": "local-headhack-modelled-heads",
+      "path": "skills/local-headhack-modelled-heads",
+      "content_digest": "sha256:b80979578b76251451172416d2bd0d252a73013e4fb5fe000d398efdd3012698"
+    },
+    {
+      "name": "local-health-review",
+      "path": "skills/local-health-review",
+      "content_digest": "sha256:e9ba760f411984b02ac26f4d312a764f4fe7f65edd5d86b2b2daf5af181119da"
+    },
+    {
+      "name": "local-hipaa-risk-assessment",
+      "path": "skills/local-hipaa-risk-assessment",
+      "content_digest": "sha256:2cdcb7ff7af22cc60e8d0eb8dc6dfb5e57279196d861e095b7a895b8e7c9facd"
+    },
+    {
+      "name": "local-home-control",
+      "path": "skills/local-home-control",
+      "content_digest": "sha256:9f269c2c35e82c29606b35175425d7bbf45ca50839c69301ed839727964f67b1"
+    },
+    {
+      "name": "local-home-search",
+      "path": "skills/local-home-search",
+      "content_digest": "sha256:e6e1463100ca58467db9be073a0e3931334834c27d1bc515eaa41c884f555ea3"
+    },
+    {
+      "name": "local-hotel-booking",
+      "path": "skills/local-hotel-booking",
+      "content_digest": "sha256:e2812c22da746e7770758a97c1cc1fa96e339a63f85d6798469a850201fe1538"
+    },
+    {
+      "name": "local-hotel-tales-grammar",
+      "path": "skills/local-hotel-tales-grammar",
+      "content_digest": "sha256:c7fa3a1c83261f48566ef8c03466c361aa0103728b303c179d2578057c83088f"
+    },
+    {
+      "name": "local-hyperfine-bench",
+      "path": "skills/local-hyperfine-bench",
+      "content_digest": "sha256:6912f6e312ba8e555d68aeea4b9e3d67b689646e69885f3ca0d517389fac5cc5"
+    },
+    {
+      "name": "local-iced",
+      "path": "skills/local-iced",
+      "content_digest": "sha256:85d247e6c8e75723ada2ad2983ae814bd68225a13824923dcc11fff66ca97470"
+    },
+    {
+      "name": "local-il2cpp-native-rung",
+      "path": "skills/local-il2cpp-native-rung",
+      "content_digest": "sha256:25eb7b9d466ac93c21194029fc8bd24fd44d1e76a3ca583abde090b2d71333f1"
+    },
+    {
+      "name": "local-image-search",
+      "path": "skills/local-image-search",
+      "content_digest": "sha256:e7ad566041987860772adffff7d7b224e658a74d2427447a4e9296d3cd84c180"
+    },
+    {
+      "name": "local-img-video-mesh-pipeline",
+      "path": "skills/local-img-video-mesh-pipeline",
+      "content_digest": "sha256:8e5da3fab17d7a0aae78774f3229db8cf44769248fc4d3a136c7cb77b471972d"
+    },
+    {
+      "name": "local-img2video-pipeline",
+      "path": "skills/local-img2video-pipeline",
+      "content_digest": "sha256:f0dcd152ca82c54b441ed834ba1b41d339ac67932d96a61916606891a3710f68"
+    },
+    {
+      "name": "local-improve-ui-motion",
+      "path": "skills/local-improve-ui-motion",
+      "content_digest": "sha256:ba69f0e8e2f93eb1b6526722735fb250b2bf54e97bd9fca801d16d79bcccc64b"
+    },
+    {
+      "name": "local-integration-custody",
+      "path": "skills/local-integration-custody",
+      "content_digest": "sha256:73435249fbb7db9a834353472621a58ce7912906c7c9abc2a162a98449b615db"
+    },
+    {
+      "name": "local-interactive-topography",
+      "path": "skills/local-interactive-topography",
+      "content_digest": "sha256:61f8d75ca9e13db4f8118df58a5b9d441a009f3c83ee47367542b5c629b8add5"
+    },
+    {
+      "name": "local-iostore-rung",
+      "path": "skills/local-iostore-rung",
+      "content_digest": "sha256:b15f7d8f842d8d05d5fbe30f11ae7cd1fa096d910bce31bcdfd8e3da0a24d2a7"
+    },
+    {
+      "name": "local-job-guards",
+      "path": "skills/local-job-guards",
+      "content_digest": "sha256:676794aae5b657854303f1cc60ff822953405fb7e14f5143980f3dcce3ac3bb4"
+    },
+    {
+      "name": "local-js-to-rust-porting",
+      "path": "skills/local-js-to-rust-porting",
+      "content_digest": "sha256:0ab61d82100082212c79f84591276b3df1ea37f9eb13e000075247efaf168039"
+    },
+    {
+      "name": "local-kenney-sourcing",
+      "path": "skills/local-kenney-sourcing",
+      "content_digest": "sha256:8bf3d932ca76b67eada8120d0789e0a0d065c72450386f526896b0d1789d1bf2"
+    },
+    {
+      "name": "local-kinetic-ui",
+      "path": "skills/local-kinetic-ui",
+      "content_digest": "sha256:e3cd9899bdb50e76bc85e57238dd53f7984f360d78c9d387bf4f39c03b58199d"
+    },
+    {
+      "name": "local-knowledge-organization",
+      "path": "skills/local-knowledge-organization",
+      "content_digest": "sha256:55016051af5436917f5335d435c49864ab08e2489836e4009fdd33c9ed2aba69"
+    },
+    {
+      "name": "local-lane-action-audit",
+      "path": "skills/local-lane-action-audit",
+      "content_digest": "sha256:bef31a1cc733bbbb7c580f2e1ed8f3502c4a5e680e27723a51c4086dbad8fe1c"
+    },
+    {
+      "name": "local-lane-record-gate",
+      "path": "skills/local-lane-record-gate",
+      "content_digest": "sha256:7bf6e6b544e8606bfd94e8d7f6b338cfd4d063afa35b7bed183e25486e8a8f6f"
+    },
+    {
+      "name": "local-leptos",
+      "path": "skills/local-leptos",
+      "content_digest": "sha256:537522c93366c4113863870930c2e5fe9285fa4f324706869a79255b36d0315d"
+    },
+    {
+      "name": "local-level-construction",
+      "path": "skills/local-level-construction",
+      "content_digest": "sha256:0a79957af013185c112c732c0143d78a22ff390368864aa0ed2c98082b36ff90"
+    },
+    {
+      "name": "local-light-show-publish",
+      "path": "skills/local-light-show-publish",
+      "content_digest": "sha256:c1d3eb1cb581dadbf441473bbdfa97c49cc86c750a87cb71b8a6ffe7323736c7"
+    },
+    {
+      "name": "local-live-measurement-gate",
+      "path": "skills/local-live-measurement-gate",
+      "content_digest": "sha256:5adce47bba975c8aa60d7958055e8efcf801dc4022e32abad0d8ee4f338c8af1"
+    },
+    {
+      "name": "local-live-page-checks",
+      "path": "skills/local-live-page-checks",
+      "content_digest": "sha256:50901abeb85bd6bd5d63d61c518cdc7515b5196019ee8425a8bed65bf6334ad6"
+    },
+    {
+      "name": "local-living-plates",
+      "path": "skills/local-living-plates",
+      "content_digest": "sha256:394c0740069691d4b63e005bc550841edbb35a536afb1ed98d42662359587106"
+    },
+    {
+      "name": "local-loco",
+      "path": "skills/local-loco",
+      "content_digest": "sha256:32b4c8508e635570ee3dca66eb9a33a6d7370e2767db8916ae19fd41f42094d0"
+    },
+    {
+      "name": "local-lumen",
+      "path": "skills/local-lumen",
+      "content_digest": "sha256:103fcd3bd7b3b3e23bd48c0e89b4fccef861fe79ba9df1358c883363f78f6d6a"
+    },
+    {
+      "name": "local-lumen-sfw-pipes",
+      "path": "skills/local-lumen-sfw-pipes",
+      "content_digest": "sha256:cb9846fccc43c0c6b757a6ffe2c29cee6c2b8e74d2ce4ad590b82a586785488f"
+    },
+    {
+      "name": "local-lumen-sprite-to-3d",
+      "path": "skills/local-lumen-sprite-to-3d",
+      "content_digest": "sha256:e65a6440033421215546d5e84b22cca3d521e0934dfb446aa6e01cd71c22f612"
+    },
+    {
+      "name": "local-lupin-phaedrus",
+      "path": "skills/local-lupin-phaedrus",
+      "content_digest": "sha256:b183b47e5e62def4cab680d26dd71bae85cd9bcd97208ffb4ca142f0f0c2613a"
+    },
+    {
+      "name": "local-macroquad",
+      "path": "skills/local-macroquad",
+      "content_digest": "sha256:baf4b87950b5119e89fa95ae21b5c6d59e5f966da10ead5c54b8ec8f2d0af247"
+    },
+    {
+      "name": "local-maintain-formal-verification-skill",
+      "path": "skills/local-maintain-formal-verification-skill",
+      "content_digest": "sha256:1b3237a44a9a2e84b350394df8c0dd3cbca899210648b28f16c5104af10abb9c"
+    },
+    {
+      "name": "local-maintain-verification-skill",
+      "path": "skills/local-maintain-verification-skill",
+      "content_digest": "sha256:3e67edbe90fb0b4fdf081a50aa7141845b7c91e1d619612b4612debc210ea58f"
+    },
+    {
+      "name": "local-manga-pages",
+      "path": "skills/local-manga-pages",
+      "content_digest": "sha256:aceb6fdd7b07e04e6a7af99fe5b46d06f312338139c9b0757b8481d04445ca72"
+    },
+    {
+      "name": "local-marketplaces",
+      "path": "skills/local-marketplaces",
+      "content_digest": "sha256:ef42c6d84083b28e2fa926d217e0c64371ce2fafc03cdeaa8a3306f22dbecaac"
+    },
+    {
+      "name": "local-mate-ladder",
+      "path": "skills/local-mate-ladder",
+      "content_digest": "sha256:ba8bcde593cfe4fa799dfccd63f8502e6204776adbaeb8a27626928897510c1b"
+    },
+    {
+      "name": "local-mcp-apps",
+      "path": "skills/local-mcp-apps",
+      "content_digest": "sha256:ba937c83b69421504bbde9af1c2497475c3f92bd0c5502129e67d8e39bfff99e"
+    },
+    {
+      "name": "local-mcp-contract-testing",
+      "path": "skills/local-mcp-contract-testing",
+      "content_digest": "sha256:71a600ed0dbe8e0882e14300762da10252ea93dd3aa279499cde4bdd4462f38d"
+    },
+    {
+      "name": "local-mcp-extensions",
+      "path": "skills/local-mcp-extensions",
+      "content_digest": "sha256:d9c482327f435e5ef77d14b312b0d2537e2c2556b339b5c7eb5a3c867ebc7a30"
+    },
+    {
+      "name": "local-mcp-lifecycle",
+      "path": "skills/local-mcp-lifecycle",
+      "content_digest": "sha256:7b244f04fb1c4fff179c122d9d2a05ef75cd9623b132295591a621eed1a1799c"
+    },
+    {
+      "name": "local-mcp-publish-verify",
+      "path": "skills/local-mcp-publish-verify",
+      "content_digest": "sha256:2e271fd78d9be86e465657041ab810db64dc787b637e0161a3816a01e532e8ef"
+    },
+    {
+      "name": "local-mcp-server-instructions",
+      "path": "skills/local-mcp-server-instructions",
+      "content_digest": "sha256:2afecef4d64d37d2d78bf070f4ed38082193daaddb99f215e46b8e130ef81373"
+    },
+    {
+      "name": "local-mcp-skills",
+      "path": "skills/local-mcp-skills",
+      "content_digest": "sha256:1142248b2ef36d585ffe1ef487425f6d11c4b732849241458ea0e09e143e47ee"
+    },
+    {
+      "name": "local-mcp-tasks",
+      "path": "skills/local-mcp-tasks",
+      "content_digest": "sha256:676efb15d63662473250dd1cdeaa0fef7ae5f28998cf52d01cd4cf8b70347341"
+    },
+    {
+      "name": "local-mcp-tool-annotations",
+      "path": "skills/local-mcp-tool-annotations",
+      "content_digest": "sha256:2620331f837e07952a12fafaed471c9703df2ba77b1498ffd65e8a307c9df6c7"
+    },
+    {
+      "name": "local-md-table-format",
+      "path": "skills/local-md-table-format",
+      "content_digest": "sha256:9310a2a3c6bde873fba75e822a6b3a0dfbd2caa2e8f610907348afd6b668f086"
+    },
+    {
+      "name": "local-media-library",
+      "path": "skills/local-media-library",
+      "content_digest": "sha256:d025d7499d2aadb1e23448691a17b6e009baadee1e8dc9eb329b778e93f07598"
+    },
+    {
+      "name": "local-media-qa-gate",
+      "path": "skills/local-media-qa-gate",
+      "content_digest": "sha256:15d68cb33db275f5cbbde91b05b874c31198dc17e9e7602b4031e853de408dc9"
+    },
+    {
+      "name": "local-meeting-follow-up",
+      "path": "skills/local-meeting-follow-up",
+      "content_digest": "sha256:f956fce10c47d84e4fda0f4225dde01e5605e4c793383c44296365d2a8bd9498"
+    },
+    {
+      "name": "local-meister",
+      "path": "skills/local-meister",
+      "content_digest": "sha256:e626c688bbab4b8e184836dd545275cda503e9cdedc9ff9cd6ec6510adeada3a"
+    },
+    {
+      "name": "local-memory-curation",
+      "path": "skills/local-memory-curation",
+      "content_digest": "sha256:0151f431bf1a712b9e8a9265069009f7e979a44b5885402cc12e2da3517f758c"
+    },
+    {
+      "name": "local-mesh-avatar",
+      "path": "skills/local-mesh-avatar",
+      "content_digest": "sha256:3929de5073e7396820cfba436555fc16ab9f4c47468a9f18fc45fa847ece3f8d"
+    },
+    {
+      "name": "local-mesh-trial-repair-qa",
+      "path": "skills/local-mesh-trial-repair-qa",
+      "content_digest": "sha256:cb0b947d4b5b483a6f438b05e438144ea342497c8798129fc64a5dc08a4af363"
+    },
+    {
+      "name": "local-messaging",
+      "path": "skills/local-messaging",
+      "content_digest": "sha256:2fb011643366cd53a7d43dc89d6c32cc16cfe980e573278dbf88a1d7db5f5367"
+    },
+    {
+      "name": "local-mhy1-payload-rung",
+      "path": "skills/local-mhy1-payload-rung",
+      "content_digest": "sha256:0683dc980eb03251639b10d18f509986537e6c83ae081cae37f9797ad54a79d4"
+    },
+    {
+      "name": "local-midi-generation",
+      "path": "skills/local-midi-generation",
+      "content_digest": "sha256:6b9f6d84d5a0d869a6bc3de174c53b7ed6a8c335b15c15a493aa976aaafa9b33"
+    },
+    {
+      "name": "local-mocap-pipeline",
+      "path": "skills/local-mocap-pipeline",
+      "content_digest": "sha256:2008169d050222cc0825919935c160c817f092e05612fdfb908f2d43ae82f551"
+    },
+    {
+      "name": "local-modder-recon",
+      "path": "skills/local-modder-recon",
+      "content_digest": "sha256:ebc8320e38cd0b9df9b253a7f75d53cd0a9f952607a573bf2984f53442a4c72e"
+    },
+    {
+      "name": "local-model-gate",
+      "path": "skills/local-model-gate",
+      "content_digest": "sha256:d52d8a5229a8f0d21ac96333082856402b4bbba92febd900ecf3c3d5d163af79"
+    },
+    {
+      "name": "local-model-route-ladder",
+      "path": "skills/local-model-route-ladder",
+      "content_digest": "sha256:ceedb5ef814035a32f611e902e9f5e00f633b2b62839ca166ed5cbd76d3d90f6"
+    },
+    {
+      "name": "local-moonwalk-debug",
+      "path": "skills/local-moonwalk-debug",
+      "content_digest": "sha256:76bb96660d5d33e09ef58a236aac1da8376cacf99ea57c0dc92fb301ed402b17"
+    },
+    {
+      "name": "local-mortgage-comparison",
+      "path": "skills/local-mortgage-comparison",
+      "content_digest": "sha256:6bc5975c6e6553a9666d2b9bef9115ddf0699def235d2f7b7ebd65653231b899"
+    },
+    {
+      "name": "local-motion-design",
+      "path": "skills/local-motion-design",
+      "content_digest": "sha256:f731b7ca381c119d9adae7e316e047aa4d53993412a33518d74476f61ff8cc86"
+    },
+    {
+      "name": "local-motion-grammar-census",
+      "path": "skills/local-motion-grammar-census",
+      "content_digest": "sha256:6a8052879889f2fa188715e33410fe1072cbb9e1724c76e29cf7adde85cf1f84"
+    },
+    {
+      "name": "local-motion-library",
+      "path": "skills/local-motion-library",
+      "content_digest": "sha256:96c982db643529eb9bac9e7ffd2a68d55fad9f209ae1d88987e71d833e8e5d06"
+    },
+    {
+      "name": "local-muse-linkedin-learning",
+      "path": "skills/local-muse-linkedin-learning",
+      "content_digest": "sha256:0bb3d87384a88b2ceff8e59e7de0bd9dc9e8ed263da1405d3aacc0ad14ba95db"
+    },
+    {
+      "name": "local-music-discovery",
+      "path": "skills/local-music-discovery",
+      "content_digest": "sha256:0e806edd5e62dd7f8aeb47e6e63da4cd62361e60d6a92b4511e6e16f869374cb"
+    },
+    {
+      "name": "local-mvmz-decrypt-rung",
+      "path": "skills/local-mvmz-decrypt-rung",
+      "content_digest": "sha256:4f07da88a20068ae3fce4ae0bb4613fb612230350dc2a8c34a5b2e1dd53e4a3a"
+    },
+    {
+      "name": "local-nanolize-run",
+      "path": "skills/local-nanolize-run",
+      "content_digest": "sha256:d7525f8653f0b4aae38339bb58b97e59ff1431f554cde6f518c9c89f4d2c5806"
+    },
+    {
+      "name": "local-nemo-gym-analyzing-results",
+      "path": "skills/local-nemo-gym-analyzing-results",
+      "content_digest": "sha256:ffadfd3c7a36ed13c96603f379ce0ea2cb740b20fb1805921995176404b15048"
+    },
+    {
+      "name": "local-nemo-gym-reward-profiling",
+      "path": "skills/local-nemo-gym-reward-profiling",
+      "content_digest": "sha256:c49925d85b812d698662af7b2cb37882d4192a7f5c8ac473e13af830f0b69f41"
+    },
+    {
+      "name": "local-nemo-gym-run-and-babysit-eval",
+      "path": "skills/local-nemo-gym-run-and-babysit-eval",
+      "content_digest": "sha256:69324a8e679f2fc9637453ea6886ff33c0d885967440b88066dab2ccb7748cfe"
+    },
+    {
+      "name": "local-nemo-mbridge-perf-cpu-offloading",
+      "path": "skills/local-nemo-mbridge-perf-cpu-offloading",
+      "content_digest": "sha256:ae480c1db49959cec0c933cbadce550d59173773857bb5a5f4631c69cb1d9ca6"
+    },
+    {
+      "name": "local-nemo-mbridge-perf-cuda-graphs",
+      "path": "skills/local-nemo-mbridge-perf-cuda-graphs",
+      "content_digest": "sha256:f9fb23ef185529849015b4b7e46bab7f6e89de78016ea1df58149f1ca4792ac3"
+    },
+    {
+      "name": "local-nemo-mbridge-perf-memory-tuning",
+      "path": "skills/local-nemo-mbridge-perf-memory-tuning",
+      "content_digest": "sha256:845aad97e1db9fcba43e84e164983d5019278e25dfed427e6e20e8f64eae54a6"
+    },
+    {
+      "name": "local-nemo-mbridge-perf-moe-optimization-workflow",
+      "path": "skills/local-nemo-mbridge-perf-moe-optimization-workflow",
+      "content_digest": "sha256:35de71791dbb0cef10acfb2107334cdd660168ebf3a1c096d30ebd635a4b81e4"
+    },
+    {
+      "name": "local-nemo-mbridge-perf-sequence-packing",
+      "path": "skills/local-nemo-mbridge-perf-sequence-packing",
+      "content_digest": "sha256:e3de836ef3860ba2d7be0d37533f84ea908da4f6e672c1e72bc0b414c4562d75"
+    },
+    {
+      "name": "local-nemo-rl-auto-research",
+      "path": "skills/local-nemo-rl-auto-research",
+      "content_digest": "sha256:f7fd6e2afefa93661447bb96e8693f5e8db047a71fabbd721a8d9c651ded35dd"
+    },
+    {
+      "name": "local-nim-benchmark",
+      "path": "skills/local-nim-benchmark",
+      "content_digest": "sha256:c4edb86c7c0025849b294da1735a7815bf81b808366efa665b8ca49904219ce4"
+    },
+    {
+      "name": "local-nim-tune",
+      "path": "skills/local-nim-tune",
+      "content_digest": "sha256:82cd6c8a292b2e045f5a24290606e85df6c0a5bdf65afe0e28b81cff3ba5b346"
+    },
+    {
+      "name": "local-nvidia-skill-finder",
+      "path": "skills/local-nvidia-skill-finder",
+      "content_digest": "sha256:ceef86e6b411ced2c1aff3f7c9f6a5695a69e16552511e43981757d866b6d816"
+    },
+    {
+      "name": "local-ocean-water",
+      "path": "skills/local-ocean-water",
+      "content_digest": "sha256:3b4bfa2b58e0222e00bb380a555fefc68a212269d6425fef6c772ef9232ac526"
+    },
+    {
+      "name": "local-ontrack-publish",
+      "path": "skills/local-ontrack-publish",
+      "content_digest": "sha256:4faa2fe6af02937518ece44f8c16420f4665ef01bb1889f59265f6956647e80c"
+    },
+    {
+      "name": "local-opentoonz-host",
+      "path": "skills/local-opentoonz-host",
+      "content_digest": "sha256:a100b3ab58d210e27700ff0d467fb6c53313df1967747b3af344d54fa9504586"
+    },
+    {
+      "name": "local-openverse-sourcing",
+      "path": "skills/local-openverse-sourcing",
+      "content_digest": "sha256:a949a00f4e211a987c80118a3ab8ec21b0f5ea07f1455c9dd0ed739b8fa2a70f"
+    },
+    {
+      "name": "local-owner-voice",
+      "path": "skills/local-owner-voice",
+      "content_digest": "sha256:1e3042cbd7b105842b0f9a19c962c9b718051dbc41abb10d35f937c952cb8bb6"
+    },
+    {
+      "name": "local-p3-production",
+      "path": "skills/local-p3-production",
+      "content_digest": "sha256:ba0ce083446d57f3e0b524abf0e6eb4aa79e38effd6bcf197cf1cee1e4d68ecb"
+    },
+    {
+      "name": "local-paper-cinder-transition",
+      "path": "skills/local-paper-cinder-transition",
+      "content_digest": "sha256:41be7c4bbd08620a3654a7971835465bc80ea047e29332107253d510f41b796b"
+    },
+    {
+      "name": "local-particle-dissolve",
+      "path": "skills/local-particle-dissolve",
+      "content_digest": "sha256:a848d83e40ae1b788b852db31b379280df880bd57c43bc83647af2c06ff71433"
+    },
+    {
+      "name": "local-penetration-test-programme",
+      "path": "skills/local-penetration-test-programme",
+      "content_digest": "sha256:485d7b089ff705717c147033f343d952aea6ae1120e011bf0c2df1e145118697"
+    },
+    {
+      "name": "local-periscope",
+      "path": "skills/local-periscope",
+      "content_digest": "sha256:cdd0f9c60f60d070488990945d992eb588a43cb590ef1b5f30a1ac471cf3d769"
+    },
+    {
+      "name": "local-phlow-patterns",
+      "path": "skills/local-phlow-patterns",
+      "content_digest": "sha256:0e2502809855707aae06bf4cd2e9b7c9f9bda71852b9f63f503e5a2c96d2fd8a"
+    },
+    {
+      "name": "local-pixel-post-chain",
+      "path": "skills/local-pixel-post-chain",
+      "content_digest": "sha256:9966a8a2a13e88ac0b0c3272ca35fc404b582455e64a4c80c156dcae0ea867d6"
+    },
+    {
+      "name": "local-pixelcore-animation",
+      "path": "skills/local-pixelcore-animation",
+      "content_digest": "sha256:4fc71917e421f196a86faf8d636d49a1494c5e802b022a5ead79992d86c0b2a7"
+    },
+    {
+      "name": "local-pixelfx",
+      "path": "skills/local-pixelfx",
+      "content_digest": "sha256:d93eea6cee5f9900c4ac859ce4988421ae4b3a7bc0babb67cdf285661da85cc1"
+    },
+    {
+      "name": "local-place-discovery",
+      "path": "skills/local-place-discovery",
+      "content_digest": "sha256:e8a78ef30f8fccf72cdb020f9728fab331085da5e2b4ded0925c746869e0944c"
+    },
+    {
+      "name": "local-poem",
+      "path": "skills/local-poem",
+      "content_digest": "sha256:3468ae3807f586bbbe5e0b484f720978ff946c5f192b0e5ca8fd60af3f86e616"
+    },
+    {
+      "name": "local-polar-landscape",
+      "path": "skills/local-polar-landscape",
+      "content_digest": "sha256:844ec20c5a9b3c0d3aa44ce91b3e55b9b76cfcc938d804f54cc810dfd2b4e626"
+    },
+    {
+      "name": "local-polyhaven-sourcing",
+      "path": "skills/local-polyhaven-sourcing",
+      "content_digest": "sha256:95633683bbf840fb5a40d5debda91003a28c302bd71d9b8cce57d0c831437956"
+    },
+    {
+      "name": "local-pose-grid-builder",
+      "path": "skills/local-pose-grid-builder",
+      "content_digest": "sha256:88cb56ca5b26863add62f945b27a477a992f64d2391cb052949fcf1c7dfce011"
+    },
+    {
+      "name": "local-postgres-operations",
+      "path": "skills/local-postgres-operations",
+      "content_digest": "sha256:a51579e64e50ec7be17233d296910f886f4beb6bb4997d94247f3f844dd4549b"
+    },
+    {
+      "name": "local-pratique",
+      "path": "skills/local-pratique",
+      "content_digest": "sha256:189610e85776718df33d161cf5fbcae9e2ff4bd773ad6929af4ddc0674c227c8"
+    },
+    {
+      "name": "local-primo-dispatch",
+      "path": "skills/local-primo-dispatch",
+      "content_digest": "sha256:4e5eb61aff5e1d9bac52847158df3f95961a9bb87e1473b45ea7c95c81ec41ae"
+    },
+    {
+      "name": "local-public-apis-leads",
+      "path": "skills/local-public-apis-leads",
+      "content_digest": "sha256:eda0cbae7a792d870c53089a67a30d84390af5fd9894a8e81dbbef7edf41ebf9"
+    },
+    {
+      "name": "local-python-package-release",
+      "path": "skills/local-python-package-release",
+      "content_digest": "sha256:46f6c830c34222eec589cad5355b580b5edb724d5943f2aec33f0297bf30c9af"
+    },
+    {
+      "name": "local-python-to-rust-porting",
+      "path": "skills/local-python-to-rust-porting",
+      "content_digest": "sha256:cc1ded29f95fe7450b1ae11b6fdf8b6efe560088062d1fd6f77520483e2100b0"
+    },
+    {
+      "name": "local-qonfig",
+      "path": "skills/local-qonfig",
+      "content_digest": "sha256:7b53266d5a72ce9d360abe1ab3871e7f426b55d585dd9170a2c40656754f0c5c"
+    },
+    {
+      "name": "local-qxet",
+      "path": "skills/local-qxet",
+      "content_digest": "sha256:b08afbb97127ba13ad4cfbdd272c0b23b87ef419459e8a5d460292e2ec8becd6"
+    },
+    {
+      "name": "local-ratatui",
+      "path": "skills/local-ratatui",
+      "content_digest": "sha256:f40576704e4666d30d2f3cb11226fb1e3e6f22ce03b5b0c4a23e004cb357bf9c"
+    },
+    {
+      "name": "local-re-cleanroom",
+      "path": "skills/local-re-cleanroom",
+      "content_digest": "sha256:85f524856ac88d3af697e8e266f9dcfcc90da6da9442e670cbf53094d93cf5a4"
+    },
+    {
+      "name": "local-re-evidence-labels",
+      "path": "skills/local-re-evidence-labels",
+      "content_digest": "sha256:472e10e9f275f85ea7e154b906fa09fc6b97bff7fb0e4ee007a4049a9adc6651"
+    },
+    {
+      "name": "local-re-pipeline",
+      "path": "skills/local-re-pipeline",
+      "content_digest": "sha256:5a8f72b102672fc934198226f747260c6955d2ea9a547cd8074e589a40598270"
+    },
+    {
+      "name": "local-re-verify-tiers",
+      "path": "skills/local-re-verify-tiers",
+      "content_digest": "sha256:04e7a39520785575ce1067f9e17fd2042c1cd8d609fd9cd506ceaf25591bbffa"
+    },
+    {
+      "name": "local-readme-media-refresh",
+      "path": "skills/local-readme-media-refresh",
+      "content_digest": "sha256:8d3d2f9f0a52c54dd0108a203ff8ca1f318966259360b9a0644cde43858a4ed2"
+    },
+    {
+      "name": "local-readonly-db-role",
+      "path": "skills/local-readonly-db-role",
+      "content_digest": "sha256:dc717c54319e8d1ae3da02aadd6bd6a5fde1418ee214cc153066c016bac500fc"
+    },
+    {
+      "name": "local-receiving-code-review",
+      "path": "skills/local-receiving-code-review",
+      "content_digest": "sha256:da3cc8de9c38fb75e131cefdadd3394191e55a1f9bc8ee10c05581b64a94f306"
+    },
+    {
+      "name": "local-relm4",
+      "path": "skills/local-relm4",
+      "content_digest": "sha256:4d856e81456d436f98ae90a70a0a03bd12efdc33c4469ba7743653959df383f5"
+    },
+    {
+      "name": "local-remember-products",
+      "path": "skills/local-remember-products",
+      "content_digest": "sha256:d9fe8581a882ee08b228683e32d16323ee6d0cd1e096d1684d1d1f38d57c6921"
+    },
+    {
+      "name": "local-repo-standard",
+      "path": "skills/local-repo-standard",
+      "content_digest": "sha256:b83d1ec1f6e25030d165917ba918d42f5831125e01bae08e0162f3ede9a8f484"
+    },
+    {
+      "name": "local-restaurant-reservations",
+      "path": "skills/local-restaurant-reservations",
+      "content_digest": "sha256:138e7ea2405f70528104d617b4a09d5e1795da516a4f6c0f9bf63e8f29d2fcf3"
+    },
+    {
+      "name": "local-review-ui-motion",
+      "path": "skills/local-review-ui-motion",
+      "content_digest": "sha256:35141b2d23e4ea0b5bb3691b6d00de2084923264467d4dd9fa4926267ef0bcc8"
+    },
+    {
+      "name": "local-rocket",
+      "path": "skills/local-rocket",
+      "content_digest": "sha256:dbd269ed77f24eda3a7240bbc5b6aa2a18a9b4142370115b396285add633628d"
+    },
+    {
+      "name": "local-rose",
+      "path": "skills/local-rose",
+      "content_digest": "sha256:0d01aa0ca7e8c01f630f7f8051ffbfb4dd6061cef747ea7d4ec3d53fa86c9713"
+    },
+    {
+      "name": "local-rose-nvim",
+      "path": "skills/local-rose-nvim",
+      "content_digest": "sha256:c704aefd7a81167725605c89bb021e9d07402c3b61e4abb8e03681c35745bf62"
+    },
+    {
+      "name": "local-rotoscope-route",
+      "path": "skills/local-rotoscope-route",
+      "content_digest": "sha256:cec5b634b98db390962b30eae940feb074b76322062f1f36aa9c00ff5ebec42f"
+    },
+    {
+      "name": "local-router-fingerprint",
+      "path": "skills/local-router-fingerprint",
+      "content_digest": "sha256:b0bfe97e9c175ee6e4a7a5540481c0b1ffeea0b408c393829f2f09fb39e72d19"
+    },
+    {
+      "name": "local-rtic",
+      "path": "skills/local-rtic",
+      "content_digest": "sha256:fbb7d15e29fbcf6a112fad402883e62a900d95bb9a9ee67a862b3ae62e223e13"
+    },
+    {
+      "name": "local-rust-outbound-http",
+      "path": "skills/local-rust-outbound-http",
+      "content_digest": "sha256:1f2e6a5322fe79bd419ede916acc27f63e5aebf795a4b7a95822216f625dac24"
+    },
+    {
+      "name": "local-rust-public-api",
+      "path": "skills/local-rust-public-api",
+      "content_digest": "sha256:91a35d446c6c4832e83937fc37367be2302b4034191423e0ef55b946457dd05a"
+    },
+    {
+      "name": "local-salvo",
+      "path": "skills/local-salvo",
+      "content_digest": "sha256:8e071ab51d4784303911eb614aed2676dcaed85cc789c499db16969590fd1ef4"
+    },
+    {
+      "name": "local-sam3rs",
+      "path": "skills/local-sam3rs",
+      "content_digest": "sha256:386967be1c5bff59e94d2ad88c1c9460a3644fa52524cbdf49f46bf666526e8f"
+    },
+    {
+      "name": "local-scan-wrap",
+      "path": "skills/local-scan-wrap",
+      "content_digest": "sha256:c397dc2ff35d0605b098580368918f089ddccdacbb09f196b791e5878d9b5b77"
+    },
+    {
+      "name": "local-scenario-animation-workflows",
+      "path": "skills/local-scenario-animation-workflows",
+      "content_digest": "sha256:00b21dcf4a29de0a1b40dc8527aae0f34f547e4109637b997bea5c8de3741175"
+    },
+    {
+      "name": "local-scheduling",
+      "path": "skills/local-scheduling",
+      "content_digest": "sha256:5a37399224d117e63fff1aea62531da26c8804287503b4c4bd9472f4b54fb1d5"
+    },
+    {
+      "name": "local-screen-contract",
+      "path": "skills/local-screen-contract",
+      "content_digest": "sha256:6ac48ec70e2781e476b90d197a25ebd34a33a188af4b6068fded0ad2d6ef0680"
+    },
+    {
+      "name": "local-sculpt-first",
+      "path": "skills/local-sculpt-first",
+      "content_digest": "sha256:ed13da1039867dac59a4c341f2847f0abd6da0c1e81dcb240d7e094cbd5cd88d"
+    },
+    {
+      "name": "local-seahawk",
+      "path": "skills/local-seahawk",
+      "content_digest": "sha256:d322dc2d6f94b5b56a15e239d08c4383308f3559c8f86719b0065d23da91fab3"
+    },
+    {
+      "name": "local-section-tour-animation",
+      "path": "skills/local-section-tour-animation",
+      "content_digest": "sha256:e2c4e5210e7909f88620b544273774d1a10740354bf6db2c04faaf90dc2b6609"
+    },
+    {
+      "name": "local-sector-overlays",
+      "path": "skills/local-sector-overlays",
+      "content_digest": "sha256:5dfb8f570cfc3539d5a65b95d8740d5024fad1f934e426c00881b493795f9aa5"
+    },
+    {
+      "name": "local-secure-cargo-manifest",
+      "path": "skills/local-secure-cargo-manifest",
+      "content_digest": "sha256:c1a0d7af602342f7462b03f5d00fab89360a3c560712cf86d2374eac9f32fbcc"
+    },
+    {
+      "name": "local-self-awareness",
+      "path": "skills/local-self-awareness",
+      "content_digest": "sha256:a2be936137c2c825254405e42cb4fbb4b8f620bbc112222de88da97b9e3d576c"
+    },
+    {
+      "name": "local-semantic-search",
+      "path": "skills/local-semantic-search",
+      "content_digest": "sha256:aae216e1ba0337a3e3ceae38e49dcb4698f48c9b0759ad75b4bf82514775b564"
+    },
+    {
+      "name": "local-serve-preflight",
+      "path": "skills/local-serve-preflight",
+      "content_digest": "sha256:2368b01d2981cc18b7236dfa9fe074754f6ff9e5655a3e41ce18c143ed1a658b"
+    },
+    {
+      "name": "local-sf-code-analyzer",
+      "path": "skills/local-sf-code-analyzer",
+      "content_digest": "sha256:b2f3451ffeb44d5023791ecd79c07b6e53e619d29d62d35b339de3e75eed4089"
+    },
+    {
+      "name": "local-sf-mcp",
+      "path": "skills/local-sf-mcp",
+      "content_digest": "sha256:aa395ed91455b87d6b10b270b7f50a69fc04d72ff893e64e7c5d9fdb7d4cd3ae"
+    },
+    {
+      "name": "local-sf-org-workflows",
+      "path": "skills/local-sf-org-workflows",
+      "content_digest": "sha256:f311aa729c1b987a0cabf4eb846f9193a920b66a39d7e1c33a3de12ce8f59f3c"
+    },
+    {
+      "name": "local-shopping",
+      "path": "skills/local-shopping",
+      "content_digest": "sha256:a8e5faa5dd7203d68f6fcae1db4d6ff29c287388e9296a3cc0ad7aed3f531d13"
+    },
+    {
+      "name": "local-signal-from-expert",
+      "path": "skills/local-signal-from-expert",
+      "content_digest": "sha256:6eac4f2c24df44434aa5c8baf3ddb5af710c421d459d40b9709972a209afc997"
+    },
+    {
+      "name": "local-signet",
+      "path": "skills/local-signet",
+      "content_digest": "sha256:bec46dba28aa008da66b85fb483853df93280d933f5ccae8152895dea25ab937"
+    },
+    {
+      "name": "local-skill-card-generator",
+      "path": "skills/local-skill-card-generator",
+      "content_digest": "sha256:fdead3cd7a9b6dd1daffeaf79dd89ef809c2d52989ea33b8be20c43a9f077bf4"
+    },
+    {
+      "name": "local-skill-content-audit",
+      "path": "skills/local-skill-content-audit",
+      "content_digest": "sha256:842ff75d2a284ea532a6739e41afdf1d2e23d0696ee9a2322f89cd4f05a938e4"
+    },
+    {
+      "name": "local-skill-search",
+      "path": "skills/local-skill-search",
+      "content_digest": "sha256:5e843fdf0039c8a47342fe83af811c20bd1dd73528de33f6efcc4b930ed78fef"
+    },
+    {
+      "name": "local-skill-trust",
+      "path": "skills/local-skill-trust",
+      "content_digest": "sha256:8a92c6c0c4a4c0db5cdaf2350dcd7f65f9647a272208cc5a9b18096c5631f961"
+    },
+    {
+      "name": "local-skillevaluator",
+      "path": "skills/local-skillevaluator",
+      "content_digest": "sha256:7404e898c85b254bc622779db368395c7c4a42952d778d9cff1becfc31349179"
+    },
+    {
+      "name": "local-slint",
+      "path": "skills/local-slint",
+      "content_digest": "sha256:ee215087eebac7b1599e320a6644fb3a32bfb40294b6d95455de635c6ca0929f"
+    },
+    {
+      "name": "local-slipway",
+      "path": "skills/local-slipway",
+      "content_digest": "sha256:b19ccb2dfdcaa62003ee242b14ca54cf49436a697d883c4d1b6a3c9bc71e5232"
+    },
+    {
+      "name": "local-smb-product-shots",
+      "path": "skills/local-smb-product-shots",
+      "content_digest": "sha256:1a45b31be3c11d1a7f864a405d832252cfcaa6cebec5f63ce680f9af675b2133"
+    },
+    {
+      "name": "local-social-content-performance",
+      "path": "skills/local-social-content-performance",
+      "content_digest": "sha256:da0df76ee1a3e6bb7e29b10c154682aa6fa898ae8e2792ab73794c409af9d944"
+    },
+    {
+      "name": "local-social-publishing",
+      "path": "skills/local-social-publishing",
+      "content_digest": "sha256:c451df2d953275194961d0946dfa8d08f1a88b0f75a4e4f3c1ba2e2d4f845629"
+    },
+    {
+      "name": "local-source-mdl-rung",
+      "path": "skills/local-source-mdl-rung",
+      "content_digest": "sha256:6336bcc1676459bab03254bde6a7718da63e0d864231feceaf188c33084aae59"
+    },
+    {
+      "name": "local-spina",
+      "path": "skills/local-spina",
+      "content_digest": "sha256:8c367f86cd40d859c22b598996e250792f5aa3f0a434e3b238decb610178dc81"
+    },
+    {
+      "name": "local-spoken-audio",
+      "path": "skills/local-spoken-audio",
+      "content_digest": "sha256:115379a3243e65ba19b5f00bc69de18b47e5b210bd1d3a62fef48aaa0ee4b180"
+    },
+    {
+      "name": "local-spring-gesture-physics",
+      "path": "skills/local-spring-gesture-physics",
+      "content_digest": "sha256:4a68877e85abc6cb2a046f446fb2b1716ea8c860f6fc99814abeef1c01332afe"
+    },
+    {
+      "name": "local-springs-authoring",
+      "path": "skills/local-springs-authoring",
+      "content_digest": "sha256:2b9ffcdec95b39c549a7d60d7c987801d8139b1c507dd6bbed82dc9246a2ea77"
+    },
+    {
+      "name": "local-sprite-acting",
+      "path": "skills/local-sprite-acting",
+      "content_digest": "sha256:2b1961a00c5cf71c1709d40d1eb7f43d88cfe6368691db31b8c89dcdc41549bb"
+    },
+    {
+      "name": "local-store-operations",
+      "path": "skills/local-store-operations",
+      "content_digest": "sha256:3ee453d7d2b45151e1212a72df85dbc4fd58d911ff775b2c46561a5a8a721554"
+    },
+    {
+      "name": "local-strict-clippy-burndown",
+      "path": "skills/local-strict-clippy-burndown",
+      "content_digest": "sha256:95c26cd3c8eb88863fbe13585023ea908dcb5a32e7ce530ce95129cee72754ca"
+    },
+    {
+      "name": "local-studio-brainstorm",
+      "path": "skills/local-studio-brainstorm",
+      "content_digest": "sha256:776e6bbe69abfd6f31dc92211ce90b66f203246db56d9b6ffeed2df797e31a18"
+    },
+    {
+      "name": "local-studio-create-epics",
+      "path": "skills/local-studio-create-epics",
+      "content_digest": "sha256:20b567fc02b077ff02f541a72138330966a5827946c59767c8c6ea3f556e8020"
+    },
+    {
+      "name": "local-studio-create-stories",
+      "path": "skills/local-studio-create-stories",
+      "content_digest": "sha256:e9e37fac601e13f8ec288fa7b4df92d6e782121f44f7105a373cb52e6478bb80"
+    },
+    {
+      "name": "local-studio-design-system",
+      "path": "skills/local-studio-design-system",
+      "content_digest": "sha256:8e4ae8f2846d928825a02884e5feac42cb00774c0728b8cca390f2cff37ecaab"
+    },
+    {
+      "name": "local-studio-dev-story",
+      "path": "skills/local-studio-dev-story",
+      "content_digest": "sha256:73ebbee67918cfd23230b18aa42182066b82efbe5457f347f70c4834b7a3ef88"
+    },
+    {
+      "name": "local-studio-gate-check",
+      "path": "skills/local-studio-gate-check",
+      "content_digest": "sha256:174f2b093c0f0dc563c96eed974485d42dc3cb5f16bf653b940997f5cfe72bed"
+    },
+    {
+      "name": "local-studio-playtest-report",
+      "path": "skills/local-studio-playtest-report",
+      "content_digest": "sha256:afa2bde0ddb967828d0c983ae43f0370e60070992327d25783f11329a7bbdabb"
+    },
+    {
+      "name": "local-studio-start",
+      "path": "skills/local-studio-start",
+      "content_digest": "sha256:60be59eb9a1fc54cbce5dfa4ba46db5ec8aa65d2b09dce9a0db6f6e74172ecfa"
+    },
+    {
+      "name": "local-studio-story-done",
+      "path": "skills/local-studio-story-done",
+      "content_digest": "sha256:f665b811f79624ce3df60d6e1c951339c71b0088909a9981c93f9eeb8b65f052"
+    },
+    {
+      "name": "local-style-recipes",
+      "path": "skills/local-style-recipes",
+      "content_digest": "sha256:6076cdd2c22f3bc268613e148fd17ef62b39a952be946153cbe18127df5b2e30"
+    },
+    {
+      "name": "local-sycamore",
+      "path": "skills/local-sycamore",
+      "content_digest": "sha256:a163d267f2a48ab7a21a643c18438c311e2854d0937d2926d77c05f7d55acefd"
+    },
+    {
+      "name": "local-tackle",
+      "path": "skills/local-tackle",
+      "content_digest": "sha256:f473ad4205ab5bcf83cbdf46655ded05f56f34f078590b32c7416a5184b0bc0b"
+    },
+    {
+      "name": "local-tao-artifacts",
+      "path": "skills/local-tao-artifacts",
+      "content_digest": "sha256:5d9fd59ad653ffcccf150aa8e35b0badbc2c557b1d1922ed2202c8c73054b7c4"
+    },
+    {
+      "name": "local-tao-finetune-huggingface-model",
+      "path": "skills/local-tao-finetune-huggingface-model",
+      "content_digest": "sha256:07b4468d60844e4b947d69d52394701696283795dd64484eff3aaa40cdd4a319"
+    },
+    {
+      "name": "local-tao-launch-workflow",
+      "path": "skills/local-tao-launch-workflow",
+      "content_digest": "sha256:56a56bfa456ad09486e65423bb6aec1b37c539b42fcbcc922cbdc4f5f2116744"
+    },
+    {
+      "name": "local-tao-run-on-virtualenv",
+      "path": "skills/local-tao-run-on-virtualenv",
+      "content_digest": "sha256:62185db1325ab0f7a2b6148bf48369be493720402e93a6e8df49b37b3482b4fb"
+    },
+    {
+      "name": "local-tao-token-efficient-execution",
+      "path": "skills/local-tao-token-efficient-execution",
+      "content_digest": "sha256:18f1656c90a9d1f99419c106febf1df316351696d8e8afa855158bd4590fe0d7"
+    },
+    {
+      "name": "local-tao-validate-dataset-format",
+      "path": "skills/local-tao-validate-dataset-format",
+      "content_digest": "sha256:d589918b0822be80a20dfa16813f9fc7901a3394d4bddf8e91e4b8703650e8bd"
+    },
+    {
+      "name": "local-tao-validate-recipe-transfer",
+      "path": "skills/local-tao-validate-recipe-transfer",
+      "content_digest": "sha256:2782259c0aab47465b3a1ea0c0f246861e8a863986519ef886eb7e12843177c7"
+    },
+    {
+      "name": "local-task-management",
+      "path": "skills/local-task-management",
+      "content_digest": "sha256:c00f7adf031abb67ff6fcf831546a17e1e560b2f779ac0cef36476e57f58573e"
+    },
+    {
+      "name": "local-tauri",
+      "path": "skills/local-tauri",
+      "content_digest": "sha256:fabe9f40e6b19d06231a06f4721aa8a128641a92cf9d9304b7233f357a8a7a38"
+    },
+    {
+      "name": "local-teach",
+      "path": "skills/local-teach",
+      "content_digest": "sha256:7d149f98a075a7d4360403ae7f183616e62e753049c14e93a3bb3fc21b4a36b4"
+    },
+    {
+      "name": "local-theodolite",
+      "path": "skills/local-theodolite",
+      "content_digest": "sha256:9e6c262e111c82a2e1b740dd823f92b0802f8512ba1568507dfdf6787608df96"
+    },
+    {
+      "name": "local-threejs-game-pack",
+      "path": "skills/local-threejs-game-pack",
+      "content_digest": "sha256:682cdfadf18eb41440f04e5bcea00ed4a7d8eb14c8a29789d760ea2bf2bb9d68"
+    },
+    {
+      "name": "local-tiger-style-apex",
+      "path": "skills/local-tiger-style-apex",
+      "content_digest": "sha256:0ed7baad3aed3538e0336c3d45fa376db69d691595e4f17fd1ea8dca52479fa9"
+    },
+    {
+      "name": "local-tiger-style-aseprite",
+      "path": "skills/local-tiger-style-aseprite",
+      "content_digest": "sha256:32250b41be50a38ea30c9825d6cd2117561de573fa0e563eff34746ed92f97f1"
+    },
+    {
+      "name": "local-tiger-style-astro",
+      "path": "skills/local-tiger-style-astro",
+      "content_digest": "sha256:a8ae212a46184686f13af9f4524b920d90a033d35a3b833175d49cf36e2e9cf1"
+    },
+    {
+      "name": "local-tiger-style-awk",
+      "path": "skills/local-tiger-style-awk",
+      "content_digest": "sha256:24b65c6256a7276d8e63a18006501d96a4e156179eb2274bc2519a75d9c34bf6"
+    },
+    {
+      "name": "local-tiger-style-bash",
+      "path": "skills/local-tiger-style-bash",
+      "content_digest": "sha256:b1b959530edb191ad755ac65e27ccae59fcd1f47747fba9ecb8bf963a3d0007e"
+    },
+    {
+      "name": "local-tiger-style-blender",
+      "path": "skills/local-tiger-style-blender",
+      "content_digest": "sha256:37aac6057136d5d5bd2e153f447a06d5041e6e87fd563c21f0aa475a2c94e62d"
+    },
+    {
+      "name": "local-tiger-style-c",
+      "path": "skills/local-tiger-style-c",
+      "content_digest": "sha256:4611a122ea899ee2bdc2a1ad624a282d2181700e705a3fdc7542391375c912c0"
+    },
+    {
+      "name": "local-tiger-style-cmake",
+      "path": "skills/local-tiger-style-cmake",
+      "content_digest": "sha256:6680af77aeeacf9f0ed8fb96a25c8046e0f2fa505a15c50b8471269a1a5e3b71"
+    },
+    {
+      "name": "local-tiger-style-cpp",
+      "path": "skills/local-tiger-style-cpp",
+      "content_digest": "sha256:e0680cc0f89dca8e1eb70f6d8d32e803ff5525fb544793bef6b469f2423f36d5"
+    },
+    {
+      "name": "local-tiger-style-csharp",
+      "path": "skills/local-tiger-style-csharp",
+      "content_digest": "sha256:32b46ff856f611d5861a6c5bd68d48b07248d208b56f7b760ab0824e1aea5eef"
+    },
+    {
+      "name": "local-tiger-style-css",
+      "path": "skills/local-tiger-style-css",
+      "content_digest": "sha256:de8ad5d27f765a36a29cf7b9a69c756e25deaefa6ce8ecb4fe848d54e548225e"
+    },
+    {
+      "name": "local-tiger-style-cuda",
+      "path": "skills/local-tiger-style-cuda",
+      "content_digest": "sha256:b678f02495136302ae9b68ec83971947f5fdac4643dd4d57854aaa4b74939f0a"
+    },
+    {
+      "name": "local-tiger-style-d",
+      "path": "skills/local-tiger-style-d",
+      "content_digest": "sha256:8f26a42e427b79ea12f0142d056ebb8987b9d43727633eb4b599b2dced9afc5c"
+    },
+    {
+      "name": "local-tiger-style-dockerfile",
+      "path": "skills/local-tiger-style-dockerfile",
+      "content_digest": "sha256:016439dac0ac79250ac87ea8afc2be5ac2452629b84fd863891f296c71233e83"
+    },
+    {
+      "name": "local-tiger-style-elixir",
+      "path": "skills/local-tiger-style-elixir",
+      "content_digest": "sha256:28e1d8da52a94972c9f89cd45a591e9061972c1d718f5eb3053abd2cf9fc8cb9"
+    },
+    {
+      "name": "local-tiger-style-ffmpeg",
+      "path": "skills/local-tiger-style-ffmpeg",
+      "content_digest": "sha256:1d5638c9159664f598c0f042b5b5d81e8cc89594db293d2d52b4ea8235a19b83"
+    },
+    {
+      "name": "local-tiger-style-fish",
+      "path": "skills/local-tiger-style-fish",
+      "content_digest": "sha256:2c79756fd2d27bcdffcef74a4021ff704bbf898bf8e85bf083e8a28a2e2ab9fd"
+    },
+    {
+      "name": "local-tiger-style-gdscript",
+      "path": "skills/local-tiger-style-gdscript",
+      "content_digest": "sha256:5e04b341e4f2146fcef5b88ae5152387ce7a645e126bea0dd282fdf0ad1964aa"
+    },
+    {
+      "name": "local-tiger-style-glsl",
+      "path": "skills/local-tiger-style-glsl",
+      "content_digest": "sha256:1eecca1e3bc426c873fddba94d55ddc29a70e3206c049817844abf820ce3e375"
+    },
+    {
+      "name": "local-tiger-style-go",
+      "path": "skills/local-tiger-style-go",
+      "content_digest": "sha256:ef640a627ca78069b1dfcae590c09f6e44034871d474bc8a3f11d8a1a3b5c9ac"
+    },
+    {
+      "name": "local-tiger-style-godot",
+      "path": "skills/local-tiger-style-godot",
+      "content_digest": "sha256:a0b6c0b59e2307fb5361b3b3924ccccfe3c43bb3848377ad49aa6d06be9021fa"
+    },
+    {
+      "name": "local-tiger-style-graphql",
+      "path": "skills/local-tiger-style-graphql",
+      "content_digest": "sha256:772dd004cce74c58eea892550208531f5376cace57d20c744af32fc811c12b29"
+    },
+    {
+      "name": "local-tiger-style-groovy",
+      "path": "skills/local-tiger-style-groovy",
+      "content_digest": "sha256:6cd6f2666f896861db06e949d6cf2f37060f17ea81585c3ea1b7a54f9083e1ac"
+    },
+    {
+      "name": "local-tiger-style-hcl",
+      "path": "skills/local-tiger-style-hcl",
+      "content_digest": "sha256:75550c3631d9649bf7ed506125364907a66c07ff499b4419e15ad964b0c11bf7"
+    },
+    {
+      "name": "local-tiger-style-hlsl",
+      "path": "skills/local-tiger-style-hlsl",
+      "content_digest": "sha256:6d1118d652dba9dc20ad2345fb1d02eebdc81362a8682932f26a01ae050fc09b"
+    },
+    {
+      "name": "local-tiger-style-html",
+      "path": "skills/local-tiger-style-html",
+      "content_digest": "sha256:073c21adf9f20693551ce29049ec5a6db382f6b51f85410dd8fc2232bdfa53b3"
+    },
+    {
+      "name": "local-tiger-style-java",
+      "path": "skills/local-tiger-style-java",
+      "content_digest": "sha256:38a11ba18a822f384fac4521936fa41816723b5e6dae9b29fe3c4b2ad77cb189"
+    },
+    {
+      "name": "local-tiger-style-json",
+      "path": "skills/local-tiger-style-json",
+      "content_digest": "sha256:af3c19e854ebae662124640055b1e118e42db93ed7506d004dacaaf9400ca421"
+    },
+    {
+      "name": "local-tiger-style-julia",
+      "path": "skills/local-tiger-style-julia",
+      "content_digest": "sha256:63f4ac63af7b660c956a0b9cbe9bac9220804a3a89571d1274545545858f934a"
+    },
+    {
+      "name": "local-tiger-style-just",
+      "path": "skills/local-tiger-style-just",
+      "content_digest": "sha256:fcf4eea7697381baef8bd582d0d906fc333d8ba725b5223d2f40adf285ee548f"
+    },
+    {
+      "name": "local-tiger-style-kotlin",
+      "path": "skills/local-tiger-style-kotlin",
+      "content_digest": "sha256:8f7f1698cebd18d085e7001222924c026e3cd97fb9d6194c2ba626ed5fb11048"
+    },
+    {
+      "name": "local-tiger-style-lua",
+      "path": "skills/local-tiger-style-lua",
+      "content_digest": "sha256:252f244a4e8b89543394b431193a906fa09ca85355d24530f4c2028b0719fcd5"
+    },
+    {
+      "name": "local-tiger-style-maintenance",
+      "path": "skills/local-tiger-style-maintenance",
+      "content_digest": "sha256:daa3cba03b82e3b903e1281d61210ed520757cb7a411dbaa7a6373f3678032ba"
+    },
+    {
+      "name": "local-tiger-style-mcp",
+      "path": "skills/local-tiger-style-mcp",
+      "content_digest": "sha256:63c590255526d8b21152dbeb9281959c3e461ebda50d5e510fa67b6a955eb531"
+    },
+    {
+      "name": "local-tiger-style-mdx",
+      "path": "skills/local-tiger-style-mdx",
+      "content_digest": "sha256:5bf239a0defa262ea2b33b9aca6c05ba2722cd36154955da9f17b1ea429cf56f"
+    },
+    {
+      "name": "local-tiger-style-mojo",
+      "path": "skills/local-tiger-style-mojo",
+      "content_digest": "sha256:16f4e382463fd50528cad1a36ea75a3f5499ae5f7f250ac0a0bd07518e9c525e"
+    },
+    {
+      "name": "local-tiger-style-nginx",
+      "path": "skills/local-tiger-style-nginx",
+      "content_digest": "sha256:81fad51a25fbba73789f9476ee8e96bb3e3a0f0810ccff2d240cce2c84ba21a0"
+    },
+    {
+      "name": "local-tiger-style-nix",
+      "path": "skills/local-tiger-style-nix",
+      "content_digest": "sha256:89414d264784abe82203e18dceb68fe2d1f35a234d52cd1cf1bf83164cb71560"
+    },
+    {
+      "name": "local-tiger-style-odin",
+      "path": "skills/local-tiger-style-odin",
+      "content_digest": "sha256:56257cbd5333b8cd154fe698d75389009e6fd000efc26b7292afa2dec4e342c3"
+    },
+    {
+      "name": "local-tiger-style-opengl",
+      "path": "skills/local-tiger-style-opengl",
+      "content_digest": "sha256:cf4f7ee3d688ee74e9cd6e23c6507f4c20f6dcab1c280f64b9ee4f9b4c87a586"
+    },
+    {
+      "name": "local-tiger-style-php",
+      "path": "skills/local-tiger-style-php",
+      "content_digest": "sha256:edde567d28a4e6bcfa1194125b95c80c61f80e037bcf691f1f179c4052441441"
+    },
+    {
+      "name": "local-tiger-style-powershell",
+      "path": "skills/local-tiger-style-powershell",
+      "content_digest": "sha256:eeb7cb5620ccf1d51d99a2ff03ea1bd02265bb2016185d9f2251b5f47379a6eb"
+    },
+    {
+      "name": "local-tiger-style-proto",
+      "path": "skills/local-tiger-style-proto",
+      "content_digest": "sha256:ad6793b9dd8f2075f14a1ea00dd52ce957bab5c1db00c0ab770bb9a49a5fe214"
+    },
+    {
+      "name": "local-tiger-style-python",
+      "path": "skills/local-tiger-style-python",
+      "content_digest": "sha256:885f15696f7280951f82a6398a75d0cf9ff962c031fdf995aedc3b756ce58fa8"
+    },
+    {
+      "name": "local-tiger-style-r",
+      "path": "skills/local-tiger-style-r",
+      "content_digest": "sha256:4fb0ab6320e66969d1f39d360335a1c381a47afc38c1e2fab4107e764579f394"
+    },
+    {
+      "name": "local-tiger-style-rego",
+      "path": "skills/local-tiger-style-rego",
+      "content_digest": "sha256:a86802099fe6c0dbbd6c9dce04526665c674a59a1d346d82d73cf07d202fc71f"
+    },
+    {
+      "name": "local-tiger-style-ron",
+      "path": "skills/local-tiger-style-ron",
+      "content_digest": "sha256:5cd97676398c1c0704ee04a2c00dbd9b24b57bbbd51c5ad0bb0928db63d5776c"
+    },
+    {
+      "name": "local-tiger-style-ruby",
+      "path": "skills/local-tiger-style-ruby",
+      "content_digest": "sha256:8545305e2edc72dbefb0ead8533f705bf3895c53174aa808da8f257c7ec6c050"
+    },
+    {
+      "name": "local-tiger-style-rust",
+      "path": "skills/local-tiger-style-rust",
+      "content_digest": "sha256:a9ce04cd0538b42e6202ff671565bf1921f6dc18ca903b010d52ca0ee95a2eef"
+    },
+    {
+      "name": "local-tiger-style-scala",
+      "path": "skills/local-tiger-style-scala",
+      "content_digest": "sha256:70695dedf103f7121e37b9e46f0a587becb642a7fa50fec776dfa9530aa01ea7"
+    },
+    {
+      "name": "local-tiger-style-slang",
+      "path": "skills/local-tiger-style-slang",
+      "content_digest": "sha256:a65be56153091128a4ee7f52a8f30118518941a17d2c41151bc869ab0167e08d"
+    },
+    {
+      "name": "local-tiger-style-slint",
+      "path": "skills/local-tiger-style-slint",
+      "content_digest": "sha256:148bf7a067162699515a9f1fa888bbbab10098db6e82ef290c102fb5d9c2e418"
+    },
+    {
+      "name": "local-tiger-style-soql",
+      "path": "skills/local-tiger-style-soql",
+      "content_digest": "sha256:7e646042b53c56ef5fe3d2752c471aa1b697fec319be4501a8ec5ebd6bd6b06c"
+    },
+    {
+      "name": "local-tiger-style-spirv",
+      "path": "skills/local-tiger-style-spirv",
+      "content_digest": "sha256:e204e6c163c947c588d5d494e9837c2441355504099f95cd396f045f001d51d8"
+    },
+    {
+      "name": "local-tiger-style-sql",
+      "path": "skills/local-tiger-style-sql",
+      "content_digest": "sha256:fd2ef77dba13deb4281a74787510a7278ae12895db4b04b5920d8715d1b6b21c"
+    },
+    {
+      "name": "local-tiger-style-starlark",
+      "path": "skills/local-tiger-style-starlark",
+      "content_digest": "sha256:99c0f37742b7db885ae8154e45a3061efd9e6cb51cff6b72710aeab5df0f3d9e"
+    },
+    {
+      "name": "local-tiger-style-swift",
+      "path": "skills/local-tiger-style-swift",
+      "content_digest": "sha256:3d30d9cd731a5aa14a04675e5891d1cdf634839ce30fa71fb974afb0d6c6f688"
+    },
+    {
+      "name": "local-tiger-style-systemd",
+      "path": "skills/local-tiger-style-systemd",
+      "content_digest": "sha256:db80a131e95401762ba2cea7f15b196beea276486164441d842ef0922d85065c"
+    },
+    {
+      "name": "local-tiger-style-terraform",
+      "path": "skills/local-tiger-style-terraform",
+      "content_digest": "sha256:3295aabbd00a6e74884ca8bc10aa2e5a75037faeac89e399df3b31bc9ca2a287"
+    },
+    {
+      "name": "local-tiger-style-toml",
+      "path": "skills/local-tiger-style-toml",
+      "content_digest": "sha256:1ec861473be334786fbce229dfd031c15371a7174cf485a806ae49422eba99ae"
+    },
+    {
+      "name": "local-tiger-style-triton",
+      "path": "skills/local-tiger-style-triton",
+      "content_digest": "sha256:dbe38179e4aa3d88a6af4fa75ce827e7db4a7ca129c3771453f4025f64023856"
+    },
+    {
+      "name": "local-tiger-style-typescript",
+      "path": "skills/local-tiger-style-typescript",
+      "content_digest": "sha256:3a23d0bfe7645cd69a7ea4cf10e57122b40977b2dc74a0caaef513b45039ace7"
+    },
+    {
+      "name": "local-tiger-style-typst",
+      "path": "skills/local-tiger-style-typst",
+      "content_digest": "sha256:03839de25c2e2ee115d360273768838069033b6a58eb2390b6d051da95a0c804"
+    },
+    {
+      "name": "local-tiger-style-unity",
+      "path": "skills/local-tiger-style-unity",
+      "content_digest": "sha256:f78253f9c79133ca097687577982ffc6515ccf77d71074cb35622e3308ad2bf0"
+    },
+    {
+      "name": "local-tiger-style-unreal",
+      "path": "skills/local-tiger-style-unreal",
+      "content_digest": "sha256:201737ae90fa2e1b1762e8f4cbb1058a9d1cbe1289d0fdcc6aa6f1c2f075aa3f"
+    },
+    {
+      "name": "local-tiger-style-verse",
+      "path": "skills/local-tiger-style-verse",
+      "content_digest": "sha256:dd42ae8984b69e65abede21ac2ea62511e9520a0284f0085d86cf05153fd4d97"
+    },
+    {
+      "name": "local-tiger-style-vim",
+      "path": "skills/local-tiger-style-vim",
+      "content_digest": "sha256:5b2aa4d13f672e7fc8996c17d3794771764519d8a030ab1a39e6d7ff7670f212"
+    },
+    {
+      "name": "local-tiger-style-vimdoc",
+      "path": "skills/local-tiger-style-vimdoc",
+      "content_digest": "sha256:6b7cdb61e41fe3707dae7f1ec9422c5db03b2bba217852a08ef704bfdee3c880"
+    },
+    {
+      "name": "local-tiger-style-visualforce",
+      "path": "skills/local-tiger-style-visualforce",
+      "content_digest": "sha256:6c0f12bd84761b4277e49f881f9e215dee95b6253b775c2fd315466d8d29f84d"
+    },
+    {
+      "name": "local-tiger-style-voxel",
+      "path": "skills/local-tiger-style-voxel",
+      "content_digest": "sha256:b5d61be3e2f6b5e5ef1b4756cc94bbaee63aee88498affe0496953f3006e0039"
+    },
+    {
+      "name": "local-tiger-style-vulkan",
+      "path": "skills/local-tiger-style-vulkan",
+      "content_digest": "sha256:b0ebd71aa66e728f16ee09b7e3bc73ad9bc301a48ddd1ab9bd09b96711a3a224"
+    },
+    {
+      "name": "local-tiger-style-wgsl",
+      "path": "skills/local-tiger-style-wgsl",
+      "content_digest": "sha256:ccd18c5428d7dbed6dc0977579a1928ab344c2ca00dd74873f01bb1d0037ec45"
+    },
+    {
+      "name": "local-tiger-style-yaml",
+      "path": "skills/local-tiger-style-yaml",
+      "content_digest": "sha256:908e79a5e0001b6b7f65af9fcfb5f6c7b36a1b79cd99eb5e2402e2e998e20b3c"
+    },
+    {
+      "name": "local-tiger-style-zig",
+      "path": "skills/local-tiger-style-zig",
+      "content_digest": "sha256:d2c5a1ca123e4d0aad7df1bd8c51520b7088705974eb7bf61788f06890952569"
+    },
+    {
+      "name": "local-timeline-semantics",
+      "path": "skills/local-timeline-semantics",
+      "content_digest": "sha256:8038506f972922835fb2ed84242b44d819e330714632edb3f74146dd356b1aed"
+    },
+    {
+      "name": "local-topology-scan",
+      "path": "skills/local-topology-scan",
+      "content_digest": "sha256:0f3904bc8cc1b96da3beca128563b731b28a83b6582f4bf9ad375d139e3ea49c"
+    },
+    {
+      "name": "local-translation",
+      "path": "skills/local-translation",
+      "content_digest": "sha256:03a7633e49be13ab63aba143f76c8752b0e093b9c3d056277b742128cfeb1557"
+    },
+    {
+      "name": "local-trip-planning",
+      "path": "skills/local-trip-planning",
+      "content_digest": "sha256:8f63c7b57acabd3a5367b54b1eba3dff338bd77356e195367441487f315d7168"
+    },
+    {
+      "name": "local-trip-transport",
+      "path": "skills/local-trip-transport",
+      "content_digest": "sha256:2616deaa7c9dac92b3dd816f154ba61bfefb33336e4a89b0709982dc0b718fe2"
+    },
+    {
+      "name": "local-twilight",
+      "path": "skills/local-twilight",
+      "content_digest": "sha256:5f05333915e205cbea070b72fe7fab4d9e95c793948b89140eb4774f63ee42a9"
+    },
+    {
+      "name": "local-underwater-god-rays",
+      "path": "skills/local-underwater-god-rays",
+      "content_digest": "sha256:5d9cb00ca98e4fa03e6539ef468b3485eb673434a3d81e8326b5897b37c13d93"
+    },
+    {
+      "name": "local-uniffi",
+      "path": "skills/local-uniffi",
+      "content_digest": "sha256:4855ab26a0898b22177f84e88a38359141a36259f4cef6dd55730daa8abdb77b"
+    },
+    {
+      "name": "local-unifi-site-networks",
+      "path": "skills/local-unifi-site-networks",
+      "content_digest": "sha256:cb1ad3edc135210deefa19e7991d4a72ca8673b1331795bee6e629623e29dc24"
+    },
+    {
+      "name": "local-usability-audit",
+      "path": "skills/local-usability-audit",
+      "content_digest": "sha256:584ca03864a0c887c3a8bc37b19c569f8337e00245593b0fb7467fd57f9d68a7"
+    },
+    {
+      "name": "local-verified-move",
+      "path": "skills/local-verified-move",
+      "content_digest": "sha256:4251c9fcef01f0eb2ec0a4654c79470af6985d4c43e5ef48de41d203f9dc97eb"
+    },
+    {
+      "name": "local-verify-current-state",
+      "path": "skills/local-verify-current-state",
+      "content_digest": "sha256:fdf6e53ed7e2761ed279275faad4e7624790aa6dce0c0c12e2ddb2effed44e5b"
+    },
+    {
+      "name": "local-versemend",
+      "path": "skills/local-versemend",
+      "content_digest": "sha256:528b05823166ed0346770ddac2cf836b3e2d5f40aac5b7d9a88eb40e2fa9cdf0"
+    },
+    {
+      "name": "local-vfx-fire",
+      "path": "skills/local-vfx-fire",
+      "content_digest": "sha256:58144f0fae9dc4d2d209eafdc8bb6da8f92f25ab5f4f1bd2b620f59de52cae7d"
+    },
+    {
+      "name": "local-vfx-ice",
+      "path": "skills/local-vfx-ice",
+      "content_digest": "sha256:a48083a7ed783fc11f9342bba5110e6eeadfe263b297cc536e8dd500decd00fa"
+    },
+    {
+      "name": "local-vfx-lightning",
+      "path": "skills/local-vfx-lightning",
+      "content_digest": "sha256:06abdebc38ca876eb073ed9c34ca22021bb7f0f8ca45dc3c3553af05a9437890"
+    },
+    {
+      "name": "local-vfx-water-crystal",
+      "path": "skills/local-vfx-water-crystal",
+      "content_digest": "sha256:a695b2e5f35f7f9d0d2e5fda695106a840fad21518881bf33cd94444898a02f1"
+    },
+    {
+      "name": "local-video-census",
+      "path": "skills/local-video-census",
+      "content_digest": "sha256:226a2c7cb37d50dcd9dde0e1d7ca4462abce3aaf49367b747ef70afbd8ebafa0"
+    },
+    {
+      "name": "local-video-corpus-acquisition",
+      "path": "skills/local-video-corpus-acquisition",
+      "content_digest": "sha256:a02d2dd13c1747761b64323879b89443737c37cab41e1c8d69a6e8df9385194a"
+    },
+    {
+      "name": "local-video-reference-performance-transfer",
+      "path": "skills/local-video-reference-performance-transfer",
+      "content_digest": "sha256:e6749b35304e78da6e9af44548b243585b866de14827c475fdb287582bc616b5"
+    },
+    {
+      "name": "local-video-to-rig-animation",
+      "path": "skills/local-video-to-rig-animation",
+      "content_digest": "sha256:ca3b510a4eb30ce40819b90a442b063966aa233fa75cec912570ebe8d81ac33d"
+    },
+    {
+      "name": "local-voice-debug",
+      "path": "skills/local-voice-debug",
+      "content_digest": "sha256:f670b44570a252eef60ece500b3eedaf0274dc725bb1bf4af835ae6141278f29"
+    },
+    {
+      "name": "local-voice-features",
+      "path": "skills/local-voice-features",
+      "content_digest": "sha256:80049daf4c494d061dbe4c047642117afb66c47e6352634f61bb6c0d01cd377b"
+    },
+    {
+      "name": "local-vongola",
+      "path": "skills/local-vongola",
+      "content_digest": "sha256:3e7ce8039943c6aae25c450529ee1dc0130f0700e90c13c3fa1b34b33716aabf"
+    },
+    {
+      "name": "local-wannier",
+      "path": "skills/local-wannier",
+      "content_digest": "sha256:af8ac28ff94f4ad1a66091da19aadefba642efdef46513249615068325697978"
+    },
+    {
+      "name": "local-warp",
+      "path": "skills/local-warp",
+      "content_digest": "sha256:c18d8cdea17987b535ba1c380e45b4c0f81928d627b0d0658a908d5d0c8639e7"
+    },
+    {
+      "name": "local-weather-system",
+      "path": "skills/local-weather-system",
+      "content_digest": "sha256:933ff79e8c56088c8f5426a188f9dafda07b7f8e16c2db361c014b29d981f701"
+    },
+    {
+      "name": "local-weather-systems",
+      "path": "skills/local-weather-systems",
+      "content_digest": "sha256:871d426b454d723bf48e8c0ad7d31986833dd29f30cd41ae00c0b46f785f0b50"
+    },
+    {
+      "name": "local-weighted-mesh-puppet",
+      "path": "skills/local-weighted-mesh-puppet",
+      "content_digest": "sha256:b2fd213e86960fa14422810bb4f7302a7b56c07d68ff8b4ba85d0c49e11adb6a"
+    },
+    {
+      "name": "local-wgsl-bevy-shader",
+      "path": "skills/local-wgsl-bevy-shader",
+      "content_digest": "sha256:a52e94331b60ec92377567f41b050f8ea2a7d81495da451afb642496f266c876"
+    },
+    {
+      "name": "local-wide-research",
+      "path": "skills/local-wide-research",
+      "content_digest": "sha256:1560e6e7ace00715e437dffe1ae0fc08f555de59e1634a9e5e8256b05b11173a"
+    },
+    {
+      "name": "local-workout-planning",
+      "path": "skills/local-workout-planning",
+      "content_digest": "sha256:1531140be730f9c87bdf92d2c5019dfebb7b01fe5b95c42ecda24936493c6cca"
+    },
+    {
+      "name": "local-writing-plans",
+      "path": "skills/local-writing-plans",
+      "content_digest": "sha256:231dfa5119685aee06e776365eb77bb411c695234ab21a832f61a1d090ed93a9"
+    },
+    {
+      "name": "local-writing-skills",
+      "path": "skills/local-writing-skills",
+      "content_digest": "sha256:5f3564459324f71f026566ea30dc093b693cc08c54ee72d7b16fe822748ff672"
+    },
+    {
+      "name": "local-wstg-checklist",
+      "path": "skills/local-wstg-checklist",
+      "content_digest": "sha256:3981a631e8d7a92db3b48ccec2a9789bcd0573de6f6a095e991203212edbb786"
+    },
+    {
+      "name": "local-yew",
+      "path": "skills/local-yew",
+      "content_digest": "sha256:5ec87cb54fe58d074032f76e00907f209a77fe9f8058aa9f07d33b7af7b90c4d"
+    },
+    {
+      "name": "luarocks",
+      "path": "skills/luarocks",
+      "content_digest": "sha256:f1e6f2fdfd3071b40ef7d6409adc99219c0da37b959d438bc5810f1a52a98c77"
+    }
+  ]
+}

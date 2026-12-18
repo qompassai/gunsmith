@@ -1,0 +1,10 @@
+name: local_tiger_style_d
+title: Local tiger style d
+description: 'DRAFT — Write or review D code in the Owner''s Tiger Style: safety-first D standard with explicit contracts, @safe discipline, bounded work, and disciplined ownership. Use when writing, regenerating, refactoring, or reviewing D — especially dub/LDC projects and editor tooling code. See references/TIGER_STYLE_D.md for the full guide. DRAFT status: census facts verified 2026-10-26 (see the guide''s toolchain section); the skill graduates when the primo per-file gates and a first full project pass land.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

@@ -1,0 +1,10 @@
+name: local_bevy
+title: Local Bevy
+description: 'Work on Bevy 0.20.1 game scenes in the estate shape: a framework-free core crate and a surface crate that alone pins bevy at =0.20.1 with a minimal headless feature set (default-features off, default_app collection), owns the Plugin, Resource and systems that spawn/sync item entities, and is exercised headlessly through MinimalPlugins and counted App::update() calls. Covers the ECS model, the Plugin shape, the feature graph, and checked procedures for creating a game scene from the ardor scaffold / wannier cell, adding a surface system, and upgrading the pinned version. Use when writing or reviewing a Bevy App, Plugin, system, Resource, or headless ECS test.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

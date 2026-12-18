@@ -1,0 +1,10 @@
+name: local_tiger_style_starlark
+title: Local tiger style starlark
+description: 'Write or review Starlark code (.bzl, BUILD, WORKSPACE, MODULE.bazel) in the Owner''s Tiger Style: safety-first standard for a deterministic, hermetic configuration language - explicit load graphs, bounded evaluation, and fail-fast contracts. Use when writing, regenerating, refactoring, reviewing, or debugging Starlark - especially Bazel build logic, macros, and rules. Toolchain pairing: bzl and starlark language servers (both catalogued in Diver) for LSP, buildifier for formatting and linting (buildifier is the same binary in both roles); no DAP applies - Starlark is an evaluation language, not a debuggable process - and no SCIP indexer is configured. Covers spec-vs-Bazel dialect discipline (32-bit ints, no floats, no recursion), frozen globals and load-time mutation rules, fail() as the only error channel, depset/provider layering as Bazel API (not language), deterministic evaluation, and half-adversarial validation (buildifier lint-clean plus starlark-rust eval smoke with negative cases). Trigger keywords: buildifier, bazel, depset, fail(), load(), frozen, MODULE.bazel, .bzl macro, hermetic. See references/TIGER_STYLE_STARLARK.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

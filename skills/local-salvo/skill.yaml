@@ -1,0 +1,10 @@
+name: local_salvo
+title: Local salvo
+description: 'Work on Salvo 1.3.0 web services in the estate shape: a framework-free core crate holding domain state, validation and bounds, and a surface crate that alone pins salvo at =1.3.0, owns the Router tree and handlers, maps core outcomes to StatusErrors, and is exercised headlessly through salvo::test::TestClient. Covers the handler model, routing with path params and num wisps, the StatusError error model, the Tokio bootstrap, and checked procedures for creating a web service from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing a Salvo service, a Router, a #[handler] endpoint, or a web-service template.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

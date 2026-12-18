@@ -1,0 +1,10 @@
+name: local_character_art_production
+title: Local character art production
+description: 'Produce a game''s full character-art set to a verified keeper standard: canonical design governance (two-model rule, governing-reference rulings, quarantine), anchor construction, and gated generation of portraits, face sets, whole-body expression portraits, chibi sheets, and idle animation strips — with deterministic pixel repairs preferred over regeneration for measurable defects. Trigger when starting, auditing, regenerating, or extending character art for any game: new character art, design convergence, expression/face sets, idle strips, or ''make the art consistent''.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

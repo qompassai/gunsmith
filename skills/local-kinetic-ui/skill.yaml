@@ -1,0 +1,10 @@
+name: local_kinetic_ui
+title: Local kinetic ui
+description: 'Give interface text a pulse: typewriter dialogue with punctuation timing, RPG dialogue panels, installer-style progress bars with personality, glitch text, and text-to-particle disintegration. Trigger when the Owner wants UI copy — dialogue, loading screens, announcements, subtitles — to feel like part of the animation, not pasted on top.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

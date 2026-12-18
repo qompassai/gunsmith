@@ -1,0 +1,10 @@
+name: local_js_to_rust_porting
+title: Local JS to Rust Porting
+description: 'Port a JavaScript or TypeScript application to Tiger Style Rust in the estate shape: fathom census first (analyze_javascript_application for source trees, census_js_bundle for build output, census_combined_app for a JS frontend on a Python backend), framework semantics from the JS frameworks tracker including its Python-combination classes a-e, per-module port into a wannier cell (framework-free core crate + pinned surface crate, edition 2024, workspace.package inheritance), the phlow planner/coder/reviewer loop, and an oracle differential against the original app. Covers the JS/TS idiom and framework mapping tables (React, Vue, Angular, Svelte/SvelteKit, Next.js/Nuxt, htmx/Alpine, PyScript/Brython/Transcrypt), the Tiger Style contract checklist, and the named failure modes: silent semantic drift, transliteration without behaviour, and dependency substitution without a crates.io availability check. Use when porting, rewriting, or reviewing a port of a JS/TS app, frontend, server, or Electron app to Rust.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

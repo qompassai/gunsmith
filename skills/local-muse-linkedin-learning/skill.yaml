@@ -1,0 +1,10 @@
+name: local_muse_linkedin_learning
+title: Local muse linkedin learning
+description: 'Use Muse together with LinkedIn Learning as a study system: turn a learning goal into a short list of candidate courses, convert a chosen course''s syllabus and material into mechanism-level study notes and drills (flashcards, self-quizzes, worked exercises), and track progress across sessions in a durable local file. Use when the user asks to "learn X with LinkedIn Learning", "find me a course on...", "make study notes/drills from this course", "quiz me on what I watched", or wants to resume a LinkedIn Learning study track. Pairs with goal and certification study workflows (e.g. Salesforce cert prep).'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

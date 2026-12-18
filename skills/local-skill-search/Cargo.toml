@@ -1,0 +1,14 @@
+[package]
+name = "skill-catalog"
+version = "0.1.0"
+edition = "2024"
+description = "Derived sharded skill-search catalog: generator, protocol search, and gates. Zero dependencies."
+license = "Apache-2.0"
+
+[[bin]]
+name = "skill-catalog"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
+overflow-checks = true

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["uv_build==0.13.16"]
+build-backend = "uv_build"
+
+[project]
+name = "tide"
+version = "0.1.0"
+description = "Turns metres into feet."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+tide = "tide:main"
+
+[project.urls]
+Source = "https://example.invalid/owner/tide"

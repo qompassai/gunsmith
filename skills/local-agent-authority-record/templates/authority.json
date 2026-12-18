@@ -1,0 +1,19 @@
+{
+  "format": "agent-authority/1",
+  "people": ["owner"],
+  "grants": [
+    {
+      "id": "G-1",
+      "agent": "release-agent",
+      "action": "git-push",
+      "target": "example/site:claude/docs",
+      "approver": "owner",
+      "granted": "2026-12-01",
+      "expires": "2026-12-31",
+      "uses": 1,
+      "used": 0,
+      "evidence": "Checks passed on commit 1a2b3c4; the diff was read by the approver.",
+      "revoke": "Set revoked to true here, then remove the deploy key."
+    }
+  ]
+}

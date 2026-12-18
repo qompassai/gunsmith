@@ -1,0 +1,18 @@
+[package]
+name = "design_drift_check"
+version = "0.1.0"
+edition = "2024"
+description = "Design-drift checker: statically checks a UI surface against its own design lock (DESIGN.md) and token system, tiering findings must / drift / taste with a numeric score. Zero-dependency, deterministic, read-only, not an MCP server. Implements the checker contract in the local-design-drift-check skill."
+license = "Apache-2.0"
+
+[lib]
+name = "design_drift_check"
+path = "src/lib.rs"
+
+[[bin]]
+name = "design_drift_check"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
+overflow-checks = true

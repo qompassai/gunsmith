@@ -1,0 +1,8 @@
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint.per-file-ignores]
+# bin scripts insert their own directory into sys.path before importing
+# the sibling i2v_common module; that import cannot be top-of-file.
+"bin/*.py" = ["E402"]

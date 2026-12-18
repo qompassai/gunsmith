@@ -1,0 +1,10 @@
+name: local_tiger_style_proto
+title: Local tiger style proto
+description: 'Write or review Protocol Buffers schemas in the Owner''s Tiger Style: safety-first standard treating .proto files as wire contracts with explicit presence semantics, reserved-number discipline, and bounded message shapes. Use when writing, regenerating, reviewing, or debugging .proto schemas, buf workspaces, or generated-code boundaries. Toolchain pairing: proto for LSP (per Diver''s LANG_TODO tracker; server support for proto is young, so the compiler is the gate), buf format for formatting (clang-format also catalogued in Diver), buf lint and protolint for linting; no DAP - a schema language has no debugger. Covers proto3 house dialect with editions awareness, field-number allocation and reservation, implicit vs explicit presence, packed repeated fields, map and oneof discipline, breaking-change gates with buf breaking, and half-adversarial test splits. Trigger keywords: proto3, editions, field number, reserved, oneof, buf lint, buf breaking, protoc, wire compatibility. See references/TIGER_STYLE_PROTO.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

@@ -1,0 +1,10 @@
+name: local_fyrox
+title: Local Fyrox
+description: 'Work on Fyrox 1.0.1 game scenes in the estate shape: a framework-free core crate and a surface crate that alone pins fyrox at =1.0.1, owns a Scene whose node graph mirrors the core store, and carries a plugin-shaped controller implementing the Plugin trait, exercised headlessly at scene-graph level in tests. Covers the Scene/Graph model, the Plugin trait shape, the Executor bootstrap, the feature graph, and checked procedures for creating a game scene from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing a Fyrox scene, a Graph, a Plugin, or a scene node builder.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

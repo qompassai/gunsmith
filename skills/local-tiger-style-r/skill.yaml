@@ -1,0 +1,10 @@
+name: local_tiger_style_r
+title: Local tiger style r
+description: 'Write or review R code in the Owner''s Tiger Style: safety-first R standard with explicit contracts, bounded vectorised work, and disciplined handling of NA, recycling, and lazy evaluation. Use when writing, regenerating, refactoring, reviewing, or debugging R - especially analysis scripts, data pipelines, and packages. Toolchain pairing: air for LSP and formatting (Posit''s air is both the R language server and formatter; Diver''s LANG_TODO names air, and Diver catalogues air plus the styler package as formatters), vscDebugger for DAP debugging (attach-only; see the guide for the honest limits), no linter is catalogued for R in Diver. Covers contract-first function design with explicit shape checks, NA/NaN/NULL absence discipline, recycling and drop traps, vapply over sapply, environment and search-path hygiene, seed discipline, and half-adversarial test splits. Trigger keywords: NA, recycling, vapply, data.frame, stopifnot, Rscript, air format, lazy evaluation. See references/TIGER_STYLE_R.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

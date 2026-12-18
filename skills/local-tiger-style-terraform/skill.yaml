@@ -1,0 +1,10 @@
+name: local_tiger_style_terraform
+title: Local tiger style terraform
+description: 'Write or review Terraform and OpenTofu configuration in the Owner''s Tiger Style: safety-first infrastructure-as-code standard with explicit contracts, bounded blast radius, and deterministic plans. Use when writing, regenerating, reviewing, or debugging Terraform modules, root configurations, variables, or state workflows - especially reusable modules and multi-environment roots. Toolchain pairing: terraform-ls for LSP (diagnostics, hover, references), terraform fmt for formatting, tflint for linting; no DAP is catalogued - infrastructure has no step debugger, plans are the execution trace. Covers version pinning with lock files, variable validation and lifecycle preconditions as the assertion system, for_each over count, stable keys and explicit dependencies, state and secret boundaries, and half-adversarial test splits with terraform test. Trigger keywords: HCL, .tf, for_each, state, backend, required_providers, tftest, plan, drift. See references/TIGER_STYLE_TERRAFORM.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

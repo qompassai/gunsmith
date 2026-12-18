@@ -1,0 +1,10 @@
+name: local_tiger_style_csharp
+title: Local tiger style csharp
+description: 'Write or review C# code in the Owner''s Tiger Style: safety-first C# standard with explicit contracts, assertions, bounded work, and disciplined ownership. Use when writing, regenerating, refactoring, reviewing, or debugging C# - especially engine-facing libraries and gameplay code (Unity/Godot export targets) and plain .NET tools and services. Toolchain pairing: the Roslyn language server (Microsoft.CodeAnalysis.LanguageServer) for LSP (diagnostics, completions, code actions), CSharpier for formatting, netcoredbg for DAP debugging. Covers contract-first design, nullable-reference-type discipline, bounded async work, exception policy, and half-adversarial test splits. See references/TIGER_STYLE_CSHARP.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

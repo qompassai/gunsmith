@@ -1,0 +1,10 @@
+name: local_tiger_style_lua
+title: Local tiger style lua
+description: 'Write or review Lua code in the Owner''s Tiger Style: safety-first Lua standard with explicit contracts, assertions, bounded work, and disciplined ownership. Use when writing, regenerating, refactoring, or reviewing Lua — especially Neovim config and plugins. See references/TIGER_STYLE_LUA.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

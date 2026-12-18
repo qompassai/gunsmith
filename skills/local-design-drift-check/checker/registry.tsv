@@ -1,0 +1,27 @@
+# Signature registry for design_drift_check — data, versioned with the
+# local-design-drift-check skill. Columns (tab-separated):
+#   id · tier · applies-to · pattern-class · evidence source · observed instance
+# Registry discipline (skill, references/signature-starter.md): a signature
+# enters only with a real observed instance recorded beside it. DD-01..DD-12
+# are the skill's starter set; their instances are the frozen fixture files
+# in this crate (fixture/fail/<case>/), each built from the default the
+# starter set names. DD-13 is the "unresolvable token" must-class named in
+# references/finding-tiers.md, which carries no DD number in the starter
+# set; it is registered here with its fixture instance. P-01/P-02 are the
+# portal rule class signatures, minted with the fixture instances below
+# as the starter set prescribes.
+DD-01	must	S,C	transition-all	lock Motion allowances	fixture/fail/dd01/app.css:2 (2026-12-09)
+DD-02	must	C	focus-outline-removed	rendered focus style present	fixture/fail/dd02/app.css:1 (2026-12-09)
+DD-03	must	C,HTML	zoom-disabled	viewport/layout source	fixture/fail/dd03/index.html:4 (2026-12-09)
+DD-04	must	S,C	contrast-below-aa	token pair values, computed ratio	fixture/fail/dd04/tokens.css:3 (2026-12-09)
+DD-05	drift	S,C	raw-colour-literal	token source	fixture/fail/dd05/app.css:2 (2026-12-09)
+DD-06	drift	S,C	spacing-off-scale	lock Space section	fixture/fail/dd06/app.css:2 (2026-12-09)
+DD-07	drift	S,C	radius-off-scale	lock Shape section	fixture/fail/dd07/app.css:2 (2026-12-09)
+DD-08	drift	S,C	component-reimplemented	component catalogue	fixture/fail/dd08/screen.slint:2 (2026-12-09)
+DD-09	taste	S,C	entrance-from-hidden	motion declarations	fixture/fail/dd09/app.css:3 (2026-12-09)
+DD-10	taste	any	placeholder-copy	text scan	fixture/fail/dd10/screen.slint:3 (2026-12-09)
+DD-11	taste	C	repeated-card-grid	structure scan	fixture/fail/dd11/cards.css:1 (2026-12-09)
+DD-12	taste	S,C	type-below-minimum	type tokens	fixture/fail/dd12/app.css:2 (2026-12-09)
+DD-13	must	S,C	unresolvable-token	token source	fixture/fail/dd13/app.css:2 (2026-12-09)
+P-01	must	host	portal-x11-path	lock Platform section + adapter calls	fixture/fail/p01/host.rs:2 (2026-12-09)
+P-02	drift	host	portal-service-unwired	lock Platform section + adapter surface	fixture/fail/p02/DESIGN.md:26 (2026-12-09)

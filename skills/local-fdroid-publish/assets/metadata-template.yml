@@ -1,0 +1,39 @@
+# Template: fdroiddata metadata recipe for a Gradle app
+# Copy to metadata/<applicationId>.yml in your fdroiddata fork.
+# Replace every TODO. Delete this header comment before committing
+# (fdroid rewritemeta strips comments anyway, but keep the file clean).
+
+Categories:
+  - TODO  # verbatim from the F-Droid 2.0 category list, e.g. Puzzle Game
+License: TODO  # single SPDX id, e.g. GPL-3.0-or-later
+AuthorName: TODO
+AuthorEmail: TODO
+WebSite: TODO  # not the source-code URL
+SourceCode: TODO  # human-friendly URL
+IssueTracker: TODO
+Changelog: TODO
+
+# Name/Summary/Description intentionally absent: the fastlane tree in the
+# app repo is the canonical listing (recipe fields would override it).
+
+RepoType: git
+Repo: TODO  # public https:// URL, no auth
+
+Builds:
+  - versionName: TODO
+    versionCode: TODO
+    commit: TODO  # FULL 40-char commit SHA, never a tag or branch name
+    subdir: app
+    gradle:
+      - yes
+    # ndk: r27c            # only if native code; official scheme rXXy or dotted
+    # prebuild: TODO        # preparation only; real build steps go in `build:`
+    # scanignore: TODO      # needs a justifying comment in the MR
+
+# Auto-update: tag releases, F-Droid does the rest.
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+# UpdateCheckData: app/build.gradle|versionCode\s(\d+)|.|  # only if non-standard location
+
+MaintainerNotes: |
+  TODO: anything F-Droid maintainers need to know (build quirks, flavor notes).

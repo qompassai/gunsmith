@@ -1,0 +1,10 @@
+name: local_tiger_style_sql
+title: Local tiger style sql
+description: 'Write or review SQL in the Owner''s Tiger Style: safety-first SQL standard with explicit result contracts, constraints as the schema-level assertion system, bounded queries, and disciplined transaction and migration ownership. Use when writing, regenerating, refactoring, reviewing, or debugging SQL - schema DDL, migrations, queries, and PL/pgSQL - with PostgreSQL as the house dialect. Toolchain pairing: postgres-language-server for LSP (schema-aware completion, EXPLAIN-backed type checking, safety linting), sqruff for linting and formatting (plus its connection-free LSP), psql for the terminal workflow. Covers contract-first query design, parameterization as the injection boundary, NULL three-valued-logic discipline, money-as-numeric typing, deterministic ordering, and half-adversarial test splits. Trigger keywords: migration, constraint, NULL, injection, EXPLAIN, transaction, index, upsert, search_path. See references/TIGER_STYLE_SQL.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

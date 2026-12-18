@@ -1,0 +1,10 @@
+name: local_git_wip_guard
+title: Local git wip guard
+description: Load before any git command that can discard working-tree changes (reset --hard, clean, checkout/restore of dirty paths, or resetting a local branch to match a remote ref) in ~/workspace/repos/* or any repo the Owner owns — especially when the task itself requests the operation. This skill does not block the operation; it is the pre-act governance step for carrying it out safely: snapshot the uncommitted work first, confirm the exact command and the files at risk, verify afterwards.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

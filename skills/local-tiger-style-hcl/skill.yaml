@@ -1,0 +1,10 @@
+name: local_tiger_style_hcl
+title: Local tiger style hcl
+description: 'Write or review HCL configuration in the Owner''s Tiger Style: safety-first HCL2 standard with explicit contracts, validation blocks, bounded blast radius, and disciplined state ownership. Use when writing, regenerating, reviewing, or debugging HCL - especially OpenTofu/Terraform modules, Nomad job specs, and Packer templates. Toolchain pairing: nomad-lsp for LSP over Nomad-flavoured HCL (terraform-ls is Diver''s server for the terraform filetype), terraform fmt / tofu fmt for canonical formatting (hclfmt for plain .hcl files), tflint catalogued as the Terraform linter; no DAP - a configuration language has no debugger. Covers typed variables with validation as the contract, count vs for_each discipline, sensitive and ephemeral value handling, provider and module version pinning with lock files, plan-before-apply as the gate, and half-adversarial test splits. Trigger keywords: HCL, Terraform, OpenTofu, tofu, variable validation, for_each, state, backend, sensitive, provider lock. See references/TIGER_STYLE_HCL.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

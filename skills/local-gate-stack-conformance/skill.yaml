@@ -1,0 +1,10 @@
+name: local_gate_stack_conformance
+title: Local gate-stack conformance
+description: Audit any fleet member's artefact-registration paths against the Adapter gate stack (four legs) and run the gate_stack_conformance battery — the registration-without-gates defect class (constant or absent serving eligibility, hashed-but-unscanned outputs, zero-gate jobs registering eligible/bare, FAIL verdicts registering on a prose warning). Specimens of record: netorare 0.3.0 finetune track and twilight 0.2.0 (both tracks), 2026-12-08. A new track in an existing member re-triggers the audit. Explicitly not an MCP tool.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

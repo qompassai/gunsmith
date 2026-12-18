@@ -1,0 +1,10 @@
+name: local_pixel_post_chain
+title: Local pixel post chain
+description: 'Specify a 2D/pixel post-processing chain as event-driven data: shockwave ripples with a ripple history buffer, lens bends, chromatic aberration with event kicks, bloom from a bright pass plus an emissive layer, a light map for pixel art, heat haze, wet-floor shimmer, dithered fog and effect alpha, and a closing grade/vignette/grain/flash/fade stage, decayed in a fixed-step deterministic loop. Trigger when the Owner asks for post processing on a 2D or pixel-art surface, a ripple or distortion on hit or selection, bloom or a light map for pixel art, heat haze, wet-floor shimmer, dithered fog, or wants a scene''s post effects written down as a record instead of tuned live in a renderer.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

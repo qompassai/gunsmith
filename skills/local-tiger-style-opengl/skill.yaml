@@ -1,0 +1,10 @@
+name: local_tiger_style_opengl
+title: Local tiger style opengl
+description: 'Write or review OpenGL / OpenGL ES host code in the Owner''s Tiger Style: safety-first standard for GL 3.3/4.x core profile and GLES 3.x with context creation as an explicit contract, core-profile-only new code, KHR_debug debug callbacks as the wired error channel, bind-to-modify state-machine discipline with named VAO/VBO ownership, per-frame draw-call and state-change budgets, and no per-frame allocation in render loops. Use when writing, regenerating, refactoring, reviewing, or debugging OpenGL or GLES — especially legacy/interop paths, studied-game GL state reading under static-only RE rules, emulation-adjacent rendering, and quick tooling viewports where Vulkan/WGSL are overkill. Toolchain pairing: host code follows the C/C++ guides (clangd, clang-format, clang-tidy, lldb-dap); GLSL sources follow the GLSL guide (glsl_analyzer, glslangValidator); frame debugging is RenderDoc and apitrace, both present on primo. Covers the when-NOT-to-choose-GL rule, driver-variance determinism limits (GL output is evidence-class, not gate-class, unless pinned to one driver), and half-adversarial test splits. See references/TIGER_STYLE_OPENGL.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

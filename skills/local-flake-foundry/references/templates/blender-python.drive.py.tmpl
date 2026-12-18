@@ -1,0 +1,23 @@
+"""{{NAME}} — Blender driver stub (estate foundry scaffold, kind: blender-python).
+
+Drive the estate Blender build (primo /opt/Blender) with this script:
+    /opt/Blender/bin/blender --background --python drive.py
+bpy is imported lazily so the stub byte-compiles under plain python3
+(the flake's battery check) as well as under Blender's interpreter.
+"""
+
+BLENDER_PATH = "/opt/Blender/bin/blender"
+
+
+def main() -> int:
+    try:
+        import bpy  # type: ignore
+    except ImportError:
+        print("bpy unavailable: run under Blender's python interpreter")
+        return 0
+    print(f"scene: {bpy.context.scene.name}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

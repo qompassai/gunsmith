@@ -1,0 +1,26 @@
+name: local-mcp-publish-verify
+title: MCP Publish Surface Verification
+description: Verify that every published surface of an estate MCP agrees on name and version before a release is called landed, covering crates, the MCP Registry, agent cards, server.json and the installed binary.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - msg-40e2dd70
+  - msg-ca7a64c4
+  - msg-afcd419f
+  - msg-7d2a7881
+  - msg-cc4ee918
+  - msg-7f807e37
+  - msg-5ef1bc43
+  - msg-c53ba2b9
+  measurement:
+    proxy_metric_id: mcp_publish_surface_mismatch_count
+    success_criterion: Over the window, at least one estate MCP publish occurs and every publish report in the window carries a read back of name and version from the crate, Registry, agent card or server.json and installed binary surfaces with zero mismatches called landed and zero extra patch rounds caused by a wrong published name or a rendered README name mismatch.
+    window_days: 21
+  needs_review: false
+  rationale: Publishing an estate MCP kept failing at the surface agreement step rather than at the build. Bare short names resolved to packages owned by strangers while the estate package carried a longer suffixed name (msg-40e2dd70, msg-ca7a64c4). The Registry read its mcp name from the rendered README and a helper that sent the README text as a filename rendered 17 bytes, costing two extra patch rounds to reach 1.0.2 and 2.0.4 (msg-afcd419f, msg-7d2a7881). Registry tokens live for minutes, so login and publish must happen in one motion (msg-cc4ee918). Lumen showed the resulting skew in one snapshot, with crate at 2.0.4, agent card at 2.0.2, Registry at 2.0.1 and the installed binary at 2.0.2 (msg-7f807e37), and its later reconciliation found 32 server.json copies of which only 2 were live (msg-c53ba2b9). Skill search found no skill teaching this publish verification. The closest skill, local_mcp_contract_testing, covers declared versus live tool surfaces and registry records prepared for a gate, but not published name resolution, rendered README parsing, cross surface version agreement or the reinstall and installed binary version probe that the standing publish flow rule D-1543 requires. Consolidation was considered first because the inventory counts 80 learned skills, but the per language Tiger Style and studio families show no failure evidence linking their overlap to harm in this window, so no merge is proposed and this is the only proposal in the batch.
+  review_after: 2026-12-09T18:31:21.845062+00:00
+  reviewed_at: 2026-11-18T18:31:21.845062+00:00
+  run_id: sirun_f4a88d3b4b8a4a079666549936894b8a

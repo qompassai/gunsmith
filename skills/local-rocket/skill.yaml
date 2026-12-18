@@ -1,0 +1,10 @@
+name: local_rocket
+title: Local rocket
+description: 'Work on Rocket 0.5.4 web services in the estate shape: a framework-free core crate with the domain service and typed errors, and a surface crate that alone pins rocket at =0.5.4, owns the Rocket builder, managed state, route handlers and responder mapping, exercised headlessly via rocket::local::blocking. Covers core types, bootstrap, routing/forwarding, State guards, the Responder/Option/Result error model, and checked procedures for creating a web service from the ardor scaffold / wannier cell, adding a route, and upgrading the pinned version. Use when writing or reviewing a Rocket service, route handlers, or request guards.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

@@ -1,0 +1,10 @@
+name: local_tiger_style_ron
+title: Local tiger style ron
+description: 'Write or review RON (Rusty Object Notation) documents and their Rust loaders in the Owner''s Tiger Style: safety-first standard treating RON as a typed contract format for the Serde data model, with schema-first discipline, bounded parsing, and deterministic emission. Use when writing, regenerating, reviewing, or debugging .ron configuration files, game/engine data, fixtures, or the Rust code that loads them with the ron crate. Toolchain pairing: ron-lsp for LSP (diagnostics, hover, completion); no formatter is catalogued in Diver for RON - canonical formatting is the ron crate''s PrettyConfig output; no DAP - a data format has no debugger. Covers explicit struct names and field names over positional guessing, missing-vs-None-vs-default discipline, extension flags (implicit_some, unwrap_newtypes) as named contract decisions, duplicate-key and trailing-content rejection, bounded input sizes and nesting depth, round-trip tests, and half-adversarial test splits. Trigger keywords: RON, Rusty Object Notation, .ron, ron crate, serde, PrettyConfig, SpannedError, implicit_some. See references/TIGER_STYLE_RON.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

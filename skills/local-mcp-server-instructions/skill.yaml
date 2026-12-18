@@ -1,0 +1,10 @@
+name: local_mcp_server_instructions
+title: Local mcp server instructions
+description: 'Author and wire the MCP server instructions string on estate MCP servers: front-load the single most important rule into a self-sufficient first line of at most 250 chars, keep the whole string at or under the 2,048-char client truncation ceiling, plain prose for purpose and short imperative lines for rules, call rules paired with skip rules, embed with include_str! from src/instructions.md and set in get_info, and ship the limits test (non-empty / total ≤2,048 / first line ≤250 / no nonexistent tool names). Use when wiring MCP instructions, drafting or redrafting a server instructions string, or reviewing a capability doc §1 draft.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

@@ -1,0 +1,17 @@
+[package]
+name = "census-reconcile"
+version = "1.0.0"
+edition = "2024"
+description = "Reconcile a file count against an independent enumeration (AGREE/DISAGREE) plus a hostile-name fixture generator; Rust port of census_reconcile.py"
+license = "Apache-2.0"
+
+[lib]
+name = "census_reconcile"
+path = "src/lib.rs"
+
+[[bin]]
+name = "census-reconcile"
+path = "src/main.rs"
+
+[profile.release]
+overflow-checks = true

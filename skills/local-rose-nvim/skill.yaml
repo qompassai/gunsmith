@@ -1,0 +1,10 @@
+name: local_rose_nvim
+title: Local rose nvim
+description: 'Work on the Owner''s rose.nvim plugin: local in-Neovim AI chat and bounded planner→coder→validation→reviewer workflows, Ollama backend, MCP/flow integration. Use when editing rose.nvim Lua, config, docs, or tests, or when debugging the rose↔flow link.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

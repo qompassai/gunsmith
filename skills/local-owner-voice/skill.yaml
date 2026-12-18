@@ -1,0 +1,25 @@
+name: local_owner_voice
+title: the Owner's writing voice
+description: Draft or revise text in the Owner's measured writing voice, checked against his stylometric fingerprint, for anything that will carry his name.
+category: Writing
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: active
+  needs_review: false
+  evidence_handles:
+  - ~/workspace/custom-skills/local-owner-voice/SKILL.md
+  - ~/workspace/custom-skills/local-owner-voice/skill.yaml
+  - inventory rev ead023279dd0da284fc328abb9bc59c38f9cdfa2024b0cf64af522029ee8a3b6
+  - /opt/muse/skills/custom-connector-setup/templates/skill/SKILL.md
+  measurement:
+    proxy_metric_id: managed_skill_staging_pass
+    success_criterion: local_owner_voice passes the install staging checks, clears recovered_notes_await_review, and no voice-draft task in the window traces a failure to this skill's instructions
+    window_days: 14
+  rationale: 'Current as of the 2026-12-01 skill-library audit (A-MISC): SKILL.md carries canonical frontmatter declaring name: local-owner-voice, the full measured-voice workflow (load the profile, pick the register by genre, draft structurally, check deterministically with scripts/check_voice.py), and the hard rules on corpus integrity and register discipline. Exercised as prescribed on 2026-11-14, 2026-11-24, and 2026-11-30. This rationale replaces the superseded recovered-note rationale, which described an earlier revision (a non-canonical short name in its frontmatter, a placeholder description, and a bimodal em-dash defect) that no longer matches the skill text.'
+  review_after: 2026-11-06T05:35:57.462186+00:00
+  reviewed_at: 2026-10-23T05:35:57.462186+00:00
+  run_id: sirun_7c44830b6dbb49088601c7dfcb33f367

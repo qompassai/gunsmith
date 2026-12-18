@@ -1,0 +1,10 @@
+name: local_improve_ui_motion
+title: Improve UI Motion
+description: 'Read-only audit of application-UI motion on Slint surfaces (torogao apps, MoonDeep mobile, the rig editor, the desktop workbench) that emits self-contained, brief-grade execution plans a fresh lane can run without re-auditing. Modes: audit (fix what is badly built), find (places that do not animate but should, through the frequency/purpose/speed/function gate, with a mandatory rejected-candidates section), remove (motion that should not exist — decorative, redundant, high-frequency, or violating the OE-1b flicker/safety constraints — proposed as per-item removal plans, never executed by the audit), measure (the record→recheck loop: capture a running app''s realised motion as frame bursts and contact sheets, rank defects by measured frame cost, tune constants via plans, re-measure to closure). Trigger when the Owner asks to "audit the UI motion", "improve the animations in this app", "what should animate here", "make this feel better", "this feels over-animated / tone down the motion", "measure the running app''s motion", "how does this actually animate", or wants a roadmap of motion fixes across an existing Slint surface rather than a review of a single diff (that gate is local-review-ui-motion).'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

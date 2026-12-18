@@ -1,0 +1,10 @@
+name: local_uniffi
+title: Local uniffi
+description: 'Work on UniFFI 0.33.0 bindings in the estate shape: a framework-free core crate and a surface crate that alone pins uniffi at =0.33.0, owns the proc-macro FFI surface (setup_scaffolding!, #[uniffi::export], Record/Error/Object derives), builds as a cdylib, and generates foreign-language bindings with the documented uniffi-bindgen library-mode route (Python is the language of record). Covers the proc-macro model, the feature graph, the error model, and checked procedures for creating a bindings crate from the ardor scaffold / wannier cell, adding an exported unit, and upgrading the pinned version. Use when writing or reviewing a UniFFI surface, an exported function/object, or a generated binding.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

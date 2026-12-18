@@ -1,0 +1,10 @@
+name: local_python_to_rust_porting
+title: Local Python to Rust Porting
+description: 'Port a Python application to Tiger Style Rust in the estate shape: fathom census first (census_python_app / census_combined_app), framework semantics from the Python frameworks tracker, per-module port into a wannier cell (framework-free core crate + pinned surface crate, edition 2024, workspace.package inheritance), the phlow planner/coder/reviewer loop, and an oracle differential against the original app. Covers the Python idiom and framework mapping tables (Flask, FastAPI, Django, Celery, Click/Typer, Pydantic, SQLAlchemy), the Tiger Style contract checklist, and the named failure modes: silent semantic drift, transliteration without behaviour, and dependency substitution without a crates.io availability check. Use when porting, rewriting, or reviewing a port of a Python app, service, CLI, or library to Rust.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

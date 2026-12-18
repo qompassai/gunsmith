@@ -1,0 +1,10 @@
+name: local_tiger_style_nix
+title: Local tiger style nix
+description: 'Write or review Nix expressions in the Owner''s Tiger Style: safety-first Nix standard with explicit contracts, assertions, bounded work, and disciplined ownership. Applies whenever Nix expressions are written, regenerated, refactored, reviewed, or debugged - from flake.nix and packages to NixOS and Home Manager modules and dev shells. Toolchain pairing: nil and nixd for LSP (diagnostics, completions), alejandra and nixfmt for formatting, nix-debug-adapter for DAP debugging. Covers pure evaluation discipline, explicit inputs, pinned sources, and half-adversarial test splits. See references/TIGER_STYLE_NIX.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

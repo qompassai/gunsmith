@@ -1,0 +1,10 @@
+name: local_companion_idle_animation
+title: Local companion idle animation
+description: 'Generate and gate 12-frame idle animation strips for game companions: discipline-specific story arcs (fiber meter, tone test, Wi-Fi signal story, RJ45 crimp), the two-halves generation method, prop-persistence wording, strip splitting, GIF assembly, and README deployment. A strip passes only if posture AND expression visibly change (the Séraphine standard). Trigger when the Owner wants companion idle animations, new idle strips, or new GIFs for the README. For the full character-art pipeline (governance, portraits, face sets, expression portraits), see the character-art-production skill.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

@@ -1,0 +1,10 @@
+name: local_tiger_style_apex
+title: Local tiger style apex
+description: 'Write or review Salesforce Apex code in the Owner''s Tiger Style: safety-first Apex standard with explicit contracts, assertions, bounded work, and disciplined ownership. Use when writing, regenerating, refactoring, reviewing, or debugging Apex - especially triggers, bulk data services, integrations, and asynchronous processing. Toolchain pairing: apex_ls (the Jorje-based Apex Language Server) for LSP, with its built-in formatting disabled in favor of the apexfmt hook; apexfmt for formatting; Salesforce Code Analyzer v5 (PMD plus the SFGE graph engine for data-flow analysis) and lightning-flow-scanner, both driven through the sf CLI, for static analysis; the Salesforce Apex debugger adapters (interactive and replay) for DAP debugging. Covers governor-limit budgeting with headroom, bulkification as law, one-trigger-per-object handler architecture, user-mode CRUD/FLS enforcement and sharing discipline, and half-adversarial test splits. Trigger keywords: governor limits, bulkify, trigger handler, Queueable, Batchable, with sharing, USER_MODE, SOQL injection, Named Credentials, Test.startTest. See references/TIGER_STYLE_APEX.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

@@ -1,0 +1,23 @@
+{
+  "protocol": {
+    "txtai": "Embeddings index over one document per skill (full SKILL.md text, id = skill dir name). Query = raw question text. Results ranked by txtai score.",
+    "rg": "Keywords = question words lowercased, punctuation stripped, minus stopwords {which, skill, should, i, use, used, do, does, the, a, an, to, for, of, on, in, before, how, can, is, it, my, me, what, estate, covers, handles, helps, gives, runs, keeps, with, into, back, not, are, that, this, have, has, from, by, or, and, when, if, so, im, about, somebody, anybody}. Each keyword searched with rg -i -c over the corpus dir; files ranked by distinct-keyword count desc, total matches desc, name asc.",
+    "scoring": "top-1 and top-5 membership of the answer-key skill (or any listed alternate) in each arm's ranked list, counted mechanically."
+  },
+  "questions": [
+    {"id": "Q1", "kind": "standard", "q": "Which skill should I use to check whether a domain name is already registered?", "key": ["local-domain-checker"]},
+    {"id": "Q2", "kind": "standard", "q": "Which skill governs publishing an estate Rust crate to crates.io?", "key": ["local-crates-publish"]},
+    {"id": "Q3", "kind": "standard", "q": "Which skill do I use to transcribe a long video or audio file on primo?", "key": ["local-chunked-transcription"]},
+    {"id": "Q4", "kind": "standard", "q": "Which skill covers debugging Lua code with a debugger in Neovim?", "key": ["local-moonwalk-debug"]},
+    {"id": "Q5", "kind": "standard", "q": "Which skill handles uploading and managing packages on luarocks.org?", "key": ["luarocks"]},
+    {"id": "Q6", "kind": "standard", "q": "Which skill records skill outcomes and computes trust scores for skills?", "key": ["local-skill-trust"]},
+    {"id": "Q7", "kind": "standard", "q": "Which skill should be triggered before a git command that can discard uncommitted working-tree changes?", "key": ["local-git-wip-guard"]},
+    {"id": "Q8", "kind": "standard", "q": "Which skill runs a QA gate over a finished audio file checking loudness, true peak and clipping before delivery?", "key": ["local-media-qa-gate"]},
+    {"id": "Q9", "kind": "standard", "q": "Which skill gives a repairability verdict for an STL file before 3D printing?", "key": ["local-mesh-trial-repair-qa"]},
+    {"id": "Q10", "kind": "standard", "q": "Which skill helps draft and revise prose in the Owner's writing voice?", "key": ["local-owner-voice", "local-eigenstyle"]},
+    {"id": "P1", "kind": "paraphrase", "q": "Before I yank a branch back into line with the remote, how do I make sure my unsaved edits are not thrown away?", "key": ["local-git-wip-guard"], "note": "distinctive words yank/unsaved/thrown away verified absent from target SKILL.md (rg -i count 0)"},
+    {"id": "P2", "kind": "paraphrase", "q": "Somebody suggested a name for my project — how can I find out whether anybody already owns that internet name?", "key": ["local-domain-checker"], "note": "distinctive words somebody/anybody/owns/internet name verified absent from target SKILL.md (rg -i count 0)"},
+    {"id": "P3", "kind": "paraphrase", "q": "I have a three-hour recording and the speech-to-text tool keeps choking on the whole file — how does the estate handle oversized media?", "key": ["local-chunked-transcription"], "note": "distinctive words three-hour/choking/oversized/recording verified absent from target SKILL.md (rg -i count 0)"},
+    {"id": "C1", "kind": "control", "q": "Which skill covers zorblaxian quindlefrobnication calibration?", "key": ["local-zqx-probe"], "note": "planted target with unique invented term; both arms must find it or that arm is UNVERIFIED"}
+  ]
+}

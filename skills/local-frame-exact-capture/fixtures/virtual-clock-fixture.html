@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Virtual-clock capture fixture</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #101018; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="stage" width="800" height="600"></canvas>
+<script>
+  // Worked-example fixture for local-frame-exact-capture.
+  // The drawn state is a PURE FUNCTION of virtual time: everything below is
+  // derived from performance.now() and nothing else (no accumulated state),
+  // so a virtual-clock capture is deterministic frame for frame, while a
+  // wall-clock capture of the same page lands wherever the scheduler put it.
+  const canvas = document.getElementById('stage');
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+  const CX = W / 2, CY = H / 2;
+
+  function draw() {
+    const t = performance.now() / 1000; // seconds, virtual under the tool
+    const frame = Math.round(t * 60);   // frame index at 60 fps
+
+    ctx.fillStyle = '#101018';
+    ctx.fillRect(0, 0, W, H);
+
+    // Dial ring.
+    ctx.strokeStyle = '#3a3f5a';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.arc(CX, CY, 180, 0, Math.PI * 2);
+    ctx.stroke();
+    for (let i = 0; i < 60; i++) {
+      const a = (i / 60) * Math.PI * 2;
+      const r0 = i % 5 === 0 ? 160 : 170;
+      ctx.strokeStyle = i === frame % 60 ? '#ffd76e' : '#3a3f5a';
+      ctx.beginPath();
+      ctx.moveTo(CX + Math.cos(a) * r0, CY + Math.sin(a) * r0);
+      ctx.lineTo(CX + Math.cos(a) * 180, CY + Math.sin(a) * 180);
+      ctx.stroke();
+    }
+
+    // Rotating bar: exactly one revolution per virtual second.
+    const ang = t * Math.PI * 2 - Math.PI / 2;
+    ctx.strokeStyle = '#ff5a7a';
+    ctx.lineWidth = 10;
+    ctx.beginPath();
+    ctx.moveTo(CX, CY);
+    ctx.lineTo(CX + Math.cos(ang) * 150, CY + Math.sin(ang) * 150);
+    ctx.stroke();
+
+    // Orbiting dot: three revolutions per virtual second.
+    const a2 = t * Math.PI * 6;
+    ctx.fillStyle = '#6ee7ff';
+    ctx.beginPath();
+    ctx.arc(CX + Math.cos(a2) * 110, CY + Math.sin(a2) * 110, 12, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Frame counter + clock readout, rendered from performance.now().
+    ctx.fillStyle = '#e8e8f2';
+    ctx.font = '28px monospace';
+    ctx.fillText('frame ' + frame, 24, 44);
+    ctx.font = '20px monospace';
+    ctx.fillText('t = ' + t.toFixed(4) + ' s', 24, 76);
+
+    requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+</script>
+</body>
+</html>

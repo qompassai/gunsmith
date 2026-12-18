@@ -1,0 +1,10 @@
+name: local_md_table_format
+title: Local markdown table format
+description: Align GitHub-flavoured markdown tables by display width in plain-text contexts (stdlib-only Python, no state). Use when records or reports need aligned markdown tables. Explicitly not an MCP tool.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

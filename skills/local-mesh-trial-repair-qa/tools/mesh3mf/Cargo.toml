@@ -1,0 +1,12 @@
+[package]
+name = "mesh3mf-gen"
+version = "0.2.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Deterministic 3MF tools for local-mesh-trial-repair-qa: mesh3mf-gen (component fixture generator) and mesh3mf-emit (assembly emitter for real estate STLs), sharing a hand-rolled deterministic package core. Zero dependencies, std only."
+
+[dependencies]
+
+[lints.clippy]
+all = "deny"
+pedantic = "deny"

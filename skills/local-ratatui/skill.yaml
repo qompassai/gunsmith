@@ -1,0 +1,10 @@
+name: local_ratatui
+title: Local ratatui
+description: 'Work on ratatui 0.30.2 terminal user interfaces in the estate shape: a framework-free core crate and a surface crate that alone pins ratatui at =0.30.2, owns the app struct and widget tree (list + status bar), and is exercised headlessly through the TestBackend route in tests. Covers the immediate-rendering app model, the run()/init()/restore() entry points, the feature graph, and checked procedures for creating a TUI app from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing a ratatui app, a Terminal draw loop, a Frame render function, or a widget tree.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

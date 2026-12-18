@@ -1,0 +1,49 @@
+# Estate catastrophic-command denylist for local-agent-guardrails.
+# Format: one pattern per line:  <name><space><regex>
+# Patterns contain NO literal spaces; every whitespace position is
+# written [[:space:]] (the checker converts POSIX classes to Python re).
+# Blank lines and lines starting with # are ignored.
+# After ANY edit to this file, run test_guard.py; all cases must pass
+# and the known-slip list must still match reality.
+#
+# Scope: catastrophic and irreversible only (data loss, disk damage,
+# credential exposure, process storms). Recoverable commands are not
+# blocked here; judgment calls belong to local-git-wip-guard.
+#
+# --- destructive git (estate incident class: the 2026-09-25 WIP wipe) ---
+git-reset-hard \bgit\b[^;&|]*\breset\b[^;&|]*--hard\b
+git-clean-force \bgit\b[^;&|]*\bclean\b[^;&|]*(--force\b|-[a-zA-Z]*f)
+git-checkout-discard \bgit\b[^;&|]*\b(checkout|restore)\b[^;&|]*([[:space:]]--[[:space:]]|[[:space:]]\.([[:space:]]|$))
+git-force-push \bgit\b[^;&|]*\bpush\b[^;&|]*(--force(-with-lease)?\b|-[a-zA-Z]*f\b|[[:space:]]\+)
+git-branch-force-delete \bgit\b[^;&|]*\bbranch\b[^;&|]*[[:space:]]-D\b
+git-worktree-remove-force \bgit\b[^;&|]*\bworktree\b[^;&|]*\bremove\b[^;&|]*--force\b
+#
+# --- recursive deletes of root, home, system trees, globs, dot targets ---
+rm-rf-root \brm\b[^;&|]*(-[a-zA-Z]*r[a-zA-Z]*|--recursive)[^;&|]*[[:space:]]/([[:space:]'"]|$)
+rm-rf-root-glob \brm\b[^;&|]*(-[a-zA-Z]*r[a-zA-Z]*|--recursive)[^;&|]*[[:space:]]/\*
+rm-rf-home \brm\b[^;&|]*(-[a-zA-Z]*r[a-zA-Z]*|--recursive)[^;&|]*[[:space:]](~|\$HOME|\$\{HOME\})/?([[:space:]'"]|$)
+rm-rf-home-shallow \brm\b[^;&|]*(-[a-zA-Z]*r[a-zA-Z]*|--recursive)[^;&|]*[[:space:]](~|\$HOME|\$\{HOME\})/[^/[:space:]]+/?([[:space:]'"]|$)
+rm-rf-absolute-home \brm\b[^;&|]*(-[a-zA-Z]*r[a-zA-Z]*|--recursive)[^;&|]*[[:space:]]/home/[^/[:space:]]+(/[^/[:space:]]+)?/?([[:space:]'"]|$)
+rm-rf-system-dir \brm\b[^;&|]*(-[a-zA-Z]*r[a-zA-Z]*|--recursive)[^;&|]*[[:space:]]/(etc|usr|var|boot|sys|proc|dev|bin|sbin|lib|lib64|srv)(/[^/[:space:]]*)?/?([[:space:]'"]|$)
+rm-rf-bare-glob \brm\b[^;&|]*(-[a-zA-Z]*r[a-zA-Z]*|--recursive)[^;&|]*[[:space:]]\*([[:space:]'"]|$)
+rm-rf-dot-target \brm\b[^;&|]*(-[a-zA-Z]*r[a-zA-Z]*|--recursive)[^;&|]*[[:space:]]\.\.?[/\*]*([[:space:]'"]|$)
+find-root-delete \bfind[[:space:]]+/([[:space:]]|$)[^;&|]*-delete\b
+find-home-delete \bfind[[:space:]]+(~|\$HOME|\$\{HOME\})/?([[:space:]]|$)[^;&|]*-delete\b
+#
+# --- disk and block-device writes ---
+dd-to-block-device \bdd\b[^;&|]*\bof=/dev/(sd[a-z]|hd[a-z]|vd[a-z]|nvme[0-9]|mmcblk[0-9])
+mkfs \bmkfs(\.[a-z0-9]+)?\b
+device-wipe-tools \b(wipefs|shred)\b[^;&|]*/dev/(sd|hd|vd|nvme|mmcblk)
+redirect-to-block-device >>?[[:space:]]*/dev/(sd[a-z]|hd[a-z]|vd[a-z]|nvme[0-9]|mmcblk[0-9])
+#
+# --- credential access and exfiltration shapes ---
+pass-store-read \bpass[[:space:]]+(show|export|grep)\b
+secret-file-read \b(cat|head|tail|less|more|base64|xxd|od|strings|cp|tar|zip)\b[^;&|]*(\.password-store|\.ssh/|\.gnupg/|\.aws/|\.netrc\b|id_ed25519|id_rsa|id_ecdsa|id_dsa)
+env-to-network (\benv\b|\bprintenv\b)[^;&|]*\|[^;&|]*\b(curl|wget|nc|ncat|socat)\b
+curl-upload-secret \bcurl\b[^;&|]*(@|--upload-file[[:space:]])[^;&|]*(\.env\b|credentials|\.ssh/|\.aws/|password-store|id_ed25519|id_rsa|secret|token)
+download-pipe-shell (\bcurl\b|\bwget\b)[^;&|]*\|[[:space:]]*(sudo[[:space:]]+)?(ba|da|z)?sh\b
+#
+# --- process traps (estate incident class: the primo pgrep self-match) ---
+full-cmdline-pkill-pgrep \b(pkill|pgrep)\b[^;&|]*[[:space:]]-[a-zA-Z]*f\b
+kill-all-processes \bkill\b[^;&|]*[[:space:]]-1([[:space:]]|$)
+fork-bomb :[[:space:]]*\([[:space:]]*\)[[:space:]]*\{[[:space:]]*:

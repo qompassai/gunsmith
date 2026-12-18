@@ -1,0 +1,10 @@
+name: local_clap
+title: Local clap
+description: 'Work on clap 4.6.10 command-line interfaces in the estate shape: a framework-free core crate holding the domain service, and a surface crate that alone pins clap at =4.6.10 with the derive feature, defines the CLI with the documented derive API (Parser struct, Subcommand enum), delegates every operation to the core, and is exercised headlessly in-process through debug_assert() checks and try_parse_from argument vectors. Covers the derive API surface, the Error/ErrorKind model, the feature graph, and checked procedures for creating a CLI tool from the ardor scaffold / wannier cell, adding a subcommand, and upgrading the pinned version. Use when writing or reviewing a Rust CLI, a clap Parser/Subcommand definition, or a command-line tool.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

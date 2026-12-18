@@ -1,0 +1,10 @@
+name: local_tiger_style_ffmpeg
+title: Local tiger style ffmpeg
+description: 'Drive ffmpeg/ffprobe media pipelines in the Owner''s Tiger Style: safety-first standard where every conversion is a named, deterministic converter with declared input/output contracts, ffprobe evidence before and after, explicit quality settings, and bounded extraction work. Use when writing, regenerating, refactoring, or reviewing ffmpeg/ffprobe commands or pipeline scripts — especially study extractions, GIF assembly, img2video finishing, loop measurement, and README media. See references/TIGER_STYLE_FFMPEG.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

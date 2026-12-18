@@ -1,0 +1,12 @@
+import unittest
+
+from {{NAME_PY}} import scaffold_kind
+
+
+class ScaffoldSmoke(unittest.TestCase):
+    def test_kind(self):
+        self.assertEqual(scaffold_kind(), "python")
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,10 @@
+name: local_section_tour_animation
+title: Local section tour animation
+description: 'Build chaptered WebGL section-tour animations in the estate grammar: clay diorama kit with one accent and one warning accent used once, fixed type column and bottom chrome, chaptered vignettes on one eased camera path driven by a pure progress function, a forward-projected intent ribbon, a mid-tour scan-mode material inversion reusing the same geometry, hotspot glyphs and callout cards, fade-through-background transitions closing in a loop. Ships as the wannier threejs cell fleet-section-tour (Qompass AI) and the boudoir catalogue template ranch-section-tour (NTRanch). Use when authoring, extending, or reviewing a section-tour animation or scan-mode scene.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

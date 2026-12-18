@@ -1,0 +1,50 @@
+{
+  description = "{{NAME}} — estate foundry scaffold (kind: python)";
+
+  inputs = {
+    nixpkgs.url = "github:NixOS/nixpkgs/{{NIXPKGS_REV}}";
+  };
+
+  outputs =
+    { self, nixpkgs }:
+    let
+      systems = [ "x86_64-linux" ];
+      forEachSystem = nixpkgs.lib.genAttrs systems;
+      pkgsFor = system: nixpkgs.legacyPackages.${system};
+    in
+    {
+      formatter = forEachSystem (system: (pkgsFor system).nixfmt);
+
+      checks = forEachSystem (
+        system:
+        let
+          pkgs = pkgsFor system;
+        in
+        {
+          battery =
+            pkgs.runCommand "battery-{{NAME}}"
+              {
+                nativeBuildInputs = [ pkgs.python3 ];
+              }
+              ''
+                cp -r ${./.}/. .
+                chmod -R u+w .
+                python3 -m unittest discover -s tests -t .
+                touch "$out"
+              '';
+        }
+      );
+
+      devShells = forEachSystem (
+        system:
+        let
+          pkgs = pkgsFor system;
+        in
+        {
+          default = pkgs.mkShell {
+            packages = [ pkgs.python3 ];
+          };
+        }
+      );
+    };
+}

@@ -1,0 +1,10 @@
+name: local_lane_record_gate
+title: Local lane record gate
+description: Classify a lane's expected record as PRESENT, MISSING, or HOLLOW with a zero-dependency Rust checker (lane_record_check) before any completion is accepted or folded into a consolidated accounting. The TSYOFT schema hunt (2026-12-08) is the incident of record — artefacts without a record are UNVERIFIED. Explicitly not an MCP tool.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

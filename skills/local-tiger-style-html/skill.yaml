@@ -1,0 +1,10 @@
+name: local_tiger_style_html
+title: Local tiger style html
+description: 'Write or review HTML documents in the Owner''s Tiger Style: safety-first HTML standard with explicit document contracts, validation as a gate, bounded document weight, and disciplined semantics. Use when writing, regenerating, refactoring, reviewing, or debugging HTML - especially hand-authored pages, templates that render to complete documents, and generated markup. Toolchain pairing: vscode-html-language-server (html_ls) for general LSP with superhtml for strict spec validation and its LSP, superhtml for formatting, Firefox Debug Adapter for browser debugging; the Nu Html Checker (vnu) is the validation gate, with htmlhint and html-validate for semantic and accessibility lint. Covers contract-first document structure, landmarks and heading order, alt text as the null discipline of images, output encoding by context, CSP-compatible markup, forms as the state boundary, and half-adversarial test splits. Trigger keywords: doctype, landmarks, alt text, escaping, CSP, dialog, popover, form validation, semantic elements, target blank, iframe sandbox. See references/TIGER_STYLE_HTML.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

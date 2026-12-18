@@ -1,0 +1,10 @@
+name: local_tiger_style_swift
+title: Local tiger style swift
+description: 'Write or review Swift code in the Owner''s Tiger Style: safety-first standard with explicit contracts, bounded work, and disciplined ownership - for Swift 6 language mode with complete strict concurrency. Use when writing, regenerating, refactoring, reviewing, or debugging Swift - especially SwiftPM packages, command-line tools, Linux services, and library code that must be correct without an Objective-C runtime. Toolchain pairing: sourcekit-lsp for LSP (diagnostics, completion, code actions), swift-format for formatting (Apple''s formatter; SwiftFormat is also catalogued in Diver - a project picks one), lldb-dap for DAP debugging; no SCIP indexer is configured for Swift in Diver. Covers contract-first design, Optional discipline (no force-unwrap or force-try on production paths), typed throws, value semantics vs ARC class ownership, actors and Sendable boundaries, bounded async work (task groups with caps, cancellation), SwiftPM pinning (Package.resolved), swiftly toolchain pinning, API Design Guidelines naming, and half-adversarial test splits with Swift Testing. Trigger keywords: Sendable, actor, MainActor, typed throws, force unwrap, Package.swift, swiftly, sourcekit-lsp, swift-format, ARC, async let. See references/TIGER_STYLE_SWIFT.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

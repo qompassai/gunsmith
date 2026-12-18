@@ -1,0 +1,10 @@
+name: local_sculpt_first
+title: Sculpt-First Hero Pipeline
+description: 'Sculpt-first hero character pipeline in Blender (local route for the industry ZBrush-class workflow): blockout -> sculpt primary/secondary/tertiary -> manual retopology with loop clusters -> authored UV -> high-to-low bake (normal/AO + EMIT albedo) -> texture -> rig/skin -> estate gates (DISPOSE census, A10.1 bend, A10.2 census, twin-run), plus the headless bake/selection traps probe-proven in Lane 3 (2026-12-04). Trigger when a hero character needs sculpted form, when distilling sculpt lessons into factory spec, or when diagnosing sculpt/bake/retopo failures.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

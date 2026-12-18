@@ -1,0 +1,10 @@
+name: local_polar_landscape
+title: Local polar landscape
+description: 'Environment craft for 3D scene authoring: a polar-grid heightfield so resolution follows the lens, slope/moisture ground colouring instead of texture, vertex-stage instanced grass, stones from the same height function, a six-stop sky, a reachable-band star field, and time of day as interpolation between full states. Trigger when a scene needs terrain that places a subject somewhere.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

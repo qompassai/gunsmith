@@ -1,0 +1,10 @@
+name: local_tiger_style_vim
+title: Local tiger style vim
+description: 'Write or review Vim script in the Owner''s Tiger Style: safety-first standard for Vim 9 and legacy dialects with explicit contracts, bounded work, and disciplined side effects. Use when writing, regenerating, refactoring, reviewing, or debugging Vim script - plugins, autoload libraries, commands, mappings, or editor automation - for Vim itself or for files that must also load in Neovim. Toolchain pairing: vim-language-server for LSP (diagnostics, completion), vint for linting; no formatter is catalogued for Vim script in Diver - the editor''s own indent files and this guide''s layout rules are the format. No DAP is catalogued for Vim script. Covers the Vim9-vs-legacy dialect decision (Neovim does not run Vim9), function! abort discipline, scope prefixes, ==# and is comparison discipline, autoload contracts, and half-adversarial test splits with Vim''s assert_* functions. Trigger keywords: Vim script, Vim9, vim9script, autoload, plugin, function!, abort, vint, .vim. See references/TIGER_STYLE_VIM.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

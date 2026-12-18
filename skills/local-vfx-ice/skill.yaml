@@ -1,0 +1,10 @@
+name: local_vfx_ice
+title: Local VFX ice language
+description: 'Ice and frost as one visual language for 3D skill effects: CPU-grown dendritic frost baked to a distance field and revealed by arrival time, half-space-traced ice spikes, plane-exact shattering, marched mist banks and diamond dust. Trigger when authoring frost novas, ice spikes, shattering ice, blizzards or frozen ground.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

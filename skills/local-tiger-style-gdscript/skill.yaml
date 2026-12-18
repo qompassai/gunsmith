@@ -1,0 +1,10 @@
+name: local_tiger_style_gdscript
+title: Local tiger style gdscript
+description: 'Write or review GDScript code in the Owner''s Tiger Style: safety-first GDScript standard with explicit contracts, bounded work, and disciplined ownership. Use when writing, regenerating, refactoring, reviewing, or debugging GDScript - especially gameplay logic, tools, and data code in Godot 4 projects that must behave identically in the editor and in exported builds. Toolchain pairing: the Godot editor''s built-in language server for LSP (TCP, port from GDScript_Port, default 6005), gdformat for formatting and gdlint for linting (both from the godot-gdscript-toolkit Diver catalogues; neither is installed on the reference machine, so format/lint gates there are honestly absent), and the Godot editor''s built-in DAP server (default port 6006) for debugging. Covers static-typing discipline, assert-is-debug-only validation, bounded frame work and loops, signal and scene-tree ownership, and half-adversarial test splits. Trigger keywords: GDScript, Godot 4, class_name, signals, _process, typed arrays, gdformat, queue_free. See references/TIGER_STYLE_GDSCRIPT.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

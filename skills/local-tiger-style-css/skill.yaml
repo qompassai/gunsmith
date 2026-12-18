@@ -1,0 +1,10 @@
+name: local_tiger_style_css
+title: Local tiger style css
+description: 'Write or review CSS in the Owner''s Tiger Style: safety-first CSS standard with explicit contracts, bounded work, and disciplined ownership. Use when writing, regenerating, refactoring, reviewing, or debugging hand-authored CSS - especially production stylesheets for content sites and web applications, not framework-generated output. Toolchain pairing: vscode-css-language-server (css_ls) for LSP, stylelint for linting, prettier (prettierd) for formatting. Covers the cascade as a contract system with @layer architecture and specificity budgets, custom properties as the design-token layer, flex/grid layout with intrinsic sizing and container queries, state design including :focus-visible, compositor-only animation with reduced motion as law, and half-adversarial test splits. Trigger keywords: cascade, specificity, @layer, custom properties, container queries, :has(), stylelint, reduced motion, forced colors. See references/TIGER_STYLE_CSS.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

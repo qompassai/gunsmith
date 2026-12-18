@@ -1,0 +1,10 @@
+name: local_leptos
+title: Local leptos
+description: 'Work on Leptos 0.8 sites in the estate shape, above all qompass.ai: islands-first authoring for mostly-static SSG sites, the checked page-add procedure (page file, mod.rs, app.rs route, prerender reachability, nav, data module), CSP-hash discipline for the hydration bootstrap on Leptos upgrades, the split WASM profile, WASM-size measurement and budgets, and the hydration-complete contract plain-JS subtrees depend on. Use when adding or changing a page on qompass.ai, scaffolding from the Rust x Leptos SSG wannier cell, upgrading Leptos, or chasing a WASM-size or CSP regression.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

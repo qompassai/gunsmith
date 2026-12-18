@@ -1,0 +1,1119 @@
+{
+ "format": "text-effects-preset-instance/1",
+ "name": "BASIC",
+ "interface": {
+  "text.geometry": null,
+  "text.string": "HELLO WORLD",
+  "text.size": 1.0,
+  "text.extrude": 0.10000000149011612,
+  "text.character_spacing": 1.0,
+  "text.word_spacing": 0.8999999761581421,
+  "text.text_box_width": false,
+  "text.line_spacing": 1.0,
+  "text.switch": true,
+  "text.realize_all": true,
+  "text.rotation": [
+   1.5707963705062866,
+   0.0,
+   0.0
+  ],
+  "text.translation": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "text.scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base.base_text": true,
+  "base.scale": 1.0,
+  "base.position": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base.base_mat": null,
+  "base.thikness": 0.10000000149011612,
+  "duplicate.scale": 1.100000023841858,
+  "duplicate.duplicate": 3,
+  "duplicate.spacing": 0.20000000298023224,
+  "waves.waves": false,
+  "waves.waves_2": 0.40000012516975403,
+  "waves.bump_waves": 1.0,
+  "waves.animate_waves": 0.0,
+  "inset.inset": false,
+  "inset.position": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "inset.inset_mat": null,
+  "inset.duplicate": false,
+  "inset.duplicate_scale_y": 0.0,
+  "inset.smooth": true,
+  "neon.neon": false,
+  "neon.position": [
+   0.0,
+   0.0,
+   0.09999999403953552
+  ],
+  "neon.radius": 0.009999999776482582,
+  "neon.count": 2,
+  "neon.neon_mat": null,
+  "outline.offset_path": false,
+  "outline.offset_path_2": 0.5,
+  "outline.scale": 0.20000000298023224,
+  "outline.position": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "outline.high_quality": false,
+  "outline.scale_2": 1.0,
+  "remesh.remesh": false,
+  "remesh.x": 0.0,
+  "remesh.level": 4,
+  "remesh.inset_remesh": true,
+  "logo.object": null,
+  "logo.logo_text": "TEXT",
+  "logo.text": true,
+  "timer.timer": true,
+  "timer.frame_sec": false,
+  "timer.decimals": 0,
+  "timer.position": 0,
+  "timer.length": 10,
+  "trim.trim": false,
+  "trim.start_neon": 0.0,
+  "trim.end_neon": 1.0,
+  "trim.start_inset": 0.0,
+  "trim.end_inset": 1.0,
+  "trim.start_wires": 0.0,
+  "trim.end_wires": 1.0,
+  "trim.invert": false,
+  "wires.wires": true,
+  "wires.pins": true,
+  "wires.bevel": 0.0,
+  "wires.steps": 1,
+  "wires.radius": 0.004000000189989805,
+  "wires.scale": 1.0,
+  "wires.wires_2": false,
+  "wires.resample": false,
+  "wires.resolution": 18,
+  "wires.scale_2": 1.0,
+  "wires.position": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pins.menu": "Box",
+  "pins.extrude": -0.009999999776482582,
+  "pins.resolution": 3,
+  "clone.clone": true,
+  "clone.clone_menu": "Circle",
+  "clone.circle_res": 3,
+  "clone.circle_radius": 0.699999988079071,
+  "clone.spiral_res": 6,
+  "clone.spiral": 1.4000000953674316,
+  "clone.start_radius": 1.0,
+  "clone.end_radius": 1.0,
+  "clone.height": 2.0,
+  "clone.scale": 1.0,
+  "clone.rotation": [
+   0.0,
+   0.0,
+   4.204497814178467
+  ],
+  "clone.angle": 0.0,
+  "clone.random": true,
+  "clone.seed": 0,
+  "clone.random_size": 0.5,
+  "leds.leds": true,
+  "leds.grid": 6,
+  "leds.shape_radius": 0.019999999552965164,
+  "leds.rotation_z": 0.0,
+  "leds.extrude": 0.07999999821186066,
+  "leds.shape_res": 32,
+  "leds.random": 1.0,
+  "leds.scale": 1.0,
+  "leds.details": 0.0,
+  "leds.detail_roughness": 0.0,
+  "leds.phase_offset": 45.19999694824219,
+  "leds.position": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "leds.waves_map": false,
+  "bump_bevel.socket": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bump_bevel.to_min": 0.5,
+  "bump_bevel.resolution": 5,
+  "bump_bevel.density": 500.0,
+  "bump_bevel.angle": 0.5235987901687622,
+  "bump_bevel.switch": true,
+  "bevel.bevel": 0.0,
+  "bevel.bevel_resolution": 0
+ },
+ "content": {
+  "text": "BASIC",
+  "use_caps": true,
+  "reverse_text": false,
+  "hv_toggle": false
+ },
+ "finishing": {
+  "weighted_normal": {
+   "mode": "FACE_AREA",
+   "weight": 60,
+   "thresh": 0.009999999776482582,
+   "keep_sharp": true,
+   "use_face_influence": false
+  }
+ },
+ "materials": [
+  {
+   "role": "inner_stroke",
+   "slot": 1,
+   "name": "Inner Stroke_Basic",
+   "deviations": {
+    "Bevel": {
+     "inputs": {
+      "Radius": 0.009999999776482582
+     },
+     "props": {
+      "samples": 16
+     }
+    },
+    "Bump": {
+     "inputs": {
+      "Distance": 0.009999999776482582,
+      "Strength": 0.0
+     }
+    },
+    "Hue/Saturation/Value": {
+     "inputs": {
+      "Saturation": 2.0,
+      "Value": 2.0
+     }
+    },
+    "Mapping": {
+     "inputs": {
+      "Scale": [
+       0.1000000387430191,
+       1.0,
+       8.399999618530273
+      ]
+     }
+    },
+    "Mapping.001": {
+     "inputs": {
+      "Location": [
+       0.3999999761581421,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       1.5707963705062866,
+       0.0
+      ]
+     }
+    },
+    "Material Output": {
+     "props": {
+      "is_active_output": true
+     }
+    },
+    "Math": {
+     "props": {
+      "operation": "DIVIDE"
+     }
+    },
+    "Math.001": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.002": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.003": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.004": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Mix": {
+     "props": {
+      "data_type": "RGBA"
+     }
+    },
+    "Mix.001": {
+     "props": {
+      "data_type": "RGBA"
+     }
+    },
+    "Noise Texture": {
+     "inputs": {
+      "Distortion": 0.4999999701976776
+     }
+    },
+    "Principled BSDF": {
+     "inputs": {
+      "Base Color": [
+       1.0,
+       0.5781208872795105,
+       0.009565666317939758,
+       1.0
+      ],
+      "IOR": 1.100000023841858,
+      "Metallic": 0.9172413945198059,
+      "Roughness": 0.2047727406024933,
+      "Sheen Weight": 0.0555555559694767,
+      "Subsurface Scale": 0.05000000074505806
+     },
+     "props": {
+      "subsurface_method": "RANDOM_WALK_LEGACY"
+     }
+    },
+    "Vector Math": {
+     "props": {
+      "operation": "SCALE"
+     }
+    },
+    "Voronoi Texture": {
+     "inputs": {
+      "Scale": 170.0
+     },
+     "props": {
+      "distance": "CHEBYCHEV",
+      "feature": "DISTANCE_TO_EDGE",
+      "voronoi_dimensions": "4D"
+     }
+    }
+   }
+  },
+  {
+   "role": "neon",
+   "slot": 2,
+   "name": "Neon_Basic",
+   "deviations": {
+    "Bevel": {
+     "inputs": {
+      "Radius": 0.009999999776482582
+     },
+     "props": {
+      "samples": 16
+     }
+    },
+    "Bump": {
+     "inputs": {
+      "Distance": 0.009999999776482582,
+      "Strength": 0.0
+     }
+    },
+    "Hue/Saturation/Value": {
+     "inputs": {
+      "Saturation": 2.0,
+      "Value": 2.0
+     }
+    },
+    "Mapping": {
+     "inputs": {
+      "Scale": [
+       0.1000000387430191,
+       1.0,
+       8.399999618530273
+      ]
+     }
+    },
+    "Mapping.001": {
+     "inputs": {
+      "Location": [
+       0.3999999761581421,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       1.5707963705062866,
+       0.0
+      ]
+     }
+    },
+    "Material Output": {
+     "props": {
+      "is_active_output": true
+     }
+    },
+    "Math": {
+     "props": {
+      "operation": "DIVIDE"
+     }
+    },
+    "Math.001": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.002": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.003": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.004": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Mix": {
+     "props": {
+      "data_type": "RGBA"
+     }
+    },
+    "Mix.001": {
+     "props": {
+      "data_type": "RGBA"
+     }
+    },
+    "Noise Texture": {
+     "inputs": {
+      "Distortion": 0.4999999701976776
+     }
+    },
+    "Principled BSDF": {
+     "inputs": {
+      "Base Color": [
+       1.0,
+       0.5781208872795105,
+       0.009565666317939758,
+       1.0
+      ],
+      "Emission Strength": 0.4999999701976776,
+      "IOR": 1.100000023841858,
+      "Metallic": 0.6000000238418579,
+      "Roughness": 0.2047727406024933,
+      "Sheen Weight": 0.0555555559694767,
+      "Subsurface Scale": 0.05000000074505806
+     },
+     "props": {
+      "subsurface_method": "RANDOM_WALK_LEGACY"
+     }
+    },
+    "Vector Math": {
+     "props": {
+      "operation": "SCALE"
+     }
+    },
+    "Voronoi Texture": {
+     "inputs": {
+      "Scale": 170.0
+     },
+     "props": {
+      "distance": "CHEBYCHEV",
+      "feature": "DISTANCE_TO_EDGE",
+      "voronoi_dimensions": "4D"
+     }
+    }
+   }
+  },
+  {
+   "role": "outline",
+   "slot": 3,
+   "name": "Outine_Basic",
+   "deviations": {
+    "Bevel": {
+     "inputs": {
+      "Radius": 0.009999999776482582
+     },
+     "props": {
+      "samples": 16
+     }
+    },
+    "Bump": {
+     "inputs": {
+      "Distance": 0.009999999776482582,
+      "Strength": 0.0
+     }
+    },
+    "Hue/Saturation/Value": {
+     "inputs": {
+      "Saturation": 2.0,
+      "Value": 2.0
+     }
+    },
+    "Mapping": {
+     "inputs": {
+      "Scale": [
+       0.1000000387430191,
+       1.0,
+       8.399999618530273
+      ]
+     }
+    },
+    "Mapping.001": {
+     "inputs": {
+      "Location": [
+       0.3999999761581421,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       1.5707963705062866,
+       0.0
+      ]
+     }
+    },
+    "Material Output": {
+     "props": {
+      "is_active_output": true
+     }
+    },
+    "Math": {
+     "props": {
+      "operation": "DIVIDE"
+     }
+    },
+    "Math.001": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.002": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.003": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.004": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Mix": {
+     "props": {
+      "data_type": "RGBA"
+     }
+    },
+    "Mix.001": {
+     "props": {
+      "data_type": "RGBA"
+     }
+    },
+    "Noise Texture": {
+     "inputs": {
+      "Distortion": 0.4999999701976776
+     }
+    },
+    "Principled BSDF": {
+     "inputs": {
+      "Base Color": [
+       1.0,
+       0.5781208872795105,
+       0.009565666317939758,
+       1.0
+      ],
+      "IOR": 1.100000023841858,
+      "Metallic": 0.6000000238418579,
+      "Roughness": 0.2047727406024933,
+      "Sheen Weight": 0.0555555559694767,
+      "Subsurface Scale": 0.05000000074505806
+     },
+     "props": {
+      "subsurface_method": "RANDOM_WALK_LEGACY"
+     }
+    },
+    "Vector Math": {
+     "props": {
+      "operation": "SCALE"
+     }
+    },
+    "Voronoi Texture": {
+     "inputs": {
+      "Scale": 170.0
+     },
+     "props": {
+      "distance": "CHEBYCHEV",
+      "feature": "DISTANCE_TO_EDGE",
+      "voronoi_dimensions": "4D"
+     }
+    }
+   }
+  },
+  {
+   "role": "wires",
+   "slot": 4,
+   "name": "Wires_Basic",
+   "deviations": {
+    "Bevel": {
+     "inputs": {
+      "Radius": 0.009999999776482582
+     },
+     "props": {
+      "samples": 16
+     }
+    },
+    "Bump": {
+     "inputs": {
+      "Distance": 0.009999999776482582,
+      "Strength": 0.0
+     }
+    },
+    "Hue/Saturation/Value": {
+     "inputs": {
+      "Saturation": 2.0,
+      "Value": 2.0
+     }
+    },
+    "Mapping": {
+     "inputs": {
+      "Scale": [
+       0.1000000387430191,
+       1.0,
+       8.399999618530273
+      ]
+     }
+    },
+    "Mapping.001": {
+     "inputs": {
+      "Location": [
+       0.3999999761581421,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       1.5707963705062866,
+       0.0
+      ]
+     }
+    },
+    "Material Output": {
+     "props": {
+      "is_active_output": true
+     }
+    },
+    "Math": {
+     "props": {
+      "operation": "DIVIDE"
+     }
+    },
+    "Math.001": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.002": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.003": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.004": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Mix": {
+     "props": {
+      "data_type": "RGBA"
+     }
+    },
+    "Mix.001": {
+     "props": {
+      "data_type": "RGBA"
+     }
+    },
+    "Noise Texture": {
+     "inputs": {
+      "Distortion": 0.4999999701976776
+     }
+    },
+    "Principled BSDF": {
+     "inputs": {
+      "Base Color": [
+       1.0,
+       0.5781208872795105,
+       0.009565666317939758,
+       1.0
+      ],
+      "IOR": 1.100000023841858,
+      "Metallic": 0.6000000238418579,
+      "Roughness": 0.2047727406024933,
+      "Sheen Weight": 0.0555555559694767,
+      "Subsurface Scale": 0.05000000074505806
+     },
+     "props": {
+      "subsurface_method": "RANDOM_WALK_LEGACY"
+     }
+    },
+    "Vector Math": {
+     "props": {
+      "operation": "SCALE"
+     }
+    },
+    "Voronoi Texture": {
+     "inputs": {
+      "Scale": 170.0
+     },
+     "props": {
+      "distance": "CHEBYCHEV",
+      "feature": "DISTANCE_TO_EDGE",
+      "voronoi_dimensions": "4D"
+     }
+    }
+   }
+  },
+  {
+   "role": "pins",
+   "slot": 5,
+   "name": "Pins_Basic",
+   "deviations": {
+    "Bevel": {
+     "inputs": {
+      "Radius": 0.009999999776482582
+     },
+     "props": {
+      "samples": 16
+     }
+    },
+    "Bump": {
+     "inputs": {
+      "Distance": 0.009999999776482582,
+      "Strength": 0.0
+     }
+    },
+    "Hue/Saturation/Value": {
+     "inputs": {
+      "Saturation": 2.0,
+      "Value": 2.0
+     }
+    },
+    "Mapping": {
+     "inputs": {
+      "Scale": [
+       0.1000000387430191,
+       1.0,
+       8.399999618530273
+      ]
+     }
+    },
+    "Mapping.001": {
+     "inputs": {
+      "Location": [
+       0.3999999761581421,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       1.5707963705062866,
+       0.0
+      ]
+     }
+    },
+    "Material Output": {
+     "props": {
+      "is_active_output": true
+     }
+    },
+    "Math": {
+     "props": {
+      "operation": "DIVIDE"
+     }
+    },
+    "Math.001": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.002": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.003": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.004": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Mix": {
+     "props": {
+      "data_type": "RGBA"
+     }
+    },
+    "Mix.001": {
+     "props": {
+      "data_type": "RGBA"
+     }
+    },
+    "Noise Texture": {
+     "inputs": {
+      "Distortion": 0.4999999701976776
+     }
+    },
+    "Principled BSDF": {
+     "inputs": {
+      "Base Color": [
+       1.0,
+       0.5781208872795105,
+       0.009565666317939758,
+       1.0
+      ],
+      "IOR": 1.100000023841858,
+      "Metallic": 0.20000000298023224,
+      "Roughness": 0.2047727406024933,
+      "Sheen Weight": 0.0555555559694767,
+      "Subsurface Scale": 0.05000000074505806
+     },
+     "props": {
+      "subsurface_method": "RANDOM_WALK_LEGACY"
+     }
+    },
+    "Vector Math": {
+     "props": {
+      "operation": "SCALE"
+     }
+    },
+    "Voronoi Texture": {
+     "inputs": {
+      "Scale": 170.0
+     },
+     "props": {
+      "distance": "CHEBYCHEV",
+      "feature": "DISTANCE_TO_EDGE",
+      "voronoi_dimensions": "4D"
+     }
+    }
+   }
+  },
+  {
+   "role": "leds",
+   "slot": 6,
+   "name": "LEDs_Basic",
+   "deviations": {
+    "Bevel": {
+     "inputs": {
+      "Radius": 0.009999999776482582
+     },
+     "props": {
+      "samples": 16
+     }
+    },
+    "Bump": {
+     "inputs": {
+      "Distance": 0.009999999776482582,
+      "Strength": 0.0
+     }
+    },
+    "Hue/Saturation/Value": {
+     "inputs": {
+      "Saturation": 2.0,
+      "Value": 2.0
+     }
+    },
+    "Mapping": {
+     "inputs": {
+      "Scale": [
+       0.1000000387430191,
+       1.0,
+       8.399999618530273
+      ]
+     }
+    },
+    "Mapping.001": {
+     "inputs": {
+      "Location": [
+       0.3999999761581421,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       1.5707963705062866,
+       0.0
+      ]
+     }
+    },
+    "Material Output": {
+     "props": {
+      "is_active_output": true
+     }
+    },
+    "Math": {
+     "props": {
+      "operation": "DIVIDE"
+     }
+    },
+    "Math.001": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.002": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.003": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.004": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Mix": {
+     "props": {
+      "data_type": "RGBA"
+     }
+    },
+    "Mix.001": {
+     "props": {
+      "data_type": "RGBA"
+     }
+    },
+    "Noise Texture": {
+     "inputs": {
+      "Distortion": 0.4999999701976776
+     }
+    },
+    "Principled BSDF": {
+     "inputs": {
+      "Base Color": [
+       1.0,
+       0.5781208872795105,
+       0.009565666317939758,
+       1.0
+      ],
+      "Emission Strength": 1.5,
+      "IOR": 1.100000023841858,
+      "Metallic": 0.6000000238418579,
+      "Roughness": 0.2047727406024933,
+      "Sheen Weight": 0.0555555559694767,
+      "Subsurface Scale": 0.05000000074505806
+     },
+     "props": {
+      "subsurface_method": "RANDOM_WALK_LEGACY"
+     }
+    },
+    "Vector Math": {
+     "props": {
+      "operation": "SCALE"
+     }
+    },
+    "Voronoi Texture": {
+     "inputs": {
+      "Scale": 170.0
+     },
+     "props": {
+      "distance": "CHEBYCHEV",
+      "feature": "DISTANCE_TO_EDGE",
+      "voronoi_dimensions": "4D"
+     }
+    }
+   }
+  },
+  {
+   "role": "base_color",
+   "slot": 7,
+   "name": "Base Color_Basic",
+   "deviations": {
+    "Bevel": {
+     "inputs": {
+      "Radius": 0.009999999776482582
+     },
+     "props": {
+      "samples": 16
+     }
+    },
+    "Bump": {
+     "inputs": {
+      "Distance": 0.009999999776482582,
+      "Strength": 0.0
+     }
+    },
+    "Hue/Saturation/Value": {
+     "inputs": {
+      "Saturation": 2.0,
+      "Value": 2.0
+     }
+    },
+    "Mapping": {
+     "inputs": {
+      "Scale": [
+       0.1000000387430191,
+       1.0,
+       8.399999618530273
+      ]
+     }
+    },
+    "Mapping.001": {
+     "inputs": {
+      "Location": [
+       0.3999999761581421,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       1.5707963705062866,
+       0.0
+      ]
+     }
+    },
+    "Material Output": {
+     "props": {
+      "is_active_output": true
+     }
+    },
+    "Math": {
+     "props": {
+      "operation": "DIVIDE"
+     }
+    },
+    "Math.001": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.002": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.003": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Math.004": {
+     "props": {
+      "hide": true,
+      "operation": "MULTIPLY"
+     }
+    },
+    "Mix": {
+     "props": {
+      "data_type": "RGBA"
+     }
+    },
+    "Mix.001": {
+     "props": {
+      "data_type": "RGBA"
+     }
+    },
+    "Noise Texture": {
+     "inputs": {
+      "Distortion": 0.4999999701976776
+     }
+    },
+    "Principled BSDF": {
+     "inputs": {
+      "Base Color": [
+       1.0,
+       0.5781208872795105,
+       0.009565666317939758,
+       1.0
+      ],
+      "IOR": 1.100000023841858,
+      "Metallic": 0.20000000298023224,
+      "Roughness": 0.2047727406024933,
+      "Sheen Weight": 0.0555555559694767,
+      "Subsurface Scale": 0.05000000074505806
+     },
+     "props": {
+      "subsurface_method": "RANDOM_WALK_LEGACY"
+     }
+    },
+    "Vector Math": {
+     "props": {
+      "operation": "SCALE"
+     }
+    },
+    "Voronoi Texture": {
+     "inputs": {
+      "Scale": 170.0
+     },
+     "props": {
+      "distance": "CHEBYCHEV",
+      "feature": "DISTANCE_TO_EDGE",
+      "voronoi_dimensions": "4D"
+     }
+    }
+   }
+  }
+ ],
+ "structure": {
+  "group_name": "BASIC",
+  "template_generation": "A",
+  "extra_nodes_vs_basic": [],
+  "missing_nodes_vs_basic": [],
+  "shared_node_deltas": {},
+  "object_location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "mesh_carrier": "single 4-vertex / 1-polygon plane (GN input)"
+ },
+ "font_ref": "Estedad Black.003"
+}

@@ -1,0 +1,10 @@
+name: local_img_video_mesh_pipeline
+title: Image/Video to Mesh Pipeline
+description: 'Convert a locked design view, a TRELLIS.2 blockout, or video frames into a gated, animatable canonical GLB through torogao-meshfit: S0 fail-closed intake/freeze, S1 per-part topology disposition (conform-by-default, no silent whole-mesh keep), S2 skeleton fitting by hash-bound anchor sets with per-bone residuals, S3 Wrap W-5 weight transfer, S4 canonical morph carry-over (blend-don''t-swap), S5/S6 gate battery (M1 identity, M2 Chamfer, M3 bend battery, M4 export census, M5 twin-run) and gated export. Front ends: the torogao-owned TRELLIS.2 workflow driven through ComfyUI''s API (Owner ruling 2026-11-29: torogao owns NSFW media workflows), frame-selection view donors from video, and Meshroom photogrammetry for rigid subjects only. Trigger when the Owner asks to turn an image, a design view, frames, or a generated blockout into a rig/mesh, fit a generated mesh to the canonical base, or run the mesh pipeline.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

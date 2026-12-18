@@ -1,0 +1,43 @@
+{
+  "build_sha256": "63854fdaf6da130591489e5a6c03c5a41ca56ac80ef7eaada6b4ce21c2aaaa9c",
+  "bypass": "Same scene with the step function replaced by a smooth diffuse ramp: gradients return and the graphic flatness disappears.",
+  "camera": "Locked or slow pan at eye level; camera motion never creates shading gradients.",
+  "check": "band-count check: sample the rendered hardest beat (beat 1 turn) and count distinct tones per material; more than two tones fails; run via the lumen style harness palette census on the frozen frame.",
+  "entry": {
+    "change": [
+      "scene palette (lit and shadow band colours per material)",
+      "subject silhouette geometry"
+    ],
+    "keep": [
+      "crates/lumen-style/src/banding.rs::two_band_step",
+      "crates/lumen-style/src/palette.rs::shadow_band_colour"
+    ],
+    "main": "crates/lumen-style/src/lib.rs::shade_frame",
+    "shared": [
+      "crates/lumen-style/src/banding.rs",
+      "crates/torogao-motion-clip/src/clip_spec.rs"
+    ],
+    "start": "crates/lumen-style/src/lib.rs::apply_recipe"
+  },
+  "form": "Simple, readable silhouettes with large unbroken surfaces; fine geometry detail is removed because banding erases it.",
+  "id": "flat-cel-noon",
+  "light": "One directional overhead light, noon position; no fill, no bounce, ambient folded into the shadow band colour.",
+  "mechanism": "Lighting is quantised to two bands by a step function on the diffuse term: surfaces facing the single overhead light take the full lit colour, all others take one fixed shadow colour, with no gradient between bands and no specular term at all.",
+  "mood": "flat cel noon, bright, graphic, midday, poster-like",
+  "movement": "Subject rotation in held steps (on twos), matching the discrete terminator.",
+  "name": "Flat cel noon",
+  "optics": "Orthographic-leaning long lens; overhead light treated as a directional source at zenith.",
+  "signature": "Exactly two tones per material with a hard, unfeathered terminator line that moves in discrete steps as forms turn.",
+  "surface": "Matte only; roughness is irrelevant because the specular term is disabled by construction.",
+  "tags": [
+    "flat",
+    "cel",
+    "noon",
+    "anime",
+    "two-tone",
+    "graphic",
+    "midday",
+    "shadow-band"
+  ],
+  "timing": "At 24 fps frozen rate: beat 1 (frames 0-11) form turns one step, beat 2 (frames 12-35) hold, beat 3 (frames 36-47) turn completes; the terminator jumps, never sweeps."
+}

@@ -1,0 +1,10 @@
+name: local_media_qa_gate
+title: Local media QA gate
+description: Run the estate's deterministic media-QA gate over finished audio, video or still files before delivery — loudness against named presets, true peak, dead air, clipping, truncation, black/freeze frames, caption and lip-sync alignment, pace, speaker, format conformance — and get per-check PASS/FAIL with measured values. Fully local (ffmpeg/ffprobe + stdlib Python), fail-closed, adapted from rogermsc/rendercheck. Use when a podcast episode, trailer, clip, festival audio file or verdict-pack media is about to ship, or when asked to QA/check/validate a media file's levels, silence, captions or format.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

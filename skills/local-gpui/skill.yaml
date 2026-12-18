@@ -1,0 +1,10 @@
+name: local_gpui
+title: Local GPUI
+description: 'Work on GPUI 0.3.0 desktop apps in the estate dual-surface shape: a framework-free core crate and two surface crates over it — a GPUI surface that alone pins gpui/gpui_platform at =0.3.0 and owns the root view, and a ratatui TUI surface with the same factored operations — exercised headlessly through the TestAppContext and TestBackend routes and held to a parity battery. Covers the entity/context model, the gpui_platform bootstrap, the div builder and listener discipline, the feature graph, and checked procedures for creating a dual-surface app from the ardor scaffold / wannier cell, adding a surface unit to both surfaces, and upgrading the pinned version. Use when writing or reviewing a GPUI app, a root view, an Entity, or a Render impl.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

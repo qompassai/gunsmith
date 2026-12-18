@@ -1,0 +1,10 @@
+name: local_img2video_pipeline
+title: Local img2video pipeline
+description: 'Replicate the skyebrows generative-video workflow for the Owner''s projects: AI stills in his style grammar (rim light, near-black silhouettes, graphic light shapes) -> image-to-video -> deterministic ffmpeg finishing. Three provider classes: paid APIs (Runway, MiniMax Hailuo, xAI Grok Imagine), free-tier routes (Pollinations no-key stills, Venice/Replicate signup credits, fal aggregator), and local Hugging Face models on primo (LTX-Video is the 8 GB RTX 4070 route — sequential-offload smoke CONFIRMED 2026-10-12 (49 frames rendered on primo, rc=0); Wan/Hunyuan need the A6000; MiniMax H3 local weights are license-closed in the US (MiniMax API route only)). Trigger when the Owner asks to animate a still, make an AI video clip or vignette, use Grok/Hailuo/Runway for video, or run a local video model.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

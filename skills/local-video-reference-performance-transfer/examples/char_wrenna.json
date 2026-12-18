@@ -1,0 +1,66 @@
+{
+ "armb_track_wav": "/home/phaedrus/.local/share/pax/wrenna-dance-20261203/work/armb_track.wav",
+ "blender": "/opt/Blender/bin/blender",
+ "bones_blender_json": "/home/phaedrus/.local/share/pax/wrenna-dance-20261203/work/wrenna_bones_blender.json",
+ "camera": {
+  "closeup_dist_m": 0.95,
+  "closeup_frames": [
+   400,
+   444
+  ],
+  "full_dist_m": 3.6,
+  "push_end": 470,
+  "push_start": 372
+ },
+ "canonical_rig": "/home/phaedrus/.local/share/pax/mocap-pipeline-20261127/wt/tools/mocap/retarget/canonical162.json",
+ "character": "wrenna",
+ "check_bin": "/home/phaedrus/.GH/NTRanch/torogao/target/release/motion-clip-check",
+ "frames": 648,
+ "glb": "/home/phaedrus/.local/share/pax/fleet-buildout-20261201/wrenna/wrenna_finished_vc_hairbound_ornbound.glb",
+ "glb_sha256_expected": "8d7cb41ec82a27ba667e5e52d7c47170c189a2d1475d8a340ddf5bcc746771fa",
+ "mocap_config": "/home/phaedrus/.local/share/pax/mocap-pipeline-20261127/wt/tools/mocap/config/default.json",
+ "mocap_tools": "/home/phaedrus/.local/share/pax/mocap-pipeline-20261127/wt/tools/mocap",
+ "mocap_venv": "/home/phaedrus/.local/share/pax/mocap-pipeline-20261127/venv",
+ "rate": 30,
+ "reference_video": "/home/phaedrus/.local/share/pax/wrenna-dance-20261203/intake/reference.mp4",
+ "seat": "/home/phaedrus/.local/share/pax/wrenna-dance-20261203",
+ "secondary": {
+  "braid": {
+   "damping": 7.5,
+   "max_deg": 40.0,
+   "stiffness": 55.0
+  },
+  "hair": {
+   "damping": 9.0,
+   "max_deg": 32.0,
+   "stiffness": 90.0
+  },
+  "hood": {
+   "damping": 8.0,
+   "max_deg": 30.0,
+   "stiffness": 70.0
+  },
+  "leg_capsule_radius_m": 0.085,
+  "sash": {
+   "damping": 7.0,
+   "max_deg": 38.0,
+   "stiffness": 60.0
+  },
+  "skirt": {
+   "damping": 6.0,
+   "max_deg": 45.0,
+   "stiffness": 42.0
+  },
+  "skirt_clearance_m": 0.02,
+  "substeps": 4
+ },
+ "v1_clip": "/home/phaedrus/.local/share/pax/wrenna-dance-20261203/clip-draft.json",
+ "v1_loss_json": "/home/phaedrus/.local/share/pax/wrenna-dance-20261203/work/run1/wrenna-dance.loss.json",
+ "v1_stage_npz": "/home/phaedrus/.local/share/pax/wrenna-dance-20261203/work/run1/wrenna-dance.stage.npz",
+ "beat_grid": {
+  "first_beat_s": 0.163,
+  "period_s": 0.3947,
+  "bpm": 152.0
+ },
+ "subject_height_m": 1.58
+}

@@ -1,0 +1,58 @@
+{
+  description = "{{NAME}} — estate foundry scaffold (kind: blender-python)";
+
+  inputs = {
+    nixpkgs.url = "github:NixOS/nixpkgs/{{NIXPKGS_REV}}";
+  };
+
+  outputs =
+    { self, nixpkgs }:
+    let
+      systems = [ "x86_64-linux" ];
+      forEachSystem = nixpkgs.lib.genAttrs systems;
+      pkgsFor = system: nixpkgs.legacyPackages.${system};
+      # The estate Blender build of record lives outside Nix (primo
+      # /opt/Blender, 5.3.0); this flake provides the python3 driver
+      # tooling only and names that path as a constant.
+      blenderPath = "/opt/Blender/bin/blender";
+    in
+    {
+      formatter = forEachSystem (system: (pkgsFor system).nixfmt);
+
+      checks = forEachSystem (
+        system:
+        let
+          pkgs = pkgsFor system;
+        in
+        {
+          battery =
+            pkgs.runCommand "battery-{{NAME}}"
+              {
+                nativeBuildInputs = [ pkgs.python3 ];
+              }
+              ''
+                cp -r ${./.}/. .
+                chmod -R u+w .
+                python3 -m py_compile drive.py
+                touch "$out"
+              '';
+        }
+      );
+
+      devShells = forEachSystem (
+        system:
+        let
+          pkgs = pkgsFor system;
+        in
+        {
+          default = pkgs.mkShell {
+            packages = [ pkgs.python3 ];
+            shellHook = ''
+              export BLENDER="${blenderPath}"
+              echo "blender-python scaffold: BLENDER=$BLENDER (estate /opt build, outside Nix)"
+            '';
+          };
+        }
+      );
+    };
+}

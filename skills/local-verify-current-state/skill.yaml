@@ -1,0 +1,24 @@
+name: local-verify-current-state
+title: Verify Current State Before Deciding
+description: Verify live origin and machine state before presenting a status, decision board or landing plan so stale logs and stale checkouts do not turn into user decisions.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - msg-d63e8986
+  - msg-70599955
+  - msg-3ad164e8
+  - msg-8df05f5c
+  - msg-eff59ebf
+  - msg-ca35184c
+  measurement:
+    proxy_metric_id: stale_state_correction_count
+    success_criterion: Over the window there are zero corrections in which a presented status, census or decision board has to be retracted because it rested on a stale installed binary, an unrecounted total or resolved count, or an unrevised summary note, and every such presentation in the window carries a fresh probe, recount or remote handle a verifier can recheck.
+    window_days: 14
+  needs_review: false
+  rationale: The existing skill local_verify_current_state (inventory revision 6a4c2cc5cf7392b173dd927648ca2d1588ee9830b0959e1a9cd54fc7e0ade335, measurement window already expired 2026-10-29) covers remote tips and live machine checks, and the stale-state failure it was built for recurred in new shapes on 2026-11-18 to 2026-11-19. A phlow census used the stale Nov 15 installed binary at ~/.local/bin/phlow and reported a panic that had already been fixed in 3737621 on Nov 17, until a rebuilt probe reported Phlow 1.0.0 (msg-d63e8986). Hachina was presented as 13 of 13 UNKNOWNs resolved when only 6 of 13 were closed and 7 remained open, including decompile work that had never run (msg-70599955). A memory reverification pass had to correct Ache version and tool count, Bloch push state and a SiNiSistar-2 path (msg-3ad164e8), and a Mozilla packet count of 11 and 9 had to be corrected to a verified 16 (msg-8df05f5c). A boundaries lane also claimed the primo tunnel was down for 90 minutes when a heartbeat check showed primo answering in 0.26s (msg-eff59ebf). The current skill text says only to check live machine state in general. It never requires probing the exact installed binary and comparing it with the fix date, recounting a total from the primary enumeration with per item evidence, or re deriving a summary from primary sources before presentation. This update adds exactly those three checks and preserves the rest of the skill unchanged. No other proposal is made. local_primo_dispatch and local_mcp_publish_verify are still inside their measurement windows, the eye versus instrument visual failures are already governed by the standing visual evaluation doctrine and produced no distinct reusable method beyond it in this window, the 120 terminal tool failures carry no detail linking them to a skill gap, and the deterministic repeated handoff suppression hypotheses are objective loop cadence that no skill or connector doc in this scope can change.
+  review_after: 2026-12-03T18:28:43.914067+00:00
+  reviewed_at: 2026-11-19T18:28:43.914067+00:00
+  run_id: sirun_19b9a7d42ca4441aa31485249f8438ca

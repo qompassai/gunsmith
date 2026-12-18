@@ -1,0 +1,10 @@
+name: local_tiger_style_slint
+title: Local tiger style slint
+description: 'Write or review Slint in the Owner''s Tiger Style: safety-first standard for the estate''s one game face (Slint 1.19.1). Use when writing, regenerating, refactoring, reviewing, or debugging .slint files and their Rust hosts — component structure, property/state discipline, the editor command-stack standard. Motion values live in local-review-ui-motion (gate) and local-improve-ui-motion (audit), not here. See references/TIGER_STYLE_SLINT.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

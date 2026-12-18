@@ -1,0 +1,10 @@
+name: local_embassy
+title: Local embassy
+description: 'Work on Embassy 0.10.0 embedded-task apps in the estate shape: a framework-free core crate and a surface crate that alone pins embassy-executor at =0.10.0 (platform-std + executor-thread host route; no arch-std feature exists in 0.10.0), owns the Executor bootstrap and the #[task] producer/consumer pair over embassy-sync =0.9.0 statics with embassy-time =0.5.2 pacing, and is exercised headlessly by running the real executor on a std thread and asserting on the consumer report over an mpsc bridge. Covers the executor/platform model, the task/Spawner model, the feature graph, and checked procedures for creating an embedded-task app from the ardor scaffold / wannier cell, adding a task, and upgrading the pinned crate set. Use when writing or reviewing an Embassy app, an Executor, a #[task] function, or an embassy-sync / embassy-time surface.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

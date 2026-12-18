@@ -1,0 +1,10 @@
+.hero {
+  background: linear-gradient(160deg, var(--surface-raised), var(--page-background));
+  color: var(--text-primary);
+  padding: 24px;
+}
+.panel {
+  backdrop-filter: blur(8px);
+  border-radius: 16px;
+  padding: 16px;
+}

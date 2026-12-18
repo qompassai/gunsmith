@@ -1,0 +1,10 @@
+name: local_tiger_style_slang
+title: Local tiger style slang
+description: 'Write or review Slang shader code (the shader-slang language, .slang) in the Owner''s Tiger Style: safety-first standard with explicit capability contracts, bounded GPU work, and target-verified compilation. Use when writing, regenerating, refactoring, reviewing, or debugging Slang shaders, shader libraries, and the slangc build steps around them - especially code that must also ship as GLSL/SPIR-V, HLSL, Metal, or WGSL. Toolchain pairing: slangd for LSP (diagnostics, completion, inlay hints), clang-format for formatting (as wired by slangd''s own format settings in Diver), slangc for terminal compilation; no DAP is configured for Slang - shader debugging is host-side and tool-specific. Covers capability declarations ([require]) as compile-checked contracts, entry-point and stage discipline, bounds-checked buffer access, derivative and wave-op determinism, autodiff (IDifferentiable) boundaries, __target_switch hygiene, and half-adversarial test splits (compile-matrix plus negative shaders). Trigger keywords: slangc, slangd, capability, [require], IDifferentiable, target_switch, SV_DispatchThreadID, numthreads, spirv. See references/TIGER_STYLE_SLANG.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

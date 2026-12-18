@@ -1,0 +1,10 @@
+name: local_iced
+title: Local iced
+description: 'Work on Iced 0.14.0 desktop applications in the estate shape: a framework-free core crate and a surface crate that alone pins iced at =0.14.0, owns the Elm-style new/update/view triplet wired through the iced::application builder, and is exercised headlessly by driving update directly and through the documented iced_test Simulator. Covers the core types and entry points, the Task/Subscription model, the iced::Error startup-error model, the feature graph, and checked procedures for creating a desktop app from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing an Iced app, a Message enum, an update/view pair, or a headless GUI test.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

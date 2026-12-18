@@ -1,0 +1,14 @@
+//! {{NAME}}-core — framework-free core of {{NAME}} (estate foundry scaffold).
+
+/// The scaffold kind this workspace was generated from.
+pub const SCAFFOLD_KIND: &str = "rust-workspace";
+
+#[cfg(test)]
+mod tests {
+    use super::SCAFFOLD_KIND;
+
+    #[test]
+    fn scaffold_kind_is_recorded() {
+        assert_eq!(SCAFFOLD_KIND, "rust-workspace");
+    }
+}

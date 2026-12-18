@@ -1,0 +1,10 @@
+name: local_loco
+title: Local loco
+description: 'Work on Loco (loco-rs) 1.4.0 web services in the estate shape: a framework-free core crate holding the domain service, and a surface crate that alone pins loco-rs at =1.4.0 with default features off (cli + cache_inmem for a DB-free service, testing in dev-dependencies), carrying the documented Loco application shape — a Hooks impl with the no-DB create_app boot, controllers as Routes mounted through AppRoutes, config/<env>.yaml, a cli::main binary, and headless request tests via loco_rs::testing::request with #[serial]. Covers the Hooks trait, the Routes/AppRoutes model, the Error status mapping, feature discipline, and checked procedures for creating a service from the ardor scaffold / wannier cell, adding a controller, and upgrading the pinned version. Use when writing or reviewing a Loco app, a Hooks impl, a Loco controller, or a loco-rs dependency.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

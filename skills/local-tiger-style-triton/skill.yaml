@@ -1,0 +1,10 @@
+name: local_tiger_style_triton
+title: Local tiger style triton
+description: 'Write or review Triton kernels in the Owner''s Tiger Style: safety-first Triton standard with explicit kernel contracts, bounded autotuning, and a PyTorch reference as the spec. Use when writing, regenerating, refactoring, reviewing, or debugging Triton (@triton.jit) kernels — especially local AI work on primo (RTX 4070 Laptop 8 GB + RTX A6000 eGPU): rose serving support kernels, SFT/training utilities, and phlow-adjacent inference experiments. Toolchain pairing: host Python follows the Python guide (ruff for LSP, ruff-format, debugpy for DAP); there is no dedicated LSP or DAP for the Triton DSL itself — the parity test suite against the in-tree PyTorch reference is the kernel gate. Covers constexpr block-size contracts, pointer-dtype and masking discipline, named grid bounds, frozen production configs (autotune-at-import in a serving path is a defect), tl.dot precision flags stated per kernel, float-atomic determinism fences, and half-adversarial shape/dtype tests. Trigger keywords: Triton, @triton.jit, tl.dot, tl.atomic_add, autotune, constexpr, BLOCK, num_warps, fused kernel, kernel launch. See references/TIGER_STYLE_TRITON.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

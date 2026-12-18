@@ -1,0 +1,10 @@
+name: local_vfx_lightning
+title: Local VFX lightning language
+description: 'Lightning and energy as one visual language for 3D skill effects, and the family head for the estate elemental VFX languages: stepped-leader channel trees, a plasma orb with internal arcs, crack-crawling ground strikes, and the shared one-clock/one-composite/impact-frame discipline. Trigger when authoring lightning skills, energy orbs or chain lightning.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

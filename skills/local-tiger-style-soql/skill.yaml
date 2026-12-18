@@ -1,0 +1,10 @@
+name: local_tiger_style_soql
+title: Local tiger style soql
+description: 'Write or review SOQL queries in the Owner''s Tiger Style: safety-first Salesforce Object Query Language standard with declared result contracts, bounded rows, and disciplined bind-variable use. Use when writing, regenerating, refactoring, reviewing, or debugging SOQL - in Apex classes, dynamic queries, .soql files, or sf CLI scripts. Toolchain pairing: no standalone SOQL server exists in the estate - statement completion lives inside apex_ls (the Apex language server), and queries execute through the sf CLI (sf data query, sf data query --bulk) and the org APIs. Covers contract-first query design (projection, cardinality, ordering), governor-limit budgets, selectivity and the Query Plan tool, SOQL injection defence, USER_MODE/SYSTEM_MODE discipline, relationship traversal, and half-adversarial test splits. Trigger keywords: SOQL injection, governor limits, selective query, dynamic SOQL, bind variable, relationship query, aggregate query, keyset pagination, USER_MODE. See references/TIGER_STYLE_SOQL.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

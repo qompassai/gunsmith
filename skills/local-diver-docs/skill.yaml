@@ -1,0 +1,10 @@
+name: local_diver_docs
+title: Local diver docs
+description: Query versioned language-reference metadata instead of curling docs. Use before fetching any language documentation, stdlib reference, or syntax guide — the local store is version-accurate and costs no network.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

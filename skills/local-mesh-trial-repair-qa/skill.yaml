@@ -1,0 +1,10 @@
+name: local_mesh_trial_repair_qa
+title: Mesh Trial-Repair QA — STL/3MF intake verdicts
+description: Give an STL or 3MF file a fail-closed repairability verdict before any print or use decision — full defect census (degenerate/duplicate faces, boundary edges, holes, non-manifold edges/vertices, winding conflicts, inside-out shells, normal mismatches, self-intersections) plus a four-way verdict (ok / repairable / partly_repairable / needs_manual_review, or unreadable fail-closed) derived from an in-memory trial repair that never overwrites the original; gated repair write for ok/repairable only. Stdlib-only, local. Use when an STL/3MF surfaces in an intake, download or print side path. Not for rigged game assets (Blender/A10 route) or .blend bodies (checker-report/1).
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

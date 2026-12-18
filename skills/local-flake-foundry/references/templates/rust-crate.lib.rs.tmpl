@@ -1,0 +1,18 @@
+//! {{NAME}} — estate foundry scaffold (kind: rust-crate).
+//!
+//! Replace this skeleton with the crate's real contents. The
+//! scaffold's own test below is the battery's proof that the
+//! flake's checks run the project's tests.
+
+/// The scaffold kind this crate was generated from.
+pub const SCAFFOLD_KIND: &str = "rust-crate";
+
+#[cfg(test)]
+mod tests {
+    use super::SCAFFOLD_KIND;
+
+    #[test]
+    fn scaffold_kind_is_recorded() {
+        assert_eq!(SCAFFOLD_KIND, "rust-crate");
+    }
+}

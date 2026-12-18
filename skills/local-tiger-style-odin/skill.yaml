@@ -1,0 +1,10 @@
+name: local_tiger_style_odin
+title: Local tiger style odin
+description: 'Write or review Odin code in the Owner''s Tiger Style: safety-first Odin standard with explicit contracts, assertions, bounded work, and disciplined manual memory management. Use when writing, regenerating, refactoring, or reviewing Odin — especially native services, workers, and cross-platform code. See references/TIGER_STYLE_ODIN.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

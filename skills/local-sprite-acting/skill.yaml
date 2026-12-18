@@ -1,0 +1,10 @@
+name: local_sprite_acting
+title: Local sprite acting
+description: 'Direct 2D character performance: idle/breathe cycles, squash-and-stretch locomotion, anticipation and overshoot in gestures, secondary motion (follow-through/overlap), blinks and look targets. Trigger when the Owner wants a sprite to feel like a living actor instead of a sliding cutout — companions, NPCs, mascots.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

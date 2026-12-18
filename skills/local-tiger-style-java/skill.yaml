@@ -1,0 +1,10 @@
+name: local_tiger_style_java
+title: Local tiger style java
+description: 'Write or review Java code in the Owner''s Tiger Style: safety-first Java standard with explicit contracts, assertions, bounded work, and disciplined ownership. Use when writing, regenerating, refactoring, reviewing, or debugging Java - especially plain JVM services, CLI tools, and Android-adjacent library code. Toolchain pairing: jdtls (Eclipse JDT LS) for LSP (diagnostics, completions, code actions), google-java-format for formatting, java-debug (the JDT LS debug plugin) for DAP debugging. Covers contract-first design, null discipline with JSpecify annotations, checked/unchecked exception policy, bounded collections and executors, records and sealed types, virtual threads, and half-adversarial test splits. Trigger keywords: virtual threads, Optional, records, sealed classes, NullPointerException, equals/hashCode, Gradle wrapper, checked exceptions, JSpecify. See references/TIGER_STYLE_JAVA.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

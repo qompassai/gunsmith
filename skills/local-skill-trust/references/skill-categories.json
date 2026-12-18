@@ -1,0 +1,1165 @@
+{
+ "_meta": {
+  "assignments_source": "skill-taxonomy-20261206/scripts/taxonomy.py",
+  "generated_by": "skill-taxonomy-20261206/scripts/build_manifest.py",
+  "rule": "One primary category per skill; secondaries are cross-references. New skill: add one PRIMARY line in taxonomy.py, re-run build_manifest.py, then audit.py must pass before the skill is relied on.",
+  "schema": "estate-skill-categories/1",
+  "upstream_shape_source": "VoltAgent/awesome-openclaw-skills (MIT) category facet, REPORT-BATCH5.md S4 \u2014 idea only, zero skills/data imported."
+ },
+ "categories": {
+  "agent-ops": "Running agents and lanes: dispatch, state verification, outcome evidence and trust, automation ladders.",
+  "animation-grammar": "Measured animation grammars (WS1 families): author original animation in a named cadence/construction grammar.",
+  "animation-production": "Producing character/scene animation end to end: routes, strips, performance transfer, scene authoring beyond a single grammar.",
+  "character-art-rigging": "Character design, art production, rigging, body/face specification and measurement of the cast.",
+  "corpus-research": "Corpora, catalogues, censuses and sourcing: admission, census, search and lead-finding over collections.",
+  "diver-nvim": "Diver (the estate Neovim config) and its editor-side tooling: LSP, docs store, debuggers, in-editor agents.",
+  "fathom-re": "Reverse engineering: fathom lanes and rungs, game intake, bundle/container readers, remake routes.",
+  "firebase-platform": "Firebase platform: CLI basics, Firestore, AI Logic, security-rules authoring/audit.",
+  "game-engines-makers": "The estate's game engines and makers: torogao, lumen, ardor, meister, and hosted engines.",
+  "game-titles": "Skills bound to one shipped/in-production title (MoonDeep, Desperado, Strobe, Hands-On, Light Show, Versemend).",
+  "mcp-fleet": "Operating or developing the estate's MCP servers and agent-facing fleet services.",
+  "measurement-gates": "Deterministic measurement and verdict gates: face/media QA, verdict renders, bench conventions, live measurement.",
+  "media-generation": "Generating media: image/video pipelines, music, voice, manga pages, transcription, art direction.",
+  "mesh-3d-pipeline": "Image/video/scan to mesh, mesh repair, sculpt and 3D pipeline routes into animatable assets.",
+  "nsfw-lane": "NTRanch/adult-lane skills whose governing surface is the adult content pipeline (Bloch-labelled by their own skills).",
+  "process-craft": "How work is done: planning, engineering discipline, review, teaching, memory and skill authorship.",
+  "publishing-release": "Shipping artefacts: stores, registries, release MCPs, publish verification.",
+  "salesforce": "Salesforce platform work: Agentforce/AgentScript, org workflows, code analysis.",
+  "security-crypto": "Security practice: guardrails, app-sec testing, crypto tooling, access hardening.",
+  "studio-pipeline": "The studio pipeline skills: concept -> epics -> stories -> gates -> playtest -> closure.",
+  "tiger-style-languages": "Tiger Style guides: one per language, tool, or domain (write/review code in that surface to the estate standard).",
+  "ui-motion": "Interface motion: UI animation audit/authoring, gesture physics, kinetic text."
+ },
+ "skills": {
+  "api-and-interface-design": {
+   "primary": "process-craft",
+   "secondary": []
+  },
+  "github-personal": {
+   "primary": "process-craft",
+   "secondary": [
+    "publishing-release"
+   ]
+  },
+  "local-ache": {
+   "primary": "mcp-fleet",
+   "secondary": [
+    "nsfw-lane"
+   ]
+  },
+  "local-acp-diver": {
+   "primary": "diver-nvim",
+   "secondary": []
+  },
+  "local-agent-cards": {
+   "primary": "mcp-fleet",
+   "secondary": [
+    "agent-ops"
+   ]
+  },
+  "local-agent-file-intake": {
+   "primary": "agent-ops",
+   "secondary": []
+  },
+  "local-agent-guardrails": {
+   "primary": "security-crypto",
+   "secondary": []
+  },
+  "local-agentscript-dev": {
+   "primary": "salesforce",
+   "secondary": []
+  },
+  "local-ambient-life": {
+   "primary": "animation-grammar",
+   "secondary": [
+    "mesh-3d-pipeline"
+   ]
+  },
+  "local-animate-a-character": {
+   "primary": "animation-production",
+   "secondary": []
+  },
+  "local-animation-grammar-atlas": {
+   "primary": "measurement-gates",
+   "secondary": [
+    "animation-grammar"
+   ]
+  },
+  "local-ardor": {
+   "primary": "game-engines-makers",
+   "secondary": []
+  },
+  "local-art-direction-loop": {
+   "primary": "media-generation",
+   "secondary": []
+  },
+  "local-assetripper-rung": {
+   "primary": "fathom-re",
+   "secondary": []
+  },
+  "local-bacchetta": {
+   "primary": "mcp-fleet",
+   "secondary": [
+    "security-crypto"
+   ]
+  },
+  "local-blender-rigify": {
+   "primary": "character-art-rigging",
+   "secondary": []
+  },
+  "local-bloch": {
+   "primary": "mcp-fleet",
+   "secondary": []
+  },
+  "local-boudoir-templates": {
+   "primary": "nsfw-lane",
+   "secondary": []
+  },
+  "local-brainstorming": {
+   "primary": "process-craft",
+   "secondary": []
+  },
+  "local-bundle-native-reader": {
+   "primary": "fathom-re",
+   "secondary": []
+  },
+  "local-character-art-production": {
+   "primary": "character-art-rigging",
+   "secondary": []
+  },
+  "local-chunked-transcription": {
+   "primary": "media-generation",
+   "secondary": []
+  },
+  "local-cinematic-locked-3d": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-companion-idle-animation": {
+   "primary": "animation-production",
+   "secondary": []
+  },
+  "local-crates-publish": {
+   "primary": "publishing-release",
+   "secondary": []
+  },
+  "local-create-formal-verification-skill": {
+   "primary": "process-craft",
+   "secondary": []
+  },
+  "local-cups-measurement": {
+   "primary": "character-art-rigging",
+   "secondary": []
+  },
+  "local-daddy-style": {
+   "primary": "game-titles",
+   "secondary": [
+    "process-craft"
+   ]
+  },
+  "local-desperado": {
+   "primary": "game-titles",
+   "secondary": []
+  },
+  "local-diagnosing-sessions": {
+   "primary": "process-craft",
+   "secondary": []
+  },
+  "local-dialogue-ensemble-scenes": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-dimensional-attribution": {
+   "primary": "measurement-gates",
+   "secondary": []
+  },
+  "local-diver-docs": {
+   "primary": "diver-nvim",
+   "secondary": []
+  },
+  "local-diver-lsp-config": {
+   "primary": "diver-nvim",
+   "secondary": []
+  },
+  "local-domain-checker": {
+   "primary": "corpus-research",
+   "secondary": []
+  },
+  "local-doujin-corpus": {
+   "primary": "corpus-research",
+   "secondary": [
+    "nsfw-lane"
+   ]
+  },
+  "local-drawn-pose-cadence": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-dream-transitions": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-eigenstyle": {
+   "primary": "mcp-fleet",
+   "secondary": []
+  },
+  "local-emissive-3d": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-environments": {
+   "primary": "mesh-3d-pipeline",
+   "secondary": []
+  },
+  "local-f3d-verdict-render": {
+   "primary": "measurement-gates",
+   "secondary": []
+  },
+  "local-face-plausibility-gate": {
+   "primary": "measurement-gates",
+   "secondary": []
+  },
+  "local-face-state-measurement": {
+   "primary": "measurement-gates",
+   "secondary": []
+  },
+  "local-fathom-dyn-census": {
+   "primary": "fathom-re",
+   "secondary": []
+  },
+  "local-fathom-game-extract": {
+   "primary": "fathom-re",
+   "secondary": []
+  },
+  "local-fdroid-publish": {
+   "primary": "publishing-release",
+   "secondary": []
+  },
+  "local-finish-tranches": {
+   "primary": "character-art-rigging",
+   "secondary": []
+  },
+  "local-firebase-ai-logic-basics": {
+   "primary": "firebase-platform",
+   "secondary": []
+  },
+  "local-firebase-basics": {
+   "primary": "firebase-platform",
+   "secondary": []
+  },
+  "local-firebase-firestore": {
+   "primary": "firebase-platform",
+   "secondary": []
+  },
+  "local-firebase-security-rules-auditor": {
+   "primary": "firebase-platform",
+   "secondary": [
+    "security-crypto"
+   ]
+  },
+  "local-firestore-rules-creation": {
+   "primary": "firebase-platform",
+   "secondary": [
+    "security-crypto"
+   ]
+  },
+  "local-fleet-parametric-builds": {
+   "primary": "character-art-rigging",
+   "secondary": []
+  },
+  "local-flow-agent": {
+   "primary": "mcp-fleet",
+   "secondary": []
+  },
+  "local-frame-exact-long-loop": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-full-cadence-scenes": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-game-feel-juice": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-game-intake": {
+   "primary": "fathom-re",
+   "secondary": []
+  },
+  "local-game-lessons-harvest": {
+   "primary": "fathom-re",
+   "secondary": [
+    "game-titles"
+   ]
+  },
+  "local-git-wip-guard": {
+   "primary": "process-craft",
+   "secondary": []
+  },
+  "local-groom-cloth-first": {
+   "primary": "character-art-rigging",
+   "secondary": []
+  },
+  "local-hands-on": {
+   "primary": "game-titles",
+   "secondary": []
+  },
+  "local-headhack-modelled-heads": {
+   "primary": "character-art-rigging",
+   "secondary": []
+  },
+  "local-held-cel-animation": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-held-composition-2d": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-hotel-tales-grammar": {
+   "primary": "game-titles",
+   "secondary": [
+    "media-generation"
+   ]
+  },
+  "local-house-style-3d-ensemble": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-hyperfine-bench": {
+   "primary": "measurement-gates",
+   "secondary": []
+  },
+  "local-hypno-technique": {
+   "primary": "nsfw-lane",
+   "secondary": [
+    "media-generation"
+   ]
+  },
+  "local-il2cpp-native-rung": {
+   "primary": "fathom-re",
+   "secondary": []
+  },
+  "local-image-chain-sequences": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-img-video-mesh-pipeline": {
+   "primary": "mesh-3d-pipeline",
+   "secondary": []
+  },
+  "local-img2video-pipeline": {
+   "primary": "media-generation",
+   "secondary": []
+  },
+  "local-improve-ui-motion": {
+   "primary": "ui-motion",
+   "secondary": []
+  },
+  "local-iostore-rung": {
+   "primary": "fathom-re",
+   "secondary": []
+  },
+  "local-job-guards": {
+   "primary": "agent-ops",
+   "secondary": []
+  },
+  "local-kenney-sourcing": {
+   "primary": "corpus-research",
+   "secondary": []
+  },
+  "local-kinetic-ui": {
+   "primary": "ui-motion",
+   "secondary": [
+    "animation-grammar"
+   ]
+  },
+  "local-kotama-style": {
+   "primary": "character-art-rigging",
+   "secondary": []
+  },
+  "local-light-show-publish": {
+   "primary": "publishing-release",
+   "secondary": []
+  },
+  "local-live-measurement-gate": {
+   "primary": "measurement-gates",
+   "secondary": []
+  },
+  "local-long-cycle-full-cadence": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-lovense-api": {
+   "primary": "mcp-fleet",
+   "secondary": [
+    "nsfw-lane"
+   ]
+  },
+  "local-lumen-sfw-pipes": {
+   "primary": "game-engines-makers",
+   "secondary": []
+  },
+  "local-lumen-sprite-to-3d": {
+   "primary": "character-art-rigging",
+   "secondary": []
+  },
+  "local-lupin-phaedrus": {
+   "primary": "mcp-fleet",
+   "secondary": []
+  },
+  "local-manga-pages": {
+   "primary": "media-generation",
+   "secondary": [
+    "nsfw-lane"
+   ]
+  },
+  "local-mate-ladder": {
+   "primary": "agent-ops",
+   "secondary": []
+  },
+  "local-owner-voice": {
+   "primary": "process-craft",
+   "secondary": []
+  },
+  "local-mature-avatar-pipeline": {
+   "primary": "nsfw-lane",
+   "secondary": [
+    "character-art-rigging"
+   ]
+  },
+  "local-mcp-contract-testing": {
+   "primary": "mcp-fleet",
+   "secondary": []
+  },
+  "local-media-qa-gate": {
+   "primary": "measurement-gates",
+   "secondary": []
+  },
+  "local-meister": {
+   "primary": "game-engines-makers",
+   "secondary": []
+  },
+  "local-memory-curation": {
+   "primary": "process-craft",
+   "secondary": []
+  },
+  "local-mesh-trial-repair-qa": {
+   "primary": "mesh-3d-pipeline",
+   "secondary": []
+  },
+  "local-mesmer": {
+   "primary": "mcp-fleet",
+   "secondary": [
+    "nsfw-lane"
+   ]
+  },
+  "local-midi-generation": {
+   "primary": "media-generation",
+   "secondary": []
+  },
+  "local-model-route-ladder": {
+   "primary": "agent-ops",
+   "secondary": []
+  },
+  "local-moondeep": {
+   "primary": "game-titles",
+   "secondary": []
+  },
+  "local-moondeep-animation": {
+   "primary": "animation-production",
+   "secondary": [
+    "game-titles"
+   ]
+  },
+  "local-moonwalk-debug": {
+   "primary": "diver-nvim",
+   "secondary": []
+  },
+  "local-multi-animator-3d-set": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-muse-linkedin-learning": {
+   "primary": "agent-ops",
+   "secondary": []
+  },
+  "local-mvmz-decrypt-rung": {
+   "primary": "fathom-re",
+   "secondary": []
+  },
+  "local-netorare": {
+   "primary": "mcp-fleet",
+   "secondary": []
+  },
+  "local-night-school-study": {
+   "primary": "process-craft",
+   "secondary": []
+  },
+  "local-nsfw-face-states": {
+   "primary": "character-art-rigging",
+   "secondary": [
+    "nsfw-lane"
+   ]
+  },
+  "local-ntr-corpus": {
+   "primary": "corpus-research",
+   "secondary": []
+  },
+  "local-ontrack-publish": {
+   "primary": "publishing-release",
+   "secondary": []
+  },
+  "local-opennsfw-library": {
+   "primary": "corpus-research",
+   "secondary": [
+    "nsfw-lane"
+   ]
+  },
+  "local-opentoonz-host": {
+   "primary": "game-engines-makers",
+   "secondary": []
+  },
+  "local-openverse-sourcing": {
+   "primary": "corpus-research",
+   "secondary": []
+  },
+  "local-p3-production": {
+   "primary": "process-craft",
+   "secondary": []
+  },
+  "local-pattern-cards": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-periscope": {
+   "primary": "mcp-fleet",
+   "secondary": [
+    "diver-nvim"
+   ]
+  },
+  "local-phlow-patterns": {
+   "primary": "process-craft",
+   "secondary": []
+  },
+  "local-phorge-pipeline": {
+   "primary": "game-engines-makers",
+   "secondary": []
+  },
+  "local-pixel-art-micro-loops": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-pixel-staging": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-plate-level-packages": {
+   "primary": "game-titles",
+   "secondary": [
+    "mesh-3d-pipeline"
+   ]
+  },
+  "local-polyhaven-sourcing": {
+   "primary": "corpus-research",
+   "secondary": []
+  },
+  "local-pratique": {
+   "primary": "mcp-fleet",
+   "secondary": []
+  },
+  "local-public-apis-leads": {
+   "primary": "corpus-research",
+   "secondary": []
+  },
+  "local-readme-media-refresh": {
+   "primary": "media-generation",
+   "secondary": []
+  },
+  "local-readonly-db-role": {
+   "primary": "security-crypto",
+   "secondary": []
+  },
+  "local-receiving-code-review": {
+   "primary": "process-craft",
+   "secondary": []
+  },
+  "local-remake-a-game": {
+   "primary": "fathom-re",
+   "secondary": []
+  },
+  "local-review-ui-motion": {
+   "primary": "ui-motion",
+   "secondary": []
+  },
+  "local-rose-nvim": {
+   "primary": "diver-nvim",
+   "secondary": []
+  },
+  "local-router-fingerprint": {
+   "primary": "agent-ops",
+   "secondary": []
+  },
+  "local-scan-wrap": {
+   "primary": "mesh-3d-pipeline",
+   "secondary": []
+  },
+  "local-sculpt-first": {
+   "primary": "character-art-rigging",
+   "secondary": []
+  },
+  "local-seahawk": {
+   "primary": "mcp-fleet",
+   "secondary": []
+  },
+  "local-seamless-micro-loops": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-semantic-search": {
+   "primary": "corpus-research",
+   "secondary": [
+    "agent-ops"
+   ]
+  },
+  "local-sf-code-analyzer": {
+   "primary": "salesforce",
+   "secondary": []
+  },
+  "local-sf-mcp": {
+   "primary": "salesforce",
+   "secondary": []
+  },
+  "local-sf-org-workflows": {
+   "primary": "salesforce",
+   "secondary": []
+  },
+  "local-short-cycle-vignettes": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-signal-from-expert": {
+   "primary": "corpus-research",
+   "secondary": []
+  },
+  "local-signet": {
+   "primary": "security-crypto",
+   "secondary": []
+  },
+  "local-skill-trust": {
+   "primary": "agent-ops",
+   "secondary": [
+    "process-craft"
+   ]
+  },
+  "local-slipway": {
+   "primary": "publishing-release",
+   "secondary": [
+    "mcp-fleet"
+   ]
+  },
+  "local-smooth-3d-interpolation": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-smutbase-census": {
+   "primary": "corpus-research",
+   "secondary": []
+  },
+  "local-source-mdl-rung": {
+   "primary": "fathom-re",
+   "secondary": []
+  },
+  "local-spring-gesture-physics": {
+   "primary": "ui-motion",
+   "secondary": []
+  },
+  "local-sprite-acting": {
+   "primary": "animation-production",
+   "secondary": []
+  },
+  "local-strict-clippy-burndown": {
+   "primary": "process-craft",
+   "secondary": []
+  },
+  "local-strobe-asset-intake": {
+   "primary": "nsfw-lane",
+   "secondary": [
+    "game-titles"
+   ]
+  },
+  "local-strobe-game": {
+   "primary": "game-titles",
+   "secondary": [
+    "nsfw-lane"
+   ]
+  },
+  "local-strobe-publish": {
+   "primary": "publishing-release",
+   "secondary": []
+  },
+  "local-studio-brainstorm": {
+   "primary": "studio-pipeline",
+   "secondary": []
+  },
+  "local-studio-create-epics": {
+   "primary": "studio-pipeline",
+   "secondary": []
+  },
+  "local-studio-create-stories": {
+   "primary": "studio-pipeline",
+   "secondary": []
+  },
+  "local-studio-design-system": {
+   "primary": "studio-pipeline",
+   "secondary": []
+  },
+  "local-studio-dev-story": {
+   "primary": "studio-pipeline",
+   "secondary": []
+  },
+  "local-studio-gate-check": {
+   "primary": "studio-pipeline",
+   "secondary": []
+  },
+  "local-studio-playtest-report": {
+   "primary": "studio-pipeline",
+   "secondary": []
+  },
+  "local-studio-start": {
+   "primary": "studio-pipeline",
+   "secondary": []
+  },
+  "local-studio-story-done": {
+   "primary": "studio-pipeline",
+   "secondary": []
+  },
+  "local-tackle": {
+   "primary": "mcp-fleet",
+   "secondary": []
+  },
+  "local-teach": {
+   "primary": "process-craft",
+   "secondary": []
+  },
+  "local-theodolite": {
+   "primary": "diver-nvim",
+   "secondary": [
+    "mcp-fleet"
+   ]
+  },
+  "local-tiger-style-apex": {
+   "primary": "tiger-style-languages",
+   "secondary": [
+    "salesforce"
+   ]
+  },
+  "local-tiger-style-aseprite": {
+   "primary": "tiger-style-languages",
+   "secondary": [
+    "animation-production"
+   ]
+  },
+  "local-tiger-style-astro": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-awk": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-bash": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-blender": {
+   "primary": "tiger-style-languages",
+   "secondary": [
+    "character-art-rigging"
+   ]
+  },
+  "local-tiger-style-c": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-cmake": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-cpp": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-csharp": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-css": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-cuda": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-d": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-dockerfile": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-elixir": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-ffmpeg": {
+   "primary": "tiger-style-languages",
+   "secondary": [
+    "media-generation"
+   ]
+  },
+  "local-tiger-style-fish": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-gdscript": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-glsl": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-go": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-godot": {
+   "primary": "tiger-style-languages",
+   "secondary": [
+    "game-engines-makers"
+   ]
+  },
+  "local-tiger-style-graphql": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-groovy": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-hcl": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-hlsl": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-html": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-java": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-json": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-julia": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-just": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-kotlin": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-lua": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-mcp": {
+   "primary": "tiger-style-languages",
+   "secondary": [
+    "mcp-fleet"
+   ]
+  },
+  "local-tiger-style-mdx": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-mojo": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-nginx": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-nix": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-odin": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-opengl": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-php": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-powershell": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-proto": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-python": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-r": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-rego": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-ron": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-ruby": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-rust": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-scala": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-slang": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-slint": {
+   "primary": "tiger-style-languages",
+   "secondary": [
+    "game-engines-makers"
+   ]
+  },
+  "local-tiger-style-soql": {
+   "primary": "tiger-style-languages",
+   "secondary": [
+    "salesforce"
+   ]
+  },
+  "local-tiger-style-spirv": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-sql": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-starlark": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-swift": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-systemd": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-terraform": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-toml": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-triton": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-typescript": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-typst": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-unity": {
+   "primary": "tiger-style-languages",
+   "secondary": [
+    "fathom-re"
+   ]
+  },
+  "local-tiger-style-unreal": {
+   "primary": "tiger-style-languages",
+   "secondary": [
+    "fathom-re"
+   ]
+  },
+  "local-tiger-style-verse": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-vim": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-vimdoc": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-visualforce": {
+   "primary": "tiger-style-languages",
+   "secondary": [
+    "salesforce"
+   ]
+  },
+  "local-tiger-style-voxel": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-vulkan": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-wgsl": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-yaml": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-tiger-style-zig": {
+   "primary": "tiger-style-languages",
+   "secondary": []
+  },
+  "local-torogao-cli": {
+   "primary": "game-engines-makers",
+   "secondary": []
+  },
+  "local-torogao-editor": {
+   "primary": "game-engines-makers",
+   "secondary": []
+  },
+  "local-torori-catalogue": {
+   "primary": "corpus-research",
+   "secondary": []
+  },
+  "local-tweened-panel-motion": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-tweened-puppet-loops": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-twilight": {
+   "primary": "mcp-fleet",
+   "secondary": []
+  },
+  "local-versemend": {
+   "primary": "game-titles",
+   "secondary": []
+  },
+  "local-video-census": {
+   "primary": "measurement-gates",
+   "secondary": [
+    "corpus-research"
+   ]
+  },
+  "local-video-corpus-acquisition": {
+   "primary": "corpus-research",
+   "secondary": []
+  },
+  "local-video-reference-performance-transfer": {
+   "primary": "animation-production",
+   "secondary": []
+  },
+  "local-voice-pipeline": {
+   "primary": "media-generation",
+   "secondary": []
+  },
+  "local-voiced-long-form-scenes": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-vongola": {
+   "primary": "mcp-fleet",
+   "secondary": []
+  },
+  "local-wan-native-parity": {
+   "primary": "game-engines-makers",
+   "secondary": [
+    "media-generation"
+   ]
+  },
+  "local-weighted-mesh-puppet": {
+   "primary": "animation-grammar",
+   "secondary": []
+  },
+  "local-wgsl-bevy-shader": {
+   "primary": "mesh-3d-pipeline",
+   "secondary": [
+    "tiger-style-languages"
+   ]
+  },
+  "local-writing-plans": {
+   "primary": "process-craft",
+   "secondary": []
+  },
+  "local-writing-skills": {
+   "primary": "process-craft",
+   "secondary": []
+  },
+  "local-wstg-checklist": {
+   "primary": "security-crypto",
+   "secondary": []
+  },
+  "local-mcp-publish-verify": {
+   "primary": "publishing-release",
+   "secondary": []
+  },
+  "local-primo-dispatch": {
+   "primary": "agent-ops",
+   "secondary": []
+  },
+  "local-verify-current-state": {
+   "primary": "agent-ops",
+   "secondary": []
+  },
+  "luarocks": {
+   "primary": "publishing-release",
+   "secondary": []
+  }
+ }
+}

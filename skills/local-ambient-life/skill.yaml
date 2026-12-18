@@ -1,0 +1,10 @@
+name: local_ambient_life
+title: Local ambient life
+description: 'Make every scene breathe: twinkling star/sparkle fields, drifting dust motes, flickering lights, floating debris, parallax drift, animated light beams, rotating rune rings, and day/night lighting grades. Trigger when the Owner says a scene feels dead, static, or empty — or wants that dense, lived-in ''Claude Dreaming'' look.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

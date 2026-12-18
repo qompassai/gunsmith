@@ -1,0 +1,10 @@
+name: local_macroquad
+title: Local macroquad
+description: 'Work on macroquad 0.4.16 game loops in the estate shape: a framework-free core crate holding the game state and per-frame step transition, and a surface crate that alone pins macroquad at =0.4.16, owns the #[macroquad::main] entry, window_conf, the frame loop and all draw calls, and is exercised headlessly through its factored step_frame method in tests (window creation is the named headless limit). Covers the immediate per-frame loop model, the Conf/miniquad::Conf pair, the feature graph, and checked procedures for creating a game from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing a macroquad game loop, a #[macroquad::main] entry, or macroquad draw code.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

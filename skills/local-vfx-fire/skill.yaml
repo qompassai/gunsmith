@@ -1,0 +1,10 @@
+name: local_vfx_fire
+title: Local VFX fire language
+description: 'Fire and smoke as one visual language for 3D skill effects: buoyant ray-marched flames, a temperature field driving colour/occlusion/soot, smoke lit only by its fire, embers on a curl field, and a world-space heat map. Trigger when authoring fireballs, flame walls, fire whirls, burning ground or smouldering aftermath.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

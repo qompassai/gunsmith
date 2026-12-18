@@ -1,0 +1,10 @@
+name: local_tiger_style_visualforce
+title: Local tiger style visualforce
+description: 'Write or review Visualforce in the Owner''s Tiger Style: safety-first Visualforce standard with explicit page contracts, a budgeted view state, and disciplined output encoding. Use when writing, regenerating, refactoring, reviewing, or debugging Visualforce pages, components, and email templates - especially pages exposed to guest users, PDF output, and pages coexisting with Lightning. Toolchain pairing: the Salesforce CLI (sf) for deploy and test, Salesforce Code Analyzer (its PMD engine carries the Visualforce security rules VfUnescapeEl and VfCsrf) for static checks, and visualforce_ls in the Owner''s diver config for markup editing with embedded CSS/JavaScript. Covers context-correct escaping (HTMLENCODE, JSENCODE, JSINHTMLENCODE, URLENCODE), the escape="false" hazard, no-DML-on-GET CSRF discipline, view-state minimization with transient state, apex:inputField field-level-security binding, JavaScript Remoting versus postbacks, and half-adversarial test splits. Apex, SOQL, and sharing rules live in the sibling Tiger Style Apex and SOQL guides; LWC work belongs to the Tiger Style TypeScript guide. See references/TIGER_STYLE_VISUALFORCE.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

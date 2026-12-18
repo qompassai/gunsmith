@@ -1,0 +1,10 @@
+name: local_tiger_style_elixir
+title: Local tiger style elixir
+description: 'Write or review Elixir code in the Owner''s Tiger Style: safety-first Elixir standard with explicit contracts, assertions, bounded work, and disciplined ownership. Use when writing, regenerating, refactoring, reviewing, or debugging Elixir - especially services, OTP processes, and data pipelines on the BEAM. Toolchain pairing: ElixirLS for LSP, mix format for formatting (Diver''s mix_format adapter), Credo as the catalogued linter (run as the mix credo project task; no standalone binary), and the ElixirLS debug adapter for DAP. Covers contract-first design with {:ok, _}/{:error, _} results, pattern-match validation, atom-exhaustion discipline, bounded process and message work, supervision as a failure contract, and half-adversarial test splits. Trigger keywords: Elixir, OTP, GenServer, supervision, pattern matching, pipe, mix format, Credo, atom exhaustion. See references/TIGER_STYLE_ELIXIR.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

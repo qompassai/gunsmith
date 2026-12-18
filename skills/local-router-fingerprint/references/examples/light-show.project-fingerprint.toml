@@ -1,0 +1,21 @@
+# Estate project fingerprint — light-show (real tree: ~/workspace/repos/light-show)
+# Engine/version read from game/Cargo.toml: bevy = "0.14".
+#
+# AMENDMENT (2026-12-06, follow-on lane — fingerprint-authoring example):
+# the "ui" stage is added. The original fingerprint omitted it, and the
+# stress probe measured the cost: local-improve-ui-motion (primary
+# ui-motion) was scoped out of a project that plainly has UI work
+# (Slint surfaces, dialogue UI), because no declared axis selected
+# ui-motion. The omission was an authoring error, not a routing error:
+# light-show's stage list now states honestly that UI work happens
+# here. The follow-on probe run reports the stress probe against both
+# the original fingerprint (scoped out — the recorded failure) and
+# this amended one (in scope).
+schema = "estate-project-fingerprint/1"
+project = "light-show"
+engine = "bevy"
+engine_version = "0.14"
+languages = ["rust"]
+stage = "production"
+stages = ["animation", "release", "ui"]
+lane = "sfw"

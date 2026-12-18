@@ -1,0 +1,10 @@
+name: local_ontrack_publish
+title: Local ontrack publish
+description: 'Publish the Owner''s ONTrack app (ai.qompass.ontrack) to Google Play and F-Droid: build/sign flow, its networked-app Data Safety posture, and its fdroiddata recipe. Use when asked to publish, release, ship, or check release readiness for ONTrack / ontrack. Companion to light-show-publish; generic F-Droid mechanics live in fdroid-publish.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

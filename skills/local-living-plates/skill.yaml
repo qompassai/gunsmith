@@ -1,0 +1,10 @@
+name: local_living_plates
+title: Local living plates
+description: 'Make a painted or pixel background plate live as environments Route E data: an alive table anchored to the plate, depth bands with a breathing camera, rain in depths, sway-from-anchor strips, breathing shafts and a light post pass, under a fixed-step deterministic update. Trigger when a Route E plate needs to feel alive.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

@@ -1,0 +1,10 @@
+name: local_tiger_style_json
+title: Local tiger style json
+description: 'Write or review JSON documents, schemas, and pipelines in the Owner''s Tiger Style: safety-first standard treating JSON as a contract format (RFC 8259, I-JSON profile) with schema-first discipline, bounded parsing, and deterministic emission. Use when writing, regenerating, reviewing, or debugging JSON artifacts, JSON Schema, jq filters, NDJSON streams, config files, or lockfiles. Toolchain pairing: jsonls (vscode-json-language-server) for LSP with schema association, jq for terminal validation, canonicalization, and filters; no DAP - a data format has no debugger. Covers closed-object schemas on JSON Schema Draft 2020-12, missing-vs-null-vs-empty discipline, number precision limits (2^53, money as strings or minor units), duplicate-key rejection, JCS (RFC 8785) canonicalization for hashed or signed documents, parser-differential security, and half-adversarial test splits. Trigger keywords: JSON Schema, $schema, jq, canonical, JCS, NDJSON, JSONC, JSON5, duplicate keys, prototype pollution. See references/TIGER_STYLE_JSON.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

@@ -1,0 +1,10 @@
+name: local_game_lessons_harvest
+title: Game lessons harvest
+description: Harvest a game in active production into the estate's existing MCPs — census its codified tools and lessons ledger, split config from mechanism, extract each MCP's naming convention from quoted tool names, and map every item to a host with Bloch labels, proposed names, effort and forks for the Owner. Use when a game's one-off tools and lessons should serve future titles, or at a production milestone (portrait lock, slice, ship).
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

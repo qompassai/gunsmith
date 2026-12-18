@@ -1,0 +1,10 @@
+name: local_warp
+title: Local warp
+description: 'Work on Warp 0.4.4 web services in the estate shape: a framework-free core crate holding validated, bounded domain logic, and a surface crate that alone pins warp at =0.4.4 (server + test features), composes routes as Filters, maps core errors to rejections/status codes, and is exercised headlessly through warp::test. Covers the Filter composition model, the rejection error model, the tokio bootstrap, and checked procedures for creating a web service from the ardor scaffold / wannier cell, adding a route, and upgrading the pinned version. Use when writing or reviewing a warp service, a Filter chain, a rejection handler, or a warp::test test.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

@@ -1,0 +1,10 @@
+name: local_vfx_water_crystal
+title: Local VFX water and crystal language
+description: 'Water and crystal as one visual language for 3D skill effects: a refracting ray-marched water orb, beaded streams, a whipping lash with a torn splash crown, half-space-traced crystals with dispersion and a resonance band, Voronoi shatter resting on the heightfield, caustics and moon-glitter. Trigger when authoring water or crystal skills and shattering crystals.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

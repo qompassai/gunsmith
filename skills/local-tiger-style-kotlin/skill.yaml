@@ -1,0 +1,10 @@
+name: local_tiger_style_kotlin
+title: Local tiger style kotlin
+description: 'Write or review Kotlin code in the Owner''s Tiger Style: safety-first Kotlin standard with explicit contracts, assertions, bounded work, and disciplined resource ownership. Use when writing, regenerating, refactoring, or reviewing Kotlin — especially Android apps, Kotlin Multiplatform shared logic, and JVM services. See references/TIGER_STYLE_KOTLIN.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

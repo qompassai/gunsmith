@@ -1,0 +1,10 @@
+name: local_sf_org_workflows
+title: Local sf org workflows
+description: Run Salesforce hands-on work from the terminal with the `sf` CLI against the Owner's orgs — inventory and target the right org, deploy/retrieve metadata in an SFDX project, run Apex tests, query with SOQL, and move data — the loop used to complete Trailhead hands-on challenges in a Trailhead Playground up to (never past) the graded Check Challenge click. Use when the user asks to "do the hands-on part", "deploy this to the playground", "run the module challenge in the org", "query the org", or is working a Trailhead module with an org-based unit. Companion to apex-dev (the in-editor Apex loop) and salesforce-trailblazer (the module queue).
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

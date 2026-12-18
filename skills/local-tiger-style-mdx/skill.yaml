@@ -1,0 +1,10 @@
+name: local_tiger_style_mdx
+title: Local tiger style mdx
+description: 'Write or review MDX documents in the Owner''s Tiger Style: safety-first standard treating an .mdx file as code that renders - bounded ESM, contracted components, and prose that survives the parser. Use when writing, regenerating, reviewing, or debugging MDX for documentation sites, content pages, or component-driven articles. Toolchain pairing: mdxana for LSP (per Diver''s LANG_TODO tracker - the MDX analyzer entry), prettier for formatting (Diver registers prettierd then prettier for the mdx filetype), markdownlint-cli2 and rumdl for linting (Diver registers both for the markdown.mdx filetype, and its alex linter carries an explicit MDX mode for prose); no DAP - a document format has no debugger. Covers MDX 3 format discipline (blank-line interleaving, escapes, ESM placement), frontmatter as a plugin-owned contract, component contracts and prop bounds, the rule that MDX is code and never a safe container for untrusted text, and half-adversarial test splits. Trigger keywords: MDX, JSX, frontmatter, components prop, mdx-analyzer, remark, rehype, expression. See references/TIGER_STYLE_MDX.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

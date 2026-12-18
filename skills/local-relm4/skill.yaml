@@ -1,0 +1,10 @@
+name: local_relm4
+title: Local relm4
+description: 'Work on Relm4 0.11.0 desktop apps in the estate shape: a framework-free core crate and a surface crate that alone pins relm4 at =0.11.0, owns the model, message enum, and a manual SimpleComponent implementation, and is exercised headlessly by driving the component message logic directly. Covers the Elm-style component model, the RelmApp entry point, error-as-model-state, the feature graph, and checked procedures for creating a desktop app from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing a Relm4 app, a SimpleComponent implementation, or a GTK4 desktop surface.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

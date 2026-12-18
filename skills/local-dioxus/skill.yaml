@@ -1,0 +1,10 @@
+name: local_dioxus
+title: Local dioxus
+description: 'Work on Dioxus 0.7.10 web apps in the estate shape: a framework-free core crate owning the domain logic and typed errors, and a surface crate that alone pins dioxus at =0.7.10 and dioxus-ssr at =0.7.10, declares the component tree with rsx!, takes core data in as component props, and is tested headlessly via the documented SSR route (VirtualDom + dioxus_ssr::render). Covers the component/render model, signals, the CapturedError error model, the feature graph, the idiomatic bootstrap, and checked procedures for creating a web app from the ardor scaffold / wannier cell, adding a component, and upgrading the pinned version. Use when writing or reviewing a Dioxus app, rsx! components, VirtualDom rendering, or a Rust web frontend.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

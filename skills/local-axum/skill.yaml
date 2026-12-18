@@ -1,0 +1,10 @@
+name: local_axum
+title: Local axum
+description: 'Work on Axum 0.8.9 web services in the estate shape: a framework-free core crate owning the domain logic and typed errors, and a surface crate that alone pins axum at =0.8.9 and tokio at =1.54.2, builds the Router, shares state via the State extractor as Arc<Mutex<Core>>, maps core errors to responses through one IntoResponse implementation, and is tested headlessly via the tower oneshot route. Covers the Router/handler/extractor model, the Infallible error model, the idiomatic bootstrap, and checked procedures for creating a web service from the ardor scaffold / wannier cell, adding a route, and upgrading the pinned version. Use when writing or reviewing an Axum service, Router, handlers, extractors, or a Rust web-service backend.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

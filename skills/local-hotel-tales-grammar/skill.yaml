@@ -1,0 +1,10 @@
+name: local_hotel_tales_grammar
+title: Local Hotel Tales grammar
+description: 'Apply the Hotel Tales visual grammar as MoonDeep''s whole-game art direction: painterly airbrushed anime, glossy skin highlights, ornate costuming, blurred warm interiors, dollhouse cross-section map, and the duality chromatic law (warm register = parchment dialogue UI, teal register = minimal-bar UI, flattened painting is a defect), under the negative test that no character, composition, or costume from the reference survives. Trigger when generating, editing, or art-directing MoonDeep art or ardor keeper chains in this grammar.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

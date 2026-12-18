@@ -1,0 +1,10 @@
+name: local_wgsl_bevy_shader
+title: Local wgsl bevy shader
+description: 'Develop a Bevy WGSL shader end-to-end: write the WGSL, validate with naga, wire the Rust material, run portability tests, and verify visually. Use when creating a new custom shader for a Bevy game or modifying an existing one.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

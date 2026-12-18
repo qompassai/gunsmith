@@ -1,0 +1,10 @@
+name: local_tiger_style_aseprite
+title: Local tiger style aseprite
+description: 'Drive Aseprite from the CLI and Lua in the Owner''s Tiger Style: headless batch exports, sprite-sheet pipelines, and scripted pixel work with explicit contracts, isolated runs, named deterministic converters, version guards, static-only RE rules, and a documented LibreSprite divergence table. Use when working with .aseprite files, sprite sheets, frame exports, palettes, studied-game sprite assets, or the diver games/aseprite module. See references/TIGER_STYLE_ASEPRITE.md for the full guide and references/aseprite-cli.md and references/aseprite-scripting-api.md for the flag and API tables.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

@@ -1,0 +1,10 @@
+name: local_sf_code_analyzer
+title: Local sf code analyzer
+description: 'Scan and fix Salesforce code with Salesforce Code Analyzer (v5) and the lightning-flow-scanner through the `sf` CLI: run scans over Apex, flows, and metadata from the terminal or from the Owner''s Neovim (which wires the analyzer as a linter), read the results, triage violations by severity, and drive the fix-verify loop until the scan is clean or the remainder is consciously accepted. Use when the user asks to "run code analyzer", "scan this apex", "check this flow", "fix the analyzer violations", or mentions PMD, ESLint-for-LWC, RetireJS, DFA, or flow-scanner findings. Companion to apex-dev, which owns the edit/test/deploy loop this feeds.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

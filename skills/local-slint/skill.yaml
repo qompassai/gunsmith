@@ -1,0 +1,10 @@
+name: local_slint
+title: Local slint
+description: 'Work on Slint 1.19.1 user interfaces in the estate shape: Slint is the estate game face, with a framework-free deterministic core crate and a surface crate that alone pins slint and slint-build at =1.19.1, compiles its .slint window through build.rs, and binds core state via properties and callbacks. Covers the .slint language essentials, generated-code Rust API, build integration, Royalty-free-2.0 licence duties, and checked procedures for creating a game shell from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing a Slint UI, a .slint file, a build.rs using slint-build, or a game shell.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

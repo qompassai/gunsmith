@@ -1,0 +1,10 @@
+name: local_skill_search
+title: Local skill search
+description: Search the derived skill catalog (sharded from the fleet skill census, SFW and NSFW scopes never merged) and NOMINATE candidate skills for a task — ranked, with census metadata. It never executes, loads, or edits a skill. Zero-dependency Rust tool; the catalog is regenerated from the census, never hand-edited. Explicitly not an MCP tool.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

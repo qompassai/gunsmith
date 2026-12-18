@@ -1,0 +1,10 @@
+name: local_topology_scan
+title: Local topology scan reveal
+description: 'Reveal geometry with a scan sampled from the mesh''s actual topology: a coarse cage built only along source triangle edges, dots and wireframe travelling the surface under one signed distance field before the solid resolves. Trigger for city survey pulses, construction reveals and character handoffs.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

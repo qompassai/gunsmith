@@ -1,0 +1,17 @@
+[package]
+name = "move-library-check"
+version = "1.0.0"
+edition = "2024"
+description = "Validate an estate move-library file against the motion-library data model (schema + provenance completeness), with named defect classes; zero-dependency Rust, no state"
+license = "Apache-2.0"
+
+[lib]
+name = "move_library_check"
+path = "src/lib.rs"
+
+[[bin]]
+name = "move-library-check"
+path = "src/main.rs"
+
+[profile.release]
+overflow-checks = true

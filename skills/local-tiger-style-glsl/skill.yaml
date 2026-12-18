@@ -1,0 +1,10 @@
+name: local_tiger_style_glsl
+title: Local tiger style glsl
+description: 'Write or review GLSL shaders (desktop GLSL 330/450/460 core and GLSL ES 3.0/3.1; vertex, fragment, geometry, and compute stages) in the Owner''s Tiger Style: safety-first standard with explicit stage-interface contracts, std140/std430 layout discipline, bounded GPU work, and deterministic-compile gates. Use when writing, regenerating, refactoring, reviewing, or debugging GLSL — especially the torogao-render3d toon model (painted face SDF, per-ID ramp, packed lightmap), lumen shaders, and static-only reading of studied-game shaders. Toolchain pairing: glsl_analyzer for LSP (Diver lsp/glslana_ls.lua), clang-format for formatting, glslangValidator and glslc (shaderc) as the compile gates with spirv-val on the SPIR-V output; no DAP is catalogued for GLSL in Diver. Covers the contract header (#version + extensions + stage interface up front), precision discipline (mediump traps on ES, invariant and multiply-add contraction variance), no reliance on implicit conversions, derivative use named per shader, frozen hashed shader builds, and half-adversarial test splits (compile matrix plus negative shaders). Trigger keywords: glsl, glslangValidator, glslc, spirv-val, std140, std430, #version, layout(location), face SDF, toon ramp, packed lightmap. See references/TIGER_STYLE_GLSL.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

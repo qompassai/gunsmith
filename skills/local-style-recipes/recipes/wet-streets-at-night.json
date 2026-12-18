@@ -1,0 +1,43 @@
+{
+  "build_sha256": "fbc1c34d84457fa60769d888ea2313edc75a792ae5d445d6f34deb5e31c44a0d",
+  "bypass": "Same scene with the wetness mask forced to zero roughness variation (fully dry diffuse ground): lights remain points, no streaks appear.",
+  "camera": "Low, slow forward drift at ground-plane grazing angle; the grazing angle is what stretches the reflections.",
+  "check": "streak-survival check: render the hardest beat (beat 2) and measure that each practical light produces a ground streak at least three times its source height; run via the torogao-motion-clip render harness on the frozen clip spec.",
+  "entry": {
+    "change": [
+      "scene street layout and practical light placement",
+      "wetness mask painting for the new ground plane"
+    ],
+    "keep": [
+      "crates/torogao-motion-clip/src/ground.rs::wetness_mask",
+      "crates/torogao-render/src/specular.rs::grazing_lobe"
+    ],
+    "main": "crates/torogao-motion-clip/src/lib.rs::render_beat",
+    "shared": [
+      "crates/torogao-render/src/specular.rs",
+      "crates/torogao-motion-clip/src/clip_spec.rs"
+    ],
+    "start": "crates/torogao-motion-clip/src/lib.rs::apply_recipe"
+  },
+  "form": "Flat ground plane with low, blocky street geometry; no hero silhouette competes with the ground plane.",
+  "id": "wet-streets-at-night",
+  "light": "Sparse practical point lights above the plane; ambient term kept near zero so reflections read against black.",
+  "mechanism": "A dark, low-albedo ground plane is rendered with a high-gloss specular layer whose roughness drops where a wetness mask is painted; street and sign lights stretch into vertical reflections in that layer because the view-dependent specular lobe is sampled against standing water, while the dry diffuse pass underneath stays near-black.",
+  "mood": "nocturnal, rain-slick, quiet, wet night streets after rain",
+  "movement": "Slow camera drift only; scene subjects stay still so the streaks, not the subjects, carry the motion.",
+  "name": "Wet streets at night",
+  "optics": "Long effective focal length, low camera; lights are small bright emitters so their specular streaks stay narrow.",
+  "signature": "Vertical streak reflections of practical lights on a near-black ground plane, doubling every light source downward.",
+  "surface": "Asphalt-class diffuse under a clearcoat-style specular layer; wetness mask controls roughness per texel.",
+  "tags": [
+    "wet",
+    "night",
+    "streets",
+    "rain",
+    "reflection",
+    "noir",
+    "city",
+    "puddles"
+  ],
+  "timing": "At 24 fps frozen rate: beat 1 (frames 0-23) lights establish, beat 2 (frames 24-71) camera drift reveals streak length, beat 3 (frames 72-95) hold on the longest streak before cut."
+}

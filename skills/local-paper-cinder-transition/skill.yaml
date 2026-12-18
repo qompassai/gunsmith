@@ -1,0 +1,10 @@
+name: local_paper_cinder_transition
+title: Local paper cinder transition
+description: 'A burn transition for the dream-transitions catalogue: one composite pass over a frozen old frame and a live new scene, a ragged ember front with a beading thread, luminous ember gradient and torn porous charcoal sweeping on the timeline clock. Trigger when a scene change should be eaten by a line of fire rather than faded or dissolved.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

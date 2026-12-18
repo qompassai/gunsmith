@@ -1,0 +1,10 @@
+name: local_mcp_extensions
+title: Local mcp extensions
+description: 'The umbrella discipline for the MCP extension domains that do not stand alone as skills: Server Cards (SEP-2127, experimental, one-schema note), Events in poll mode only (estate posture: pulled, never pushed, absent a recorded trial-and-compare), the ext-auth reference set (Enterprise-Managed Authorization and OAuth Client Credentials with JWT-assertion shape, Stable 2026-07-28; experimental DPoP profile and Workload Identity Federation), MCPB packaging (.mcpb zip + manifest.json, server.type "binary" for estate Rust servers, runtime-served surfaces never bundle assets), and the experimental vocabulary notes (trust/action annotations converging with verification.tool_classes, interceptors SEP-2624, variants SEP-2053 track-only). Carries the family standing rule and shared estate disciplines, plus the family map across local-mcp-apps, local-mcp-tasks and local-mcp-skills. Use when a lane meets one of these domains or rules whether a domain graduates to its own skill.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

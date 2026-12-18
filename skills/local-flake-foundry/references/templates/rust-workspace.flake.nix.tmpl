@@ -1,0 +1,78 @@
+{
+  description = "{{NAME}} — estate foundry scaffold (kind: rust-workspace)";
+
+  inputs = {
+    nixpkgs.url = "github:NixOS/nixpkgs/{{NIXPKGS_REV}}";
+  };
+
+  outputs =
+    { self, nixpkgs }:
+    let
+      systems = [ "x86_64-linux" ];
+      forEachSystem = nixpkgs.lib.genAttrs systems;
+      pkgsFor = system: nixpkgs.legacyPackages.${system};
+      version = "0.1.0";
+    in
+    {
+      formatter = forEachSystem (system: (pkgsFor system).nixfmt);
+
+      packages = forEachSystem (
+        system:
+        let
+          pkgs = pkgsFor system;
+        in
+        {
+          default = pkgs.rustPlatform.buildRustPackage {
+            pname = "{{NAME}}";
+            inherit version;
+            src = ./.;
+            cargoLock.lockFile = ./Cargo.lock;
+          };
+        }
+      );
+
+      checks = forEachSystem (
+        system:
+        let
+          pkgs = pkgsFor system;
+        in
+        {
+          battery = self.packages.${system}.default;
+          clippy =
+            pkgs.runCommand "clippy-{{NAME}}-workspace"
+              {
+                nativeBuildInputs = [
+                  pkgs.cargo
+                  pkgs.clippy
+                  pkgs.rustc
+                ];
+              }
+              ''
+                export CARGO_HOME="$(mktemp -d)"
+                cp -r ${./.}/. .
+                chmod -R u+w .
+                cargo clippy --offline --locked --workspace --all-targets -- -D warnings
+                touch "$out"
+              '';
+        }
+      );
+
+      devShells = forEachSystem (
+        system:
+        let
+          pkgs = pkgsFor system;
+        in
+        {
+          default = pkgs.mkShell {
+            packages = [
+              pkgs.cargo
+              pkgs.clippy
+              pkgs.rustc
+              pkgs.rustfmt
+              pkgs.rust-analyzer
+            ];
+          };
+        }
+      );
+    };
+}

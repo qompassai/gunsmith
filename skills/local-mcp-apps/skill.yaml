@@ -1,0 +1,10 @@
+name: local_mcp_apps
+title: Local mcp apps
+description: 'Author MCP Apps surfaces (io.modelcontextprotocol/ui, SEP-1865) on estate MCP servers following the gunsmith pilot pattern: advertise the extension with mimeTypes ["text/html;profile=mcp-app"], enable resources, serve ONE ui:// surface per server rendered at read time from live data, link it from the backing tool via _meta.ui.resourceUri, keep the tool text result byte-identical with or without the extension, CSP with no external origins and no host permissions, the era-guard fix for resources methods, and the two-session protocol proof as the acceptance gate. Use when adding, reviewing, or ruling fit for an Apps surface on any fleet MCP server.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

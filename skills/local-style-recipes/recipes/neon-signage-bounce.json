@@ -1,0 +1,43 @@
+{
+  "build_sha256": "3fc55934ff509973f9b4fc8f260b6266b2c64d8d32c3cfbada7838e23bffb471",
+  "bypass": "Same scene with emitters desaturated to white: the one-sided wash remains as shape but the signature hue is gone.",
+  "camera": "Close, slight handheld-class sway baked into the clip spec; framing keeps the sign at or beyond the frame edge.",
+  "check": "hue-side check: on the hardest beat (beat 2 mid-turn), sample the subject's sign-side and far-side pixels; the sign side must carry the emitter hue and the far side must stay below the darkness threshold; run via the torogao-motion-clip render harness colour census.",
+  "entry": {
+    "change": [
+      "emitter colour, placement, and sign geometry",
+      "receiving wall and subject placement"
+    ],
+    "keep": [
+      "crates/torogao-render/src/bounce.rs::single_bounce_tint",
+      "crates/torogao-render/src/emitter.rs::tube_halo"
+    ],
+    "main": "crates/torogao-render/src/lib.rs::light_frame",
+    "shared": [
+      "crates/torogao-render/src/bounce.rs",
+      "crates/torogao-motion-clip/src/clip_spec.rs"
+    ],
+    "start": "crates/torogao-motion-clip/src/lib.rs::apply_recipe"
+  },
+  "form": "Enclosed or semi-enclosed street geometry close to the emitters, so the single bounce has surfaces to land on.",
+  "id": "neon-signage-bounce",
+  "light": "Coloured tube emitters only; one indirect bounce pass, no fill light, far-side falloff left uncorrected.",
+  "mechanism": "Saturated coloured emitters (sign tubes) are the only strong light sources; their colour is bounced once off nearby matte walls and skin via a single indirect pass tinted by emitter colour, so every lit surface carries the sign's hue on the side facing the sign and falls to darkness on the far side.",
+  "mood": "neon signage bounce, electric, night alley, saturated, cinematic",
+  "movement": "Subject turn through the light is the hardest beat; background stays still so the hue gradient on the subject reads clearly.",
+  "name": "Neon signage bounce",
+  "optics": "Wide lens close to subjects; emitters placed just out of frame or at frame edge so their light, not their tubes, dominates.",
+  "signature": "One-sided saturated colour wash: faces and walls are tinted in the sign's hue on the sign side and near-black on the far side.",
+  "surface": "Matte walls and skin receive the bounce; sign tubes themselves are pure emitters with a hot core and a soft halo pass.",
+  "tags": [
+    "neon",
+    "signage",
+    "bounce",
+    "night",
+    "colour",
+    "sign",
+    "alley",
+    "glow"
+  ],
+  "timing": "At 24 fps frozen rate: beat 1 (frames 0-23) sign flickers on in two steps, beat 2 (frames 24-59) subject turns through the wash, beat 3 (frames 60-71) sign holds steady for the read."
+}

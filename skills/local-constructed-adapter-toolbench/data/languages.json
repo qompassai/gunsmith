@@ -1,0 +1,704 @@
+{
+ "entries": [
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Кошка спит на тёплом ковре возле окна."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Сегодня утром мы пили чай с лимоном."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Поезд прибывает на вокзал в шесть часов."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Дети играют в футбол во дворе школы."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Она читает интересную книгу каждый вечер."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Зимой в городе часто идёт снег."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Мой брат работает инженером на заводе."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Мы купили свежий хлеб и молоко в магазине."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Река течёт через лес к большому озеру."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Учитель объясняет новый урок очень понятно."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Весной птицы возвращаются с юга."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Он пишет письмо своему старому другу."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "В саду растут яблони и груши."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Автобус останавливается возле нашего дома."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Мама готовит вкусный суп на обед."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Студенты сдают экзамены в конце года."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Ночью на небе светит яркая луна."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Рыбаки ловят рыбу рано утром."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Город стоит на берегу широкой реки."
+  },
+  {
+   "class": "ru",
+   "split": "train",
+   "text": "Мы слушаем музыку и танцуем на празднике."
+  },
+  {
+   "class": "ru",
+   "split": "heldout",
+   "text": "Собака бежит за мячом по зелёной траве."
+  },
+  {
+   "class": "ru",
+   "split": "heldout",
+   "text": "В библиотеке тихо и много книг."
+  },
+  {
+   "class": "ru",
+   "split": "heldout",
+   "text": "Дождь стучит по крыше старого дома."
+  },
+  {
+   "class": "ru",
+   "split": "heldout",
+   "text": "Повар режет овощи для салата."
+  },
+  {
+   "class": "ru",
+   "split": "heldout",
+   "text": "Мальчик рисует корабль на бумаге."
+  },
+  {
+   "class": "ru",
+   "split": "heldout",
+   "text": "Пчёлы собирают мёд всё лето."
+  },
+  {
+   "class": "ru",
+   "split": "heldout",
+   "text": "Старик сидит на скамейке в парке."
+  },
+  {
+   "class": "ru",
+   "split": "heldout",
+   "text": "Сестра помогает мне с домашним заданием."
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "猫は窓のそばで昼寝をしています。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "今日は朝から雨が降っています。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "私たちは毎朝公園を散歩します。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "電車は午後三時に駅へ着きます。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "彼女は図書館で本を読んでいます。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "山の上に雪が積もっています。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "子供たちは庭でボールを蹴っています。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "父は会社へ自転車で通っています。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "この店のパンはとても美味しいです。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "鳥が空を高く飛んでいます。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "母は台所で夕食を作っています。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "学生たちは教室で試験を受けます。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "海の近くに小さな村があります。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "彼は毎晩日記を書いています。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "春になると桜の花が咲きます。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "犬が川で泳ぐのが好きです。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "先生は黒板に字を書きました。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "私たちは週末に映画を見ます。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "畑では野菜がよく育ちます。"
+  },
+  {
+   "class": "ja",
+   "split": "train",
+   "text": "夜空に星がたくさん光っています。"
+  },
+  {
+   "class": "ja",
+   "split": "heldout",
+   "text": "姉はピアノを弾くのが上手です。"
+  },
+  {
+   "class": "ja",
+   "split": "heldout",
+   "text": "バスは橋を渡って町へ行きます。"
+  },
+  {
+   "class": "ja",
+   "split": "heldout",
+   "text": "魚屋では新鮮な魚を売っています。"
+  },
+  {
+   "class": "ja",
+   "split": "heldout",
+   "text": "祖父は庭で花に水をやります。"
+  },
+  {
+   "class": "ja",
+   "split": "heldout",
+   "text": "雨上がりの空に虹が出ました。"
+  },
+  {
+   "class": "ja",
+   "split": "heldout",
+   "text": "彼は古い自転車を直しています。"
+  },
+  {
+   "class": "ja",
+   "split": "heldout",
+   "text": "村の祭りは秋に開かれます。"
+  },
+  {
+   "class": "ja",
+   "split": "heldout",
+   "text": "私たちは山道をゆっくり登りました。"
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "고양이가 창가에서 낮잠을 자고 있습니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "오늘 아침에는 비가 많이 내렸습니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "우리는 매일 공원에서 산책을 합니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "기차는 오후 세 시에 역에 도착합니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "그녀는 도서관에서 책을 읽고 있습니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "산 위에 눈이 쌓여 있습니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "아이들이 마당에서 공을 차고 있습니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "아버지는 자전거로 회사에 다닙니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "이 가게의 빵은 아주 맛있습니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "새들이 하늘 높이 날고 있습니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "어머니는 부엌에서 저녁을 만들고 있습니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "학생들은 교실에서 시험을 봅니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "바다 근처에 작은 마을이 있습니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "그는 매일 밤 일기를 씁니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "봄이 되면 벚꽃이 핍니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "개는 강에서 수영하는 것을 좋아합니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "선생님이 칠판에 글씨를 썼습니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "우리는 주말에 영화를 봅니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "밭에서 채소가 잘 자랍니다."
+  },
+  {
+   "class": "ko",
+   "split": "train",
+   "text": "밤하늘에 별이 많이 빛납니다."
+  },
+  {
+   "class": "ko",
+   "split": "heldout",
+   "text": "누나는 피아노를 잘 칩니다."
+  },
+  {
+   "class": "ko",
+   "split": "heldout",
+   "text": "버스는 다리를 건너 마을로 갑니다."
+  },
+  {
+   "class": "ko",
+   "split": "heldout",
+   "text": "생선 가게에서는 신선한 생선을 팝니다."
+  },
+  {
+   "class": "ko",
+   "split": "heldout",
+   "text": "할아버지는 정원에서 꽃에 물을 줍니다."
+  },
+  {
+   "class": "ko",
+   "split": "heldout",
+   "text": "비가 그친 하늘에 무지개가 떴습니다."
+  },
+  {
+   "class": "ko",
+   "split": "heldout",
+   "text": "그는 오래된 자전거를 고치고 있습니다."
+  },
+  {
+   "class": "ko",
+   "split": "heldout",
+   "text": "마을 축제는 가을에 열립니다."
+  },
+  {
+   "class": "ko",
+   "split": "heldout",
+   "text": "우리는 산길을 천천히 올랐습니다."
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "猫在窗边睡午觉。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "今天早上一直在下雨。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "我们每天早晨在公园散步。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "火车下午三点到达车站。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "她在图书馆里看书。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "山顶上积着雪。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "孩子们在院子里踢球。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "父亲骑自行车去上班。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "这家店的面包非常好吃。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "鸟儿在天空中高高飞翔。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "母亲在厨房做晚饭。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "学生们在教室里考试。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "海边有一个小村庄。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "他每天晚上写日记。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "春天一到樱花就开了。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "狗喜欢在河里游泳。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "老师在黑板上写字。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "我们周末去看电影。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "田里的蔬菜长得很好。"
+  },
+  {
+   "class": "zh",
+   "split": "train",
+   "text": "夜空中有很多星星在闪烁。"
+  },
+  {
+   "class": "zh",
+   "split": "heldout",
+   "text": "姐姐钢琴弹得很好。"
+  },
+  {
+   "class": "zh",
+   "split": "heldout",
+   "text": "公共汽车过桥进城。"
+  },
+  {
+   "class": "zh",
+   "split": "heldout",
+   "text": "鱼店里卖新鲜的鱼。"
+  },
+  {
+   "class": "zh",
+   "split": "heldout",
+   "text": "爷爷在院子里给花浇水。"
+  },
+  {
+   "class": "zh",
+   "split": "heldout",
+   "text": "雨后天空出现了彩虹。"
+  },
+  {
+   "class": "zh",
+   "split": "heldout",
+   "text": "他正在修一辆旧自行车。"
+  },
+  {
+   "class": "zh",
+   "split": "heldout",
+   "text": "村里的节日在秋天举行。"
+  },
+  {
+   "class": "zh",
+   "split": "heldout",
+   "text": "我们慢慢地爬上了山路。"
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "القطة تنام بجانب النافذة في الظهيرة."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "المطر يهطل منذ الصباح اليوم."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "نتمشى في الحديقة كل صباح."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "يصل القطار إلى المحطة في الثالثة بعد الظهر."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "هي تقرأ كتابا في المكتبة."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "الثلج يتراكم على قمة الجبل."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "الأطفال يلعبون بالكرة في الفناء."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "يذهب الأب إلى العمل بالدراجة."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "خبز هذا المتجر لذيذ جدا."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "الطيور تحلق عاليا في السماء."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "الأم تطبخ العشاء في المطبخ."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "الطلاب يؤدون الامتحان في الفصل."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "توجد قرية صغيرة قرب البحر."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "هو يكتب مذكراته كل ليلة."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "تتفتح أزهار الكرز في الربيع."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "الكلب يحب السباحة في النهر."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "كتب المعلم على السبورة."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "نشاهد فيلما في نهاية الأسبوع."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "الخضروات تنمو جيدا في الحقل."
+  },
+  {
+   "class": "ar",
+   "split": "train",
+   "text": "النجوم تلمع في سماء الليل."
+  },
+  {
+   "class": "ar",
+   "split": "heldout",
+   "text": "الأخت تعزف البيانو بمهارة."
+  },
+  {
+   "class": "ar",
+   "split": "heldout",
+   "text": "الحافلة تعبر الجسر إلى المدينة."
+  },
+  {
+   "class": "ar",
+   "split": "heldout",
+   "text": "يبيع متجر السمك سمكا طازجا."
+  },
+  {
+   "class": "ar",
+   "split": "heldout",
+   "text": "الجد يسقي الزهور في الحديقة."
+  },
+  {
+   "class": "ar",
+   "split": "heldout",
+   "text": "ظهر قوس قزح في السماء بعد المطر."
+  },
+  {
+   "class": "ar",
+   "split": "heldout",
+   "text": "هو يصلح دراجة قديمة."
+  },
+  {
+   "class": "ar",
+   "split": "heldout",
+   "text": "يقام مهرجان القرية في الخريف."
+  },
+  {
+   "class": "ar",
+   "split": "heldout",
+   "text": "صعدنا الطريق الجبلي ببطء."
+  }
+ ]
+}

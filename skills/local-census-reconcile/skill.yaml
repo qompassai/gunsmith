@@ -1,0 +1,10 @@
+name: local_census_reconcile
+title: Local census reconcile
+description: Reconcile a file count against an independent NUL-delimited enumeration before the count is reported (zero-dependency Rust, no state). AGREE/DISAGREE verdicts plus a hostile-name fixture generator as a standing control for census harnesses. Explicitly not an MCP tool.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

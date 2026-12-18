@@ -1,0 +1,9 @@
+name: local_public_apis_leads
+title: "Public-APIs lead source — amendment to Custom Connectors and MCPs"
+description: "Amendment to the custom_connector_setup skill: when sourcing a service to connect, query the marcelscruz/public-apis index live (db/resources.json) as a lead source via scripts/public_apis_leads.py. Results are UNVERIFIED leads only — the index validates format and link reachability, and records no licence, pricing, rate limits, or terms; verify all of those from the provider's own pages before building anything. The index is never ingested or vendored."
+include_in_prompt: true
+availability:
+  confidential_vm: true
+amends:
+  skill: custom_connector_setup
+  reviewed_revision: 62f60b0d49bd56a5ffb2d41adcb8b054a966834facbc63b8794d599e9f4fcdee

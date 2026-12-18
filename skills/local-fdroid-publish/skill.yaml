@@ -1,0 +1,10 @@
+name: local_fdroid_publish
+title: Local fdroid publish
+description: 'Take an Android app from source repo to a merged F-Droid submission: eligibility, fastlane metadata, fdroiddata recipe, deterministic validation gates, and the GitLab MR. Use when the user asks to publish or submit an app to F-Droid, write fdroiddata metadata, or check F-Droid readiness.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

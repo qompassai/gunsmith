@@ -1,0 +1,9 @@
+# Estate project fingerprint — diver (real tree: ~/.GH/Qompass/Diver)
+# Neovim config: lua/ tree + selene.toml + nvim-pack-lock.json at root.
+schema = "estate-project-fingerprint/1"
+project = "diver"
+engine = "diver"
+languages = ["lua"]
+stage = "ops"
+stages = []
+lane = "sfw"

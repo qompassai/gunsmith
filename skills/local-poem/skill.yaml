@@ -1,0 +1,10 @@
+name: local_poem
+title: Local poem
+description: 'Work on Poem 3.1.12 web services in the estate shape: a framework-free core crate (domain model, validated bounded store, typed errors, serde DTOs) and a surface crate that alone pins poem at =3.1.12 with the test feature, assembles one Route table, shares state via Data, maps core errors to HTTP statuses, and tests routes headlessly through poem::test::TestClient. Covers the handler/extractor/routing model, the error model, the documented test route, and checked procedures for creating a web service from the ardor scaffold / wannier cell, adding an endpoint, and upgrading the pinned version. Use when writing or reviewing a Poem service, a #[handler] function, or a Route table.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

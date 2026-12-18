@@ -1,0 +1,10 @@
+name: local_tiger_style_spirv
+title: Local tiger style spirv
+description: 'Write or review SPIR-V build pipelines in the Owner''s Tiger Style: safety-first standard treating SPIR-V (1.0-1.6) as the estate''s frozen shader interchange artefact between authoring languages (GLSL, Slang, WGSL) and consumers (Vulkan, SPIRV-Cross to HLSL/MSL/GLSL). Use when writing, regenerating, refactoring, reviewing, or debugging shader build steps, .spv artefacts, spirv-val / spirv-opt invocations, reflection checks, or shader provenance records - especially the deterministic, hashed shader builds the scene-spec pipeline (D-1397) freezes. Toolchain pairing: glslangValidator / glslc (shaderc) as front ends, spirv-val as the hard validation gate, spirv-opt with a named ordered pass list, spirv-cross for cross-compilation and reflection, spirv-dis / spirv-as for inspection; no LSP, formatter, or DAP exists for SPIR-V itself - authoring-language skills own the source side. Covers provenance manifests (source hash, compiler + version, flags, target env), capability/extension declaration, reflection-verified interfaces, pinned bounded optimization, byte-identical rebuilds, and half-adversarial module tests. Trigger keywords: SPIR-V, spirv, .spv, spirv-val, spirv-opt, spirv-cross, spirv-dis, glslangValidator, glslc, shader pipeline, target env, legalization. See references/TIGER_STYLE_SPIRV.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

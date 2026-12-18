@@ -1,0 +1,10 @@
+name: local_falling_leaves
+title: Local falling leaves
+description: 'Falling leaves, petals or ash that read as leaves: each tumbles on its own axis (face, edge, face) and its sideways slip is driven by that same tumble, out of phase; two baked faces; density set by band area, not count; 3D recycling ahead of the camera. Trigger when ambient scenes need recognisable drifting foliage.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

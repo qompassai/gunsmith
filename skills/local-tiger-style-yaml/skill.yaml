@@ -1,0 +1,10 @@
+name: local_tiger_style_yaml
+title: Local tiger style yaml
+description: 'Write or review YAML documents in the Owner''s Tiger Style: safety-first YAML standard with explicit schemas, disciplined quoting, bounded anchors, and deterministic structure. Use when writing, regenerating, refactoring, reviewing, or debugging YAML - especially GitHub Actions workflows, Kubernetes and Compose manifests, and application configuration. Toolchain pairing: yaml-language-server for LSP (schema-aware diagnostics and completion), yamlfmt for formatting (prettier where yamlfmt is not the stack), yamllint for linting; no debug adapter applies to a data format. Covers the YAML 1.2 core schema as the house dialect, schema validation as the assertion system, duplicate-key rejection, safe loaders only, Actions expression-injection discipline, and half-adversarial test splits. Trigger keywords: Norway problem, duplicate keys, anchors, merge keys, script injection, kubeconform, yamllint, safe_load. See references/TIGER_STYLE_YAML.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

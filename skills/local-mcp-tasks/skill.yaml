@@ -1,0 +1,10 @@
+name: local_mcp_tasks
+title: Local mcp tasks
+description: 'Author MCP Tasks surfaces (io.modelcontextprotocol/tasks, SEP-2663, Stable 2026-07-28) on estate MCP servers: task-augmented tools/call returning CreateTaskResult with resultType "task", server as sole decider per request, the -32021 missing-capability refusal, the five-state lifecycle (working, input_required, completed, failed, cancelled) via tasks/get, tasks/update and tasks/cancel, ttlMs and pollIntervalMs discipline, status notifications, the ten dedicated conformance scenarios as the acceptance mapping, and the standing rule that converting an existing synchronous call to task-shape requires a recorded trial-and-compare on the same workload first. Use when adding, reviewing, or ruling fit for a Tasks surface on any fleet MCP server.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

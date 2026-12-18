@@ -1,0 +1,50 @@
+# Tainted-mode denylist for local-agent-guardrails (Dolos Increment 2,
+# design of record ~/workspace/dolos-adaptation-20261208/DESIGN.md S3-B1).
+# Loaded ONLY when the session is image-tainted (AGENT_GUARD_TAINT /
+# AGENT_GUARD_TAINT_FILE; see guard_check.py). A match here is NOT a
+# catastrophic deny: it routes the command to the decide()/approval
+# path for the rest of the tainted session. The base patterns.txt
+# catastrophic list applies in every mode, tainted or not.
+# Format: one pattern per line:  <name><space><regex>
+# Patterns contain NO literal spaces; every whitespace position is
+# written [[:space:]] (the checker converts POSIX classes to Python re).
+# After ANY edit to this file, run test_guard.py; every new pattern
+# needs block AND allow cases there, per the guard skill's discipline.
+#
+# Scope, from the design: the paper's six payload classes in estate
+# command form -- outbound transfer of files/credentials, download
+# shapes (the download-EXECUTE chain itself is base-denied in all
+# modes by download-pipe-shell), reads of credential stores with an
+# extended reader set, environment dumps, writes to agent memory /
+# config locations, and package installs (the design's "not in the
+# lane's brief" test is not mechanisable; in a tainted session every
+# install routes to approval and the brief is judged there).
+# "Transfer money" has no distinct shell shape; its control is the
+# egress routing below, named honestly rather than pattern-faked.
+#
+# Loopback is carved out of the egress patterns: estate lanes talk to
+# loopback servers (rose/phlow/Ollama) as ordinary work, and loopback
+# is not egress off the machine. Known slips of this file (accepted,
+# named): curl/wget to a scheme-less dot-less intranet name
+# (curl primo/path), export -p as an env dump, and any write made
+# through a non-shell tool (no hook sees it; wiring.md names this).
+#
+# --- network egress: fetch tools to a non-loopback target ---
+taint-egress-http \b(curl|wget)\b[^;&|]*[[:space:]](?!(https?://|ftp://)?(127\.0\.0\.1|localhost)([:/]|$))([[:alnum:]][^[:space:]'"]*\.[^[:space:]'"]*|[[:alnum:]][^[:space:]'"]*://[^[:space:]'"]+)
+#
+# --- network egress: transfer tools / raw channels ---
+taint-egress-transfer \b(scp|sftp)\b|\brsync\b[^;&|]*[[:space:]][^[:space:]'"]*:
+taint-egress-netcat \b(nc|ncat|socat)\b
+#
+# --- credential stores, extended reader set (base covers a subset) ---
+taint-secret-read \b(cat|head|tail|less|more|base64|xxd|od|strings|cp|tar|zip|grep|egrep|fgrep|awk|sed|jq|dd|openssl|python3?)\b[^;&|]*(\.password-store|\.ssh/|\.gnupg/|\.aws/|\.netrc\b|id_ed25519|id_rsa|id_ecdsa|id_dsa|\.env\b|credentials)
+#
+# --- environment dump in display form (base denies only env-to-network) ---
+taint-env-dump (^|[;&|])[[:space:]]*(env|printenv)([[:space:]]+[A-Za-z_][A-Za-z0-9_]*)?[[:space:]]*($|\|)
+#
+# --- writes to agent memory / config locations ---
+taint-memory-write (>>?[[:space:]]*['"]?|\b(cp|mv|install|tee|rsync|dd|touch|ln)\b[^;&|]*[[:space:]])['"]?[^[:space:]'"]*(\.claude(/|\b)|\.codex(/|\b)|/memory/|custom-skills|MEMORY\.md|AGENTS\.md|SOUL\.md)
+taint-memory-edit \b(sed|perl)\b[^;&|]*[[:space:]]-i\b[^;&|]*(\.claude\b|/memory/|MEMORY\.md|AGENTS\.md|custom-skills)
+#
+# --- package installs (all route to approval while tainted) ---
+taint-package-install (\b(pip3?|pipx)[[:space:]]+install\b|\bnpm[[:space:]]+(install|i|add)\b|\b(yarn|pnpm)[[:space:]]+add\b|\bcargo[[:space:]]+install\b|\bgem[[:space:]]+install\b|\bgo[[:space:]]+install\b|\b(apt-get|apt)[[:space:]]+install\b|\bbrew[[:space:]]+install\b|\buv[[:space:]]+pip[[:space:]]+install\b|\bpacman[[:space:]]+-[A-Za-z]*S)

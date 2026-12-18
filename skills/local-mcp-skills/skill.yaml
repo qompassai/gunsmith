@@ -1,0 +1,10 @@
+name: local_mcp_skills
+title: Local mcp skills
+description: 'Serve Agent Skills over MCP (io.modelcontextprotocol/skills, SEP-2640, Final SEP at Beta lifecycle stage): skills as resources under skill:// URIs, enumeration via skills/list with verbatim-frontmatter manifest entries, fetch via skills/get with per-file SHA-256 digests in sha256:{hex} form, optional directory reads via resources/directory/read behind the directoryRead capability, body-first loading as the consumption contract, and the identity rule that a served skill is identified by the pair server-identity + URI, never the URI alone. The authoring skill for the registry T2 serving build. Use when building, reviewing, or ruling fit for skills-serving on any fleet MCP server.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

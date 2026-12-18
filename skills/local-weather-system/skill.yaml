@@ -1,0 +1,10 @@
+name: local_weather_system
+title: Local weather system
+description: 'Weather as a state system, not effects: frustum-anchored rain, a storm that is the rain leaned on, lightning on its own light with distance-scheduled thunder, a blizzard envelope, falling vs settled snow as two variables, wet ground and seamless ambience. Trigger when a scene needs clear/rain/storm/snow as turnable states.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

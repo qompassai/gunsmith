@@ -1,0 +1,88 @@
+{
+  "tool": "mcprush",
+  "id": "midi-generation",
+  "pub": "tubone24",
+  "version": null,
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "sha256": "5b5ff201b4c9fa40787b6b32656c0f9ef95592bff9bc55d05f8063ba66a56f80"
+    },
+    {
+      "path": "README.md",
+      "sha256": "ec54ab5ab45b419e5fe8c5d718ddde557809c3a4a91602638538e1a7d11f4139"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "a19c5131bb605e510bcdcbebb28f1442ca42a5cdef9c0b402ad78360948439bd"
+    },
+    {
+      "path": "midi_types/__init__.py",
+      "sha256": "c51c53120b08dfdab01dee72dd9044994ed76d6b37fe5d7f2e896cc6298a0fa6"
+    },
+    {
+      "path": "midi_types/gm_instruments.py",
+      "sha256": "30af652db4249f2da5dccb5dfcb666e0360b51a53064d2542715b8c91be71c96"
+    },
+    {
+      "path": "midi_types/music.py",
+      "sha256": "a88bf1b50b1a3120d8584c1e27ebc68233941c6ddb067482833da3b41e04074c"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "fdb2e7ef2a14b9ab52cab36fb07414bcdcf8949f1aa3c4dbf4462f852b7148ea"
+    },
+    {
+      "path": "resources/chord-progressions.md",
+      "sha256": "00e9cc2f7a838f96dec935121b0983fcb54935de961998acefca5c3b2bc31a21"
+    },
+    {
+      "path": "resources/counterpoint.md",
+      "sha256": "b27151a4a9124e017414a83c492448d4770699edf8a140f4285fd3dd44e66a25"
+    },
+    {
+      "path": "resources/modes-scales.md",
+      "sha256": "ee577838ef2bd1e17fcec89c8e522c1a802f656de92f37773311e4bfcf8ecb77"
+    },
+    {
+      "path": "resources/music-theory.md",
+      "sha256": "781e587c1dccc2b09f58a336cee7832261ce310b815c24cd48fc482a930d6d59"
+    },
+    {
+      "path": "resources/orchestration.md",
+      "sha256": "9c13e96384b74d8807c25576f6658f627462b554231f8424f96e335e512c4d99"
+    },
+    {
+      "path": "resources/rhythm-patterns.md",
+      "sha256": "09dfabf79b48a203dbbf2608c5254e5a3d0b2a706033e503a0c9b1027e07c6af"
+    },
+    {
+      "path": "resources/voice-leading.md",
+      "sha256": "e46e2244bd959ed8df2398353fc97eb0ec018083af03778158de99b74ebb6ef0"
+    },
+    {
+      "path": "skills/__init__.py",
+      "sha256": "1aeda83251e2430ffe8e6b4a49bb8ca7c0f3daa66fff5f441aa4994d0cd63ce9"
+    },
+    {
+      "path": "skills/convert_to_wav.py",
+      "sha256": "686db018221ad0db97ba12e7d3363b9771ad86526862560271f2e11183ebf859",
+      "mode": "755"
+    },
+    {
+      "path": "skills/generate_midi.py",
+      "sha256": "46feaeed71e4c9d510ea47c5e8e63df5f6df92471d471370fcd7daa52d35e991",
+      "mode": "755"
+    },
+    {
+      "path": "skills/normalize_composition.py",
+      "sha256": "23e09d1666ae759fe6bff5ad3a122cedf793130375ce996a1b8baca859e5f5b6",
+      "mode": "755"
+    },
+    {
+      "path": "skills/refine_composition.py",
+      "sha256": "210c19f4a0f4ccb756a11bc39ccaf9525010014fc3f2f8a7ea28ebc45fdd280e",
+      "mode": "755"
+    }
+  ]
+}

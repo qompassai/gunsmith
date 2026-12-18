@@ -1,0 +1,10 @@
+name: local_diver_lsp_config
+title: Local diver lsp config
+description: Regenerate Neovim LSP configs in qompassai/diver with code-action support. Use when adding code actions to a diver lsp/<server>_ls.lua config, or when the Owner asks to regenerate diver LSP configs.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

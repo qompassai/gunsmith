@@ -1,0 +1,10 @@
+name: local_domain_checker
+title: Local domain checker
+description: Check whether domain names are registered, in batches, using keyless public RDAP registry lookups (stdlib-only Python, no accounts, no API keys). Use when the user asks if a domain is taken or available, wants candidate names checked for a project, or needs a registration snapshot before going to a registrar. Verdicts keep no-record separate from available.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

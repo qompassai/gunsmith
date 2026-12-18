@@ -1,0 +1,10 @@
+name: local_actix
+title: Local actix
+description: 'Work on Actix Web 4.23.0 services in the estate shape: a framework-free core crate holding the domain service, and a surface crate that alone pins actix-web at =4.23.0, owns the App, routing, extractors, web::Data shared state, and the ResponseError mapping, exercised headlessly through actix_web::test. Covers the handler/extractor model, the idiomatic bootstrap, the error model, the documented headless test route, and checked procedures for creating a web service from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing an actix-web service, an App, a handler, or web extractors.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

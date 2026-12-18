@@ -1,0 +1,21 @@
+name: local-primo-dispatch
+title: Primo Worker Dispatch
+description: Dispatch one primo Claude worker at a time with preflight uptake, phase signalling, drift checks and checkpoint handover so chained build work does not die silently or burn the session limit.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-4f124c35-c059-4ce6-840e-365ab6902680
+  - message:assistant-msg-40a54f70-5ad3-0aa4-29db-7169f89aaabc
+  - message:assistant-msg-359b709d-9047-3885-3179-3675a162d953
+  measurement:
+    proxy_metric_id: primo_dispatch_failure_rate
+    success_criterion: Over the window, every dispatched cue or rung carries foreground pickup evidence from the lane own status, workdir or output before it is counted as delivered, and no lane stall at a prompt goes undetected past its declared checkpoint window or is masked by a successful watcher or cron run.
+    window_days: 14
+  needs_review: false
+  rationale: The packet handoff records the strongest recurring failure in this window as a factory lane ghost stall at its prompt, with 8 or more incidents in 36 hours, while the burn watch cron succeeded and the stalls persisted (message:assistant-msg-4f124c35-c059-4ce6-840e-365ab6902680, message:assistant-msg-40a54f70-5ad3-0aa4-29db-7169f89aaabc, message:assistant-msg-359b709d-9047-3885-3179-3675a162d953). The existing local_primo_dispatch skill covers preflight, phase signalling and drift checks, but it never distinguishes sending a cue from the lane picking it up, and it never says a healthy monitor is not evidence of a moving lane. That gap is exactly how a lane can sit idle for hours while reporting looks green. This update adds one bounded section, Confirm pickup not just delivery, that requires foreground pickup evidence from the lane own surface, one re nudge, then reroute or takeover with the idle time logged. No other proposal is made in this batch. The second candidate from the handoff, a whole panel gate for character art, already follows from local_character_art_production Stage 3, which states a metric pass with a failed read is a FAIL, and its generator specific part is a programme ruling already recorded for that programme, so layering it on would not be attributable. Consolidation was considered first given the learned skill count, and no merge is proposed because the apparent families were already judged deliberately scoped complements and this window gives no failure linking harm to that overlap.
+  review_after: 2027-03-01T18:28:43.969505+00:00
+  reviewed_at: 2026-11-15T18:28:43.969505+00:00
+  run_id: sirun_c9efb868ac3d490f9a73eb0a8ccd6058

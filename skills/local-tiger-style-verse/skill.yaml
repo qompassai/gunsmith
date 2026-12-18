@@ -1,0 +1,10 @@
+name: local_tiger_style_verse
+title: Local tiger style verse
+description: 'Write or review Verse code in the Owner''s Tiger Style: safety-first Verse standard with explicit contracts, honest effect specifiers, transactional failure discipline, bounded work, and structured concurrency. Use when writing, regenerating, refactoring, or reviewing Verse — especially UEFN creative devices and UE6 gameplay code. See references/TIGER_STYLE_VERSE.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

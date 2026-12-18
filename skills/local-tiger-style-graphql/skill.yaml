@@ -1,0 +1,10 @@
+name: local_tiger_style_graphql
+title: Local tiger style graphql
+description: 'Write or review GraphQL schemas and operations in the Owner''s Tiger Style: safety-first standard treating the schema as the contract (GraphQL specification, October 2021 edition) with schema-first discipline, bounded execution, and deliberate nullability. Use when writing, regenerating, reviewing, or debugging GraphQL SDL, executable documents (queries, mutations, subscriptions), .graphqlrc configuration, persisted operations, or client-generated types. Toolchain pairing: graphql-lsp (graphql-language-service-server) for LSP with .graphqlrc schema association, prettier (prettierd first in Diver''s chain) for formatting; no DAP - a schema language has no debugger. Covers non-null-by-meaning nullability, bounded pagination with enforced page-size ceilings, depth and complexity limits at the server, input objects over argument sprawl, deprecation over deletion, error payloads as data, introspection policy, and half-adversarial test splits. Trigger keywords: SDL, schema, resolver, nullability, pagination, persisted query, introspection, federation, codegen, @deprecated. See references/TIGER_STYLE_GRAPHQL.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

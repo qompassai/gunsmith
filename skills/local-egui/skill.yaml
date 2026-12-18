@@ -1,0 +1,10 @@
+name: local_egui
+title: Local egui
+description: 'Work on egui 0.38.0 native/desktop apps in the estate shape: a framework-free core crate and a surface crate that alone pins egui at =0.38.0 through eframe =0.38.0, owns the eframe::App implementation and CentralPanel content, and is exercised headlessly through Context::run_ui with RawInput::default() in native tests. Covers the immediate-mode frame model, the eframe App shape, the feature graph, and checked procedures for creating a desktop app from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing an egui app, an eframe App, a Context frame, or a Ui widget tree.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

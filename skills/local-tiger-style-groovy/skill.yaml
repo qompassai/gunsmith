@@ -1,0 +1,10 @@
+name: local_tiger_style_groovy
+title: Local tiger style groovy
+description: 'Write or review Groovy code in the Owner''s Tiger Style: safety-first Groovy standard with explicit contracts, assertions, bounded work, and disciplined ownership. Use when writing, regenerating, refactoring, reviewing, or debugging Groovy - especially Gradle build logic, Jenkins shared libraries, and JVM services or scripts. Toolchain pairing: groovy language server (groovy-language-server, run as a Java jar) for LSP, no formatter catalogued in Diver for Groovy (npm-groovy-lint is catalogued as the linter, with an opt-in fix pass), no DAP adapter catalogued. Covers contract-first design with @CompileStatic as the default posture, def discipline, GString and truthiness traps, metaprogramming bans on production paths, GroovyShell evaluation security, bounded I/O and retries, and half-adversarial test splits. Trigger keywords: CompileStatic, def, GString, closure, Spock, Gradle, Jenkinsfile, metaclass, safe navigation, Elvis. See references/TIGER_STYLE_GROOVY.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

@@ -1,0 +1,10 @@
+name: local_tiger_style_typst
+title: Local tiger style typst
+description: 'Write or review Typst documents and templates in the Owner''s Tiger Style: safety-first typesetting standard with explicit contracts, bounded computation, and deterministic output. Use when writing, regenerating, reviewing, or debugging Typst documents, templates, packages, or document-generation pipelines - especially records, reports, and papers produced from data. Toolchain pairing: tinymist for LSP (diagnostics, preview, export), typstyle for formatting (Diver also catalogues typstfmt; one formatter per project), no DAP is catalogued - a typesetting language has no step debugger, the compile is the gate. Covers set/show rule discipline, assert-driven contracts in functions, unit-typed values (lengths, angles, ratios), state and counter discipline, package pinning in the @preview namespace, and half-adversarial test splits via compile and typst-eval gates. Trigger keywords: Typst, .typ, tinymist, set rule, show rule, context, @preview, template. See references/TIGER_STYLE_TYPST.md for the full guide.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

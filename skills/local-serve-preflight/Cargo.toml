@@ -1,0 +1,14 @@
+[package]
+name = "serve_gate"
+version = "0.1.0"
+edition = "2024"
+description = "Serve-preflight gate: adjudicates a serve-verdict/1 artefact against the floors and identities declared in a serve-gate/1 manifest (binary sha, resident device, residency, throughput, log scan). Zero-dependency, deterministic, not an MCP server."
+license = "Apache-2.0"
+
+[[bin]]
+name = "serve_gate"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
+overflow-checks = true

@@ -1,0 +1,10 @@
+name: local_readme_media_refresh
+title: Local readme media refresh
+description: 'Regenerate light-show README companion media: animated GIFs from the sprite sheets, 64x64 profile PNGs, consistent sizing, transparency cleanup, blank-image detection, and table updates. Trigger when README companion art looks wrong, has blank images, or needs new GIFs.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

@@ -1,0 +1,282 @@
+{
+ "format": "compliance-instruments/1",
+ "note": "Dated starting points for a scoping question. They are not legal advice and not the full text of any law. Open the source again before relying on one.",
+ "instruments": [
+  {
+   "id": "gdpr",
+   "name": "EU General Data Protection Regulation",
+   "question": "Do we offer goods or services to people in the EU, or watch what they do there?",
+   "hosts": [
+    "eur-lex.europa.eu",
+    "europa.eu",
+    "edpb.europa.eu"
+   ],
+   "facts": [
+    {
+     "fact": "A website being visible in the EU does not decide it; aiming at people there does (Article 3).",
+     "source": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+     "checked": "2026-12-17",
+     "how": "taken from the audited candidate's cited official source; open the page before relying on it"
+    },
+    {
+     "fact": "A personal data breach goes to the supervisory authority within 72 hours unless risk is unlikely (Article 33).",
+     "source": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+     "checked": "2026-12-17",
+     "how": "taken from the audited candidate's cited official source; open the page before relying on it"
+    }
+   ]
+  },
+  {
+   "id": "ccpa",
+   "name": "California Consumer Privacy Act",
+   "question": "Are we a for-profit business that meets one of the three size tests?",
+   "hosts": [
+    "cppa.ca.gov",
+    "oag.ca.gov",
+    "leginfo.legislature.ca.gov"
+   ],
+   "facts": [
+    {
+     "fact": "The revenue test is over $26,625,000 now and $28,488,750 from 1 January 2027. Two other tests count personal information instead.",
+     "source": "https://cppa.ca.gov/regulations/cpi_adjustment.html",
+     "checked": "2026-12-17",
+     "how": "taken from the audited candidate's cited official source; open the page before relying on it"
+    }
+   ]
+  },
+  {
+   "id": "eu-cra",
+   "name": "EU Cyber Resilience Act",
+   "question": "Do we supply software or hardware with a data connection to the EU market, as a business?",
+   "hosts": [
+    "eur-lex.europa.eu",
+    "europa.eu"
+   ],
+   "facts": [
+    {
+     "fact": "Reporting has applied since 11 September 2026, also to products already on the market: early warning in 24 hours, notification in 72, final report 14 days after a fix.",
+     "source": "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting",
+     "checked": "2026-12-17",
+     "how": "read from the official page as reported by a web search on this date; open the page before relying on it"
+    },
+    {
+     "fact": "The rest applies from 11 December 2027. Non-commercial open source is treated differently from a product that is sold.",
+     "source": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+     "checked": "2026-12-17",
+     "how": "read from the official page as reported by a web search on this date; open the page before relying on it"
+    }
+   ]
+  },
+  {
+   "id": "eu-ai-act",
+   "name": "EU AI Act",
+   "question": "Do we place an AI system on the EU market, use one there, or is its output used there?",
+   "hosts": [
+    "eur-lex.europa.eu",
+    "europa.eu"
+   ],
+   "facts": [
+    {
+     "fact": "Regulation (EU) 2026/1744 moved the dates: stand-alone high-risk systems from 2 December 2027, high-risk systems inside products from 2 August 2028. Older summaries say 2 August 2026.",
+     "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
+     "checked": "2026-12-17",
+     "how": "read from the official page as reported by a web search on this date; open the page before relying on it"
+    },
+    {
+     "fact": "Banned practices have applied since 2 February 2025, and most transparency duties were not delayed.",
+     "source": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+     "checked": "2026-12-17",
+     "how": "taken from the audited candidate's cited official source; open the page before relying on it"
+    }
+   ]
+  },
+  {
+   "id": "nis2",
+   "name": "EU NIS2 Directive",
+   "question": "Do we provide a listed service in an EU country, at or above the size limit?",
+   "hosts": [
+    "eur-lex.europa.eu",
+    "europa.eu"
+   ],
+   "facts": [
+    {
+     "fact": "It is a directive, so the duty comes from each country's own law. The deadline for those laws was 17 October 2024.",
+     "source": "https://eur-lex.europa.eu/eli/dir/2022/2555",
+     "checked": "2026-12-17",
+     "how": "taken from the audited candidate's cited official source; open the page before relying on it"
+    }
+   ]
+  },
+  {
+   "id": "pci-dss",
+   "name": "PCI DSS",
+   "question": "Does card data pass through, or could our page change, the place where a card number is typed?",
+   "hosts": [
+    "pcisecuritystandards.org"
+   ],
+   "facts": [
+    {
+     "fact": "Card verification codes must not be kept after authorisation, even encrypted. The current version is 4.0.1.",
+     "source": "https://www.pcisecuritystandards.org/document_library/",
+     "checked": "2026-12-17",
+     "how": "taken from the audited candidate's cited official source; open the page before relying on it"
+    }
+   ]
+  },
+  {
+   "id": "soc2",
+   "name": "SOC 2",
+   "question": "Has a customer asked for a report, and of which type and period?",
+   "hosts": [
+    "aicpa-cima.com"
+   ],
+   "facts": [
+    {
+     "fact": "It is a report by an independent accountant, not a certificate. Type I looks at one day, Type II at a period.",
+     "source": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services",
+     "checked": "2026-12-17",
+     "how": "taken from the audited candidate's cited official source; open the page before relying on it"
+    },
+    {
+     "fact": "Changes to the criteria were proposed on 28 October 2026. A proposal is not yet a requirement.",
+     "source": "https://www.aicpa-cima.com/news/article/aicpa-proposes-update-of-soc-2-r-trust-services-criteria-to-enhance-the-relevance-usability-and-value-of-cpas-reports",
+     "checked": "2026-12-17",
+     "how": "taken from the audited candidate's cited official source; open the page before relying on it"
+    }
+   ]
+  },
+  {
+   "id": "iso27001",
+   "name": "ISO/IEC 27001",
+   "question": "Has a customer asked for a certificate, and for which service?",
+   "hosts": [
+    "iso.org"
+   ],
+   "facts": [
+    {
+     "fact": "A certificate covers only the service and sites in its scope statement. The current edition is 2022 with a 2024 amendment.",
+     "source": "https://www.iso.org/standard/27001",
+     "checked": "2026-12-17",
+     "how": "taken from the audited candidate's cited official source; open the page before relying on it"
+    }
+   ]
+  },
+  {
+   "id": "iso42001",
+   "name": "ISO/IEC 42001",
+   "question": "Has a customer asked how we manage AI, in those words?",
+   "hosts": [
+    "iso.org"
+   ],
+   "facts": [
+    {
+     "fact": "A voluntary management standard. It does not answer the EU AI Act.",
+     "source": "https://www.iso.org/standard/42001",
+     "checked": "2026-12-17",
+     "how": "taken from the audited candidate's cited official source; open the page before relying on it"
+    }
+   ]
+  },
+  {
+   "id": "nist-csf",
+   "name": "NIST Cybersecurity Framework",
+   "question": "Do we, or a customer, want a common way to describe our security?",
+   "hosts": [
+    "nist.gov"
+   ],
+   "facts": [
+    {
+     "fact": "Voluntary. Version 2.0 has six functions. There is no such thing as NIST certification.",
+     "source": "https://www.nist.gov/cyberframework",
+     "checked": "2026-12-17",
+     "how": "taken from the audited candidate's cited official source; open the page before relying on it"
+    }
+   ]
+  },
+  {
+   "id": "nist-800-171",
+   "name": "NIST SP 800-171",
+   "question": "Does a contract say we will hold controlled unclassified information?",
+   "hosts": [
+    "nist.gov",
+    "acquisition.gov"
+   ],
+   "facts": [
+    {
+     "fact": "Revision 3 is current, but a contract can still require Revision 2. The contract decides.",
+     "source": "https://csrc.nist.gov/pubs/sp/800/171/r3/final",
+     "checked": "2026-12-17",
+     "how": "taken from the audited candidate's cited official source; open the page before relying on it"
+    }
+   ]
+  },
+  {
+   "id": "cmmc",
+   "name": "CMMC",
+   "question": "Does a defence solicitation or subcontract name a CMMC level?",
+   "hosts": [
+    "defense.gov",
+    "ecfr.gov",
+    "acquisition.gov"
+   ],
+   "facts": [
+    {
+     "fact": "Phase 2 was suspended on 13 July 2026, and no new date was found on the date checked. Many pages still give 10 November 2026. Self-assessed Levels 1 and 2 and the DFARS 252.204-7012 clause still bind.",
+     "source": "https://dodcio.defense.gov/Portals/0/Documents/Library/ImplementingSuspensionCMMC-PhaseII.pdf",
+     "checked": "2026-12-17",
+     "how": "read from the official page as reported by a web search on this date; open the page before relying on it"
+    }
+   ]
+  },
+  {
+   "id": "fedramp",
+   "name": "FedRAMP",
+   "question": "Would a US federal agency use our cloud service?",
+   "hosts": [
+    "fedramp.gov"
+   ],
+   "facts": [
+    {
+     "fact": "There are two paths, Rev5 and 20x, with different evidence.",
+     "source": "https://www.fedramp.gov/2026/marketplace/",
+     "checked": "2026-12-17",
+     "how": "taken from the audited candidate's cited official source; open the page before relying on it"
+    }
+   ]
+  },
+  {
+   "id": "hipaa",
+   "name": "HIPAA",
+   "question": "Do we handle health information for a clinic, an insurer or one of their suppliers?",
+   "hosts": [
+    "hhs.gov",
+    "ecfr.gov"
+   ],
+   "facts": [
+    {
+     "fact": "If yes, or if unsure, go to local-hipaa-risk-assessment.",
+     "source": "https://www.hhs.gov/hipaa/index.html",
+     "checked": "2026-12-17",
+     "how": "the estate skill named here holds the detail"
+    }
+   ]
+  },
+  {
+   "id": "wa-mhmda",
+   "name": "Washington My Health My Data Act",
+   "question": "Do we hold health data about people in Washington that HIPAA does not cover?",
+   "hosts": [
+    "app.leg.wa.gov",
+    "atg.wa.gov"
+   ],
+   "facts": [
+    {
+     "fact": "There is no size limit, and people can sue. local-sector-overlays holds the detail.",
+     "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.373",
+     "checked": "2026-12-17",
+     "how": "the estate skill named here holds the detail"
+    }
+   ]
+  }
+ ]
+}

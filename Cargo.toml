@@ -8,6 +8,14 @@ repository = "https://github.com/qompassai/gunsmith"
 keywords = ["mcp", "fleet", "agent-card", "skills", "registry"]
 categories = ["command-line-utilities", "development-tools"]
 
+[workspace]
+members = [".", "crates/xdg-resolve"]
+resolver = "2"
+
+[workspace.package]
+edition = "2024"
+license = "Apache-2.0"
+
 [dependencies]
 # Fleet pin (D-113): one rmcp version across every estate server.
 rmcp = { version = "=3.8.0", default-features = false, features = ["server"] }

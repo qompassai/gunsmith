@@ -7,7 +7,7 @@
           "generatedFrom": {
             "date": "2026-12-18",
             "generator": "gunsmith 0.13.0",
-            "sourceCommit": "5c34867"
+            "sourceCommit": "0cdf8f6"
           },
           "implementation": "rmcp",
           "interface": "mcp",
@@ -138,7 +138,7 @@
       ]
     },
     {
-      "description": "xdg_conformance_check: Run the XDG sandbox probe (xdg-standard/1 S5) against one member's installed binary: fresh HOME, scratch XDG bases, a trap CWD; enumerate every write and compare against the card's `paths` block (xdg_conformance_check).",
+      "description": "xdg_conformance_check: Run the XDG sandbox probe (xdg_conformance_check).",
       "id": "gunsmith-surface",
       "name": "gunsmith surface",
       "tags": [

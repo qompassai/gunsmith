@@ -1,0 +1,361 @@
+===CASE A===
+{
+  "capabilities": {
+    "extensions": [
+      {
+        "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
+        "params": {
+          "generatedFrom": {
+            "date": "2026-12-12",
+            "generator": "gunsmith test",
+            "sourceCommit": "abc123"
+          },
+          "implementation": "rmcp",
+          "interface": "mcp",
+          "invocation": {
+            "args": [
+              "serve"
+            ],
+            "command": "/opt/fathom/bin/fathom",
+            "protocolEra": "2026-07-28",
+            "transport": "stdio"
+          },
+          "registryName": "ai.qompass/fathom",
+          "tools": [
+            "alpha_one",
+            "beta_one"
+          ]
+        },
+        "required": false,
+        "uri": "https://qompass.ai/extensions/mcp-interface/v1"
+      }
+    ],
+    "pushNotifications": false,
+    "streaming": false
+  },
+  "defaultInputModes": [
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "description": "Fixture server.",
+  "name": "Fathom",
+  "skills": [
+    {
+      "description": "alpha_one: alpha_one does things; beta_one: beta_one does things (alpha_one, beta_one).",
+      "id": "fathom-surface",
+      "name": "fathom surface",
+      "tags": [
+        "mcp"
+      ]
+    }
+  ],
+  "supportedInterfaces": [
+    {
+      "protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
+      "protocolVersion": "1.0",
+      "url": "/opt/fathom/bin/fathom"
+    }
+  ],
+  "version": "0.2.0"
+}
+===CASE B===
+{
+  "capabilities": {
+    "extensions": [
+      {
+        "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
+        "params": {
+          "generatedFrom": {
+            "date": "2026-12-12",
+            "generator": "gunsmith test",
+            "sourceCommit": "abc123"
+          },
+          "implementation": "rmcp",
+          "interface": "mcp",
+          "invocation": {
+            "args": [
+              "serve"
+            ],
+            "command": "/opt/fathom/bin/fathom",
+            "protocolEra": "2026-07-28",
+            "transport": "stdio"
+          },
+          "registryName": "ai.qompass/fathom",
+          "tools": [
+            "alpha_one",
+            "beta_one"
+          ]
+        },
+        "required": false,
+        "uri": "https://qompass.ai/extensions/mcp-interface/v1"
+      }
+    ],
+    "pushNotifications": false,
+    "streaming": false
+  },
+  "defaultInputModes": [
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "description": "Donated description.",
+  "documentationUrl": "https://example.test/fathom",
+  "name": "Fathom",
+  "provider": {
+    "name": "Qompass AI",
+    "url": "https://qompass.ai"
+  },
+  "skills": [
+    {
+      "description": "Core tools (alpha_one).",
+      "id": "core",
+      "name": "Core",
+      "tags": [
+        "mcp"
+      ]
+    },
+    {
+      "description": "beta_one: beta_one does things (beta_one).",
+      "id": "fathom-surface",
+      "name": "fathom surface",
+      "tags": [
+        "mcp"
+      ]
+    }
+  ],
+  "supportedInterfaces": [
+    {
+      "protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
+      "protocolVersion": "1.0",
+      "url": "/opt/fathom/bin/fathom"
+    }
+  ],
+  "version": "0.2.0"
+}
+===CASE C===
+{
+  "capabilities": {
+    "extensions": [
+      {
+        "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
+        "params": {
+          "generatedFrom": {
+            "date": "2026-12-12",
+            "generator": "gunsmith test",
+            "sourceCommit": "abc123"
+          },
+          "implementation": "rmcp",
+          "interface": "mcp",
+          "invocation": {
+            "args": [
+              "serve"
+            ],
+            "command": "/opt/fathom/bin/fathom",
+            "protocolEra": "2026-07-28",
+            "transport": "stdio"
+          },
+          "profiles": [
+            {
+              "invocation": {
+                "args": [
+                  "serve"
+                ],
+                "command": "/opt/fathom/bin/fathom",
+                "protocolEra": "2026-07-28",
+                "transport": "stdio"
+              },
+              "name": "core",
+              "tools": [
+                "core_one"
+              ]
+            },
+            {
+              "invocation": {
+                "args": [
+                  "--profile",
+                  "extra",
+                  "serve"
+                ],
+                "command": "/opt/fathom/bin/fathom",
+                "protocolEra": "2026-07-28",
+                "transport": "stdio"
+              },
+              "name": "extra",
+              "tools": [
+                "core_one",
+                "alpha_one",
+                "beta_one"
+              ]
+            }
+          ],
+          "registryName": "ai.qompass/fathom",
+          "tools": [
+            "alpha_one",
+            "beta_one",
+            "core_one"
+          ]
+        },
+        "required": false,
+        "uri": "https://qompass.ai/extensions/mcp-interface/v1"
+      }
+    ],
+    "pushNotifications": false,
+    "streaming": false
+  },
+  "defaultInputModes": [
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "description": "Fixture server. Serving is profile-scoped: the default launch serves 1 tools; the other declared launches (extra) serve their own profile surfaces; together the declared profiles cover the complete 3-tool catalog. Every launch profile is declared under params.profiles with its own invocation and tool set; each skill below declares one profile group's tools.",
+  "name": "Fathom",
+  "skills": [
+    {
+      "description": "Served by every launch; a default launch serves exactly these tools (core_one).",
+      "id": "fathom-core",
+      "name": "Core profile",
+      "tags": [
+        "mcp"
+      ]
+    },
+    {
+      "description": "Launch profile extra serves these tools beyond the launches before it (alpha_one, beta_one).",
+      "id": "extra-pack",
+      "name": "extra pack",
+      "tags": [
+        "mcp"
+      ]
+    }
+  ],
+  "supportedInterfaces": [
+    {
+      "protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
+      "protocolVersion": "1.0",
+      "url": "/opt/fathom/bin/fathom"
+    }
+  ],
+  "version": "0.2.0"
+}
+===CASE D===
+{
+  "capabilities": {
+    "extensions": [
+      {
+        "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
+        "params": {
+          "generatedFrom": {
+            "date": "2026-12-12",
+            "generator": "gunsmith test",
+            "sourceCommit": "def456"
+          },
+          "implementation": "rmcp",
+          "interface": "mcp",
+          "invocation": {
+            "args": [],
+            "command": "/opt/mesmer/bin/mesmer",
+            "protocolEra": "2026-07-28",
+            "socket": "/run/user/1000/mesmer.sock",
+            "transport": "socket-activated"
+          },
+          "registryName": "ai.qompass/mesmer",
+          "tools": [
+            "mesmer_ping"
+          ]
+        },
+        "required": false,
+        "uri": "https://qompass.ai/extensions/mcp-interface/v1"
+      }
+    ],
+    "pushNotifications": false,
+    "streaming": false
+  },
+  "defaultInputModes": [
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "description": "Mesmer — fleet member (card regenerated by gunsmith).",
+  "name": "Mesmer",
+  "skills": [
+    {
+      "description": "mesmer_ping: mesmer_ping does things (mesmer_ping).",
+      "id": "mesmer-surface",
+      "name": "mesmer surface",
+      "tags": [
+        "mcp"
+      ]
+    }
+  ],
+  "supportedInterfaces": [
+    {
+      "protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
+      "protocolVersion": "1.0",
+      "url": "/opt/mesmer/bin/mesmer"
+    }
+  ],
+  "version": "0.2.0"
+}
+===CASE E===
+{
+  "capabilities": {
+    "extensions": [
+      {
+        "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
+        "params": {
+          "generatedFrom": {
+            "date": "2026-12-12",
+            "generator": "gunsmith test",
+            "sourceCommit": "beef00"
+          },
+          "implementation": "rmcp",
+          "interface": "mcp",
+          "invocation": {
+            "args": [],
+            "command": "/opt/solo/bin/solo",
+            "protocolEra": "2026-07-28",
+            "transport": "stdio"
+          },
+          "registryName": "ai.qompass/solo",
+          "tools": [
+            "solo_tool"
+          ]
+        },
+        "required": false,
+        "uri": "https://qompass.ai/extensions/mcp-interface/v1"
+      }
+    ],
+    "pushNotifications": false,
+    "streaming": false
+  },
+  "defaultInputModes": [
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "description": "Solo — fleet member (card regenerated by gunsmith).",
+  "name": "Solo",
+  "skills": [
+    {
+      "description": "solo_tool: solo_tool does things (solo_tool).",
+      "id": "solo-surface",
+      "name": "solo surface",
+      "tags": [
+        "mcp"
+      ]
+    }
+  ],
+  "supportedInterfaces": [
+    {
+      "protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
+      "protocolVersion": "1.0",
+      "url": "/opt/solo/bin/solo"
+    }
+  ],
+  "version": "0.2.0"
+}

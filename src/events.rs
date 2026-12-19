@@ -420,7 +420,7 @@ fn member_facts(m: &Member) -> Value {
         "bins": m.bins,
         "card_state": m.card.state,
         "card_reasons": m.card.reasons,
-        "card_version": m.card.value.as_ref().and_then(|c| c.get("version")).and_then(Value::as_str),
+        "card_version": m.card.value.as_ref().and_then(|c| c.version_opt()),
         "card_interface": m.card.interface,
         "server_json_present": m.server_json.is_some(),
         "server_json_version": m.server_json.as_ref().and_then(|sj| sj.get("version")).and_then(Value::as_str),

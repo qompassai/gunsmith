@@ -350,7 +350,7 @@ fn resolve_target(cfg: &Config, args: &Value) -> Result<Target, Failure> {
     if let Some(name) = args.get("member").and_then(Value::as_str) {
         let facts = fleet::discover(cfg);
         let member = ops::find_member(&facts, name)?;
-        let card = member.card.value.clone();
+        let card = member.card.value.as_ref().map(|c| c.to_value());
         if card.is_none() {
             return Err(Failure::domain(
                 "GUN-EXTCONF-NO-CARD",
@@ -1428,7 +1428,9 @@ fn witness_leg(checks: &mut Checks, target: &Target, w: &Witness, timeout: Durat
 // ---------------------------------------------------------------------------
 
 fn declared_count(card: &Option<Value>) -> Option<usize> {
-    card.as_ref().map(|c| card::declared_tools(c).len())
+    card.as_ref()
+        .and_then(|c| card::AgentCard::from_value(c).ok())
+        .map(|c| card::declared_tools(&c).len())
 }
 
 fn receipt(
@@ -1792,7 +1794,8 @@ pub fn check(cfg: &Config, args: &Value) -> OpResult {
         let profiles = target
             .card
             .as_ref()
-            .map(card::declared_profiles)
+            .and_then(|c| card::AgentCard::from_value(c).ok())
+            .map(|c| card::declared_profiles(&c))
             .unwrap_or_default();
         if profiles.is_empty() {
             checks.na(

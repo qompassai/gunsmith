@@ -22,6 +22,7 @@
 
 use std::collections::{BTreeMap, BTreeSet};
 
+use serde::{Deserialize, Serialize};
 use serde_json::{Value, json};
 
 use crate::client::LiveSurface;
@@ -34,22 +35,307 @@ The card is a capability manifest and discovery record, not an A2A endpoint decl
 no A2A endpoint exists for this agent. The params carry the invocation facts a client \
 config generator needs to wire this server from the card alone.";
 
+// ----------------------------------------------------------------
+// The typed card model: the schema of record for an agent card.
+//
+// `build_card` produces an `AgentCard`; every card read
+// (`verify`, the `declared_*` projections, the fleet census)
+// consumes one. The field set is the census of what build_card
+// emits and verify reads, extended by the variance the fleet's
+// committed cards actually carry (102-card census, 2026-12-12,
+// in the typed-card lane record): a field a minority of cards
+// omit is an `Option`, and every level carries a flattened
+// `extra` map so a field this model does not name survives a
+// round trip instead of being dropped. Serialization runs
+// through `serde_json::Value` (a BTreeMap, key-sorted), so a
+// card's byte form is its content — exactly what the Value
+// path produced.
+
+/// One agent card (`.well-known/agent-card.json` /
+/// `specs/agent-card.json`): the capability manifest and
+/// discovery record of one fleet member.
+#[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]
+pub struct AgentCard {
+    #[serde(default)]
+    pub capabilities: CardCapabilities,
+    #[serde(rename = "defaultInputModes", default)]
+    pub default_input_modes: Vec<String>,
+    #[serde(rename = "defaultOutputModes", default)]
+    pub default_output_modes: Vec<String>,
+    #[serde(default)]
+    pub description: String,
+    #[serde(
+        rename = "documentationUrl",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub documentation_url: Option<String>,
+    #[serde(default)]
+    pub name: String,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub provider: Option<CardProvider>,
+    #[serde(default)]
+    pub skills: Vec<SkillEntry>,
+    #[serde(
+        rename = "supportedInterfaces",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub supported_interfaces: Option<Vec<SupportedInterface>>,
+    #[serde(default)]
+    pub version: String,
+    /// Fields this model does not name, carried verbatim.
+    #[serde(flatten)]
+    pub extra: BTreeMap<String, Value>,
+}
+
+impl AgentCard {
+    /// Parse a card from its JSON value form. A card whose
+    /// named fields carry the wrong shapes is rejected; the
+    /// caller (the fleet census) reports it as malformed.
+    pub fn from_value(value: &Value) -> Result<AgentCard, serde_json::Error> {
+        serde_json::from_value(value.clone())
+    }
+
+    /// The card as a JSON value — the form the write path
+    /// pretty-prints, byte-identical to the Value path's.
+    pub fn to_value(&self) -> Value {
+        serde_json::to_value(self).expect("an AgentCard always serializes")
+    }
+
+    /// The card's version, when it carries one. (The Value
+    /// path distinguished a missing version key from an empty
+    /// one; no fleet card carries an empty version, so the
+    /// two are one case here.)
+    pub fn version_opt(&self) -> Option<&str> {
+        if self.version.is_empty() {
+            None
+        } else {
+            Some(&self.version)
+        }
+    }
+}
+
+/// The `capabilities` object of a card. `extensions` is
+/// optional so a card that declares none (the porta gateway
+/// cards) round-trips without gaining an empty array; the
+/// generator always writes exactly one entry.
+#[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]
+pub struct CardCapabilities {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub extensions: Option<Vec<CardExtension>>,
+    #[serde(rename = "pushNotifications", default)]
+    pub push_notifications: bool,
+    #[serde(default)]
+    pub streaming: bool,
+    /// Fields this model does not name, carried verbatim.
+    #[serde(flatten)]
+    pub extra: BTreeMap<String, Value>,
+}
+
+/// One entry of `capabilities.extensions`: an interface
+/// declaration (the fleet profile carries exactly one).
+#[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]
+pub struct CardExtension {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub description: Option<String>,
+    #[serde(default)]
+    pub params: ExtensionParams,
+    #[serde(default)]
+    pub required: bool,
+    #[serde(default)]
+    pub uri: String,
+    /// Fields this model does not name, carried verbatim.
+    #[serde(flatten)]
+    pub extra: BTreeMap<String, Value>,
+}
+
+/// The extension params object of a card: the invocation facts
+/// a client config generator needs to wire the server from
+/// the card alone.
+#[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]
+pub struct ExtensionParams {
+    #[serde(
+        rename = "generatedFrom",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub generated_from: Option<GeneratedFrom>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub implementation: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub interface: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub invocation: Option<Invocation>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub profiles: Option<Vec<ProfileCardEntry>>,
+    #[serde(
+        rename = "registryName",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub registry_name: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub tools: Option<Vec<String>>,
+    /// Fields this model does not name, carried verbatim.
+    #[serde(flatten)]
+    pub extra: BTreeMap<String, Value>,
+}
+
+/// How a card's server is launched: the binary actually
+/// spawned, its args, its transport, and the protocol era it
+/// speaks. `protocol_era` is absent on CLI-interface cards;
+/// `socket` is present only on socket-activated ones. `args`
+/// and `transport` are optional so a hand-authored invocation
+/// that omits them round-trips verbatim (landing cure,
+/// 2026-12-18: main's e4050bd carry-over test); the generator
+/// always writes both.
+#[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]
+pub struct Invocation {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub args: Option<Vec<String>>,
+    #[serde(default)]
+    pub command: String,
+    #[serde(
+        rename = "protocolEra",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub protocol_era: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub socket: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub transport: Option<String>,
+    /// Fields this model does not name, carried verbatim.
+    #[serde(flatten)]
+    pub extra: BTreeMap<String, Value>,
+}
+
+/// One launch profile as a card declares it under
+/// `params.profiles`: its name, its own invocation, and the
+/// exact tool set that launch serves. (The read projection
+/// verify works with is [`ProfileDecl`].) `name` and `tools`
+/// are optional so a hand-authored entry that omits them
+/// round-trips verbatim (same landing cure as [`Invocation`]);
+/// the generator always writes both.
+#[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]
+pub struct ProfileCardEntry {
+    #[serde(default)]
+    pub invocation: Invocation,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub name: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub tools: Option<Vec<String>>,
+    /// Fields this model does not name, carried verbatim.
+    #[serde(flatten)]
+    pub extra: BTreeMap<String, Value>,
+}
+
+/// The generated-from provenance stamp of a card (repo
+/// standard §5).
+#[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]
+pub struct GeneratedFrom {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub date: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub generator: Option<String>,
+    #[serde(
+        rename = "sourceCommit",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub source_commit: Option<String>,
+    /// Fields this model does not name, carried verbatim.
+    #[serde(flatten)]
+    pub extra: BTreeMap<String, Value>,
+}
+
+/// The provider block of a card. The fleet carries two shapes
+/// — `{ name, url }` and `{ organization, url }` — so both
+/// name fields are optional.
+#[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]
+pub struct CardProvider {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub name: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub organization: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub url: Option<String>,
+    /// Fields this model does not name, carried verbatim.
+    #[serde(flatten)]
+    pub extra: BTreeMap<String, Value>,
+}
+
+/// One skill entry of a card: a named group of the surface,
+/// its tools carried in the description's trailing
+/// parenthetical (and, on §9-stamped cards, an explicit
+/// `examples` list).
+#[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]
+pub struct SkillEntry {
+    #[serde(default)]
+    pub description: String,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub examples: Option<Vec<String>>,
+    #[serde(default)]
+    pub id: String,
+    #[serde(default)]
+    pub name: String,
+    #[serde(default)]
+    pub tags: Vec<String>,
+    /// Fields this model does not name, carried verbatim.
+    #[serde(flatten)]
+    pub extra: BTreeMap<String, Value>,
+}
+
+/// One entry of `supportedInterfaces`.
+#[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]
+pub struct SupportedInterface {
+    #[serde(rename = "protocolBinding", default)]
+    pub protocol_binding: String,
+    #[serde(rename = "protocolVersion", default)]
+    pub protocol_version: String,
+    #[serde(default)]
+    pub url: String,
+    /// Fields this model does not name, carried verbatim.
+    #[serde(flatten)]
+    pub extra: BTreeMap<String, Value>,
+}
+
 /// The extension params object of a card (the fleet profile
 /// carries exactly one extension entry).
-pub fn extension_params(card: &Value) -> Option<&serde_json::Map<String, Value>> {
-    card.get("capabilities")?
-        .get("extensions")?
-        .as_array()?
-        .first()?
-        .get("params")?
-        .as_object()
+pub fn extension_params(card: &AgentCard) -> Option<&ExtensionParams> {
+    card.capabilities
+        .extensions
+        .as_ref()
+        .and_then(|list| list.first())
+        .map(|e| &e.params)
+}
+
+fn extension_params_mut(card: &mut AgentCard) -> Option<&mut ExtensionParams> {
+    card.capabilities
+        .extensions
+        .as_mut()
+        .and_then(|list| list.first_mut())
+        .map(|e| &mut e.params)
+}
+
+/// A string field's read form: an empty string is an absent
+/// field (the Value path's `as_str` read distinguished the
+/// two only for cards that carry empty strings, and the
+/// fleet census carries none in the fields read this way).
+fn non_empty(s: &str) -> Option<String> {
+    if s.is_empty() {
+        None
+    } else {
+        Some(s.to_string())
+    }
 }
 
 /// The tool names a card declares: the union of its launch
 /// profiles' sets when it declares profiles, else the explicit
 /// `params.tools` when present, else the parenthetical groups
 /// in skill descriptions.
-pub fn declared_tools(card: &Value) -> BTreeSet<String> {
+pub fn declared_tools(card: &AgentCard) -> BTreeSet<String> {
     let profiles = declared_profiles(card);
     if !profiles.is_empty() {
         let mut out = BTreeSet::new();
@@ -59,26 +345,17 @@ pub fn declared_tools(card: &Value) -> BTreeSet<String> {
         return out;
     }
     let mut out = BTreeSet::new();
-    if let Some(tools) = extension_params(card)
-        .and_then(|p| p.get("tools"))
-        .and_then(Value::as_array)
-    {
+    if let Some(tools) = extension_params(card).and_then(|p| p.tools.as_ref()) {
         for t in tools {
-            if let Some(s) = t.as_str() {
-                out.insert(s.to_string());
-            }
+            out.insert(t.clone());
         }
         if !out.is_empty() {
             return out;
         }
     }
-    if let Some(skills) = card.get("skills").and_then(Value::as_array) {
-        for skill in skills {
-            if let Some(desc) = skill.get("description").and_then(Value::as_str) {
-                for name in parenthetical_tools(desc) {
-                    out.insert(name);
-                }
-            }
+    for skill in &card.skills {
+        for name in parenthetical_tools(&skill.description) {
+            out.insert(name);
         }
     }
     out
@@ -97,73 +374,43 @@ pub struct ProfileDecl {
 /// The launch profiles a card declares (`params.profiles`), in
 /// declaration order. Empty for single-launch cards. Entries
 /// without a name are not declarations and are skipped.
-pub fn declared_profiles(card: &Value) -> Vec<ProfileDecl> {
+pub fn declared_profiles(card: &AgentCard) -> Vec<ProfileDecl> {
     let mut out = Vec::new();
-    let Some(profiles) = extension_params(card)
-        .and_then(|p| p.get("profiles"))
-        .and_then(Value::as_array)
-    else {
+    let Some(profiles) = extension_params(card).and_then(|p| p.profiles.as_ref()) else {
         return out;
     };
     for entry in profiles {
-        let name = entry
-            .get("name")
-            .and_then(Value::as_str)
-            .unwrap_or("")
-            .to_string();
-        if name.is_empty() {
+        let Some(name) = entry.name.as_ref().filter(|n| !n.is_empty()) else {
             continue;
-        }
-        let args = entry
-            .get("invocation")
-            .and_then(|i| i.get("args"))
-            .and_then(Value::as_array)
-            .map(|a| {
-                a.iter()
-                    .filter_map(Value::as_str)
-                    .map(str::to_string)
-                    .collect()
-            })
-            .unwrap_or_default();
-        let tools = entry
-            .get("tools")
-            .and_then(Value::as_array)
-            .map(|a| {
-                a.iter()
-                    .filter_map(Value::as_str)
-                    .map(str::to_string)
-                    .collect()
-            })
-            .unwrap_or_default();
-        out.push(ProfileDecl { name, args, tools });
+        };
+        out.push(ProfileDecl {
+            name: name.clone(),
+            args: entry.invocation.args.clone().unwrap_or_default(),
+            tools: entry
+                .tools
+                .clone()
+                .unwrap_or_default()
+                .into_iter()
+                .collect(),
+        });
     }
     out
 }
 
 /// Tool groups as declared by a card: skill id → its tools
 /// (from the description parentheticals).
-pub fn declared_groups(card: &Value) -> Vec<(String, String, String, BTreeSet<String>)> {
+pub fn declared_groups(card: &AgentCard) -> Vec<(String, String, String, BTreeSet<String>)> {
     let mut groups = Vec::new();
-    if let Some(skills) = card.get("skills").and_then(Value::as_array) {
-        for skill in skills {
-            let id = skill
-                .get("id")
-                .and_then(Value::as_str)
-                .unwrap_or("")
-                .to_string();
-            let name = skill
-                .get("name")
-                .and_then(Value::as_str)
-                .unwrap_or("")
-                .to_string();
-            let desc = skill
-                .get("description")
-                .and_then(Value::as_str)
-                .unwrap_or("")
-                .to_string();
-            let tools = parenthetical_tools(&desc).into_iter().collect();
-            groups.push((id, name, desc, tools));
-        }
+    for skill in &card.skills {
+        let tools = parenthetical_tools(&skill.description)
+            .into_iter()
+            .collect();
+        groups.push((
+            skill.id.clone(),
+            skill.name.clone(),
+            skill.description.clone(),
+            tools,
+        ));
     }
     groups
 }
@@ -250,7 +497,7 @@ pub fn verify(member: &Member, live: &LiveSurface) -> Vec<FieldDiff> {
     // where serverInfo names are machine names ("meister"): the
     // comparison is case-insensitive, the reported values are
     // the originals.
-    let card_name = card.get("name").and_then(Value::as_str).map(str::to_string);
+    let card_name = non_empty(&card.name);
     let live_name = if live.server_name.is_empty() {
         None
     } else {
@@ -277,27 +524,20 @@ pub fn verify(member: &Member, live: &LiveSurface) -> Vec<FieldDiff> {
     };
     out.push(diff(
         "version (card vs live)",
-        card.get("version")
-            .and_then(Value::as_str)
-            .map(str::to_string),
+        non_empty(&card.version),
         live_version.clone(),
     ));
     if let Some(sj) = &member.server_json {
         out.push(diff(
             "version (card vs server.json)",
-            card.get("version")
-                .and_then(Value::as_str)
-                .map(str::to_string),
+            non_empty(&card.version),
             sj.get("version")
                 .and_then(Value::as_str)
                 .map(str::to_string),
         ));
         out.push(diff(
             "registryName (card vs server.json)",
-            params
-                .and_then(|p| p.get("registryName"))
-                .and_then(Value::as_str)
-                .map(str::to_string),
+            params.and_then(|p| p.registry_name.clone()),
             sj.get("name").and_then(Value::as_str).map(str::to_string),
         ));
     }
@@ -305,19 +545,15 @@ pub fn verify(member: &Member, live: &LiveSurface) -> Vec<FieldDiff> {
     out.push(diff(
         "invocation.command",
         params
-            .and_then(|p| p.get("invocation"))
-            .and_then(|i| i.get("command"))
-            .and_then(Value::as_str)
-            .map(str::to_string),
+            .and_then(|p| p.invocation.as_ref())
+            .and_then(|i| non_empty(&i.command)),
         Some(live.invoked_command.clone()),
     ));
     out.push(diff(
         "invocation.protocolEra",
         params
-            .and_then(|p| p.get("invocation"))
-            .and_then(|i| i.get("protocolEra"))
-            .and_then(Value::as_str)
-            .map(str::to_string),
+            .and_then(|p| p.invocation.as_ref())
+            .and_then(|i| i.protocol_era.clone()),
         Some(live.protocol_version.clone()),
     ));
     // Tool surface: set diff in both directions.
@@ -397,15 +633,10 @@ pub fn verify_profiles(
         let decl = &profiles[i].0;
         let mut projected = member.clone();
         if let Some(value) = projected.card.value.as_mut()
-            && let Some(params) = value
-                .pointer_mut("/capabilities/extensions/0/params")
-                .and_then(Value::as_object_mut)
+            && let Some(params) = extension_params_mut(value)
         {
-            params.insert(
-                "tools".to_string(),
-                Value::Array(decl.tools.iter().map(|t| json!(t)).collect()),
-            );
-            params.remove("profiles");
+            params.tools = Some(decl.tools.iter().cloned().collect());
+            params.profiles = None;
         }
         let mut diffs = verify(&projected, primary);
         for d in &mut diffs {
@@ -448,15 +679,8 @@ pub fn verify_profiles(
     }
     // The summary array, when the card carries one, must equal
     // the union of the declared profile sets.
-    if let Some(arr) = extension_params(card)
-        .and_then(|p| p.get("tools"))
-        .and_then(Value::as_array)
-    {
-        let listed: BTreeSet<String> = arr
-            .iter()
-            .filter_map(Value::as_str)
-            .map(str::to_string)
-            .collect();
+    if let Some(arr) = extension_params(card).and_then(|p| p.tools.as_ref()) {
+        let listed: BTreeSet<String> = arr.iter().cloned().collect();
         let union: BTreeSet<String> = profiles
             .iter()
             .flat_map(|(d, _)| d.tools.iter().cloned())
@@ -502,7 +726,11 @@ pub struct ProfileSurface {
 /// group, by the existing group its delta overlaps most; the
 /// trailing parenthetical always carries the group's current
 /// tools, re-derived from the live surface.
-fn profile_skills(member: &Member, existing: &Value, profiles: &[ProfileSurface]) -> Vec<Value> {
+fn profile_skills(
+    member: &Member,
+    existing: &AgentCard,
+    profiles: &[ProfileSurface],
+) -> Vec<SkillEntry> {
     let groups = declared_groups(existing);
     let mut seen: BTreeSet<String> = BTreeSet::new();
     let mut skills = Vec::new();
@@ -564,12 +792,14 @@ fn profile_skills(member: &Member, existing: &Value, profiles: &[ProfileSurface]
                 (id, name, prose)
             }
         };
-        skills.push(json!({
-            "id": id,
-            "name": name,
-            "description": format!("{} ({}).", prose.trim_end_matches('.'), delta.join(", ")),
-            "tags": ["mcp"],
-        }));
+        skills.push(SkillEntry {
+            description: format!("{} ({}).", prose.trim_end_matches('.'), delta.join(", ")),
+            examples: None,
+            id,
+            name,
+            tags: vec!["mcp".to_string()],
+            extra: BTreeMap::new(),
+        });
     }
     skills
 }
@@ -627,8 +857,8 @@ pub fn build_card(
     source_commit: &str,
     date: &str,
     generator: &str,
-) -> Value {
-    let existing = member.card.value.clone().unwrap_or_else(|| json!({}));
+) -> AgentCard {
+    let existing = member.card.value.clone().unwrap_or_default();
     let profiled: &[ProfileSurface] = match profiles {
         Some(p) if !p.is_empty() => p,
         _ => &[],
@@ -657,7 +887,7 @@ pub fn build_card(
     // Skill groupings: keep the existing groups for surviving
     // tools; ungrouped live tools collect into one named group.
     // A profiled card groups by launch profile instead.
-    let mut skills: Vec<Value> = Vec::new();
+    let mut skills: Vec<SkillEntry> = Vec::new();
     if !profiled.is_empty() {
         skills.extend(profile_skills(member, &existing, profiled));
     }
@@ -681,12 +911,14 @@ pub fn build_card(
                     surviving.join(", ")
                 )
             };
-            skills.push(json!({
-                "id": id,
-                "name": name,
-                "description": prose,
-                "tags": ["mcp"],
-            }));
+            skills.push(SkillEntry {
+                description: prose,
+                examples: None,
+                id,
+                name,
+                tags: vec!["mcp".to_string()],
+                extra: BTreeMap::new(),
+            });
         }
         let ungrouped: Vec<String> = live_tools.difference(&grouped).cloned().collect();
         if !ungrouped.is_empty() {
@@ -703,24 +935,28 @@ pub fn build_card(
                 })
                 .collect::<Vec<_>>()
                 .join("; ");
-            skills.push(json!({
-                "id": format!("{}-surface", member.name),
-                "name": format!("{} surface", member.name),
-                "description": format!("{} ({}).", desc, ungrouped.join(", ")),
-                "tags": ["mcp"],
-            }));
+            skills.push(SkillEntry {
+                description: format!("{} ({}).", desc, ungrouped.join(", ")),
+                examples: None,
+                id: format!("{}-surface", member.name),
+                name: format!("{} surface", member.name),
+                tags: vec!["mcp".to_string()],
+                extra: BTreeMap::new(),
+            });
         }
         if skills.is_empty() {
             // A server with live tools but no prior grouping: one
             // group per tool keeps the card honest and complete.
             for t in &live_tools {
                 let d = tool_desc.get(t).cloned().unwrap_or_default();
-                skills.push(json!({
-                    "id": t,
-                    "name": t,
-                    "description": format!("{} ({}).", d.split('.').next().unwrap_or(t), t),
-                    "tags": ["mcp"],
-                }));
+                skills.push(SkillEntry {
+                    description: format!("{} ({}).", d.split('.').next().unwrap_or(t), t),
+                    examples: None,
+                    id: t.clone(),
+                    name: t.clone(),
+                    tags: vec!["mcp".to_string()],
+                    extra: BTreeMap::new(),
+                });
             }
         }
     }
@@ -742,126 +978,127 @@ pub fn build_card(
         .and_then(|sj| sj.get("name"))
         .and_then(Value::as_str)
         .map(str::to_string)
-        .or_else(|| {
-            extension_params(&existing)
-                .and_then(|p| p.get("registryName"))
-                .and_then(Value::as_str)
-                .map(str::to_string)
-        });
-    let mut params = json!({
-        "implementation": "rmcp",
-        "interface": "mcp",
-        "invocation": {
-            "args": live.invoked_args,
-            "command": live.invoked_command,
-            "protocolEra": live.protocol_version,
-            "transport": live.transport,
-        },
-        "tools": live_tools.iter().collect::<Vec<_>>(),
-        "generatedFrom": {
-            "sourceCommit": source_commit,
-            "date": date,
-            "generator": generator,
-        },
-    });
-    if !profiled.is_empty() {
-        params["profiles"] = Value::Array(
-            profiled
-                .iter()
-                .map(|p| {
-                    json!({
-                        "name": p.name,
-                        "invocation": {
-                            "args": p.args,
-                            "command": p.surface.invoked_command,
-                            "protocolEra": p.surface.protocol_version,
-                            "transport": p.surface.transport,
-                        },
-                        "tools": p
-                            .surface
-                            .tools
-                            .iter()
-                            .map(|t| t.name.clone())
-                            .collect::<Vec<_>>(),
-                    })
-                })
-                .collect(),
-        );
-    }
-    if let Some(rn) = &registry_name {
-        params["registryName"] = json!(rn);
-    }
+        .or_else(|| extension_params(&existing).and_then(|p| p.registry_name.clone()));
+    let mut invocation = Invocation {
+        args: Some(live.invoked_args.clone()),
+        command: live.invoked_command.clone(),
+        protocol_era: Some(live.protocol_version.clone()),
+        socket: None,
+        transport: Some(live.transport.clone()),
+        extra: BTreeMap::new(),
+    };
     if live.transport == "socket-activated"
         && let Some(sock) = &live.socket_path
     {
-        params["invocation"]["socket"] = json!(sock);
+        invocation.socket = Some(sock.clone());
     }
+    let mut params = ExtensionParams {
+        generated_from: Some(GeneratedFrom {
+            date: Some(date.to_string()),
+            generator: Some(generator.to_string()),
+            source_commit: Some(source_commit.to_string()),
+            extra: BTreeMap::new(),
+        }),
+        implementation: Some("rmcp".to_string()),
+        interface: Some("mcp".to_string()),
+        invocation: Some(invocation),
+        profiles: if profiled.is_empty() {
+            None
+        } else {
+            Some(
+                profiled
+                    .iter()
+                    .map(|p| ProfileCardEntry {
+                        invocation: Invocation {
+                            args: Some(p.args.clone()),
+                            command: p.surface.invoked_command.clone(),
+                            protocol_era: Some(p.surface.protocol_version.clone()),
+                            socket: None,
+                            transport: Some(p.surface.transport.clone()),
+                            extra: BTreeMap::new(),
+                        },
+                        name: Some(p.name.clone()),
+                        tools: Some(p.surface.tools.iter().map(|t| t.name.clone()).collect()),
+                        extra: BTreeMap::new(),
+                    })
+                    .collect(),
+            )
+        },
+        registry_name,
+        tools: Some(live_tools.iter().cloned().collect()),
+        extra: BTreeMap::new(),
+    };
+
     // Every other key in the existing params is hand-authored
     // (an a2a block, a profiles list): carry it over unchanged.
-    if let (Some(old), Some(new)) = (extension_params(&existing), params.as_object_mut()) {
-        for (key, value) in old {
-            new.entry(key.as_str()).or_insert_with(|| value.clone());
+    // Main's e4050bd cure expressed on the type: the named field
+    // the construction leaves unset, and every unnamed key, fill
+    // from the existing card's params.
+    if let Some(old) = extension_params(&existing) {
+        if params.profiles.is_none() {
+            params.profiles = old.profiles.clone();
+        }
+        for (key, value) in &old.extra {
+            params
+                .extra
+                .entry(key.clone())
+                .or_insert_with(|| value.clone());
         }
     }
-    let name = existing
-        .get("name")
-        .and_then(Value::as_str)
-        .map(str::to_string)
-        .unwrap_or_else(|| {
-            let mut n = live.server_name.clone();
-            if let Some(first) = n.get_mut(0..1) {
-                first.make_ascii_uppercase();
-            }
-            n
-        });
-    let description = existing
-        .get("description")
-        .and_then(Value::as_str)
-        .map(str::to_string)
-        .or_else(|| {
-            member
-                .server_json
-                .as_ref()
-                .and_then(|sj| sj.get("description"))
-                .and_then(Value::as_str)
-                .map(str::to_string)
-        })
-        .unwrap_or_else(|| format!("{name} — fleet member (card regenerated by gunsmith)."));
+    let name = if !existing.name.is_empty() {
+        existing.name.clone()
+    } else {
+        let mut n = live.server_name.clone();
+        if let Some(first) = n.get_mut(0..1) {
+            first.make_ascii_uppercase();
+        }
+        n
+    };
+    let description = if !existing.description.is_empty() {
+        existing.description.clone()
+    } else {
+        member
+            .server_json
+            .as_ref()
+            .and_then(|sj| sj.get("description"))
+            .and_then(Value::as_str)
+            .map(str::to_string)
+            .unwrap_or_else(|| format!("{name} — fleet member (card regenerated by gunsmith)."))
+    };
     let description = if !profiled.is_empty() {
         profile_description(member, live, profiled, &live_tools, &name)
     } else {
         description
     };
-    let mut card = json!({
-        "name": name,
-        "description": description,
-        "version": version,
-        "capabilities": {
-            "extensions": [{
-                "uri": MCP_EXTENSION_URI,
-                "required": false,
-                "description": EXTENSION_DESCRIPTION,
-                "params": params,
-            }],
-            "pushNotifications": false,
-            "streaming": false,
+    AgentCard {
+        capabilities: CardCapabilities {
+            extensions: Some(vec![CardExtension {
+                description: Some(EXTENSION_DESCRIPTION.to_string()),
+                params,
+                required: false,
+                uri: MCP_EXTENSION_URI.to_string(),
+                extra: BTreeMap::new(),
+            }]),
+            push_notifications: false,
+            streaming: false,
+            extra: BTreeMap::new(),
         },
-        "defaultInputModes": ["application/json"],
-        "defaultOutputModes": ["application/json"],
-        "skills": skills,
-        "supportedInterfaces": [{
-            "url": live.invoked_command,
-            "protocolBinding": MCP_EXTENSION_URI,
-            "protocolVersion": "1.0",
-        }],
-    });
-    if let Some(provider) = existing.get("provider") {
-        card["provider"] = provider.clone();
+        default_input_modes: vec!["application/json".to_string()],
+        default_output_modes: vec!["application/json".to_string()],
+        description,
+        documentation_url: existing.documentation_url.clone(),
+        name,
+        provider: existing.provider.clone(),
+        skills,
+        supported_interfaces: Some(vec![SupportedInterface {
+            protocol_binding: MCP_EXTENSION_URI.to_string(),
+            protocol_version: "1.0".to_string(),
+            url: live.invoked_command.clone(),
+            extra: BTreeMap::new(),
+        }]),
+        version,
+        extra: BTreeMap::new(),
     }
-    if let Some(doc) = existing.get("documentationUrl") {
-        card["documentationUrl"] = doc.clone();
-    }
-    card
 }
 
 /// Stamp (or re-stamp) a server.json with the generated-from
@@ -906,13 +1143,14 @@ mod tests {
 
     #[test]
     fn declared_tools_from_parentheticals() {
-        let card = json!({
+        let card = AgentCard::from_value(&json!({
             "skills": [
                 {"id": "a", "name": "A", "description": "Do things (alpha_one, alpha_two)."},
                 {"id": "b", "name": "B", "description": "Other (beta_one)."},
                 {"id": "c", "name": "C", "description": "No tools here (just prose, really)."}
             ]
-        });
+        }))
+        .unwrap();
         let tools = declared_tools(&card);
         assert!(tools.contains("alpha_one"));
         assert!(tools.contains("alpha_two"));
@@ -922,16 +1160,17 @@ mod tests {
 
     #[test]
     fn declared_tools_prefers_explicit_array() {
-        let card = json!({
+        let card = AgentCard::from_value(&json!({
             "capabilities": {"extensions": [{"params": {"tools": ["x_one", "x_two"]}}]},
             "skills": [{"id": "a", "name": "A", "description": "Prose (ignored_tool)."}]
-        });
+        }))
+        .unwrap();
         let tools = declared_tools(&card);
         assert_eq!(tools.len(), 2);
         assert!(tools.contains("x_one"));
     }
 
-    fn fixture_member(card: Value) -> Member {
+    fn fixture_member(card: AgentCard) -> Member {
         Member {
             name: "fathom".to_string(),
             roster_source: "manifest".to_string(),
@@ -980,8 +1219,8 @@ mod tests {
         }
     }
 
-    fn profiled_card() -> Value {
-        json!({
+    fn profiled_card() -> AgentCard {
+        AgentCard::from_value(&json!({
             "name": "Fathom",
             "version": "0.2.0",
             "capabilities": {"extensions": [{"params": {
@@ -994,7 +1233,8 @@ mod tests {
                 ]
             }}]},
             "skills": []
-        })
+        }))
+        .unwrap()
     }
 
     #[test]
@@ -1006,7 +1246,9 @@ mod tests {
         // The profiles govern even when the summary array lies:
         // verify_profiles flags that drift separately.
         let mut lying = profiled_card();
-        lying["capabilities"]["extensions"][0]["params"]["tools"] = json!(["zzz_tool"]);
+        lying.capabilities.extensions.as_mut().unwrap()[0]
+            .params
+            .tools = Some(vec!["zzz_tool".to_string()]);
         assert_eq!(declared_tools(&lying).len(), 3);
     }
 
@@ -1017,10 +1259,17 @@ mod tests {
         assert_eq!(decls[0].name, "core");
         assert_eq!(decls[1].args, vec!["--profile", "extra", "serve"]);
         let mut card = profiled_card();
-        card["capabilities"]["extensions"][0]["params"]["profiles"]
-            .as_array_mut()
+        card.capabilities.extensions.as_mut().unwrap()[0]
+            .params
+            .profiles
+            .as_mut()
             .unwrap()
-            .push(json!({"invocation": {"args": []}, "tools": ["ghost_tool"]}));
+            .push(ProfileCardEntry {
+                invocation: Invocation::default(),
+                name: Some(String::new()),
+                tools: Some(vec!["ghost_tool".to_string()]),
+                extra: BTreeMap::new(),
+            });
         assert_eq!(declared_profiles(&card).len(), 2);
     }
 
@@ -1088,7 +1337,9 @@ mod tests {
     #[test]
     fn verify_profiles_flags_union_mismatch() {
         let mut card = profiled_card();
-        card["capabilities"]["extensions"][0]["params"]["tools"] = json!(["core_one"]);
+        card.capabilities.extensions.as_mut().unwrap()[0]
+            .params
+            .tools = Some(vec!["core_one".to_string()]);
         let decls = declared_profiles(&card);
         let member = fixture_member(card);
         let primary = fixture_surface(&["serve"], &["core_one"]);
@@ -1129,14 +1380,17 @@ mod tests {
 
     #[test]
     fn build_card_writes_profiles_union_and_partition() {
-        let member = fixture_member(json!({
-            "name": "Fathom",
-            "description": "Stale prose (claims 208 tools).",
-            "skills": [
-                {"id": "core-spine", "name": "Core evidence spine (default profile: core)", "description": "Served by every launch; a default launch (core_one)."},
-                {"id": "extra-pack", "name": "Extra pack (profile: core + extra)", "description": "Launch pack extra adds things (alpha_one, beta_one, core_one)."}
-            ]
-        }));
+        let member = fixture_member(
+            AgentCard::from_value(&json!({
+                "name": "Fathom",
+                "description": "Stale prose (claims 208 tools).",
+                "skills": [
+                    {"id": "core-spine", "name": "Core evidence spine (default profile: core)", "description": "Served by every launch; a default launch (core_one)."},
+                    {"id": "extra-pack", "name": "Extra pack (profile: core + extra)", "description": "Launch pack extra adds things (alpha_one, beta_one, core_one)."}
+                ]
+            }))
+            .unwrap(),
+        );
         let primary = fixture_surface(&["serve"], &["core_one"]);
         let extra = fixture_surface(
             &["--profile", "extra", "serve"],
@@ -1169,16 +1423,9 @@ mod tests {
         let declared = declared_tools(&card);
         assert_eq!(declared.len(), 3);
         let params = extension_params(&card).unwrap();
-        let profs = params.get("profiles").and_then(Value::as_array).unwrap();
+        let profs = params.profiles.as_ref().unwrap();
         assert_eq!(profs.len(), 2);
-        assert_eq!(
-            profs[1]
-                .get("tools")
-                .and_then(Value::as_array)
-                .unwrap()
-                .len(),
-            3
-        );
+        assert_eq!(profs[1].tools.as_ref().unwrap().len(), 3);
         // Groupings partition the union: core group holds only
         // core_one, the extra group the two it adds.
         let groups = declared_groups(&card);
@@ -1196,7 +1443,7 @@ mod tests {
         );
         // The description is rebuilt from the measured surfaces,
         // not donated from the stale prose.
-        let desc = card.get("description").and_then(Value::as_str).unwrap();
+        let desc = &card.description;
         assert!(desc.contains("complete 3-tool catalog"), "{desc}");
         assert!(!desc.contains("208"), "{desc}");
     }

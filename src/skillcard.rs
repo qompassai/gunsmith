@@ -154,7 +154,7 @@ fn frontmatter_of(facts: &SkillFacts) -> (Value, String) {
 /// SHA-256 and size. Symlinks and special files never enter
 /// the manifest (OMS signs regular files; SEP-2640 serves
 /// them); any skip or bound sets the truncation flag.
-fn manifest(dir: &Path, skill_name: &str) -> (Vec<Value>, bool) {
+pub(crate) fn manifest(dir: &Path, skill_name: &str) -> (Vec<Value>, bool) {
     let (found, mut truncated) = collect_files(dir);
     let mut files: Vec<Value> = Vec::new();
     let mut total_bytes: u64 = 0;

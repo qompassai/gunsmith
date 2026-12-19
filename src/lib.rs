@@ -33,6 +33,7 @@ pub mod registry;
 pub mod seal;
 pub mod server;
 pub mod skillcard;
+pub mod skillstore;
 pub mod skills;
 pub mod skillserve;
 pub mod taskexport;

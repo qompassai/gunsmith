@@ -690,7 +690,20 @@ pub fn apply_benchmark_state(
 /// report, recompute the Wilson half-width from its per-arm
 /// counts, record the run, and set the benchmark state per
 /// §4. A report claiming `measured` for a below-bar run is
-/// refused named; the report's own arithmetic is never read.
+/// refused named; the report's own arithmetic is never read
+/// as the stamp.
+///
+/// Two report shapes are admitted: the pilot shape
+/// (`arms.<arm>.pass`) and the Tier-3 shape
+/// (`arms.<arm>.passed`, `wilson_half_width` as a per-arm
+/// object). Every count the stamp depends on is REQUIRED —
+/// a count that cannot be parsed refuses the ingest by
+/// name; counts never default to 0. (Cure 2026-12-18: the
+/// Tier-3 proof report, whose arms spell the pass count
+/// `passed`, was fed to the pilot-only parser; both arms
+/// silently defaulted to pass 0, Wilson recomputed to
+/// 0.121 from the zeros, and the run was stamped a false
+/// `measured`. RECORD-RESUMPTION-20261218 §6.)
 pub fn record_benchmark(
     store: &mut Value,
     name: &str,
@@ -703,21 +716,93 @@ pub fn record_benchmark(
             format!("no skill record named {name}"),
         ));
     }
-    let count = |path: &[&str]| -> u64 {
-        let mut cur = report;
-        for key in path {
-            cur = &cur[*key];
-        }
-        cur.as_u64().unwrap_or(0)
+    let required = |path: String, value: &Value| -> SkillResult<u64> {
+        value.as_u64().ok_or_else(|| {
+            SkillError::new(
+                "GUN-SKILL-BENCH",
+                format!(
+                    "benchmark report refused: {path} is missing or not a count — \
+                     an unparseable count is never defaulted to 0"
+                ),
+            )
+        })
     };
-    let cases = count(&["cases"]);
-    let negatives = count(&["negatives"]);
-    let paired = count(&["paired_cases"]);
-    let with_pass = count(&["arms", "with_skill", "pass"]);
-    let with_total = count(&["arms", "with_skill", "total"]);
-    let without_pass = count(&["arms", "without_skill", "pass"]);
-    let without_total = count(&["arms", "without_skill", "total"]);
+    // An arm's pass count: the Tier-3 shape spells it
+    // `passed`, the pilot shape `pass`. Both spellings
+    // present and disagreeing refuses the ingest.
+    let arm_pass = |arm: &str| -> SkillResult<u64> {
+        let obj = &report["arms"][arm];
+        match (obj.get("passed"), obj.get("pass")) {
+            (Some(a), Some(b)) => {
+                let a = required(format!("arms.{arm}.passed"), a)?;
+                let b = required(format!("arms.{arm}.pass"), b)?;
+                if a != b {
+                    return Err(SkillError::new(
+                        "GUN-SKILL-BENCH",
+                        format!(
+                            "benchmark report refused: arms.{arm} carries both \
+                             `passed` ({a}) and `pass` ({b}), and they disagree"
+                        ),
+                    ));
+                }
+                Ok(a)
+            }
+            (Some(a), None) => required(format!("arms.{arm}.passed"), a),
+            (None, Some(b)) => required(format!("arms.{arm}.pass"), b),
+            (None, None) => required(format!("arms.{arm}.passed"), &Value::Null),
+        }
+    };
+    let cases = required("cases".to_string(), &report["cases"])?;
+    let negatives = required("negatives".to_string(), &report["negatives"])?;
+    let paired = required("paired_cases".to_string(), &report["paired_cases"])?;
+    let with_pass = arm_pass("with_skill")?;
+    let with_total = required(
+        "arms.with_skill.total".to_string(),
+        &report["arms"]["with_skill"]["total"],
+    )?;
+    let without_pass = arm_pass("without_skill")?;
+    let without_total = required(
+        "arms.without_skill.total".to_string(),
+        &report["arms"]["without_skill"]["total"],
+    )?;
+    for (arm, pass, total) in [
+        ("with_skill", with_pass, with_total),
+        ("without_skill", without_pass, without_total),
+    ] {
+        if pass > total {
+            return Err(SkillError::new(
+                "GUN-SKILL-BENCH",
+                format!(
+                    "benchmark report refused: arms.{arm} pass count {pass} \
+                     exceeds its total {total}"
+                ),
+            ));
+        }
+    }
     let half_width = wilson_half_width(with_pass, with_total);
+    // The report's own Wilson arithmetic, when it carries
+    // any (flat in the pilot shape, a per-arm object in the
+    // Tier-3 shape), is cross-checked against the value
+    // recomputed from its counts: recomputation governs the
+    // stamp, but a report whose stated half-width disagrees
+    // with its own counts is refused, not silently overridden.
+    let stated = match &report["wilson_half_width"] {
+        Value::Object(map) => map.get("with_skill").and_then(Value::as_f64),
+        Value::Number(n) => n.as_f64(),
+        _ => None,
+    };
+    if let Some(stated) = stated
+        && (stated - half_width).abs() > 0.001
+    {
+        return Err(SkillError::new(
+            "GUN-SKILL-BENCH",
+            format!(
+                "benchmark report refused: stated wilson_half_width \
+                 {stated:.4} disagrees with the value recomputed from \
+                 its arm counts ({half_width:.4})"
+            ),
+        ));
+    }
     let run = json!({
         "date": date,
         "cases": cases,
@@ -2450,6 +2535,70 @@ mod tests {
         let out = record_benchmark(&mut store, "bench-skill", &report, "2026-12-18").unwrap();
         assert_eq!(out["state"], json!("measured"));
         assert!(out["run"]["wilson_half_width"].as_f64().unwrap() <= WILSON_HALF_WIDTH_MAX);
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn tier3_shape_records_provisional_with_true_counts() {
+        // The defective-ingest scenario of record
+        // (RECORD-RESUMPTION-20261218 §6): the Tier-3 proof
+        // report spells the pass count `passed` and carries
+        // wilson_half_width as a per-arm object. Ingesting
+        // it must record the TRUE counts (10/12) and stamp
+        // provisional (true Wilson 0.2005 > 0.20) — never a
+        // zeroed `measured`.
+        let dir = fixture_dir("bench-tier3");
+        let mut store = store_with(&dir, &[("bench-skill", Some("sfw"), Some(5))]);
+        let report = json!({
+            "cases": 12, "negatives": 1, "paired_cases": 12,
+            "arms": {"with_skill": {"passed": 10, "total": 12},
+                     "without_skill": {"passed": 7, "total": 12}},
+            "wilson_half_width": {"with_skill": 0.2005, "without_skill": 0.2436},
+            "verdict": {"state": "provisional"},
+        });
+        let out = record_benchmark(&mut store, "bench-skill", &report, "2026-12-18").unwrap();
+        assert_eq!(out["state"], json!("provisional"));
+        assert_eq!(out["run"]["with_skill"]["pass"], json!(10));
+        assert_eq!(out["run"]["with_skill"]["total"], json!(12));
+        assert_eq!(out["run"]["without_skill"]["pass"], json!(7));
+        let hw = out["run"]["wilson_half_width"].as_f64().unwrap();
+        assert!((hw - 0.2005).abs() < 0.001, "{hw}");
+        let record = find_record(&store, "bench-skill").unwrap();
+        assert_eq!(record["benchmark"]["state"], json!("provisional"));
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn unparseable_arm_count_refused_never_zeroed() {
+        let dir = fixture_dir("bench-badcount");
+        let mut store = store_with(&dir, &[("bench-skill", Some("sfw"), Some(5))]);
+        let report = json!({
+            "cases": 12, "negatives": 1, "paired_cases": 12,
+            "arms": {"with_skill": {"total": 12},
+                     "without_skill": {"passed": 7, "total": 12}},
+        });
+        let err = record_benchmark(&mut store, "bench-skill", &report, "2026-12-18").unwrap_err();
+        assert_eq!(err.code, "GUN-SKILL-BENCH");
+        assert!(err.message.contains("never defaulted"), "{}", err.message);
+        let record = find_record(&store, "bench-skill").unwrap();
+        assert_eq!(record["benchmark"]["state"], json!("none"));
+        assert_eq!(record["benchmark"]["runs"].as_array().unwrap().len(), 0);
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn stated_wilson_disagreement_refused() {
+        let dir = fixture_dir("bench-badwilson");
+        let mut store = store_with(&dir, &[("bench-skill", Some("sfw"), Some(5))]);
+        let report = json!({
+            "cases": 12, "negatives": 1, "paired_cases": 12,
+            "arms": {"with_skill": {"passed": 10, "total": 12},
+                     "without_skill": {"passed": 7, "total": 12}},
+            "wilson_half_width": {"with_skill": 0.05, "without_skill": 0.2436},
+        });
+        let err = record_benchmark(&mut store, "bench-skill", &report, "2026-12-18").unwrap_err();
+        assert_eq!(err.code, "GUN-SKILL-BENCH");
+        assert!(err.message.contains("disagrees"), "{}", err.message);
         let _ = std::fs::remove_dir_all(&dir);
     }
 

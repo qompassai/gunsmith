@@ -378,7 +378,7 @@ fn tool_definitions() -> Vec<Tool> {
         ),
         (
             "skill_benchmark_record",
-            "Record one bounded-pilot runner report for a skill: the Wilson half-width is recomputed in code from the report's per-arm counts (the report's own arithmetic is never trusted), the run is stored, and the benchmark state follows the full sufficiency bar (>=10 cases, >=1 negative, >=10 paired, Wilson half-width <= 0.20). A report claiming `measured` below the bar is refused named; a below-bar run records `provisional`.",
+            "Record one runner report (pilot or Tier-3 shape) for a skill: the Wilson half-width is recomputed in code from the report's per-arm counts (the report's own arithmetic is never trusted), the run is stored, and the benchmark state follows the full sufficiency bar (>=10 cases, >=1 negative, >=10 paired, Wilson half-width <= 0.20). A report claiming `measured` below the bar is refused named; a below-bar run records `provisional`.",
             schema(
                 &[("skill", s()), ("report", json!({"type": "object"}))],
                 &["skill", "report"],

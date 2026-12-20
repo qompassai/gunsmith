@@ -45,6 +45,15 @@ pub fn sha256_hex(bytes: &[u8]) -> String {
     out
 }
 
+/// Lowercase hex of arbitrary bytes (token minting).
+pub fn hex_encode(bytes: &[u8]) -> String {
+    let mut out = String::with_capacity(bytes.len() * 2);
+    for byte in bytes {
+        out.push_str(&format!("{byte:02x}"));
+    }
+    out
+}
+
 fn compress(state: &mut [u32; 8], block: &[u8]) {
     assert_eq!(block.len(), 64);
     let mut w = [0u32; 64];

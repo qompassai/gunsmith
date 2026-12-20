@@ -264,11 +264,11 @@ fn all_entries(cfg: &Config) -> Vec<Value> {
 
 // ---------- pagination ----------
 
-fn encode_cursor(offset: usize) -> String {
+pub(crate) fn encode_cursor(offset: usize) -> String {
     format!("{CURSOR_PREFIX}{offset}")
 }
 
-fn decode_cursor(params: &Value) -> SkillResult<usize> {
+pub(crate) fn decode_cursor(params: &Value) -> SkillResult<usize> {
     match params.get("cursor") {
         None | Some(Value::Null) => Ok(0),
         Some(Value::String(raw)) => raw
@@ -279,7 +279,7 @@ fn decode_cursor(params: &Value) -> SkillResult<usize> {
     }
 }
 
-fn page<T>(items: &[T], offset: usize, size: usize) -> (&[T], Option<String>) {
+pub(crate) fn page<T>(items: &[T], offset: usize, size: usize) -> (&[T], Option<String>) {
     if offset >= items.len() {
         return (&[], None);
     }
@@ -350,7 +350,7 @@ pub fn get(cfg: &Config, params: &Value) -> SkillResult<Value> {
 
 /// The MIME type a file is listed and (when text) served with,
 /// by extension; `None` for the binary rest.
-fn mime_for(rel: &str) -> Option<&'static str> {
+pub(crate) fn mime_for(rel: &str) -> Option<&'static str> {
     let ext = rel.rsplit('.').next().unwrap_or("");
     Some(match ext.to_ascii_lowercase().as_str() {
         "md" => "text/markdown",
@@ -836,6 +836,99 @@ pub fn base64_encode(bytes: &[u8]) -> String {
             '='
         });
     }
+    out
+}
+
+// ---------- collection for snapshot building ----------
+
+/// One served file with its bytes, for the snapshot builder
+/// ([`crate::snapshot`]): the manifest facts plus the content
+/// the snapshot will store and re-verify.
+pub struct CollectedFile {
+    pub rel: String,
+    pub uri: String,
+    pub size: u64,
+    /// `sha256:<64 lowercase hex>`.
+    pub digest: String,
+    pub bytes: Vec<u8>,
+}
+
+/// One servable skill with every file's bytes, in the census's
+/// served order (sorted by entry URI, as [`all_entries`]).
+pub struct CollectedSkill {
+    pub name: String,
+    /// The `<skill-path>`: `<name>`, or `root-<n>/<name>`.
+    pub uri_path: String,
+    /// The skill's complete frontmatter, as the entry carries it.
+    pub frontmatter: Value,
+    /// The Bloch content label, from either frontmatter shape
+    /// (see [`content_label_of`]); `None` when unlabelled.
+    pub content_label: Option<String>,
+    pub files: Vec<CollectedFile>,
+}
+
+/// A skill's Bloch content label, read from the frontmatter in
+/// either shape the corpus uses: a top-level `content_label`,
+/// or one nested under `metadata:`. The remote label gate
+/// checks both — a label in either place binds.
+pub fn content_label_of(frontmatter: &Value) -> Option<String> {
+    frontmatter
+        .get("content_label")
+        .and_then(Value::as_str)
+        .or_else(|| {
+            frontmatter
+                .get("metadata")
+                .and_then(|m| m.get("content_label"))
+                .and_then(Value::as_str)
+        })
+        .map(str::to_string)
+}
+
+/// Collect the served set with bytes: the census's well-formed
+/// skills and their manifests, exactly as the stdio face serves
+/// them, with each file read once and its digest recomputed
+/// against the manifest (a file that changed under the census
+/// drops its skill rather than serving unverified bytes).
+pub fn collect_served(cfg: &Config) -> Vec<CollectedSkill> {
+    let index = skill_index(cfg);
+    let mut out: Vec<CollectedSkill> = Vec::new();
+    for skill in &index {
+        let Some(manifest) = build_manifest(skill) else {
+            continue;
+        };
+        let mut files: Vec<CollectedFile> = Vec::with_capacity(manifest.len());
+        let mut verified = true;
+        for file in &manifest {
+            match std::fs::read(skill.dir.join(&file.rel)) {
+                Ok(bytes)
+                    if bytes.len() as u64 == file.size
+                        && format!("sha256:{}", sha256_hex(&bytes)) == file.digest =>
+                {
+                    files.push(CollectedFile {
+                        rel: file.rel.clone(),
+                        uri: file.uri.clone(),
+                        size: file.size,
+                        digest: file.digest.clone(),
+                        bytes,
+                    });
+                }
+                _ => {
+                    verified = false;
+                    break;
+                }
+            }
+        }
+        if verified {
+            out.push(CollectedSkill {
+                name: skill.name.clone(),
+                uri_path: skill.uri_path.clone(),
+                content_label: content_label_of(&skill.frontmatter),
+                frontmatter: skill.frontmatter.clone(),
+                files,
+            });
+        }
+    }
+    out.sort_by(|a, b| a.uri_path.cmp(&b.uri_path));
     out
 }
 

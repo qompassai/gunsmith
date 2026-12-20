@@ -20,6 +20,11 @@
 //!   task-census-export [--cron-dir DIR] --out FILE [--generated-at TS]`:
 //!   the CLI, printing the same JSON the tools return.
 //! - `gunsmith tui`: the ratatui roll-call.
+//! - `gunsmith serve-remote [--remote-config F]`: the bearer
+//!   remote mode — SEP-2640 skills over Streamable HTTP + TLS
+//!   from a digest-checked snapshot, for enrolled off-box
+//!   consumers; `gunsmith remote snapshot|enrol|revoke|clients`
+//!   is its operator CLI (see docs/remote-serving.md).
 //!
 //! Fleet roots resolve from flags, the environment, or the XDG
 //! config file `$XDG_CONFIG_HOME/gunsmith/gunsmith.toml` (see
@@ -124,6 +129,8 @@ fn main() -> ExitCode {
             }
         },
         Some("cardgen") => cardgen_main(cfg, &rest[1..]),
+        Some("serve-remote") => serve_remote_main(&rest[1..]),
+        Some("remote") => remote_main(cfg, &rest[1..]),
         Some(cmd) => cli(cfg, cmd, &rest[1..]),
     }
 }
@@ -834,6 +841,121 @@ fn cli(cfg: Config, cmd: &str, args: &[String]) -> ExitCode {
             eprintln!(
                 "{}",
                 serde_json::json!({"error": {"code": failure.code, "message": failure.message}})
+            );
+            ExitCode::FAILURE
+        }
+    }
+}
+
+/// The `serve-remote` face: the bearer remote mode
+/// (remote-consumers step 1) — Streamable HTTP + TLS over a
+/// digest-checked snapshot. The remote config comes from
+/// `--remote-config <file>` or `GUNSMITH_REMOTE_CONFIG`.
+fn serve_remote_main(args: &[String]) -> ExitCode {
+    let from_flag = args
+        .iter()
+        .position(|a| a == "--remote-config")
+        .and_then(|i| args.get(i + 1).cloned());
+    let path = from_flag
+        .or_else(|| std::env::var("GUNSMITH_REMOTE_CONFIG").ok())
+        .map(PathBuf::from);
+    let Some(path) = path else {
+        return usage_fail("serve-remote needs --remote-config <file> (or GUNSMITH_REMOTE_CONFIG)");
+    };
+    let cfg = match gunsmith::remote::RemoteConfig::load(&path) {
+        Ok(cfg) => cfg,
+        Err(f) => {
+            eprintln!(
+                "{}",
+                serde_json::json!({"error": {"code": f.code, "message": f.message}})
+            );
+            return ExitCode::FAILURE;
+        }
+    };
+    let runtime = match tokio::runtime::Builder::new_multi_thread()
+        .enable_all()
+        .build()
+    {
+        Ok(runtime) => runtime,
+        Err(e) => {
+            eprintln!("gunsmith: cannot start runtime: {e}");
+            return ExitCode::FAILURE;
+        }
+    };
+    match runtime.block_on(gunsmith::remote::serve(cfg)) {
+        Ok(()) => ExitCode::SUCCESS,
+        Err(f) => {
+            eprintln!(
+                "{}",
+                serde_json::json!({"error": {"code": f.code, "message": f.message}})
+            );
+            ExitCode::FAILURE
+        }
+    }
+}
+
+/// The `remote` verb family: snapshot building and the
+/// enrolment mechanism. These are operator acts over files —
+/// enrolment mints a credential into a config file; nothing
+/// here starts a server, and the build's gates perform no
+/// live enrolment.
+fn remote_main(cfg: Config, args: &[String]) -> ExitCode {
+    let flag = |name: &str| -> Option<String> {
+        args.iter()
+            .position(|a| a == name)
+            .and_then(|i| args.get(i + 1).cloned())
+    };
+    let result = match args.first().map(String::as_str) {
+        Some("snapshot") => {
+            let out = flag("--out")
+                .map(PathBuf::from)
+                .unwrap_or_else(|| cfg.data_dir.join("snapshots"));
+            gunsmith::snapshot::build(&cfg, &out)
+        }
+        Some("enrol") => {
+            let (Some(path), Some(id)) = (flag("--remote-config"), flag("--id")) else {
+                return usage_fail(
+                    "remote enrol needs --remote-config <file> --id <id> [--skills a,b,c]",
+                );
+            };
+            let skills = flag("--skills").map(|s| {
+                s.split(',')
+                    .map(|x| x.trim().to_string())
+                    .filter(|x| !x.is_empty())
+                    .collect::<Vec<_>>()
+            });
+            gunsmith::remote::enrol(std::path::Path::new(&path), &id, skills)
+        }
+        Some("revoke") => {
+            let (Some(path), Some(id)) = (flag("--remote-config"), flag("--id")) else {
+                return usage_fail("remote revoke needs --remote-config <file> --id <id>");
+            };
+            gunsmith::remote::revoke(std::path::Path::new(&path), &id)
+        }
+        Some("clients") => {
+            let Some(path) = flag("--remote-config") else {
+                return usage_fail("remote clients needs --remote-config <file>");
+            };
+            gunsmith::remote::clients(std::path::Path::new(&path))
+        }
+        _ => {
+            return usage_fail(
+                "remote takes: snapshot [--out DIR] | enrol --remote-config F --id ID [--skills a,b] | revoke --remote-config F --id ID | clients --remote-config F",
+            );
+        }
+    };
+    match result {
+        Ok(payload) => {
+            println!(
+                "{}",
+                serde_json::to_string_pretty(&payload).unwrap_or_default()
+            );
+            ExitCode::SUCCESS
+        }
+        Err(f) => {
+            eprintln!(
+                "{}",
+                serde_json::json!({"error": {"code": f.code, "message": f.message}})
             );
             ExitCode::FAILURE
         }

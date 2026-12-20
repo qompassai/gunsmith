@@ -51,6 +51,14 @@
 //! corpus, so a listing is a point-in-time snapshot of the disk
 //! (the census's own discipline — the records are the truth,
 //! this is a channel over them).
+//!
+//! Serving-path note: the MCP faces (stdio and remote) do not
+//! serve through this module's live-tree functions — both
+//! serve the digest-checked snapshots of [`crate::snapshot`],
+//! so the bytes a client receives are the pinned snapshot's,
+//! re-verified at read. These functions remain the CLI's
+//! one-shot faces (`skills list|get`) and the census's own
+//! view of the live tree.
 
 use std::collections::HashSet;
 use std::path::{Path, PathBuf};

@@ -1,9 +1,9 @@
 //! Digest-checked skill snapshots: the only serving source
-//! the remote face reads (remote-consumers determination §3,
+//! either face reads (remote-consumers determination §3,
 //! V5 — supply-chain substitution).
 //!
-//! The stdio face serves from the live tree, re-read per call.
-//! A network face may not: a tree modified after census would
+//! A face serving from the live tree, re-read per call, may
+//! not be trusted the same way: a tree modified after census would
 //! serve modified bytes with freshly-matching digests, and the
 //! manifest's digests — travelling from the same server as the
 //! bodies — prove integrity against the manifest, not
@@ -329,6 +329,44 @@ pub fn build(cfg: &Config, out_root: &Path) -> ops::OpResult {
         "bytes": total_bytes,
         "withheld": withheld,
     }))
+}
+
+/// The environment variable naming an explicit snapshot
+/// directory for the stdio face. The `--skills-snapshot`
+/// flag is the same choice in flag form and wins over it.
+pub const SNAPSHOT_DIR_ENV: &str = "GUNSMITH_SKILLS_SNAPSHOT_DIR";
+
+/// Resolve the snapshot the stdio face serves, in order:
+///
+/// 1. an explicit directory (the `--skills-snapshot` flag, or
+///    [`SNAPSHOT_DIR_ENV`]) — loaded and fully verified, so a
+///    stdio session and a remote session pointed at the same
+///    directory serve the same snapshot bytes under the same
+///    pin (the two faces' parity contract);
+/// 2. otherwise a snapshot built from the live census into
+///    `data_dir/snapshots` at first use — content-addressed,
+///    verified on build and re-verified on load, and reused
+///    while the census's served set is unchanged.
+///
+/// Either way the stdio face serves snapshot bytes, never the
+/// live tree: the divergence the step-1 record named is
+/// closed, and a snapshot that fails verification refuses
+/// every skills method (fail-closed, as on the remote face).
+pub fn serving_snapshot(cfg: &Config, explicit: Option<&Path>) -> SnapResult<Snapshot> {
+    let named = explicit.map(Path::to_path_buf).or_else(|| {
+        std::env::var_os(SNAPSHOT_DIR_ENV)
+            .filter(|v| !v.is_empty())
+            .map(PathBuf::from)
+    });
+    if let Some(dir) = named {
+        return Snapshot::load(&dir);
+    }
+    let root = cfg.data_dir.join("snapshots");
+    let report = build(cfg, &root).map_err(|f| internal(f.message))?;
+    let dir = report["snapshot_dir"]
+        .as_str()
+        .ok_or_else(|| internal("snapshot build report carries no snapshot_dir".to_string()))?;
+    Snapshot::load(Path::new(dir))
 }
 
 impl Snapshot {

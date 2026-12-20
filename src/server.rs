@@ -3,7 +3,10 @@
 //! methods (`events/list`, `events/poll`) over [`crate::events`],
 //! and the Skills extension's delivery surface (`skills/list`,
 //! `skills/get`, and the skill namespace's `resources/list` /
-//! `resources/read`) over [`crate::skillserve`].
+//! `resources/read`) over [`crate::snapshot`] — the stdio face
+//! serves the same digest-checked snapshots as the remote
+//! face (see [`crate::snapshot::serving_snapshot`]), never
+//! the live tree.
 //!
 //! Born on the fleet's standardized pattern (D-113): rmcp owns
 //! the envelope, the era guard (see `guard.rs`) owns the stdio
@@ -24,7 +27,8 @@
 //! compact JSON. Success payloads are pretty JSON text content.
 
 use std::borrow::Cow;
-use std::sync::Arc;
+use std::path::PathBuf;
+use std::sync::{Arc, OnceLock};
 
 use rmcp::model::{
     CallToolRequestParams, CallToolResponse, CallToolResult, ContentBlock, CustomRequest,
@@ -41,6 +45,7 @@ use crate::app;
 use crate::events;
 use crate::ops;
 use crate::skillserve;
+use crate::snapshot::{Scope, Snapshot};
 
 const INSTRUCTIONS: &str = "Gunsmith — the fleet skill/agent-card manager. It keeps the \
     /opt fleet's agent cards true against the live servers they describe: fleet_census \
@@ -571,11 +576,59 @@ fn tool_definitions() -> Vec<Tool> {
 
 pub struct GunsmithServer {
     cfg: Config,
+    skills: SkillsState,
+}
+
+/// The stdio skills surface's serving state: the config the
+/// snapshot resolution reads, an optional explicit snapshot
+/// directory (`--skills-snapshot`), and the resolved snapshot
+/// itself, resolved once per server. A resolution failure is
+/// cached too: it refuses every skills method for the life of
+/// the server rather than falling back to the live tree.
+#[derive(Clone)]
+struct SkillsState {
+    cfg: Config,
+    snapshot_dir: Option<PathBuf>,
+    resolved: Arc<OnceLock<Result<Arc<Snapshot>, String>>>,
+}
+
+impl SkillsState {
+    fn new(cfg: Config, snapshot_dir: Option<PathBuf>) -> SkillsState {
+        SkillsState {
+            cfg,
+            snapshot_dir,
+            resolved: Arc::new(OnceLock::new()),
+        }
+    }
+
+    /// The snapshot the skills surface serves. The resolution
+    /// is filesystem work (a verified load, or a build plus a
+    /// verified load) and belongs in a blocking task.
+    fn snapshot(&self) -> Result<Arc<Snapshot>, ErrorData> {
+        self.resolved
+            .get_or_init(|| {
+                crate::snapshot::serving_snapshot(&self.cfg, self.snapshot_dir.as_deref())
+                    .map(Arc::new)
+                    .map_err(|e| e.message)
+            })
+            .clone()
+            .map_err(|message| ErrorData::internal_error(message, None))
+    }
 }
 
 impl GunsmithServer {
     pub fn new(cfg: Config) -> Self {
-        GunsmithServer { cfg }
+        GunsmithServer {
+            skills: SkillsState::new(cfg.clone(), None),
+            cfg,
+        }
+    }
+
+    pub fn with_skills_snapshot_dir(cfg: Config, dir: PathBuf) -> Self {
+        GunsmithServer {
+            skills: SkillsState::new(cfg.clone(), Some(dir)),
+            cfg,
+        }
     }
 }
 
@@ -691,20 +744,22 @@ impl ServerHandler for GunsmithServer {
                 }
             }
             "skills/list" | "skills/get" => {
-                let cfg = self.cfg.clone();
+                let skills = self.skills.clone();
                 let params = request.params.unwrap_or(Value::Null);
                 let is_list = method == "skills/list";
                 let outcome = tokio::task::spawn_blocking(move || {
-                    if is_list {
-                        skillserve::list(&cfg, &params)
+                    let snapshot = skills.snapshot()?;
+                    let served = if is_list {
+                        snapshot.list(&params, &Scope::All)
                     } else {
-                        skillserve::get(&cfg, &params)
-                    }
+                        snapshot.get(&params, &Scope::All)
+                    };
+                    served.map_err(|e| ErrorData::new(ErrorCode(e.code), e.message, e.data))
                 })
                 .await;
                 match outcome {
                     Ok(Ok(payload)) => Ok(CustomResult::new(payload)),
-                    Ok(Err(e)) => Err(ErrorData::new(ErrorCode(e.code), e.message, e.data)),
+                    Ok(Err(e)) => Err(e),
                     Err(join) => Err(ErrorData::internal_error(
                         format!("skills task failed: {join}"),
                         None,
@@ -741,9 +796,18 @@ impl ServerHandler for GunsmithServer {
             Some(cursor) => json!({"cursor": cursor}),
             None => json!({}),
         };
-        let cfg = self.cfg.clone();
-        let outcome =
-            tokio::task::spawn_blocking(move || skillserve::list_resources(&cfg, &params)).await;
+        let skills = self.skills.clone();
+        let outcome = tokio::task::spawn_blocking(move || {
+            let snapshot = skills
+                .snapshot()
+                .map_err(|e| crate::skillserve::SkillError {
+                    code: -32603,
+                    message: e.message.to_string(),
+                    data: None,
+                })?;
+            snapshot.list_resources(&params, &Scope::All)
+        })
+        .await;
         match outcome {
             Ok(Ok((mut resources, next_cursor))) => {
                 if first_page {
@@ -772,9 +836,17 @@ impl ServerHandler for GunsmithServer {
         if request.uri.starts_with("skill://") {
             // Skill files (SEP-2640): bytes move via the
             // extension's namespace; unknown URIs are -32602.
-            let cfg = self.cfg.clone();
+            let skills = self.skills.clone();
             let uri = request.uri.clone();
-            let outcome = tokio::task::spawn_blocking(move || skillserve::read(&cfg, &uri)).await;
+            let outcome = tokio::task::spawn_blocking(move || {
+                let snapshot = skills.snapshot().map_err(|e| crate::skillserve::SkillError {
+                    code: -32603,
+                    message: e.message.to_string(),
+                    data: None,
+                })?;
+                snapshot.read(&uri, &Scope::All)
+            })
+            .await;
             return match outcome {
                 Ok(Ok(contents)) => Ok(ReadResourceResult::new(vec![contents]).into()),
                 Ok(Err(e)) => Err(ErrorData::new(ErrorCode(e.code), e.message, e.data)),

@@ -4,6 +4,11 @@
 //! - bare `gunsmith` (or `gunsmith serve`): the rmcp MCP
 //!   server on stdio, modern era only (2026-07-28); sessions
 //!   open with `server/discover`, legacy `initialize` contact
+//!   refused. Its skills surface serves a digest-checked
+//!   snapshot, exactly as the remote face does:
+//!   `--skills-snapshot <dir>` (or $GUNSMITH_SKILLS_SNAPSHOT_DIR)
+//!   names the snapshot to serve; with neither, one is built
+//!   from the census under the data dir at first use.
 //!   is refused at the era guard with `-32022`.
 //! - `gunsmith census | member <member> | verify <member> |
 //!   regenerate <member> [--profiles <file.json>] | skills | skill-verify <skill> |
@@ -68,6 +73,7 @@ fn main() -> ExitCode {
     }
     let argv = argv;
     let mut cfg = Config::from_env_with(config_path.as_deref());
+    let mut skills_snapshot: Option<std::path::PathBuf> = None;
     let mut rest: Vec<String> = Vec::new();
     let mut i = 0;
     while i < argv.len() {
@@ -114,13 +120,20 @@ fn main() -> ExitCode {
                 };
                 cfg.data_dir = v.into();
             }
+            "--skills-snapshot" => {
+                i += 1;
+                let Some(v) = argv.get(i) else {
+                    return usage_fail("--skills-snapshot needs a value");
+                };
+                skills_snapshot = Some(v.into());
+            }
             other => rest.push(other.to_string()),
         }
         i += 1;
     }
 
     match rest.first().map(String::as_str) {
-        None | Some("serve") => serve(cfg),
+        None | Some("serve") => serve(cfg, skills_snapshot),
         Some("tui") => match gunsmith::tui::run(cfg) {
             Ok(()) => ExitCode::SUCCESS,
             Err(e) => {
@@ -966,7 +979,7 @@ fn remote_main(cfg: Config, args: &[String]) -> ExitCode {
 /// service sits behind an in-process duplex, and a pump copies
 /// its responses back to stdout (the fleet pattern, as in
 /// boudoir's main).
-fn serve(cfg: Config) -> ExitCode {
+fn serve(cfg: Config, skills_snapshot: Option<std::path::PathBuf>) -> ExitCode {
     let runtime = match tokio::runtime::Builder::new_multi_thread()
         .worker_threads(2)
         .enable_all()
@@ -978,7 +991,7 @@ fn serve(cfg: Config) -> ExitCode {
             return ExitCode::FAILURE;
         }
     };
-    match runtime.block_on(run(cfg)) {
+    match runtime.block_on(run(cfg, skills_snapshot)) {
         Ok(()) => ExitCode::SUCCESS,
         Err(e) => {
             eprintln!("gunsmith: serve loop ended: {e}");
@@ -987,14 +1000,20 @@ fn serve(cfg: Config) -> ExitCode {
     }
 }
 
-async fn run(cfg: Config) -> std::io::Result<()> {
+async fn run(
+    cfg: Config,
+    skills_snapshot: Option<std::path::PathBuf>,
+) -> std::io::Result<()> {
     let (client_side, server_side) = tokio::io::duplex(DUPLEX_BUFFER_BYTES);
     let (server_read, server_write) = tokio::io::split(server_side);
     let (client_read, client_write) = tokio::io::split(client_side);
     let stdout: guard::SharedStdout = Arc::new(Mutex::new(tokio::io::stdout()));
 
     let ordering = guard::Ordering::new();
-    let handler = server::GunsmithServer::new(cfg);
+    let handler = match skills_snapshot {
+        Some(dir) => server::GunsmithServer::with_skills_snapshot_dir(cfg, dir),
+        None => server::GunsmithServer::new(cfg),
+    };
     let serve = tokio::spawn(async move {
         let transport = AsyncRwTransport::new_server(server_read, server_write);
         match handler.serve(transport).await {

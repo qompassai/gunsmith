@@ -10,6 +10,8 @@ The lists in this file are derived, not asserted. The derivation rule, applied t
 
 Skill cards carry no per-skill classification field, and bloch holds no per-skill label table, so the name segments of record are the classifying evidence; where they conflict or run out, rule 2 parks the skill instead of guessing.
 
+**Amendment (Owner ruling, 2026-12-19 19:18 PT):** the eleven skills originally parked under Unclear are classified **NSFW**. Their name-segment evidence was insufficient or conflicting; this Owner ruling, not the derivation rule, is their classification of record.
+
 ## The bar
 
 A skill is in scope for gunsmith only if it clears **both** parts:
@@ -89,16 +91,4 @@ Each file in `.out-of-scope/` records one excluded class and why. Read it before
 
 ## Unclear
 
-These skills (11) cannot be classified from the records of authority. They are in neither repo's scope until the Owner rules on each:
-
-- `ai-mcp-mcp-skill-over-mcp-async-drive-torogao` (SK-0028) — sole subject is the NSFW-side system `torogao` but the name carries no NSFW segment marker and no card classification
-- `ai-mcp-mcp-skill-over-mcp-async-enrol-boudoir-templates` (SK-0029) — sole subject is the NSFW-side system `boudoir` but the name carries no NSFW segment marker and no card classification
-- `ai-mcp-mcp-skill-over-mcp-async-operate-ache` (SK-0032) — sole subject is the NSFW-side system `ache` but the name carries no NSFW segment marker and no card classification
-- `ai-mcp-mcp-skill-over-mcp-async-operate-ardor` (SK-0033) — sole subject is the NSFW-side system `ardor` but the name carries no NSFW segment marker and no card classification
-- `ai-mcp-mcp-skill-over-mcp-async-operate-mesmer` (SK-0038) — sole subject is the NSFW-side system `mesmer` but the name carries no NSFW segment marker and no card classification
-- `ai-mcp-mcp-skill-over-mcp-async-operate-netorare` (SK-0039) — sole subject is the NSFW-side system `netorare` but the name carries no NSFW segment marker and no card classification
-- `bespoke-registry-operate` (SK-0060) — sole subject is the NSFW-side system `bespoke` but the name carries no NSFW segment marker and no card classification
-- `game-design-write-nsfw-dialogue` (SK-0365) — top segment is `game` but the name carries an `nsfw` segment — the records conflict
-- `game-engine-operate-torogao-editor` (SK-0375) — sole subject is the NSFW-side system `torogao` but the name carries no NSFW segment marker and no card classification
-- `game-mechanics-apply-adult-patterns` (SK-0390) — top segment is `game` but the name carries an `adult` segment — the records do not settle whether the content is NSFW-class
-- `game-mechanics-rebuild-nsfw-mechanics` (SK-0392) — top segment is `game` but the name carries an `nsfw` segment — the records conflict
+None. The eleven skills originally parked here were classified NSFW by Owner ruling on 2026-12-19; they are named in [`.out-of-scope/nsfw-skills.md`](.out-of-scope/nsfw-skills.md).

@@ -6,8 +6,8 @@
         "params": {
           "generatedFrom": {
             "date": "2026-12-21",
-            "generator": "gunsmith 0.14.0",
-            "sourceCommit": "7ac037c"
+            "generator": "gunsmith 0.15.0",
+            "sourceCommit": "78b8584"
           },
           "implementation": "rmcp",
           "interface": "mcp",
@@ -158,7 +158,7 @@
       ]
     },
     {
-      "description": "plugin_scaffold: Scaffold a working plugin skeleton for one target (claude-code | codex | opencode | phlow) in the target format read firsthand from the live primo surfaces, register it as a plugin record in the store, and run its eval leg; registry_verify: The registry-verify gate set over an export dir: snapshot presence, index format, per-record card agreement, snapshot/index/feed counts — drift classes named (GUN-REGV-*); zero drift passes; skill_access_bundles: Emit the surface-access bundles for every surface entitled to this twin's registry (Claude Code, Codex, OpenCode, OpenShell, phlow, GrokBot-Azoth, local models) into the export dir's bundles/, generated from the record store; skill_benchmark_record: Record one runner report (pilot or Tier-3 shape) for a skill: the Wilson half-width is recomputed in code from the report's per-arm counts (the report's own arithmetic is never trusted), the run is stored, and the benchmark state follows the full sufficiency bar (>=10 cases, >=1 negative, >=10 paired, Wilson half-width <= 0; skill_eval: Run the D4 evals structural checker over one recorded skill's tree and record the outcome into its record (dataset presence, case and negative counts, estate minimum, sufficiency structure); skill_export: The registry build: regenerate every active record's estate-skill-card/2 from the record store (cards exist only as generated here, D5), assemble the published directory forms, and emit the registry index (qompass-skill-index/2), the skills snapshot, and the llms; skill_ingest: Ingest a skill tree root into the skill-record store under a source key (hatch | primo-home), or the registry snapshot when `registry_snapshot` names it: creates or refreshes one record per skill, runs the eval leg, and refuses the other lane's content labels per skill, named, in code (Bloch lane law); skill_reconcile: The registry-of-record drift report: enumerate the three sources of record (hatch tree root, primo-home tree root, registry snapshot) and compare against the record store — in-source-not-in-store, in-store-not-in-source, SKILL; skill_sign: Sign one record's published directory form with the configured throwaway pilot chain (OpenSSF model-signing 1; skill_transition: Move one record along the lifecycle chain (recorded -> validated -> eval-recorded -> benchmark-recorded -> signed -> published) with the transition's prerequisite enforced in code; superseded and revoked are reachable from any state and require a reason; skill_validate: The validation pipeline for one recorded skill, in order: the Agent Skills format gate; card validation of the freshly generated estate-skill-card/2 against the Rust-side mirror of validate_card; skill_verify_signature: Verify one record's published directory form against the configured anchor chain with the pinned model_signing verify leg, and restamp the record's verified_date only from this run's result (plugin_scaffold, registry_verify, skill_access_bundles, skill_benchmark_record, skill_eval, skill_export, skill_ingest, skill_reconcile, skill_sign, skill_transition, skill_validate, skill_verify_signature).",
+      "description": "plugin_scaffold: Scaffold a working plugin skeleton for one target (plugin_scaffold, registry_verify, skill_access_bundles, skill_benchmark_record, skill_eval, skill_export, skill_ingest, skill_reconcile, skill_sign, skill_transition, skill_validate, skill_verify_signature).",
       "id": "gunsmith-surface",
       "name": "gunsmith surface",
       "tags": [
@@ -173,5 +173,5 @@
       "url": "/opt/gunsmith/bin/gunsmith"
     }
   ],
-  "version": "0.14.0"
+  "version": "0.15.0"
 }

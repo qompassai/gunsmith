@@ -6,14 +6,14 @@
         "agentCard": ".well-known/agent-card.json"
       },
       "ai.qompass/gunsmith/generated-from": {
-        "date": "2026-12-18",
-        "generator": "gunsmith 0.13.0",
-        "sourceCommit": "0cdf8f6"
+        "date": "2026-12-21",
+        "generator": "gunsmith 0.14.0",
+        "sourceCommit": "7ac037c"
       }
     }
   },
   "description": "The fleet skill/agent-card manager: censuses the /opt fleet, verifies each member agent card against its live tools/list, regenerates cards from the live surface, and censuses skills.",
   "name": "ai.qompass/gunsmith",
   "packages": [],
-  "version": "0.13.0"
+  "version": "0.14.0"
 }

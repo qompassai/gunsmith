@@ -13,7 +13,12 @@
 //! A server with several launch shapes (fathom: one binary,
 //! many `--profile` launches) declares them under
 //! `params.profiles`: one entry per launch, each with its own
-//! invocation args and the exact tool set that launch serves.
+//! invocation (args, and environment for an env-selected
+//! launch — meister: one binary whose profile is chosen by
+//! MEISTER_PROFILE) and the exact tool set that launch
+//! serves. A card whose bare launch is one of its
+//! env-selected profiles says so under
+//! `params.defaultProfile`.
 //! On such a card the declared surface is the union of the
 //! profile sets, `params.tools` mirrors that union, and
 //! verification enumerates every declared launch and diffs its
@@ -155,6 +160,17 @@ pub struct CardExtension {
 /// the card alone.
 #[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]
 pub struct ExtensionParams {
+    /// The launch profile the card's bare (top-level)
+    /// invocation serves, when the card names one — the
+    /// declaration that ties the bare launch to one of the
+    /// `profiles` (meister's card: the bare launch serves
+    /// `core`, whose own declaration is env-selected).
+    #[serde(
+        rename = "defaultProfile",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub default_profile: Option<String>,
     #[serde(
         rename = "generatedFrom",
         default,
@@ -196,6 +212,12 @@ pub struct Invocation {
     pub args: Option<Vec<String>>,
     #[serde(default)]
     pub command: String,
+    /// Environment variables the launch is made with, for
+    /// env-selected launches (a launch shape chosen by
+    /// environment, not by args). Absent on args-only
+    /// launches, whose cards serialize exactly as before.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub env: Option<BTreeMap<String, String>>,
     #[serde(
         rename = "protocolEra",
         default,
@@ -362,12 +384,17 @@ pub fn declared_tools(card: &AgentCard) -> BTreeSet<String> {
 }
 
 /// One launch profile a card declares under `params.profiles`:
-/// a name, the invocation args of that launch, and the exact
-/// tool set the launch serves.
+/// a name, the invocation args of that launch, the
+/// environment that launch is made with (empty for an
+/// args-only launch), and the exact tool set the launch
+/// serves. A launch is identified by its args and env
+/// together: two profiles may share args and differ only
+/// in env.
 #[derive(Debug, Clone, PartialEq)]
 pub struct ProfileDecl {
     pub name: String,
     pub args: Vec<String>,
+    pub env: BTreeMap<String, String>,
     pub tools: BTreeSet<String>,
 }
 
@@ -386,6 +413,7 @@ pub fn declared_profiles(card: &AgentCard) -> Vec<ProfileDecl> {
         out.push(ProfileDecl {
             name: name.clone(),
             args: entry.invocation.args.clone().unwrap_or_default(),
+            env: entry.invocation.env.clone().unwrap_or_default(),
             tools: entry
                 .tools
                 .clone()
@@ -593,7 +621,12 @@ pub fn verify(member: &Member, live: &LiveSurface) -> Vec<FieldDiff> {
 /// field law as a single-launch card ([`verify`], with the card
 /// projected onto the primary profile's declared set). Every
 /// other declared profile is set-diffed against its own launch.
-/// The card's explicit `params.tools` array, when present, must
+/// The primary's profile is the declared launch whose (args,
+/// env) the primary was fetched under — or, when no declared
+/// launch matches exactly, the launch `params.defaultProfile`
+/// names (the bare launch is that profile's launch, by the
+/// card's own declaration). The card's explicit
+/// `params.tools` array, when present, must
 /// equal the union of the profile sets, so the summary array
 /// and the per-launch declarations cannot drift apart.
 pub fn verify_profiles(
@@ -607,7 +640,11 @@ pub fn verify_profiles(
     };
     let primary_idx = profiles
         .iter()
-        .position(|(d, _)| d.args == primary.invoked_args);
+        .position(|(d, _)| d.args == primary.invoked_args && d.env == primary.invoked_env)
+        .or_else(|| {
+            let default = extension_params(card).and_then(|p| p.default_profile.as_deref())?;
+            profiles.iter().position(|(d, _)| d.name == default)
+        });
     if primary_idx.is_none() && !profiles.is_empty() {
         out.push(FieldDiff {
             field: "profiles (card invocation covered)".to_string(),
@@ -620,8 +657,21 @@ pub fn verify_profiles(
                     .join(", ")
             )),
             live: Some(format!(
-                "invocation args: {}",
-                primary.invoked_args.join(" ")
+                "invocation args: {}{}",
+                primary.invoked_args.join(" "),
+                if primary.invoked_env.is_empty() {
+                    String::new()
+                } else {
+                    format!(
+                        "; env: {}",
+                        primary
+                            .invoked_env
+                            .iter()
+                            .map(|(k, v)| format!("{k}={v}"))
+                            .collect::<Vec<_>>()
+                            .join(", ")
+                    )
+                }
             )),
             verdict: "disagree".to_string(),
         });
@@ -824,17 +874,29 @@ fn profile_description(
         .and_then(Value::as_str)
         .map(str::to_string)
         .unwrap_or_else(|| format!("{name} — fleet member (card regenerated by gunsmith)."));
+    let default_name = member
+        .card
+        .value
+        .as_ref()
+        .and_then(|c| extension_params(c))
+        .and_then(|p| p.default_profile.as_deref());
     let others: Vec<&str> = profiles
         .iter()
-        .filter(|p| p.args != live.invoked_args)
+        .filter(|p| {
+            (p.args != live.invoked_args || p.surface.invoked_env != live.invoked_env)
+                && Some(p.name.as_str()) != default_name
+        })
         .map(|p| p.name.as_str())
         .collect();
     format!(
         "{base} Serving is profile-scoped: the default launch serves {} tools; \
          the other declared launches ({}) serve their own profile surfaces; together \
          the declared profiles cover the complete {}-tool catalog. Every launch \
-         profile is declared under params.profiles with its own invocation and tool \
-         set; each skill below declares one profile group's tools.",
+         profile is declared under params.profiles with its own invocation (command, \
+         args, and environment where the launch is env-selected) and tool set; \
+         verification re-fetches every declared launch under its own invocation and \
+         diffs each declared set against that launch's live surface. Each skill \
+         below declares one profile group's tools.",
         live.tools.len(),
         others.join(", "),
         union.len(),
@@ -982,6 +1044,11 @@ pub fn build_card(
     let mut invocation = Invocation {
         args: Some(live.invoked_args.clone()),
         command: live.invoked_command.clone(),
+        env: if live.invoked_env.is_empty() {
+            None
+        } else {
+            Some(live.invoked_env.clone())
+        },
         protocol_era: Some(live.protocol_version.clone()),
         socket: None,
         transport: Some(live.transport.clone()),
@@ -993,6 +1060,7 @@ pub fn build_card(
         invocation.socket = Some(sock.clone());
     }
     let mut params = ExtensionParams {
+        default_profile: extension_params(&existing).and_then(|p| p.default_profile.clone()),
         generated_from: Some(GeneratedFrom {
             date: Some(date.to_string()),
             generator: Some(generator.to_string()),
@@ -1012,6 +1080,11 @@ pub fn build_card(
                         invocation: Invocation {
                             args: Some(p.args.clone()),
                             command: p.surface.invoked_command.clone(),
+                            env: if p.surface.invoked_env.is_empty() {
+                                None
+                            } else {
+                                Some(p.surface.invoked_env.clone())
+                            },
                             protocol_era: Some(p.surface.protocol_version.clone()),
                             socket: None,
                             transport: Some(p.surface.transport.clone()),
@@ -1207,6 +1280,7 @@ mod tests {
             transport: "stdio".to_string(),
             invoked_command: "/opt/fathom/bin/fathom".to_string(),
             invoked_args: args.iter().map(|s| s.to_string()).collect(),
+            invoked_env: BTreeMap::new(),
             socket_path: None,
             tools: tools
                 .iter()
@@ -1446,5 +1520,176 @@ mod tests {
         let desc = &card.description;
         assert!(desc.contains("complete 3-tool catalog"), "{desc}");
         assert!(!desc.contains("208"), "{desc}");
+    }
+
+    /// An env-selected card in gunsmith's model shape
+    /// (meister's launches, reduced): both profiles share
+    /// args and differ only in env; the bare launch is the
+    /// default profile.
+    fn env_card() -> AgentCard {
+        AgentCard::from_value(&json!({
+            "name": "Meister",
+            "version": "0.7.0",
+            "capabilities": {"extensions": [{"params": {
+                "registryName": "ai.qompass/meister",
+                "defaultProfile": "core",
+                "invocation": {"command": "/opt/meister/bin/meister", "args": [], "protocolEra": "2026-07-28", "transport": "stdio"},
+                "tools": ["alpha_one", "beta_one", "core_one"],
+                "profiles": [
+                    {"name": "core", "invocation": {"command": "/opt/meister/bin/meister", "args": [], "env": {"MEISTER_PROFILE": "core"}, "protocolEra": "2026-07-28", "transport": "stdio"}, "tools": ["core_one"]},
+                    {"name": "full", "invocation": {"command": "/opt/meister/bin/meister", "args": [], "env": {"MEISTER_PROFILE": "full"}, "protocolEra": "2026-07-28", "transport": "stdio"}, "tools": ["alpha_one", "beta_one", "core_one"]}
+                ]
+            }}]},
+            "skills": []
+        }))
+        .unwrap()
+    }
+
+    fn meister_member(card: AgentCard) -> Member {
+        let mut member = fixture_member(card);
+        member.name = "meister".to_string();
+        member.server_json = Some(json!({
+            "name": "ai.qompass/meister",
+            "version": "0.7.0",
+            "description": "Fixture server."
+        }));
+        member
+    }
+
+    fn meister_surface(env: &[(&str, &str)], tools: &[&str]) -> LiveSurface {
+        let mut surface = fixture_surface(&[], tools);
+        surface.server_name = "meister".to_string();
+        surface.server_version = "0.7.0".to_string();
+        surface.invoked_command = "/opt/meister/bin/meister".to_string();
+        surface.invoked_env = env
+            .iter()
+            .map(|(k, v)| (k.to_string(), v.to_string()))
+            .collect();
+        surface
+    }
+
+    #[test]
+    fn declared_profiles_reads_env() {
+        let decls = declared_profiles(&env_card());
+        assert_eq!(decls.len(), 2);
+        assert_eq!(
+            decls[0].env.get("MEISTER_PROFILE").map(String::as_str),
+            Some("core")
+        );
+        assert_eq!(
+            decls[1].env.get("MEISTER_PROFILE").map(String::as_str),
+            Some("full")
+        );
+        assert!(decls.iter().all(|d| d.args.is_empty()));
+        // Args-only declarations read as empty env.
+        let decls = declared_profiles(&profiled_card());
+        assert!(decls.iter().all(|d| d.env.is_empty()));
+    }
+
+    #[test]
+    fn verify_profiles_agrees_for_env_selected_profiles() {
+        let card = env_card();
+        let decls = declared_profiles(&card);
+        let member = meister_member(card);
+        // The primary is the bare launch (no env): no declared
+        // launch matches it exactly, and defaultProfile names
+        // the core launch as the bare launch's profile.
+        let primary = meister_surface(&[], &["core_one"]);
+        let full = meister_surface(
+            &[("MEISTER_PROFILE", "full")],
+            &["alpha_one", "beta_one", "core_one"],
+        );
+        let profiles = vec![
+            (decls[0].clone(), primary.clone()),
+            (decls[1].clone(), full),
+        ];
+        let diffs = verify_profiles(&member, &primary, &profiles);
+        assert!(agrees(&diffs), "{diffs:?}");
+        let sets = diffs
+            .iter()
+            .filter(|d| d.field.starts_with("tools (set)"))
+            .count();
+        assert_eq!(sets, 2, "{diffs:?}");
+    }
+
+    #[test]
+    fn verify_profiles_flags_env_profile_drift() {
+        let card = env_card();
+        let decls = declared_profiles(&card);
+        let member = meister_member(card);
+        let primary = meister_surface(&[], &["core_one"]);
+        // The full launch, fetched under its env, drops a
+        // declared tool: the diff lands on the full profile.
+        let full = meister_surface(&[("MEISTER_PROFILE", "full")], &["alpha_one", "core_one"]);
+        let profiles = vec![
+            (decls[0].clone(), primary.clone()),
+            (decls[1].clone(), full),
+        ];
+        let diffs = verify_profiles(&member, &primary, &profiles);
+        assert!(!agrees(&diffs));
+        assert!(
+            diffs
+                .iter()
+                .any(|d| d.field == "tool beta_one [profile full]" && d.verdict == "card-only")
+        );
+    }
+
+    #[test]
+    fn build_card_writes_profile_env() {
+        let member = meister_member(env_card());
+        let primary = meister_surface(&[], &["core_one"]);
+        let full = meister_surface(
+            &[("MEISTER_PROFILE", "full")],
+            &["alpha_one", "beta_one", "core_one"],
+        );
+        let profiles = vec![
+            ProfileSurface {
+                name: "core".to_string(),
+                args: vec![],
+                surface: primary.clone(),
+            },
+            ProfileSurface {
+                name: "full".to_string(),
+                args: vec![],
+                surface: full,
+            },
+        ];
+        let card = build_card(
+            &member,
+            &primary,
+            Some(&profiles),
+            "abc123",
+            "2026-12-21",
+            "gunsmith test",
+        );
+        let params = extension_params(&card).unwrap();
+        // defaultProfile is carried from the existing card.
+        assert_eq!(params.default_profile.as_deref(), Some("core"));
+        let profs = params.profiles.as_ref().unwrap();
+        assert_eq!(profs.len(), 2);
+        // The env-selected launch declares its env...
+        assert_eq!(
+            profs[1]
+                .invocation
+                .env
+                .as_ref()
+                .unwrap()
+                .get("MEISTER_PROFILE")
+                .map(String::as_str),
+            Some("full")
+        );
+        // ...and the profile whose surface was the bare launch
+        // (fetched with no env) declares none.
+        assert!(profs[0].invocation.env.is_none());
+        let value = card.to_value();
+        let params_json = &value["capabilities"]["extensions"][0]["params"];
+        assert!(params_json["invocation"].get("env").is_none());
+        let profiles_json = &params_json["profiles"];
+        assert!(profiles_json[0]["invocation"].get("env").is_none());
+        assert_eq!(
+            profiles_json[1]["invocation"]["env"]["MEISTER_PROFILE"],
+            "full"
+        );
+        assert_eq!(declared_tools(&card).len(), 3);
     }
 }

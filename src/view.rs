@@ -253,6 +253,7 @@ mod tests {
             transport: "stdio".to_string(),
             invoked_command: "empty".to_string(),
             invoked_args: vec![],
+            invoked_env: std::collections::BTreeMap::new(),
             socket_path: None,
             tools: vec![],
         };

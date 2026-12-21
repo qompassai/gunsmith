@@ -105,6 +105,18 @@ pub(crate) fn card_invocation(member: &Member) -> Option<(String, Vec<String>)> 
     Some((inv.command.clone(), inv.args.clone().unwrap_or_default()))
 }
 
+/// The environment a member's card declares for its
+/// top-level launch (empty for an args-only card).
+pub(crate) fn card_invocation_env(member: &Member) -> BTreeMap<String, String> {
+    let Some(card) = member.card.value.as_ref() else {
+        return BTreeMap::new();
+    };
+    card::extension_params(card)
+        .and_then(|p| p.invocation.as_ref())
+        .and_then(|i| i.env.clone())
+        .unwrap_or_default()
+}
+
 /// Resolve a card's invocation command to the binary that will
 /// actually be spawned. Cards are the wiring record, but two
 /// pre-/opt-era conventions survive in the fleet's cards and
@@ -181,7 +193,8 @@ pub(crate) fn fetch_live(member: &Member) -> Result<client::LiveSurface, Failure
         )
     })?;
     let command = resolve_invocation_command(member, &command);
-    client::fetch_stdio(&command, &args, CLIENT_TIMEOUT).map_err(|e| {
+    let env = card_invocation_env(member);
+    client::fetch_stdio_with_env(&command, &args, &env, CLIENT_TIMEOUT).map_err(|e| {
         Failure::domain(
             "GUN-LIVE-FAILED",
             format!("{}: {} ({})", member.name, e.message(), e.kind()),
@@ -191,8 +204,12 @@ pub(crate) fn fetch_live(member: &Member) -> Result<client::LiveSurface, Failure
 
 /// Fetch one declared launch profile's live surface: the
 /// card's command (resolved as for the primary launch) under
-/// the profile's own args.
-fn fetch_with_args(member: &Member, args: &[String]) -> Result<client::LiveSurface, Failure> {
+/// the profile's own invocation — its args and its env.
+fn fetch_with_launch(
+    member: &Member,
+    args: &[String],
+    env: &BTreeMap<String, String>,
+) -> Result<client::LiveSurface, Failure> {
     let (command, _) = card_invocation(member).ok_or_else(|| {
         Failure::domain(
             "GUN-NO-INVOCATION",
@@ -200,7 +217,7 @@ fn fetch_with_args(member: &Member, args: &[String]) -> Result<client::LiveSurfa
         )
     })?;
     let command = resolve_invocation_command(member, &command);
-    client::fetch_stdio(&command, args, CLIENT_TIMEOUT).map_err(|e| {
+    client::fetch_stdio_with_env(&command, args, env, CLIENT_TIMEOUT).map_err(|e| {
         Failure::domain(
             "GUN-LIVE-FAILED",
             format!("{}: {} ({})", member.name, e.message(), e.kind()),
@@ -211,9 +228,12 @@ fn fetch_with_args(member: &Member, args: &[String]) -> Result<client::LiveSurfa
 /// The verify diffs for a member whose primary surface has
 /// been fetched: the single-launch field law, or — when the
 /// card declares launch profiles and is not socket-activated —
-/// every declared launch fetched under its own args and
-/// diffed against its own declaration
-/// ([`card::verify_profiles`]).
+/// every declared launch fetched under its own invocation
+/// (args and env) and diffed against its own declaration
+/// ([`card::verify_profiles`]). The launch the card names
+/// as its default (`params.defaultProfile`) is the primary
+/// launch itself — the bare launch serves it — so it is
+/// judged against the primary surface, not re-fetched.
 pub(crate) fn verify_diffs_for(
     member: &Member,
     primary: &client::LiveSurface,
@@ -227,12 +247,20 @@ pub(crate) fn verify_diffs_for(
     if decls.is_empty() || card_socket(member).is_some() {
         return Ok(card::verify(member, primary));
     }
+    let default_profile = member
+        .card
+        .value
+        .as_ref()
+        .and_then(|c| card::extension_params(c))
+        .and_then(|p| p.default_profile.clone());
     let mut surfaces = Vec::new();
     for d in &decls {
-        let live = if d.args == primary.invoked_args {
+        let live = if (d.args == primary.invoked_args && d.env == primary.invoked_env)
+            || default_profile.as_deref() == Some(d.name.as_str())
+        {
             primary.clone()
         } else {
-            fetch_with_args(member, &d.args)?
+            fetch_with_launch(member, &d.args, &d.env)?
         };
         surfaces.push((d.clone(), live));
     }
@@ -490,7 +518,7 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
     // profiled regeneration), else re-derived from the card's
     // existing declarations — the card carries its launches
     // forward, and each is re-fetched live here.
-    let mut specs: Vec<(String, Vec<String>)> = Vec::new();
+    let mut specs: Vec<(String, Vec<String>, BTreeMap<String, String>)> = Vec::new();
     if let Some(list) = args.get("profiles").and_then(Value::as_array) {
         for entry in list {
             let (Some(pname), Some(pargs)) = (
@@ -499,6 +527,15 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
             ) else {
                 continue;
             };
+            let penv: BTreeMap<String, String> = entry
+                .get("env")
+                .and_then(Value::as_object)
+                .map(|obj| {
+                    obj.iter()
+                        .filter_map(|(k, v)| v.as_str().map(|s| (k.clone(), s.to_string())))
+                        .collect()
+                })
+                .unwrap_or_default();
             specs.push((
                 pname.to_string(),
                 pargs
@@ -506,6 +543,7 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
                     .filter_map(Value::as_str)
                     .map(str::to_string)
                     .collect(),
+                penv,
             ));
         }
     }
@@ -514,23 +552,46 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
     {
         specs = card::declared_profiles(card)
             .into_iter()
-            .map(|d| (d.name, d.args))
+            .map(|d| (d.name, d.args, d.env))
             .collect();
     }
     let profile_surfaces: Option<Vec<card::ProfileSurface>> = if specs.is_empty() {
         None
     } else {
         // The card's own invocation is always one of the
-        // declared launches.
-        if !specs.iter().any(|(_, a)| *a == live.invoked_args) {
-            specs.insert(0, ("default".to_string(), live.invoked_args.clone()));
+        // declared launches: either a spec matches the live
+        // launch's (args, env) exactly, or the card's
+        // declared defaultProfile names the spec the bare
+        // launch serves (an env-selected default declares
+        // its env on the profile, not on the top-level
+        // invocation).
+        let default_covers = member
+            .card
+            .value
+            .as_ref()
+            .and_then(|c| card::extension_params(c))
+            .and_then(|p| p.default_profile.as_deref())
+            .is_some_and(|d| specs.iter().any(|(n, _, _)| n == d));
+        if !default_covers
+            && !specs
+                .iter()
+                .any(|(_, a, e)| *a == live.invoked_args && *e == live.invoked_env)
+        {
+            specs.insert(
+                0,
+                (
+                    "default".to_string(),
+                    live.invoked_args.clone(),
+                    live.invoked_env.clone(),
+                ),
+            );
         }
         let mut surfaces = Vec::new();
-        for (pname, pargs) in &specs {
-            let surface = if *pargs == live.invoked_args {
+        for (pname, pargs, penv) in &specs {
+            let surface = if *pargs == live.invoked_args && *penv == live.invoked_env {
                 live.clone()
             } else {
-                fetch_with_args(&member, pargs)?
+                fetch_with_launch(&member, pargs, penv)?
             };
             surfaces.push(card::ProfileSurface {
                 name: pname.clone(),

@@ -203,7 +203,7 @@ fn cli(cfg: Config, cmd: &str, args: &[String]) -> ExitCode {
             Some(member) => {
                 let mut payload = serde_json::json!({"member": member});
                 // Optional `--profiles <file.json>`: a JSON array
-                // of {"name", "args"} launch profiles, for a
+                // of {"name", "args", "env"?} launch profiles, for a
                 // member's first profiled regeneration (after
                 // that, the card carries its profiles forward).
                 let mut j = 1;

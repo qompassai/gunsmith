@@ -28,6 +28,7 @@ fn surface(name: &str, args: &[&str], tools: &[&str]) -> LiveSurface {
         transport: "stdio".to_string(),
         invoked_command: format!("/opt/{name}/bin/{name}"),
         invoked_args: args.iter().map(|s| s.to_string()).collect(),
+        invoked_env: std::collections::BTreeMap::new(),
         socket_path: None,
         tools: tools
             .iter()

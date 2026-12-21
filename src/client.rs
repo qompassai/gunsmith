@@ -18,6 +18,7 @@
 //! (mesmer's socket-activated shape). Every read is bounded by
 //! a timeout; failures are classified, never swallowed.
 
+use std::collections::BTreeMap;
 use std::io::{BufRead, BufReader, Write};
 use std::process::{Child, Command, Stdio};
 use std::sync::mpsc;
@@ -50,6 +51,10 @@ pub struct LiveSurface {
     pub transport: String,
     pub invoked_command: String,
     pub invoked_args: Vec<String>,
+    /// The environment the launch was fetched under (empty
+    /// for an args-only launch). Two launches of one member
+    /// may differ only here — env-selected profiles.
+    pub invoked_env: BTreeMap<String, String>,
     pub socket_path: Option<String>,
     pub tools: Vec<ToolSurface>,
 }
@@ -181,8 +186,25 @@ fn meta() -> Value {
 
 /// Fetch a member's live surface over a spawned stdio child.
 pub fn fetch_stdio(command: &str, args: &[String], timeout: Duration) -> ClientResult<LiveSurface> {
+    fetch_stdio_with_env(command, args, &BTreeMap::new(), timeout)
+}
+
+/// Fetch a member's live surface over a spawned stdio child
+/// launched with extra environment variables — the launch
+/// spec of an env-selected profile (a member whose launch
+/// shapes are chosen by environment, not by args). The
+/// surface records the env it was fetched under
+/// (`invoked_env`), so two launches that differ only in
+/// env are told apart by their surfaces.
+pub fn fetch_stdio_with_env(
+    command: &str,
+    args: &[String],
+    env: &BTreeMap<String, String>,
+    timeout: Duration,
+) -> ClientResult<LiveSurface> {
     let mut child = Command::new(command)
         .args(args)
+        .envs(env.iter())
         .stdin(Stdio::piped())
         .stdout(Stdio::piped())
         .stderr(Stdio::null())
@@ -208,6 +230,7 @@ pub fn fetch_stdio(command: &str, args: &[String], timeout: Duration) -> ClientR
     surface.transport = "stdio".to_string();
     surface.invoked_command = command.to_string();
     surface.invoked_args = args.to_vec();
+    surface.invoked_env = env.clone();
     Ok(surface)
 }
 
@@ -386,6 +409,7 @@ fn run_session(ch: &mut Channel) -> ClientResult<LiveSurface> {
         transport: String::new(),
         invoked_command: String::new(),
         invoked_args: Vec::new(),
+        invoked_env: BTreeMap::new(),
         socket_path: None,
         tools,
     })

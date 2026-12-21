@@ -211,7 +211,7 @@
   "defaultOutputModes": [
     "application/json"
   ],
-  "description": "Fixture server. Serving is profile-scoped: the default launch serves 1 tools; the other declared launches (extra) serve their own profile surfaces; together the declared profiles cover the complete 3-tool catalog. Every launch profile is declared under params.profiles with its own invocation and tool set; each skill below declares one profile group's tools.",
+  "description": "Fixture server. Serving is profile-scoped: the default launch serves 1 tools; the other declared launches (extra) serve their own profile surfaces; together the declared profiles cover the complete 3-tool catalog. Every launch profile is declared under params.profiles with its own invocation (command, args, and environment where the launch is env-selected) and tool set; verification re-fetches every declared launch under its own invocation and diffs each declared set against that launch's live surface. Each skill below declares one profile group's tools.",
   "name": "Fathom",
   "skills": [
     {

@@ -56,6 +56,7 @@ fn member(name: &str, card: Option<AgentCard>, server_json: Option<Value>) -> Me
             reasons: vec![],
             value: card,
             interface: Some("mcp".to_string()),
+            declared_interface: Some("mcp".to_string()),
         },
         server_json,
         server_json_path: None,

@@ -4,7 +4,10 @@
 //! (surfaced as `-32602` by the server face).
 
 use std::collections::BTreeMap;
+use std::io::{BufRead, BufReader, Read, Write};
 use std::path::{Path, PathBuf};
+use std::process::{Command, Stdio};
+use std::sync::mpsc;
 use std::time::Duration;
 
 use serde_json::{Value, json};
@@ -291,6 +294,7 @@ pub(crate) fn member_json(m: &Member) -> Value {
             "state": m.card.state,
             "reasons": m.card.reasons,
             "interface": m.card.interface,
+            "declared_interface": m.card.declared_interface,
             "version": m.card.value.as_ref().and_then(|c| c.version_opt()),
             "declared_tools": m.card.value.as_ref().map(|c| card::declared_tools(c).len()),
         },
@@ -370,6 +374,9 @@ pub fn card_verify(cfg: &Config, args: &Value) -> OpResult {
     if interface == "cli" {
         return Ok(cli_surface_report(&member));
     }
+    if member.card.declared_interface.as_deref() == Some("lsp") {
+        return Ok(lsp_surface_report(&member));
+    }
     let (diffs, live) = verify_diffs(&member)?;
     let agree = card::agrees(&diffs);
     let mut out = json!({
@@ -436,6 +443,297 @@ pub(crate) fn cli_surface_report(member: &Member) -> Value {
     })
 }
 
+/// The largest LSP frame the probe will read — the same cap
+/// beckett's own reader applies; a peer declaring more is
+/// refused by name rather than allocated for.
+const LSP_MAX_FRAME: usize = 16 * 1024 * 1024;
+
+/// Write one LSP frame: a `Content-Length` header block, a
+/// blank line, then the JSON body (LSP base protocol).
+fn lsp_write_frame(w: &mut impl Write, msg: &Value) -> std::io::Result<()> {
+    let body = serde_json::to_vec(msg)?;
+    write!(w, "Content-Length: {}\r\n\r\n", body.len())?;
+    w.write_all(&body)?;
+    w.flush()
+}
+
+/// Read one LSP frame. Ok(None) at a clean EOF before the
+/// first header line; a header block without Content-Length,
+/// an oversized declared length, and a non-JSON body are
+/// named InvalidData errors.
+fn lsp_read_frame(r: &mut impl BufRead) -> std::io::Result<Option<Value>> {
+    let mut content_length: Option<usize> = None;
+    loop {
+        let mut line = String::new();
+        let n = r.read_line(&mut line)?;
+        if n == 0 {
+            return Ok(None);
+        }
+        let line = line.trim_end();
+        if line.is_empty() {
+            break;
+        }
+        if let Some((name, value)) = line.split_once(':')
+            && name.eq_ignore_ascii_case("Content-Length")
+        {
+            content_length = value.trim().parse().ok();
+        }
+    }
+    let Some(len) = content_length else {
+        return Err(std::io::Error::new(
+            std::io::ErrorKind::InvalidData,
+            "LSP frame header carries no Content-Length",
+        ));
+    };
+    if len > LSP_MAX_FRAME {
+        return Err(std::io::Error::new(
+            std::io::ErrorKind::InvalidData,
+            format!("LSP frame length {len} exceeds the {LSP_MAX_FRAME}-byte cap"),
+        ));
+    }
+    let mut buf = vec![0u8; len];
+    r.read_exact(&mut buf)?;
+    serde_json::from_slice(&buf)
+        .map(Some)
+        .map_err(|e| std::io::Error::new(std::io::ErrorKind::InvalidData, e))
+}
+
+/// Pump frames from a reader into a channel until EOF (the
+/// channel simply closes) or a framing error (sent as one
+/// final Err item). Runs on its own thread so the session
+/// side can wait with deadlines.
+fn lsp_spawn_reader<R: Read + Send + 'static>(read: R) -> mpsc::Receiver<Result<Value, String>> {
+    let (tx, rx) = mpsc::channel();
+    std::thread::spawn(move || {
+        let mut reader = BufReader::new(read);
+        loop {
+            match lsp_read_frame(&mut reader) {
+                Ok(Some(frame)) => {
+                    if tx.send(Ok(frame)).is_err() {
+                        return;
+                    }
+                }
+                Ok(None) => return,
+                Err(e) => {
+                    let _ = tx.send(Err(e.to_string()));
+                    return;
+                }
+            }
+        }
+    });
+    rx
+}
+
+/// What a completed LSP handshake established about the peer.
+#[derive(Debug)]
+struct LspSessionOutcome {
+    server_name: Option<String>,
+    server_version: Option<String>,
+    capabilities: Vec<String>,
+    shutdown_answered: bool,
+}
+
+/// Wait for the response carrying `id`, skipping notifications
+/// and other responses, until `timeout` lapses.
+fn lsp_wait_response(
+    rx: &mpsc::Receiver<Result<Value, String>>,
+    id: i64,
+    timeout: Duration,
+) -> Result<Value, String> {
+    let deadline = std::time::Instant::now() + timeout;
+    loop {
+        let remaining = deadline.saturating_duration_since(std::time::Instant::now());
+        if remaining.is_zero() {
+            return Err(format!("no response to id {id} within {timeout:?}"));
+        }
+        match rx.recv_timeout(remaining) {
+            Ok(Ok(frame)) => {
+                if frame.get("id").and_then(Value::as_i64) == Some(id) {
+                    if let Some(err) = frame.get("error") {
+                        return Err(format!("peer answered id {id} with an error: {err}"));
+                    }
+                    return Ok(frame);
+                }
+            }
+            Ok(Err(e)) => return Err(format!("framing error: {e}")),
+            Err(mpsc::RecvTimeoutError::Timeout) => {
+                return Err(format!("no response to id {id} within {timeout:?}"));
+            }
+            Err(mpsc::RecvTimeoutError::Disconnected) => {
+                return Err("peer closed its output before answering".to_string());
+            }
+        }
+    }
+}
+
+/// Drive one LSP session over a framed channel pair:
+/// initialize (id 1) → shutdown (id 2) → exit. A shutdown the
+/// peer never answers is recorded in the outcome, not fatal —
+/// the initialize result is the surface proof; reaping the
+/// process is the caller's business.
+fn lsp_session(
+    rx: &mpsc::Receiver<Result<Value, String>>,
+    tx: &mut impl Write,
+    initialize_timeout: Duration,
+    shutdown_timeout: Duration,
+) -> Result<LspSessionOutcome, String> {
+    lsp_write_frame(
+        tx,
+        &json!({
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "initialize",
+            "params": {
+                "processId": null,
+                "rootUri": null,
+                "capabilities": {},
+                "clientInfo": {"name": "gunsmith", "version": env!("CARGO_PKG_VERSION")},
+            },
+        }),
+    )
+    .map_err(|e| format!("writing initialize: {e}"))?;
+    let response = lsp_wait_response(rx, 1, initialize_timeout)?;
+    let result = response.get("result").cloned().unwrap_or(Value::Null);
+    let server_info = result.get("serverInfo");
+    let server_name = server_info
+        .and_then(|si| si.get("name"))
+        .and_then(Value::as_str)
+        .map(str::to_string);
+    let server_version = server_info
+        .and_then(|si| si.get("version"))
+        .and_then(Value::as_str)
+        .map(str::to_string);
+    let mut capabilities: Vec<String> = result
+        .get("capabilities")
+        .and_then(Value::as_object)
+        .map(|o| o.keys().cloned().collect())
+        .unwrap_or_default();
+    capabilities.sort();
+    lsp_write_frame(
+        tx,
+        &json!({"jsonrpc": "2.0", "id": 2, "method": "shutdown", "params": null}),
+    )
+    .map_err(|e| format!("writing shutdown: {e}"))?;
+    let shutdown_answered = lsp_wait_response(rx, 2, shutdown_timeout).is_ok();
+    let _ = lsp_write_frame(tx, &json!({"jsonrpc": "2.0", "method": "exit"}));
+    Ok(LspSessionOutcome {
+        server_name,
+        server_version,
+        capabilities,
+        shutdown_answered,
+    })
+}
+
+/// LSP members are spoken to as language servers, never as
+/// MCP servers: their surface is the framed initialize result
+/// (serverInfo + capabilities), checked against the card's
+/// identity. Every wait is bounded and the child is reaped —
+/// an unresponsive LSP member reads `unverifiable` with the
+/// reason, never a hang. (The failure this cures: beckett,
+/// whose card declares interface `lsp` over a stdio transport;
+/// the MCP probe's newline-delimited initialize left it
+/// waiting for a header block and card_verify could only time
+/// out — 2026-12-21 stale-card sweep.)
+pub(crate) fn lsp_surface_report(member: &Member) -> Value {
+    let Some((command, args)) = card_invocation(member) else {
+        return json!({
+            "member": member.name,
+            "verdict": "unverifiable",
+            "reason": "LSP card carries no invocation command",
+        });
+    };
+    let command = resolve_invocation_command(member, &command);
+    // The command may be an interpreter + script ("python3 /x.py").
+    let parts: Vec<&str> = command.split_whitespace().collect();
+    let (program, mut argv): (&str, Vec<String>) = if parts.len() > 1 {
+        (
+            parts[0],
+            parts[1..].iter().map(|s| (*s).to_string()).collect(),
+        )
+    } else {
+        (parts[0], Vec::new())
+    };
+    argv.extend(args.iter().cloned());
+    let env = card_invocation_env(member);
+    let spawned = Command::new(program)
+        .args(&argv)
+        .envs(&env)
+        .stdin(Stdio::piped())
+        .stdout(Stdio::piped())
+        .stderr(Stdio::null())
+        .spawn();
+    let mut child = match spawned {
+        Ok(c) => c,
+        Err(e) => {
+            return json!({
+                "member": member.name,
+                "verdict": "unverifiable",
+                "reason": format!("spawn: {e}"),
+            });
+        }
+    };
+    let mut stdin = child.stdin.take().expect("stdin was piped");
+    let stdout = child.stdout.take().expect("stdout was piped");
+    let rx = lsp_spawn_reader(stdout);
+    let session = lsp_session(&rx, &mut stdin, CLIENT_TIMEOUT, Duration::from_secs(5));
+    // Close our end so a peer waiting on input can exit, then
+    // reap with a bound: kill is the last resort, only ever
+    // the child this probe itself spawned.
+    drop(stdin);
+    let deadline = std::time::Instant::now() + Duration::from_secs(5);
+    let exit_status = loop {
+        match child.try_wait() {
+            Ok(Some(status)) => break Some(status),
+            Ok(None) => {
+                if std::time::Instant::now() >= deadline {
+                    let _ = child.kill();
+                    let _ = child.wait();
+                    break None;
+                }
+                std::thread::sleep(Duration::from_millis(50));
+            }
+            Err(_) => break None,
+        }
+    };
+    let card_version = member.card.value.as_ref().and_then(|c| c.version_opt());
+    match session {
+        Ok(outcome) => json!({
+            "member": member.name,
+            "verdict": "lsp-surface",
+            "interface": "lsp",
+            "command": command,
+            "card_version": card_version,
+            "live": {
+                "server_name": outcome.server_name,
+                "server_version": outcome.server_version,
+                "capabilities": outcome.capabilities,
+            },
+            "identity": {
+                "server_name_matches_member":
+                    outcome.server_name.as_deref() == Some(member.name.as_str()),
+                "server_version_matches_card":
+                    outcome.server_version.as_deref() == card_version,
+            },
+            "probes": [
+                {"step": "initialize", "result": "answered"},
+                {"step": "shutdown", "result": if outcome.shutdown_answered { "answered" } else { "unanswered" }},
+                {"step": "exit", "result": exit_status.map(|s| s.to_string())},
+            ],
+        }),
+        Err(reason) => json!({
+            "member": member.name,
+            "verdict": "unverifiable",
+            "interface": "lsp",
+            "command": command,
+            "card_version": card_version,
+            "reason": reason,
+            "probes": [
+                {"step": "initialize", "result": "failed"},
+            ],
+        }),
+    }
+}
+
 fn run_bounded(program: &str, fixed: &[&str], flag: &str, timeout: Duration) -> Value {
     let spawned = std::process::Command::new(program)
         .args(fixed)
@@ -497,6 +795,14 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
             "GUN-CLI",
             format!(
                 "{name} is a CLI member; its card is authored against its CLI binding, not regenerated from a live MCP surface"
+            ),
+        ));
+    }
+    if member.card.declared_interface.as_deref() == Some("lsp") {
+        return Err(Failure::domain(
+            "GUN-LSP",
+            format!(
+                "{name} is an LSP member; its card is authored against its language-server surface, not regenerated from a live MCP surface"
             ),
         ));
     }
@@ -1060,6 +1366,12 @@ pub fn surface_index(cfg: &Config, args: &Value) -> OpResult {
             format!("{name} is a CLI member; it serves no MCP tool surface to index"),
         ));
     }
+    if member.card.declared_interface.as_deref() == Some("lsp") {
+        return Err(Failure::domain(
+            "GUN-LSP",
+            format!("{name} is an LSP member; it serves no MCP tool surface to index"),
+        ));
+    }
     let live = fetch_live(&member)?;
     let mut view = crate::view::member_view(&live);
     view["member"] = json!(name);
@@ -1084,6 +1396,12 @@ pub fn surface_fetch(cfg: &Config, args: &Value) -> OpResult {
         return Err(Failure::domain(
             "GUN-CLI",
             format!("{name} is a CLI member; it serves no MCP tool surface to fetch from"),
+        ));
+    }
+    if member.card.declared_interface.as_deref() == Some("lsp") {
+        return Err(Failure::domain(
+            "GUN-LSP",
+            format!("{name} is an LSP member; it serves no MCP tool surface to fetch from"),
         ));
     }
     let live = fetch_live(&member)?;
@@ -1181,6 +1499,7 @@ mod tests {
                 reasons: Vec::new(),
                 value: None,
                 interface: Some("stdio".to_string()),
+                declared_interface: None,
             },
             server_json: None,
             server_json_path: None,
@@ -1533,6 +1852,159 @@ mod xdg_conformance_tests {
     fn clean_probe_with_block_is_conformant() {
         let declared = json!({"spec": "xdg-resolve/1"});
         assert_eq!(xdg_verdict(Some(&declared), &[], &[]), "conformant");
+    }
+
+    // ---- LSP surface (beckett cure, 2026-12-21) ----
+
+    #[test]
+    fn lsp_frame_round_trip() {
+        let mut buf: Vec<u8> = Vec::new();
+        let a = json!({"jsonrpc": "2.0", "id": 1, "method": "initialize"});
+        let b = json!({"jsonrpc": "2.0", "method": "exit"});
+        lsp_write_frame(&mut buf, &a).unwrap();
+        lsp_write_frame(&mut buf, &b).unwrap();
+        let mut reader = BufReader::new(std::io::Cursor::new(buf));
+        assert_eq!(lsp_read_frame(&mut reader).unwrap(), Some(a));
+        assert_eq!(lsp_read_frame(&mut reader).unwrap(), Some(b));
+        assert_eq!(lsp_read_frame(&mut reader).unwrap(), None);
+    }
+
+    #[test]
+    fn lsp_frame_tolerates_extra_headers() {
+        let body = "{\"jsonrpc\":\"2.0\",\"id\":7,\"result\":null}";
+        let raw = format!(
+            "Content-Type: application/vscode-jsonrpc; charset=utf-8\r\nContent-Length: {}\r\n\r\n{}",
+            body.len(),
+            body
+        );
+        let mut reader = BufReader::new(std::io::Cursor::new(raw.into_bytes()));
+        let frame = lsp_read_frame(&mut reader).unwrap().unwrap();
+        assert_eq!(frame["id"], json!(7));
+    }
+
+    #[test]
+    fn lsp_frame_without_content_length_is_named() {
+        let raw = b"Content-Type: text/plain\r\n\r\n{}".to_vec();
+        let mut reader = BufReader::new(std::io::Cursor::new(raw));
+        let err = lsp_read_frame(&mut reader).unwrap_err();
+        assert!(err.to_string().contains("no Content-Length"), "{err}");
+    }
+
+    #[test]
+    fn lsp_frame_oversized_length_refused_before_body() {
+        let raw = format!("Content-Length: {}\r\n\r\n", LSP_MAX_FRAME + 1).into_bytes();
+        let mut reader = BufReader::new(std::io::Cursor::new(raw));
+        let err = lsp_read_frame(&mut reader).unwrap_err();
+        assert!(err.to_string().contains("exceeds"), "{err}");
+    }
+
+    /// A scripted fake language server on one end of a unix
+    /// stream pair: answers initialize with a fixed serverInfo
+    /// (plus one notification the session must skip), answers
+    /// shutdown, consumes exit, then ends.
+    fn fake_lsp_server(stream: std::os::unix::net::UnixStream) {
+        let mut reader = BufReader::new(stream.try_clone().unwrap());
+        let mut writer = stream;
+        let init = lsp_read_frame(&mut reader).unwrap().unwrap();
+        assert_eq!(init["method"], json!("initialize"));
+        lsp_write_frame(
+            &mut writer,
+            &json!({
+                "jsonrpc": "2.0",
+                "id": 1,
+                "result": {
+                    "capabilities": {"hoverProvider": true, "textDocumentSync": 1},
+                    "serverInfo": {"name": "fake-ls", "version": "1.2.3"},
+                },
+            }),
+        )
+        .unwrap();
+        lsp_write_frame(
+            &mut writer,
+            &json!({"jsonrpc": "2.0", "method": "window/logMessage",
+                    "params": {"type": 3, "message": "ready"}}),
+        )
+        .unwrap();
+        let shutdown = lsp_read_frame(&mut reader).unwrap().unwrap();
+        assert_eq!(shutdown["method"], json!("shutdown"));
+        lsp_write_frame(
+            &mut writer,
+            &json!({"jsonrpc": "2.0", "id": 2, "result": null}),
+        )
+        .unwrap();
+        let exit = lsp_read_frame(&mut reader).unwrap().unwrap();
+        assert_eq!(exit["method"], json!("exit"));
+    }
+
+    #[test]
+    fn lsp_session_handshake_reads_server_info() {
+        let (client, server) = std::os::unix::net::UnixStream::pair().unwrap();
+        let server_thread = std::thread::spawn(move || fake_lsp_server(server));
+        let rx = lsp_spawn_reader(client.try_clone().unwrap());
+        let mut tx = client;
+        let outcome =
+            lsp_session(&rx, &mut tx, Duration::from_secs(5), Duration::from_secs(5)).unwrap();
+        assert_eq!(outcome.server_name.as_deref(), Some("fake-ls"));
+        assert_eq!(outcome.server_version.as_deref(), Some("1.2.3"));
+        assert_eq!(
+            outcome.capabilities,
+            vec!["hoverProvider".to_string(), "textDocumentSync".to_string()]
+        );
+        assert!(outcome.shutdown_answered);
+        server_thread.join().unwrap();
+    }
+
+    #[test]
+    fn lsp_session_silent_peer_times_out_bounded() {
+        let (client, server) = std::os::unix::net::UnixStream::pair().unwrap();
+        // The peer reads the initialize frame and never answers.
+        let server_thread = std::thread::spawn(move || {
+            let mut reader = BufReader::new(server.try_clone().unwrap());
+            let _init = lsp_read_frame(&mut reader).unwrap();
+            // Hold the stream open until the client goes away.
+            let _ = lsp_read_frame(&mut reader);
+        });
+        let rx = lsp_spawn_reader(client.try_clone().unwrap());
+        let mut tx = client.try_clone().unwrap();
+        let started = std::time::Instant::now();
+        let err = lsp_session(
+            &rx,
+            &mut tx,
+            Duration::from_millis(300),
+            Duration::from_millis(50),
+        )
+        .unwrap_err();
+        assert!(err.contains("no response"), "{err}");
+        assert!(started.elapsed() < Duration::from_secs(5));
+        client.shutdown(std::net::Shutdown::Both).unwrap();
+        server_thread.join().unwrap();
+    }
+
+    #[test]
+    fn lsp_session_garbage_peer_is_named_error() {
+        let (client, mut server) = std::os::unix::net::UnixStream::pair().unwrap();
+        let server_thread = std::thread::spawn(move || {
+            server
+                .write_all(b"this is not an LSP frame\r\n\r\n")
+                .unwrap();
+            // Hold the socket open until the client goes away,
+            // so the client's initialize write cannot race the
+            // close and mask the framing error with a broken pipe.
+            let mut reader = BufReader::new(server.try_clone().unwrap());
+            let _ = lsp_read_frame(&mut reader);
+        });
+        let rx = lsp_spawn_reader(client.try_clone().unwrap());
+        let mut tx = client.try_clone().unwrap();
+        let err = lsp_session(
+            &rx,
+            &mut tx,
+            Duration::from_secs(5),
+            Duration::from_millis(50),
+        )
+        .unwrap_err();
+        assert!(err.contains("Content-Length"), "{err}");
+        client.shutdown(std::net::Shutdown::Both).unwrap();
+        server_thread.join().unwrap();
     }
 }
 // ------------------------------------------------------------------

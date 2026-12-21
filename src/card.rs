@@ -1258,6 +1258,7 @@ mod tests {
                 reasons: vec![],
                 value: Some(card),
                 interface: Some("mcp".to_string()),
+                declared_interface: Some("mcp".to_string()),
             },
             server_json: Some(json!({
                 "name": "ai.qompass/fathom",

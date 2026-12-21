@@ -198,6 +198,12 @@ fn member_entry(
             "message": "CLI member; it serves no MCP tool surface to index",
         });
         ops::cli_surface_report(member)
+    } else if member.card.declared_interface.as_deref() == Some("lsp") {
+        surface_error = json!({
+            "code": "GUN-LSP",
+            "message": "LSP member; it serves no MCP tool surface to index",
+        });
+        ops::lsp_surface_report(member)
     } else {
         match ops::fetch_live(member) {
             Ok(live) => {

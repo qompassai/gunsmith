@@ -66,6 +66,14 @@ pub struct CardFacts {
     pub value: Option<crate::card::AgentCard>,
     /// stdio | cli | socket-activated | … (from the card)
     pub interface: Option<String>,
+    /// The interface class the card's extension params declare
+    /// (`params.interface`: mcp | cli | lsp | …), when the card
+    /// names one. Distinct from `interface` above, which is the
+    /// launch transport of record: an LSP member's transport is
+    /// stdio, but probing it with MCP stdio framing deadlocks —
+    /// the server waits for an LSP header block, the probe waits
+    /// for a response (beckett, 2026-12-21 stale-card sweep).
+    pub declared_interface: Option<String>,
 }
 
 #[derive(Debug, Clone)]
@@ -304,6 +312,7 @@ fn card_facts(
             reasons: vec!["no specs/agent-card.json".to_string()],
             value: None,
             interface: None,
+            declared_interface: None,
         };
     }
     let raw = match read_json(&path) {
@@ -315,6 +324,7 @@ fn card_facts(
                 reasons: vec![e],
                 value: None,
                 interface: None,
+                declared_interface: None,
             };
         }
     };
@@ -330,6 +340,7 @@ fn card_facts(
                 reasons: vec![format!("card does not fit the typed card model: {e}")],
                 value: None,
                 interface: None,
+                declared_interface: None,
             };
         }
     };
@@ -387,12 +398,16 @@ fn card_facts(
         state = "stale-suspect";
         reasons.push("card is older than the newest binary in bin/".to_string());
     }
+    let declared_interface = params
+        .and_then(|p| p.interface.clone())
+        .filter(|s| !s.is_empty());
     CardFacts {
         path: Some(path),
         state: state.to_string(),
         reasons,
         value: Some(value),
         interface,
+        declared_interface,
     }
 }
 

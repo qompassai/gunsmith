@@ -147,8 +147,8 @@ fn output_schema_for(name: &str) -> Option<serde_json::Map<String, Value>> {
     }
 }
 
-/// `card_verify` returns one of three branch shapes (live diff,
-/// CLI surface, unverifiable): the schema fixes the stable core
+/// `card_verify` returns one of four branch shapes (live diff,
+/// CLI surface, LSP surface, unverifiable): the schema fixes the stable core
 /// (`member` + `verdict` are always present), types the fields
 /// each branch emits, and stays open where the branches diverge.
 fn card_verify_output_schema() -> serde_json::Map<String, Value> {
@@ -158,7 +158,7 @@ fn card_verify_output_schema() -> serde_json::Map<String, Value> {
         "properties".to_string(),
         json!({
             "member": {"type": "string"},
-            "verdict": {"type": "string", "enum": ["agree", "cli-surface", "disagree", "unverifiable"]},
+            "verdict": {"type": "string", "enum": ["agree", "cli-surface", "lsp-surface", "disagree", "unverifiable"]},
             "reason": {"type": "string"},
             "card_reasons": {"type": "array", "items": {"type": "string"}},
             "interface": {"type": "string"},

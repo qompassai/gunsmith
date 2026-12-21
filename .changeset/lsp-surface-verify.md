@@ -1,0 +1,5 @@
+---
+"gunsmith": minor
+---
+
+LSP-surface verification: a member whose card declares interface `lsp` in its extension params (beckett, the fleet's GDScript language server) is now verified in its own protocol instead of being probed as an MCP server. The card model carries the declared interface (`params.interface`) as its own fact, distinct from the launch transport — beckett's transport is stdio, and MCP's newline-delimited initialize left its LSP header reader waiting forever, so `card_verify beckett` could only time out (2026-12-21 stale-card sweep). `card_verify` now answers such members with an `lsp-surface` verdict: a bounded, framed initialize → shutdown → exit session whose serverInfo and capabilities are checked against the card's identity; an unresponsive LSP member reads `unverifiable` with the reason, never a hang. `card_regenerate`, `surface_index`, and `surface_fetch` refuse LSP members by name (GUN-LSP), as they already refuse CLI members. Landing act 2026-12-21 (Owner commission 12:09 PT).

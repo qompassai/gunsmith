@@ -264,7 +264,7 @@ fn tool_definitions() -> Vec<Tool> {
         ),
         (
             "card_regenerate",
-            "Rebuild one member's agent card from its LIVE surface (derivation clause): writes the /opt/<name>/specs/agent-card.json (previous kept as a dated .bak), re-stamps server.json where the member ships one, and stages the repo copy in the member's mirror WITHOUT committing. Returns the field-level diff it made. Optional `profiles` ([{name, args, env}]) names the member's launch profiles for a first profiled regeneration (env for env-selected launches); afterwards the card carries its profiles forward and each regeneration re-fetches every declared launch.",
+            "Rebuild one member's agent card from its LIVE surface (derivation clause): writes the /opt/<name>/specs/agent-card.json (previous kept as a dated .bak), re-stamps server.json where the member ships one, and stages the repo copy in the member's mirror WITHOUT committing. Returns the field-level diff it made. Optional `profiles` ([{name, args, env}]) names the member's launch profiles for a first profiled regeneration (env for env-selected launches); afterwards the card carries its profiles forward and each regeneration re-fetches every declared launch. Optional `source_commit` carries deploy provenance — the commit the deployed binary was built from, supplied by the build/deploy seat: it is verified against the member's mirror, stamps the card and server.json, and makes the repo copy at that commit the server.json stamp base. Without it the stamp falls back to the manifest's recorded commit, then the mirror's checkout HEAD; the result names the basis used.",
             schema(
                 &[
                     ("member", s()),
@@ -272,6 +272,7 @@ fn tool_definitions() -> Vec<Tool> {
                         "profiles",
                         json!({"type": "array", "items": {"type": "object"}}),
                     ),
+                    ("source_commit", s()),
                 ],
                 &["member"],
             ),

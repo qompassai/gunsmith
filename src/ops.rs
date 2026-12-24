@@ -773,7 +773,14 @@ fn run_bounded(program: &str, fixed: &[&str], flag: &str, timeout: Duration) -> 
 /// card_regenerate — rebuild a member's card (and server.json
 /// stamp) from its live surface. Writes the /opt specs copy
 /// (previous card kept as a dated .bak) and stages the repo
-/// copy in the member's mirror without committing.
+/// copy in the member's mirror without committing. The stamp's
+/// source commit is deploy-carried provenance: the optional
+/// `source_commit` argument (the commit the deployed binary
+/// was built from) wins and is verified against the mirror;
+/// the manifest's recorded commit and the mirror's checkout
+/// HEAD are fallbacks, and the result names the basis. With
+/// an explicit commit, the server.json stamp base is the repo
+/// copy at that commit, not the /opt copy.
 pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
     let name = args
         .get("member")
@@ -815,9 +822,11 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
             .as_deref()
             .and_then(|r| fleet::find_mirror(cfg, r))
     });
-    let source_commit = mirror_source_commit(mirror.as_deref())
-        .or_else(|| member.manifest_commit.clone())
-        .unwrap_or_else(|| "unknown".to_string());
+    let (source_commit, source_commit_basis) = resolve_source_commit(
+        args.get("source_commit").and_then(Value::as_str),
+        mirror.as_deref(),
+        member.manifest_commit.as_deref(),
+    )?;
     let date = crate::today();
     let generator = format!("gunsmith {}", env!("CARGO_PKG_VERSION"));
     // Launch profiles: named by the caller (a member's first
@@ -954,11 +963,29 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
 
     // server.json: re-stamp where the member ships one.
     let mut server_json_written = false;
+    let mut server_json_base: Option<&str> = None;
     if let (Some(sj), Some(rn)) = (
         &member.server_json,
         card::extension_params(&new_card).and_then(|p| p.registry_name.as_deref()),
     ) {
-        let stamped = card::stamp_server_json(sj, &live, rn, &source_commit, &date, &generator);
+        // The stamp base is the /opt copy — except under
+        // explicit deploy provenance, where the base is the
+        // repo-of-record server.json at the deployed commit:
+        // the /opt copy is a stamped derivative, and text a
+        // version bump authored in the repo must not be
+        // overridden by the /opt copy's older text (the
+        // 2026-12-24 ardor stale-note defect).
+        let (base, base_label) = if source_commit_basis == "argument" {
+            mirror
+                .as_deref()
+                .and_then(|m| mirror_server_json(m, member.root.as_deref(), name, &source_commit))
+                .map(|v| (v, "mirror"))
+                .unwrap_or_else(|| (sj.clone(), "opt"))
+        } else {
+            (sj.clone(), "opt")
+        };
+        server_json_base = Some(base_label);
+        let stamped = card::stamp_server_json(&base, &live, rn, &source_commit, &date, &generator);
         if let Some(path) = &member.server_json_path {
             write_json_pretty(path, &stamped)?;
             server_json_written = true;
@@ -997,6 +1024,8 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
         "member": name,
         "regenerated": true,
         "source_commit": source_commit,
+        "source_commit_basis": source_commit_basis,
+        "server_json_base": server_json_base,
         "date": date,
         "wrote": card_path.display().to_string(),
         "server_json_restamped": server_json_written,
@@ -1006,12 +1035,12 @@ pub fn card_regenerate(cfg: &Config, args: &Value) -> OpResult {
     }))
 }
 
-fn mirror_source_commit(mirror: Option<&Path>) -> Option<String> {
-    let mirror = mirror?;
+fn git_rev_parse(mirror: &Path, args: &[&str]) -> Option<String> {
     let out = std::process::Command::new("git")
         .arg("-C")
         .arg(mirror)
-        .args(["rev-parse", "--short", "HEAD"])
+        .arg("rev-parse")
+        .args(args)
         .output()
         .ok()?;
     if !out.status.success() {
@@ -1019,6 +1048,75 @@ fn mirror_source_commit(mirror: Option<&Path>) -> Option<String> {
     }
     let sha = String::from_utf8_lossy(&out.stdout).trim().to_string();
     if sha.is_empty() { None } else { Some(sha) }
+}
+
+fn mirror_source_commit(mirror: Option<&Path>) -> Option<String> {
+    let mirror = mirror?;
+    git_rev_parse(mirror, &["--short", "HEAD"])
+}
+
+/// Resolve the source-commit stamp for a regeneration. The
+/// deployed source is a fact only the deploy carries, so an
+/// explicit `arg` (the commit the deployed binary was built
+/// from, supplied by the build/deploy seat) wins; it is
+/// verified against the mirror's object store when a mirror
+/// exists and stamped in the mirror's short form, and an arg
+/// that resolves to no commit there is refused outright — a
+/// stamp must never name an unverifiable commit. Without an
+/// arg the basis degrades to the fleet manifest's recorded
+/// commit, then the mirror's checkout HEAD (a last resort: a
+/// mirror sits on whatever branch a lane last left it, which
+/// need not be the deployed source — the 2026-12-24 ardor
+/// stamp defect), then "unknown". The result names its basis.
+fn resolve_source_commit(
+    arg: Option<&str>,
+    mirror: Option<&Path>,
+    manifest_commit: Option<&str>,
+) -> Result<(String, &'static str), Failure> {
+    if let Some(raw) = arg.map(str::trim).filter(|s| !s.is_empty()) {
+        if let Some(m) = mirror {
+            let rev = format!("{raw}^{{commit}}");
+            let full = git_rev_parse(m, &[&rev]).ok_or_else(|| {
+                Failure::domain(
+                    "GUN-PROVENANCE",
+                    format!(
+                        "source_commit {raw} does not resolve to a commit in the mirror {}",
+                        m.display()
+                    ),
+                )
+            })?;
+            let short = git_rev_parse(m, &["--short", &full]).unwrap_or(full);
+            return Ok((short, "argument"));
+        }
+        return Ok((raw.to_string(), "argument"));
+    }
+    if let Some(mc) = manifest_commit.map(str::trim).filter(|s| !s.is_empty()) {
+        return Ok((mc.to_string(), "manifest"));
+    }
+    if let Some(head) = mirror_source_commit(mirror) {
+        return Ok((head, "mirror-head"));
+    }
+    Ok(("unknown".to_string(), "none"))
+}
+
+/// A member's server.json as the repo of record carries it at
+/// `rev`: root members ship it at the repo root, a co-located
+/// server's lives under .well-known/<name>/.
+fn mirror_server_json(mirror: &Path, root: Option<&str>, name: &str, rev: &str) -> Option<Value> {
+    let rel = match root {
+        None => "server.json".to_string(),
+        Some(_) => format!(".well-known/{name}/server.json"),
+    };
+    let out = std::process::Command::new("git")
+        .arg("-C")
+        .arg(mirror)
+        .args(["show", &format!("{rev}:{rel}")])
+        .output()
+        .ok()?;
+    if !out.status.success() {
+        return None;
+    }
+    serde_json::from_slice(&out.stdout).ok()
 }
 
 fn write_json_pretty(path: &Path, value: &Value) -> Result<(), Failure> {
@@ -1558,6 +1656,66 @@ mod tests {
         assert_eq!(expand_home("/abs/x", Some(home)), "/abs/x");
         assert_eq!(expand_home("bare", Some(home)), "bare");
         assert_eq!(expand_home("~/x", None), "~/x");
+    }
+
+    #[test]
+    fn source_commit_arg_wins_over_manifest() {
+        let (sha, basis) = resolve_source_commit(Some(" d2b765f "), None, Some("5a9ce79")).unwrap();
+        assert_eq!(sha, "d2b765f");
+        assert_eq!(basis, "argument");
+    }
+
+    #[test]
+    fn source_commit_manifest_fallback() {
+        let (sha, basis) = resolve_source_commit(None, None, Some("5a9ce79")).unwrap();
+        assert_eq!(sha, "5a9ce79");
+        assert_eq!(basis, "manifest");
+    }
+
+    #[test]
+    fn source_commit_blank_arg_is_no_arg() {
+        let (sha, basis) = resolve_source_commit(Some("  "), None, None).unwrap();
+        assert_eq!(sha, "unknown");
+        assert_eq!(basis, "none");
+    }
+
+    #[test]
+    fn source_commit_arg_verified_against_mirror() {
+        // A throwaway git repo stands in for a member mirror:
+        // a full sha resolves and stamps short; a bogus sha is
+        // refused; the repo server.json reads back at the rev.
+        let dir = std::env::temp_dir().join(format!("gunsmith-prov-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let run = |args: &[&str]| {
+            std::process::Command::new("git")
+                .arg("-C")
+                .arg(&dir)
+                .args([
+                    "-c",
+                    "commit.gpgsign=false",
+                    "-c",
+                    "user.email=t@t",
+                    "-c",
+                    "user.name=t",
+                ])
+                .args(args)
+                .output()
+                .unwrap()
+        };
+        assert!(run(&["init", "-q"]).status.success());
+        std::fs::write(dir.join("server.json"), "{}\n").unwrap();
+        assert!(run(&["add", "."]).status.success());
+        assert!(run(&["commit", "-qm", "one"]).status.success());
+        let full = git_rev_parse(&dir, &["HEAD"]).unwrap();
+        let (sha, basis) = resolve_source_commit(Some(&full), Some(&dir), None).unwrap();
+        assert_eq!(basis, "argument");
+        assert_eq!(sha.len(), 7);
+        assert!(full.starts_with(&sha));
+        assert!(resolve_source_commit(Some("0000000"), Some(&dir), None).is_err());
+        let sj = mirror_server_json(&dir, None, "ardor", &full).unwrap();
+        assert_eq!(sj, json!({}));
+        let _ = std::fs::remove_dir_all(&dir);
     }
 }
 

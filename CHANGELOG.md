@@ -2,6 +2,10 @@
 
 All notable changes to gunsmith are recorded here.
 
+## 0.16.0 — 2026-12-24
+
+- Stamp provenance cure (Owner commission 2026-12-24 08:07 PT): `card_regenerate` takes deploy-carried `source_commit` provenance (CLI `regenerate --source-commit <sha>`), verified against the member mirror's object store and stamped in short form; the manifest commit and the mirror checkout HEAD degrade to named fallbacks (`source_commit_basis` in the result). Under explicit provenance the server.json stamp base is the repo copy at that commit (`server_json_base` in the result), curing both the ardor wrong-stamp defect (11c85c1 stamped instead of the deployed d2b765f) and the stale 0.3.0-era versionNote the /opt-base restamp kept propagating.
+
 ## 0.8.0 — 2026-12-15
 
 - The ADAPT-CHECK build (adapt-validation lane placement, Owner ruling 2026-12-15): new `adapt_verify` op / tool / CLI verb (`adapt-verify`) running the adapt-check/1 spec over one skill — ten artefact-facing checks (AC-01 source-named … AC-10 record-reference) with named `ADAPT-*` failures and an ADAPTED / NOT-YET verdict; `record` + `source_key` supply the evaluation record of record for the licence checks (lane-carried input; without them AC-03 SKIPs by name). The verdicts ride `census_export`: each skill entry in gunsmith's Bloch scope (sfw + unlabelled) carries an `adapt` block, and the snapshot names `adapt_scope`. New catalogue gate `adapt-check`: `payload-change` and `source-update` landings require it, and enrolment refuses a NOT-YET (or verdict-less) adapt run with `GUN-CAT-ADAPT-FAILED`; absent evidence refuses as any missing gate. The checker artefact stays skill-carried (2026-12-09 precedent); the twins host the op and the gate. Gunsmith's own agent card re-cut from the probed surface: fifteen tools (the previous card listed thirteen — it had already drifted past `card_workflow`).

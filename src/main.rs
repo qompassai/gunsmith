@@ -11,7 +11,7 @@
 //!   from the census under the data dir at first use.
 //!   is refused at the era guard with `-32022`.
 //! - `gunsmith census | member <member> | verify <member> |
-//!   regenerate <member> [--profiles <file.json>] | skills | skill-verify <skill> |
+//!   regenerate <member> [--profiles <file.json>] [--source-commit <sha>] | skills | skill-verify <skill> |
 //!   adapt-verify <skill> [--record FILE --source-key KEY] | artifact-register <card.json> | artifact-verify <id> | artifact-gates <id> [--receipt FILE] | artifact-reconcile [ROOT ...] |
 //!   task-contract <contract.json> | task-run <task-id> |
 //!   skills-list [--cursor C] | skills-get <uri> |
@@ -165,7 +165,7 @@ fn usage_fail(message: &str) -> ExitCode {
     eprintln!(
         "usage: gunsmith [--config F] [--opt-root D] [--manifest F] [--skills-root D] [--mirror-root D] \
          [--catalogue-root D] [--data-dir D] \
-         [serve | tui | census | member <member> | verify <member> | regenerate <member> [--profiles FILE] | skills | \
+         [serve | tui | census | member <member> | verify <member> | regenerate <member> [--profiles FILE] [--source-commit SHA] | skills | \
          skill-verify <skill> | adapt-verify <skill> [--record FILE --source-key KEY] | artifact-register <card.json> | artifact-verify <id> | artifact-gates <id> [--receipt FILE] | artifact-reconcile [ROOT ...] | \
          task-contract <contract.json> | task-run <task-id> [--peer-store-dir D] | \
          skills-list [--cursor C] | skills-get <uri> | \
@@ -209,7 +209,17 @@ fn cli(cfg: Config, cmd: &str, args: &[String]) -> ExitCode {
                 let mut j = 1;
                 let mut bad = false;
                 while j < args.len() {
-                    if args[j] == "--profiles" {
+                    if args[j] == "--source-commit" {
+                        // Deploy-carried provenance: the commit
+                        // the deployed binary was built from.
+                        match args.get(j + 1) {
+                            Some(sha) => payload["source_commit"] = serde_json::json!(sha),
+                            None => {
+                                return usage_fail("regenerate --source-commit needs a commit sha");
+                            }
+                        }
+                        j += 2;
+                    } else if args[j] == "--profiles" {
                         match args.get(j + 1).and_then(|path| {
                             std::fs::read_to_string(path).ok().and_then(|text| {
                                 serde_json::from_str::<serde_json::Value>(&text).ok()
@@ -230,7 +240,9 @@ fn cli(cfg: Config, cmd: &str, args: &[String]) -> ExitCode {
                     }
                 }
                 if bad {
-                    return usage_fail("regenerate takes [--profiles <file.json>]");
+                    return usage_fail(
+                        "regenerate takes [--profiles <file.json>] [--source-commit <sha>]",
+                    );
                 }
                 ops::card_regenerate(&cfg, &payload)
             }

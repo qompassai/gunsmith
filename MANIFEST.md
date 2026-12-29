@@ -311,6 +311,7 @@ Shortfall stated per the sentinel-pair clause.
 | spine-transcode (spina) | ⏳ build queued | — | hatch tree of record (md5-verified copy) |
 | rose | ⏳ build queued (Go) | — | f59e824e |
 | torori | ✅ installed + smoked (15th member, added by Owner ruling 2026-12-08 14:37 PT) | torori | cdafbbc2 |
+| superposition | ⏳ awaiting sudo (enrolled 2026-12-29) | — | 09a2898 |
 
 No member is "no-binary-by-design" at its main: every fleet member ships
 at least one binary. Two apparent counterexamples resolved by census:
@@ -1864,3 +1865,36 @@ untouched.
   bloch's serve refuses a home-directory root (its
   private-memory guard), so gunsmith's live probes of bloch
   run from a neutral repo cwd.
+
+## 18. APPEND — superposition enrolled in the fleet census (2026-12-29)
+
+### superposition — ⏳ AWAITING SUDO
+
+- Repo of record: primo `~/.GH/Qompass/superposition`, main
+  `09a2898` (founding `63724e5` + the item-10 commentary leg).
+- /opt home: none. `/opt/superposition` does not exist; the
+  Owner act is outstanding (`sudo mkdir -p
+  /opt/superposition/bin && sudo chown phaedrus
+  /opt/superposition/bin`).
+- Enrolment (2026-12-29; Owner ruling 2026-12-29 08:18 PT,
+  go-ahead 09:51 PT): superposition had NO roster entry in
+  this manifest, so `gunsmith verify superposition` failed
+  with GUN-NO-SUCH-MEMBER before any card check — the mirror
+  alone could not surface it (diagnosis of record: hatch
+  `~/workspace/gunsmith-registry-cure-20261229/RECORD.md`).
+  The artefact-registry bound named in the founding record
+  does not sit on the enrolment path and was not the blocker.
+- Card state: `missing`, by design. The mirror carries no
+  `.well-known/agent-card.json` and no `server.json`; the
+  card pair follows installation, per gunsmith's designed
+  flow. The founding binary stood under bulk2 `pax-targets/`
+  (removed 2026-12-28); its survival is unverified and no
+  binary is claimed.
+- State at enrolment: install_state `no-dir`, card `missing`
+  — a designed state (the 2026-12-21 census carried 7 such
+  members).
+- Source commit of record: `09a2898`. The deployed
+  manifest of record (`/opt/gunsmith/specs/fleet-manifest.md`,
+  the copy the deployed binary reads) carries the same
+  enrolment as its §28 append plus a §2 closing-table row,
+  written in the same act; this copy carries the row too.

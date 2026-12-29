@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "edeb45cd27bf0364bc09125f5a96f0f7f22c1e8a6071ef90d4220b7127db4924"
+  },
+  "files": [
+    {
+      "digest": "sha256:f61cbcffc07a4bc4ed88eaa4ced2232acfbf48d1a4954a371942c44881231bed",
+      "size": 5807,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:edeb45cd27bf0364bc09125f5a96f0f7f22c1e8a6071ef90d4220b7127db4924",
+      "size": 28048,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/SKILL.md"
+    },
+    {
+      "digest": "sha256:64fb1c446f546a6267876bff7531db13e2299f7ea776742b11c35d026bf74818",
+      "size": 19525,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/evals/evals.json"
+    },
+    {
+      "digest": "sha256:762e08e986bab74004069d52a6fe6e3e53259c91dd518130332f54a7572d13ea",
+      "size": 92,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/evals/files/analyze-palette/code/note.txt"
+    },
+    {
+      "digest": "sha256:97f744c802f64cc897e4eaf17a2bb6c63cdb962abd96eaf812b2267b5b05cbd7",
+      "size": 105,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/evals/files/apply-contract-check/code/note.txt"
+    },
+    {
+      "digest": "sha256:4390311453ec42371d1fcbcdd9025b605a7bb1090bbf878d621bccb607dec466",
+      "size": 56,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/evals/files/census-media/code/note.txt"
+    },
+    {
+      "digest": "sha256:ba8a0a88cde4eaaee5ee25b832eef040b75b765e7c137b2be499b1471ad16bfa",
+      "size": 55,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/evals/files/discern-input-contracts/code/note.txt"
+    },
+    {
+      "digest": "sha256:4390311453ec42371d1fcbcdd9025b605a7bb1090bbf878d621bccb607dec466",
+      "size": 56,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/evals/files/discern-register/code/note.txt"
+    },
+    {
+      "digest": "sha256:2854c7ab145ea71d511d4cda9f181979b7e337090a699dfe46fe2aecf6775aec",
+      "size": 93,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/evals/files/nonimage-refusals/code/note.txt"
+    },
+    {
+      "digest": "sha256:55724a0b0ea884e47e12e007bfb664c1f26757c516bb41cd77180c9ba86eb60e",
+      "size": 74,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/evals/files/output-escape-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:596a7ff76b2f522e1cb504730ad742ce06503464f3ee9842d8a584959e59be46",
+      "size": 86,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/evals/files/remap-nearest/code/note.txt"
+    },
+    {
+      "digest": "sha256:9966144585fdb774a35a166a48c55f6a05500d38945bbed388d204efd19ac62d",
+      "size": 77,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/evals/files/remap-palette-contracts/code/note.txt"
+    },
+    {
+      "digest": "sha256:3ae743941af10c3b939ee1c9ec6a330a2545b909bca18bd8d6d7a24d0894343f",
+      "size": 93,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/evals/files/write-default-deny/code/note.txt"
+    },
+    {
+      "digest": "sha256:b2b68be65df1ed7097919ca6aba6e626b5c03f53d40d445c1b3d76264108f76b",
+      "size": 1239,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:fdb6a741fc681e514c881836b4eb563435cbe57ee645ef355682b5d90d6ce51c",
+      "size": 6547,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:70350b5c216e071c6d31018be56e54fd2355eb26eafa47477ba489dde2f0acc3",
+      "size": 995,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:ba81c490dfbde6d192450dcc014d0fdbe27ab357e7daf9cd5e4e48299e8ccbab",
+      "size": 5890,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Analyse still art with fathom's art pack: the measured style spec (palette clusters, grade, shading model), the deterministic media census whose colour-zone evidence feeds hand-animation readings, the register reading itself (always partial \u2014 a still cannot determine timing), and the deterministic palette remap. apply_style_via_lumen is contract-only in the proven suite: its lumen bridge is unprovisioned in the eval environment, its happy path claimed nowhere. Covers 5 fathom tools (full section each). Use when an image's style must be measured (palette, grade, shading), a still media file censused deterministically, a still's hand-animation register and implied accent tracks discerned from census evidence, or an image remapped onto a fixed or measured palette with a verifiable output hash. Trigger keywords: analyze_art_style, apply_style_via_lumen, census_media_file, discern_hand_animation, remap_palette, style spec, hand animation discern, palette remap, ART-F1.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-art-media/SKILL.md"
+}

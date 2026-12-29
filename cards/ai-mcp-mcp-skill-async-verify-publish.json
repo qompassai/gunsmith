@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e4196b760d4302a05f5292b4b08f7454b089d7d850ce1146f2c475b734fa4b06"
+  },
+  "files": [
+    {
+      "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "uri": "skill://ai-mcp-mcp-skill-async-verify-publish/.write-lock"
+    },
+    {
+      "digest": "sha256:e4196b760d4302a05f5292b4b08f7454b089d7d850ce1146f2c475b734fa4b06",
+      "size": 13065,
+      "uri": "skill://ai-mcp-mcp-skill-async-verify-publish/SKILL.md"
+    },
+    {
+      "digest": "sha256:d765fae0590f8ee7455689f759e915103ed4e3efa071f4a59c574b268a820dae",
+      "size": 17918,
+      "uri": "skill://ai-mcp-mcp-skill-async-verify-publish/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4cf919eaa20679f3723586f1de41a955e0296ace5dc0256b07d4a56e11636642",
+      "size": 152,
+      "uri": "skill://ai-mcp-mcp-skill-async-verify-publish/evals/files/dns-namespace-qompass-publish/NOTICE.md"
+    },
+    {
+      "digest": "sha256:cc1f77be292aad05ec56b7d2f647e46a8f3f2eff91385d1b10c5c7f006c930c1",
+      "size": 171,
+      "uri": "skill://ai-mcp-mcp-skill-async-verify-publish/evals/files/dns-namespace-qompass-publish/server.json"
+    },
+    {
+      "digest": "sha256:34157c1fe7b1da407f2c54fc5ccb4da7d597e8a9e674ee19355e7420a83caafe",
+      "size": 217,
+      "uri": "skill://ai-mcp-mcp-skill-async-verify-publish/evals/files/reconcile-surfaces-before-publish/release-notes.md"
+    },
+    {
+      "digest": "sha256:f0fca4b66ba4613633a89875e7f1321037de064c39fcd90f9e46309ec74d3496",
+      "size": 188,
+      "uri": "skill://ai-mcp-mcp-skill-async-verify-publish/evals/files/reconcile-surfaces-before-publish/server.json"
+    },
+    {
+      "digest": "sha256:89b9f163fe943f5b6edd85c6ea3e38d1595a87de6faa78f4cbc8ad452db944c1",
+      "size": 209,
+      "uri": "skill://ai-mcp-mcp-skill-async-verify-publish/evals/files/zenodo-doi-refire-cure/release-record.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-async-verify-publish/flake.lock"
+    },
+    {
+      "digest": "sha256:b844d19570cab1fa5351df32b6d384c734ac8e955bf5fdf00d1feba8c073fbc0",
+      "size": 1058,
+      "uri": "skill://ai-mcp-mcp-skill-async-verify-publish/flake.nix"
+    },
+    {
+      "digest": "sha256:70a538e68dd8e9d5bf14470c5b756fa8b524a9b471159a62c29fbfd67171a8ef",
+      "size": 1146,
+      "uri": "skill://ai-mcp-mcp-skill-async-verify-publish/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bf497f8fb5fe90038f46c83858401a8f9e2c1f24558c51035db10a38121f1f90",
+      "size": 2677,
+      "uri": "skill://ai-mcp-mcp-skill-async-verify-publish/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Verify that every published surface of an estate MCP agrees on name and version before a release is called landed, covering crates, the MCP Registry, agent cards, server.json and the installed binary.",
+    "name": "ai-mcp-mcp-skill-async-verify-publish"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-async-verify-publish/SKILL.md"
+}

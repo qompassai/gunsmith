@@ -1,0 +1,121 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7f584936d7db8964bbd7ca18463518adf11c7e31c0daa579d65a7a54423c5ff6"
+  },
+  "files": [
+    {
+      "digest": "sha256:8d8760d0cd5dc65e5fb52e03d4926be658e2126ed0e8b859a1f143d18c1784a0",
+      "size": 10821,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:7f584936d7db8964bbd7ca18463518adf11c7e31c0daa579d65a7a54423c5ff6",
+      "size": 9797,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/SKILL.md"
+    },
+    {
+      "digest": "sha256:2769ec678c3acaac14cd371b0623103e576580b6cb3865f7c7e8ed16f94321ea",
+      "size": 21637,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/evals/evals.json"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/evals/files/call-graphs/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/evals/files/diff-and-similar/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/evals/files/function-deep-read/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/evals/files/hash-identity/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/evals/files/labels-pcode-jumps/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/evals/files/limit-zero-refusal/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/evals/files/no-calls-all-clear/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:49c644623059794155aa50292356fb0efced7df0cb266ec57d25528065587c96",
+      "size": 102,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/evals/files/survey-inventory/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:eafb3d0c0b41265b15d84ba511fb6e34d845fb930fcd7badd126c17fef0e9d8f",
+      "size": 94,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/evals/files/unknown-function-refusal/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/evals/files/xref-pair/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:692127c0c57eaa75264a8a1240a03983152d2a63054c9738f397a67efd87863f",
+      "size": 1259,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:07f15033230446186deb5ef2bc82000987f124c5b255600ef55fc68ca646cdaf",
+      "size": 12396,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:d69c1a67e7643ba109f9378f0876c6a550b76ecdd3e35f678e53221bbf33341c",
+      "size": 37388,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/references/tool-catalogue.md"
+    },
+    {
+      "digest": "sha256:f4a2a7b1fb6b5ab83d5797d9aea9685f57408d12debd7607a6e3cc4cddfa13c7",
+      "size": 1260,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bfe280c0bff3eccce92a1f2ef504d77a9f512ae6521fdd94b1616648051751fe",
+      "size": 6853,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Read functions in a Ghidra program: the inventory, per-function summary, signature, variables, labels, p-code, jump targets, xrefs, call graphs, instruction-byte hashes, diff and similarity. Covers 16 fathom tools (full section each): `analyze_function`, `diff_functions`, `find_similar_functions`, `get_bulk_function_hashes`, `get_bulk_xrefs`, `get_entry_points`, `get_function_call_graph`, `get_function_hash`, `get_function_jump_targets`, `get_function_labels`, `get_function_pcode`, `get_function_signature`, `get_function_variables`, `get_function_xrefs`, `get_full_call_graph`, `list_functions`. Use when a program's functions must be inventoried, one function understood (signature, variables, p-code, references), call relationships mapped, or functions identified, diffed, or matched across programs by instruction-byte hashes. Trigger keywords: fathom ghidra functions, list_functions, analyze_function, get_function_hash, p-code, call graph, diff_functions, find_similar_functions, entry points.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-ghidra-functions/SKILL.md"
+}

@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "9dd3e4f91fcfd34d900e62b5195d792242cdadc7dd90e529e887257f6b449159"
+  },
+  "files": [
+    {
+      "digest": "sha256:09fa6aa27959249f040b5b41e7f91c5df088790a8ef3b0278a01f837835802cc",
+      "size": 5860,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:9dd3e4f91fcfd34d900e62b5195d792242cdadc7dd90e529e887257f6b449159",
+      "size": 29689,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/SKILL.md"
+    },
+    {
+      "digest": "sha256:cb2a989eea4c32357fb1c3bb7fe41084b48178ad57d5fc10c94bd9d09c9dc694",
+      "size": 19097,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0325e1986b7e299d1150a805bf7d904ff82e3fc695f57c2479e293ed8e4e8811",
+      "size": 128,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/evals/files/analyze-electron-app/code/note.txt"
+    },
+    {
+      "digest": "sha256:47fc206fa1dec636274bdce0224e51ac9cb4fc8eb4f6e8004ae0a305db1e0134",
+      "size": 112,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/evals/files/asar-slip-and-truncated/code/note.txt"
+    },
+    {
+      "digest": "sha256:c71a3164494096fadf381240b6d9691da370f83630c50da13d20420e2ae44207",
+      "size": 130,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/evals/files/census-bundle/code/note.txt"
+    },
+    {
+      "digest": "sha256:0f95bf84d423fbc3ce76f284d7d6b1313cf629225774ce27f2d01a8a4d9cf91c",
+      "size": 84,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/evals/files/extract-asar/code/note.txt"
+    },
+    {
+      "digest": "sha256:8c75ae72c484c1dd1a2fa9160386638667aca804ee90cef242a57155c7ad07ee",
+      "size": 79,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/evals/files/inspect-asar/code/note.txt"
+    },
+    {
+      "digest": "sha256:9f7886f6ad9cdf0bf49b2a28f0f2164b75f56d61430fb36abdfc31b5da609432",
+      "size": 104,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/evals/files/inspect-source-map/code/note.txt"
+    },
+    {
+      "digest": "sha256:c6beae16310c06e4cd0fb7c64ad4f96dc395af2e991f0a10f82ce20431f8994e",
+      "size": 89,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/evals/files/map-refusals/code/note.txt"
+    },
+    {
+      "digest": "sha256:e02e959fb0f9730d165aeaf81a54ad091bde25714e6d780a22d40799cb6fbb67",
+      "size": 93,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/evals/files/match-refusals/code/note.txt"
+    },
+    {
+      "digest": "sha256:a28913636768e157a1bb82191009dfc627c96a55d2d3dc36aa86818ccdcf30c2",
+      "size": 97,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/evals/files/match-runtime/code/note.txt"
+    },
+    {
+      "digest": "sha256:bcdd200a7967d0885357d21858fb0b73006f7a49109d232821c4d90335f29301",
+      "size": 92,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/evals/files/recover-sources/code/note.txt"
+    },
+    {
+      "digest": "sha256:d46c6aa85d0ec3af52378c058be7eeed6a49225c5c80937de804f12f9f9b305e",
+      "size": 975,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:c791c57d2ca905a17338957f9a919d45dfce1821117a1dd993e56f32a54d761f",
+      "size": 6393,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:b207cacef1f68f035a1c08acde41f73a51ed05f80c0730b0dc2af888eea61b72",
+      "size": 1041,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8b9fdca27ac108103f23b2a89d9db0e2d03374b5187a6bd35f203674f8e9cdb5",
+      "size": 5986,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Analyse JavaScript with fathom's js pack: static analysis of a JS/Electron application (modules, require graph, IPC channels), the built-bundle census (entry points, map pairing, recoverability), ASAR archive inspection and packed-entry extraction with slip-safe skips, source-map v3 parsing with position mapping, embedded-source recovery, and V8-coverage line matching against a static file. Covers 7 fathom tools (full section each). Use when a JS/Electron application's structure or IPC surface must be analysed, a built web bundle censused, an ASAR archive inventoried or its packed entries extracted, a source map parsed, position-mapped or its embedded sources recovered, or runtime coverage matched line by line to a static file. Trigger keywords: analyze_javascript_application, census_js_bundle, extract_asar, inspect_asar, inspect_source_map, match_js_runtime_code, recover_source_map_sources, Electron analysis, IPC channels, bundle census, ASAR, source map, VLQ, V8 coverage.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-analyze-fathom-javascript/SKILL.md"
+}

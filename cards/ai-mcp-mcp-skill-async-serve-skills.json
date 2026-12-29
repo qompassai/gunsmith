@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "9de0ef38da663424ed77e49511614f3ad62c1d332ac6e6a8765d61e427a95599"
+  },
+  "files": [
+    {
+      "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "uri": "skill://ai-mcp-mcp-skill-async-serve-skills/.write-lock"
+    },
+    {
+      "digest": "sha256:9de0ef38da663424ed77e49511614f3ad62c1d332ac6e6a8765d61e427a95599",
+      "size": 20424,
+      "uri": "skill://ai-mcp-mcp-skill-async-serve-skills/SKILL.md"
+    },
+    {
+      "digest": "sha256:4c1504166ed63f77c95118d77ff58cc640d1e3d2ec961c9b66c22f47cc75ce20",
+      "size": 15987,
+      "uri": "skill://ai-mcp-mcp-skill-async-serve-skills/evals/evals.json"
+    },
+    {
+      "digest": "sha256:bff978f6264fe9ca5d39dc2d8a72f9b4720ada91daac3804e837506153ab5596",
+      "size": 173,
+      "uri": "skill://ai-mcp-mcp-skill-async-serve-skills/evals/files/serve-a-fixture-skill/NOTICE.md"
+    },
+    {
+      "digest": "sha256:b36002e49c53b26a7c7ad49bceec1bd0438ff86378b9406d5f46ab2702243133",
+      "size": 145,
+      "uri": "skill://ai-mcp-mcp-skill-async-serve-skills/evals/files/serve-a-fixture-skill/fixture-skill/SKILL.md"
+    },
+    {
+      "digest": "sha256:7afb0df51ff88800f7ea427074709732705445cf4c488f0f4c35bee801a1bf97",
+      "size": 55,
+      "uri": "skill://ai-mcp-mcp-skill-async-serve-skills/evals/files/serve-a-fixture-skill/fixture-skill/references/note.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-async-serve-skills/flake.lock"
+    },
+    {
+      "digest": "sha256:6f27293e1332222a4c025da570d974accd1bb22e5b3385d73f91443895a7aca9",
+      "size": 1051,
+      "uri": "skill://ai-mcp-mcp-skill-async-serve-skills/flake.nix"
+    },
+    {
+      "digest": "sha256:9cb978f82f6b57fdb89980cfcf55a6ae0d587d9dba9890d3a128a6ee4061cef6",
+      "size": 3085,
+      "uri": "skill://ai-mcp-mcp-skill-async-serve-skills/references/conformance-skills.md"
+    },
+    {
+      "digest": "sha256:e395b0e74bd408305ac09d39120b624177dfa373c239eb371334ab04f03841ff",
+      "size": 2915,
+      "uri": "skill://ai-mcp-mcp-skill-async-serve-skills/references/serving-pattern.md"
+    },
+    {
+      "digest": "sha256:921850989a8e01bfe62b5281d5e118a41658c0a658915b2208a0ecf7172a8b1f",
+      "size": 1568,
+      "uri": "skill://ai-mcp-mcp-skill-async-serve-skills/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:6612873be64970a4cbf2772287e49332f788d477bfc3ad1e8481291d7b8918d8",
+      "size": 3073,
+      "uri": "skill://ai-mcp-mcp-skill-async-serve-skills/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Serve Agent Skills over MCP (the io.modelcontextprotocol/skills extension, SEP-2640, Final SEP at Beta lifecycle stage): skills as resources under skill:// URIs, enumeration via skills/list, fetch via skills/get, optional directory reads via resources/directory/read, per-file SHA-256 digests in sha256:{hex} form, verbatim-frontmatter manifest entries, and the identity rule that a served skill is identified by the pair server-identity + URI, never the URI alone. This is the authoring skill for the registry T2 serving build. Use when building, reviewing, or ruling fit for skills-serving on any fleet MCP server, and when portraying or explaining how skills, skills over MCP, MCP, extensions, adapters, tasks, and the harness fit together in any diagram, animation, page, or briefing. Trigger keywords: Skills over MCP, SEP-2640, io.modelcontextprotocol/skills, skill://, skills/list, skills/get, serve skills, registry T2.",
+    "name": "ai-mcp-mcp-skill-async-serve-skills"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-async-serve-skills/SKILL.md"
+}

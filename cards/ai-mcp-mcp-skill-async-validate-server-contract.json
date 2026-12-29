@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "2144103d5e4d7ebc7bf064bf48778d04e24cdf25f2d6251788b70f3a24a52e54"
+  },
+  "files": [
+    {
+      "digest": "sha256:2144103d5e4d7ebc7bf064bf48778d04e24cdf25f2d6251788b70f3a24a52e54",
+      "size": 7357,
+      "uri": "skill://ai-mcp-mcp-skill-async-validate-server-contract/SKILL.md"
+    },
+    {
+      "digest": "sha256:fb2425795dc5878696a875f2354ec0e32817d865da984f70d447e609ccb71965",
+      "size": 15006,
+      "uri": "skill://ai-mcp-mcp-skill-async-validate-server-contract/evals/evals.json"
+    },
+    {
+      "digest": "sha256:9788f41929119e38eb924560ae1ee3a5ebf4c61831feac6a56b320f99ddc35e3",
+      "size": 214,
+      "uri": "skill://ai-mcp-mcp-skill-async-validate-server-contract/evals/files/full-contract-probe/NOTICE.md"
+    },
+    {
+      "digest": "sha256:94d5f8c77b4a81f9313aeac075637820f806037ff2cf65d6449470958048365e",
+      "size": 213,
+      "uri": "skill://ai-mcp-mcp-skill-async-validate-server-contract/evals/files/full-contract-probe/server-declaration.md"
+    },
+    {
+      "digest": "sha256:39e65fa10b3fb5b89ee09d3584103bc23124b52d1add16a75a0dc9ebe14e5985",
+      "size": 1264,
+      "uri": "skill://ai-mcp-mcp-skill-async-validate-server-contract/flake.lock"
+    },
+    {
+      "digest": "sha256:2b94f8eb8eb3c24b3dedf2ea2a0ceb6fa51fe060b0434d846e3149cddd526793",
+      "size": 1253,
+      "uri": "skill://ai-mcp-mcp-skill-async-validate-server-contract/flake.nix"
+    },
+    {
+      "digest": "sha256:2a3dd511ab5611862bc917727a8ea0031dcd353c53bf09f4514f66b673fd142b",
+      "size": 2887,
+      "uri": "skill://ai-mcp-mcp-skill-async-validate-server-contract/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Validate an MCP server's tool surface as a contract: probe the live server, diff its tools/list against the declared surface (server.json, registry record, census entry), check declared-vs-detected access, and grade the release on a stated basis. Use when a server is built, released, published, or suspected of drift; when the conformance census is updated; or when a downstream failure smells like a schema problem. Do NOT use for general code review or for probing third-party servers we do not operate.",
+    "name": "ai-mcp-mcp-skill-async-validate-server-contract"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-async-validate-server-contract/SKILL.md"
+}

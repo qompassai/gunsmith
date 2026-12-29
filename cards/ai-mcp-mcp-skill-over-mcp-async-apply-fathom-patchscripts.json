@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "1806db5588ee46fffd5db3b109698864469b43f8547e261fdef73d4f07063386"
+  },
+  "files": [
+    {
+      "digest": "sha256:3b0dd71238126af9cc339bfc0445cdb8d81b2c33f25d5ddcad72dec0fb988a07",
+      "size": 6738,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-apply-fathom-patchscripts/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:1806db5588ee46fffd5db3b109698864469b43f8547e261fdef73d4f07063386",
+      "size": 10552,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-apply-fathom-patchscripts/SKILL.md"
+    },
+    {
+      "digest": "sha256:bae98cf391be4a8943f9256f6312fb8a7de0f11c8df80b99e8b3c7d012b33f4a",
+      "size": 15845,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-apply-fathom-patchscripts/evals/evals.json"
+    },
+    {
+      "digest": "sha256:df50ddc6ee831aff03f7f1385e6498572665fb68c521a2ca2ab32ed1c0ba2658",
+      "size": 408,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-apply-fathom-patchscripts/evals/files/assert-failure-rederive-site/patch.json"
+    },
+    {
+      "digest": "sha256:eb50a731ce8b776076ae97e142d329db3132bcb51dab825d1fda1ec7a6352e9f",
+      "size": 140,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-apply-fathom-patchscripts/evals/files/author-and-check-patch-script/NOTICE.md"
+    },
+    {
+      "digest": "sha256:9c95995b81695fbbe5e2b835ed7afbe4688cc0bd5000ae26d7c5839557846c6f",
+      "size": 408,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-apply-fathom-patchscripts/evals/files/author-and-check-patch-script/patch.json"
+    },
+    {
+      "digest": "sha256:9c95995b81695fbbe5e2b835ed7afbe4688cc0bd5000ae26d7c5839557846c6f",
+      "size": 408,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-apply-fathom-patchscripts/evals/files/enable-disable-byte-exact-cycle/patch.json"
+    },
+    {
+      "digest": "sha256:1eddc5ac2c5bcba00f509baef53f6449fa63ff71c7e70aee5bfdfb071ef6eaf3",
+      "size": 892,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-apply-fathom-patchscripts/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Author and apply estate patch scripts with fathom's patch family (patch_check / patch_apply) over seat-session handles: an inspectable-data script format (fathom-patch-script/1) binding named byte patches to sites resolved by AOB pattern, module offset, or pointer chain, with asserted original bytes; a dry-run check that writes nothing; an all-or-nothing enable; and a disable that restores the enable record's captured originals from the session table, byte-exact by construction. Use when a lane needs CE's AA-script act \u2014 change a running seat target's bytes and later put them back exactly \u2014 under the seat's named-gap authorisation. Trigger keywords: patch_check, patch_apply, patch script, fathom-patch-script, AOB patch, enable, disable, byte patch, fathom_patch.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-apply-fathom-patchscripts"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-apply-fathom-patchscripts/SKILL.md"
+}

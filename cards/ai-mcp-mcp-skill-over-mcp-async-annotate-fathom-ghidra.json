@@ -1,0 +1,126 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "32e56f280b0d5e73ca6b76e268b16bd056475b6ce976de857609cccd8a65250d"
+  },
+  "files": [
+    {
+      "digest": "sha256:be24067f48d576571349991bfa28257b147775dab652f1463cc93495d9028e79",
+      "size": 9101,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:32e56f280b0d5e73ca6b76e268b16bd056475b6ce976de857609cccd8a65250d",
+      "size": 10298,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/SKILL.md"
+    },
+    {
+      "digest": "sha256:1621c2e6fa1deeeba373c2fbb99e271047f95ec17d7d5c8ec8deb670a68d2628",
+      "size": 20211,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/evals/evals.json"
+    },
+    {
+      "digest": "sha256:1e4fd4b3ff658292e5c4aa39d749aa7283df531caa975ccefdfe3788dedad053",
+      "size": 45,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/evals/files/batch-comments-and-rename-data/code/note.txt"
+    },
+    {
+      "digest": "sha256:1e4fd4b3ff658292e5c4aa39d749aa7283df531caa975ccefdfe3788dedad053",
+      "size": 45,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/evals/files/batch-labels-roundtrip/code/note.txt"
+    },
+    {
+      "digest": "sha256:fc75297b48148a5c979124c0414cc86ea8dd3d9a30b6a0be9066203b33dff319",
+      "size": 93,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/evals/files/batch-partial-failure-reading/code/note.txt"
+    },
+    {
+      "digest": "sha256:e751a1390fcc983ecb978eee885e1ccc019e0794820d13b925a2c26638e115eb",
+      "size": 46,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/evals/files/bookmark-roundtrip/code/note.txt"
+    },
+    {
+      "digest": "sha256:819fbfdf314bee2ff1f469dde63c5bf5eafde04b1c3cdfd3f02e5dbbdb6d4905",
+      "size": 69,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/evals/files/clear-comments-blind/code/note.txt"
+    },
+    {
+      "digest": "sha256:e81203194662661d6856b0ff6068b20a2b26698c3a2c5136b9645cb5180c23be",
+      "size": 64,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/evals/files/comment-surfaces-readback/code/note.txt"
+    },
+    {
+      "digest": "sha256:16e9587c2a57f1a86c64a719fc41e9f848feb6223700bcb3643f4f8becb1af5d",
+      "size": 26,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/evals/files/label-bad-address/code/note.txt"
+    },
+    {
+      "digest": "sha256:d6110c7089d7bee78ff12336f0fbdbcf37aed304bd362fe9fd964ac2b70957a9",
+      "size": 68,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/evals/files/label-lifecycle/code/note.txt"
+    },
+    {
+      "digest": "sha256:02bdef13d52df5198dff677c881b5a8f1e04c5e0aebe26d532fe43d98efecb7e",
+      "size": 65,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/evals/files/pinned-comments-and-clear/code/note.txt"
+    },
+    {
+      "digest": "sha256:2e6d63c0d67d353770afa84520245a4b9d0a19f8eb08c0bb76bc747fd878eb03",
+      "size": 26,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/evals/files/rename-function-not-annotation/code/note.txt"
+    },
+    {
+      "digest": "sha256:411e05441b8a5cf5f800be6e17d3176de2adc17f6103acd5f8700eb1f51df6d6",
+      "size": 1521,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:362ea406d6f160e30f4eda2b460609af0385380452cd2fb6f08e009640cd44a9",
+      "size": 12552,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:7f8228c1d7f5ef268db5190a14b7c5abba002a72dfc87694af1f769c38bf5a6b",
+      "size": 4104,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/references/tool-catalogue-proof.md"
+    },
+    {
+      "digest": "sha256:31d1c9b54506fa82dd1dd524beb4581d77a8207b1a88f92502a5a54732c27194",
+      "size": 11097,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/references/tool-catalogue.md"
+    },
+    {
+      "digest": "sha256:a402e49ed13300b9e816cc6cf947735af342729a5f69141771c55e50ed3d9543",
+      "size": 1221,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:5bd3d1edc3968afb284864e61df67c762339165a454811da7c3a882a272a69ff",
+      "size": 6486,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Annotate a Ghidra program through fathom: labels (single and batch), comments of every kind (EOL, plate, decompiler, disassembly; single, batch, and function-wide clear), and bookmarks \u2014 with comment reads proving what is stored. Covers 17 fathom tools (full section each): `batch_create_labels`, `batch_delete_labels`, `batch_set_comments`, `clear_function_comments`, `create_label`, `delete_bookmark`, `delete_label`, `get_comment`, `get_plate_comment`, `list_bookmarks`, `rename_data`, `rename_label`, `set_bookmark`, `set_comment`, `set_decompiler_comment`, `set_disassembly_comment`, `set_plate_comment`. Use when a Ghidra program needs labels created, renamed or deleted (singly or in batch), comments set or cleared on any surface, a plate comment read or written, or bookmarks set, listed or deleted through fathom. Trigger keywords: create_label, batch_create_labels, set_comment, set_plate_comment, get_comment, list_bookmarks, set_bookmark, rename_label, ghidra annotation, plate comment, bookmark.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-annotate-fathom-ghidra/SKILL.md"
+}

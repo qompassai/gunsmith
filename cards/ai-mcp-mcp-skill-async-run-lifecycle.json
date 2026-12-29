@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "ed72c5786e1ece0de8da5e7cf57a79a5f618c9fee77fda0c4bdfad2b0e84452c"
+  },
+  "files": [
+    {
+      "digest": "sha256:ed72c5786e1ece0de8da5e7cf57a79a5f618c9fee77fda0c4bdfad2b0e84452c",
+      "size": 15851,
+      "uri": "skill://ai-mcp-mcp-skill-async-run-lifecycle/SKILL.md"
+    },
+    {
+      "digest": "sha256:30b1760d21635fe8251a5d3329f5c33f9e5e8053407939aa698fd6a4ec6b6915",
+      "size": 17620,
+      "uri": "skill://ai-mcp-mcp-skill-async-run-lifecycle/evals/evals.json"
+    },
+    {
+      "digest": "sha256:eb014b5578a5aaecbf199d22429dd0588414688ffc93728022e92c8b90c40e43",
+      "size": 205,
+      "uri": "skill://ai-mcp-mcp-skill-async-run-lifecycle/evals/files/land-a-new-server/NOTICE.md"
+    },
+    {
+      "digest": "sha256:81407cb488a2d1f6e2907133a7e77347bf8608fca54e310909a4e4196ac80637",
+      "size": 367,
+      "uri": "skill://ai-mcp-mcp-skill-async-run-lifecycle/evals/files/land-a-new-server/release-brief.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-async-run-lifecycle/flake.lock"
+    },
+    {
+      "digest": "sha256:c6e6f5cd31a5bc0b1c0391a2013114dfcb51f9c7243d17fb702f31aefffdc338",
+      "size": 930,
+      "uri": "skill://ai-mcp-mcp-skill-async-run-lifecycle/flake.nix"
+    },
+    {
+      "digest": "sha256:830f74ed07c54fe90047285f1fe909d819fd419a158a01aaea3facc302e209bd",
+      "size": 2642,
+      "uri": "skill://ai-mcp-mcp-skill-async-run-lifecycle/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Take an estate MCP server from intake to a landed, probed, card-agreeing, registry-published release: enrolment and repo standard; estate-shape build; install; live probe and contract diff; Agent Card agreement; registry, catalogue, and client-config publication; landing verification. Trigger when building, landing, releasing, probing, enrolling, or bringing a new or changed MCP server into the fleet; when a server's tools, card, server.json, registry entry, or client configs disagree; or when the request is vague \u2014 \"the new server needs checking\", \"get this MCP ready\", \"make the fleet see it\".",
+    "name": "ai-mcp-mcp-skill-async-run-lifecycle"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-async-run-lifecycle/SKILL.md"
+}

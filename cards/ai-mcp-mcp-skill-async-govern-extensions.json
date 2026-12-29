@@ -1,0 +1,106 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0e1e472450a82d4cbe4ea1e63ff3b95ece88ee2becca71bc55bc212ac15b2e50"
+  },
+  "files": [
+    {
+      "digest": "sha256:e5c70eb31efd27602db180409ab7f42bea5ddc4ec96e2dce6e208cedaa5b4677",
+      "size": 4262,
+      "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:0e1e472450a82d4cbe4ea1e63ff3b95ece88ee2becca71bc55bc212ac15b2e50",
+      "size": 13022,
+      "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/SKILL.md"
+    },
+    {
+      "digest": "sha256:9a688f74eb766d3b2e2fe4309ad8ead0c747b893639a1d80015be654c60a142b",
+      "size": 21404,
+      "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a3d87a567867181a66e2b05e0f422b705d8a28de313c7376266b1c2fa7153e41",
+      "size": 174,
+      "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/evals/files/package-mcpb/NOTICE.md"
+    },
+    {
+      "digest": "sha256:550993923e3ff81871810aad3a7d170fcdfb9fb73549cfafa590062505da8b14",
+      "size": 131,
+      "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/evals/files/package-mcpb/manifest-draft.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/flake.lock"
+    },
+    {
+      "digest": "sha256:6d640f83120bdb1ba5cb5926d767e7df3bd52f0846674fa639c8976c83a2b02a",
+      "size": 1023,
+      "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/flake.nix"
+    },
+    {
+      "digest": "sha256:8129f5b9f524ae4c1f457261b1c539a15dc41c32052e57fd95bb57ca863721c0",
+      "size": 3091,
+      "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/references/auth-shapes.md"
+    },
+    {
+      "digest": "sha256:b9452e79cba60f1351ce887f0d5f6774ebcd507169c8600418bf08816ed05e0f",
+      "size": 2005,
+      "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/references/events.md"
+    },
+    {
+      "digest": "sha256:6794b0b07fabd1ef98f98625022bd2d66a49719bb153fc4bd64434b486979731",
+      "size": 3293,
+      "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/references/experimental-vocabulary.md"
+    },
+    {
+      "digest": "sha256:7dd7b38aa259a4da186b18b833a320ec2982afef9224ddf1a47d9fda50d1bdf1",
+      "size": 5917,
+      "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/references/mcpb-packaging.md"
+    },
+    {
+      "digest": "sha256:b1db71b23d11e6fb89a44e8355fb32d21d5a4634b46cc72161d9b5759a83e135",
+      "size": 1963,
+      "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/references/server-cards.md"
+    },
+    {
+      "digest": "sha256:85e49eb6c1ab7f7e5ab8b30de782d2d854c20fdf1bae9887bc132f844e6f4663",
+      "size": 1448,
+      "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d0201f6bbdbcbc8e1d7363407ec9184351c8abc6ba51a59710c4776e7864efba",
+      "size": 7856,
+      "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/skill-card.md"
+    },
+    {
+      "digest": "sha256:a0022adb2548b794c6e0b7411d59d0811e6d25ea0e3401af4e013e2adb685bb1",
+      "size": 1264,
+      "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "The umbrella discipline for the MCP extension domains that do not stand alone as skills: Server Cards (SEP-2127, experimental), Events in poll mode, the ext-auth shapes (Enterprise-Managed Authorization, OAuth Client Credentials/JWT assertion, Stable 2026-07-28; experimental DPoP, Workload Identity Federation), MCPB packaging (.mcpb zip + manifest.json, server.type \"binary\"), and experimental vocabulary notes (trust/action annotations converging with verification.tool_classes, interceptors SEP-2624, variants SEP-2053). Carries the family standing rule (adoption additive; conversion only after a recorded trial-and-compare) and the family map: ai-mcp-mcp-app-async-author-app-surfaces, ai-mcp-mcp-task-async-author-task-surfaces and ai-mcp-mcp-skill-async-serve-skills. Use when a lane meets one of these domains or rules whether a domain graduates to its own skill. Trigger keywords: MCP extensions, Server Card, SEP-2127, MCPB, ext-auth, tool annotations, interceptors, variants, events poll mode.",
+    "name": "ai-mcp-mcp-skill-async-govern-extensions"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-async-govern-extensions/SKILL.md"
+}

@@ -1,0 +1,57 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "15d4b263bf365c70f47b7c90eebbfeb31bfa7e8902c929e7caad92309b59abdd"
+  },
+  "files": [
+    {
+      "digest": "sha256:e9faf21031d96c1f41278448f664c5d6f08d77d50159e302bb565445029a1d01",
+      "size": 3700,
+      "uri": "skill://fleet-pstack-arena/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:15d4b263bf365c70f47b7c90eebbfeb31bfa7e8902c929e7caad92309b59abdd",
+      "size": 6102,
+      "uri": "skill://fleet-pstack-arena/SKILL.md"
+    },
+    {
+      "digest": "sha256:570d97cd3d21fdfa0cbb457ee2d62f88a13e2eb0726b9e0f62e7b6ec9f6dbcf8",
+      "size": 11449,
+      "uri": "skill://fleet-pstack-arena/evals/evals.json"
+    },
+    {
+      "digest": "sha256:18c1a5be50990481fb966223885df0684b2b6f4530210aed93d17a28e54d080d",
+      "size": 1677,
+      "uri": "skill://fleet-pstack-arena/references/provenance-and-basis.md"
+    },
+    {
+      "digest": "sha256:45e7d0c7ce3365aa7a64f24c6aced2f1f3fafce71a558917c35558f528f82943",
+      "size": 2894,
+      "uri": "skill://fleet-pstack-arena/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Spawn N candidate lanes at the same non-trivial task, cross-judge them with an other-vendor seat, pick a base, and graft the strongest parts of the losers into it. Use when asked to arena a task, or when one attempt would lock in the wrong shape. Not for partitioned coverage of independent slices; that is fleet-pstack-swarm. Not for adversarial defect-hunting; that is fleet-pstack-interrogate.",
+    "license": "MIT",
+    "name": "fleet-pstack-arena"
+  },
+  "uri": "skill://fleet-pstack-arena/SKILL.md"
+}

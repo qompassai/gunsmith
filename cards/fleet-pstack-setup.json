@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c8d493676dde761e728ad6002e58b63aa64537a5d8dfe2bf60055c48b0be7277"
+  },
+  "files": [
+    {
+      "digest": "sha256:4ca28c3ed289d3b5d279245916da436d5187e4be0084e66eb1eab3ed0aafd203",
+      "size": 3700,
+      "uri": "skill://fleet-pstack-setup/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:c8d493676dde761e728ad6002e58b63aa64537a5d8dfe2bf60055c48b0be7277",
+      "size": 6024,
+      "uri": "skill://fleet-pstack-setup/SKILL.md"
+    },
+    {
+      "digest": "sha256:a6bcd772af073d1c6c606c3b6a674d300b952999d2ee4059942567af429edbfa",
+      "size": 12690,
+      "uri": "skill://fleet-pstack-setup/evals/evals.json"
+    },
+    {
+      "digest": "sha256:604290f0d91644fad3a6f67ffb60d0ad44f75fee7b36a49bb58952f328987557",
+      "size": 1685,
+      "uri": "skill://fleet-pstack-setup/references/provenance-and-basis.md"
+    },
+    {
+      "digest": "sha256:0aa20bb64ea3cc472e8533d9f83a01467e34680736b981fc7d6aed091339af23",
+      "size": 12269,
+      "uri": "skill://fleet-pstack-setup/references/pstack-models-fleet.md"
+    },
+    {
+      "digest": "sha256:08f58e62ceed8c8c8656b87aca029a74444115b31c3ee48ff86177508753f97d",
+      "size": 2730,
+      "uri": "skill://fleet-pstack-setup/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Configure which fleet seats the p-stack route skills use per role and at what effort budget, by writing the estate role-to-model mapping. Use when asked to set up p-stack, configure p-stack models or seats, change the p-stack budget, or re-map a p-stack role. Not for running a workflow itself; that is fleet-pstack-mode. Not for writing any ~/.cursor file; the estate mapping is a references artefact, never a Cursor rule.",
+    "license": "MIT",
+    "name": "fleet-pstack-setup"
+  },
+  "uri": "skill://fleet-pstack-setup/SKILL.md"
+}

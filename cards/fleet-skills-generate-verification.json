@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "14c5bfaa89cbb860a22d2b192f33724df58a0778453f932ded98e04e1045d530"
+  },
+  "files": [
+    {
+      "digest": "sha256:7fc138e573963e106fb42c959364f8648cabb1a63d536c0451be3ccee2bf8d88",
+      "size": 3732,
+      "uri": "skill://fleet-skills-generate-verification/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:14c5bfaa89cbb860a22d2b192f33724df58a0778453f932ded98e04e1045d530",
+      "size": 8045,
+      "uri": "skill://fleet-skills-generate-verification/SKILL.md"
+    },
+    {
+      "digest": "sha256:2bf045df333a1266cb901c1e37fdca413e541bd031e5de3952f963b4ede9e59e",
+      "size": 13766,
+      "uri": "skill://fleet-skills-generate-verification/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://fleet-skills-generate-verification/flake.lock"
+    },
+    {
+      "digest": "sha256:2b00a0b241a8a132edc5d9f0db9979ff7a37ad2acade6084650425be5d995f29",
+      "size": 848,
+      "uri": "skill://fleet-skills-generate-verification/flake.nix"
+    },
+    {
+      "digest": "sha256:4d96fb1928fef2848b4aa0a08346d738ce88c8a5d5a0caa9c900311e53231f6b",
+      "size": 2966,
+      "uri": "skill://fleet-skills-generate-verification/references/provenance-and-basis.md"
+    },
+    {
+      "digest": "sha256:8e23c07013fb0948c56e4dc7d7d55338227721518b13e5c36b3d5495abbf9dc1",
+      "size": 3252,
+      "uri": "skill://fleet-skills-generate-verification/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Generate a project-local skill that drives a real app the way a user does (launch, doctor, drive, evidence, cleanup) plus a feature map that names every user entry point and the end state that proves it works. Use when a repo has no scripted way to prove UI, CLI, TUI, MCP server, or service behaviour, or when each session re-discovers how to run and exercise the same app. Not for proving code properties; that is fleet-skills-generate-formal-verification.",
+    "license": "MIT",
+    "name": "fleet-skills-generate-verification"
+  },
+  "uri": "skill://fleet-skills-generate-verification/SKILL.md"
+}

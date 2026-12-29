@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0ba9e8d8328e315328077455e2ae7ddec583ddc854916c7fe573517f9d0277ed"
+  },
+  "files": [
+    {
+      "digest": "sha256:3fe9b9b88c06dbb6d4efad609e390170130dca203ff3e2867c5aec153e650177",
+      "size": 3698,
+      "uri": "skill://fleet-pstack-mode/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:0ba9e8d8328e315328077455e2ae7ddec583ddc854916c7fe573517f9d0277ed",
+      "size": 6008,
+      "uri": "skill://fleet-pstack-mode/SKILL.md"
+    },
+    {
+      "digest": "sha256:a8e4612e396c54af1c0a8f435294b8f242082079c2e4d41071e03b4e4732ca23",
+      "size": 11150,
+      "uri": "skill://fleet-pstack-mode/evals/evals.json"
+    },
+    {
+      "digest": "sha256:1a1a1e0357b76c6051f745f653988fbe93219cdfd1ae10b8e3cbb53d39d87518",
+      "size": 3118,
+      "uri": "skill://fleet-pstack-mode/references/principles-index.md"
+    },
+    {
+      "digest": "sha256:ea38bfbb42de9b840c989908f114990c8381404433ad797825d8c72181368c88",
+      "size": 1817,
+      "uri": "skill://fleet-pstack-mode/references/provenance-and-basis.md"
+    },
+    {
+      "digest": "sha256:e7f4af1e75cfecaa849a691f94fc1adb0696633b132d897dd8258e6bb768ea04",
+      "size": 2952,
+      "uri": "skill://fleet-pstack-mode/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "The fleet's p-stack working style: concise detailed responses, deliberate subagent lanes, plain prose, simple code, and verified work, with trigger-scoped leaf loading. Use when asked for poteto mode, p-stack mode, or to work in this style on a task the route set covers. Not a substitute for the task's own skill; it routes to fleet-pstack-swarm, fleet-pstack-arena, fleet-pstack-interrogate, and fleet-pstack-teach when their triggers fire.",
+    "license": "MIT",
+    "name": "fleet-pstack-mode"
+  },
+  "uri": "skill://fleet-pstack-mode/SKILL.md"
+}

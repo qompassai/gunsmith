@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "07310e2055c1f04e4d7747376de775f5d5f556d901a211e0c329875f1c1c83de"
+  },
+  "files": [
+    {
+      "digest": "sha256:1ba585f4fef6d5382f6a37c24d26f385cb0bb246adefff55648f1708722ab8cf",
+      "size": 3732,
+      "uri": "skill://fleet-skills-maintain-verification/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:07310e2055c1f04e4d7747376de775f5d5f556d901a211e0c329875f1c1c83de",
+      "size": 6630,
+      "uri": "skill://fleet-skills-maintain-verification/SKILL.md"
+    },
+    {
+      "digest": "sha256:f6bf238651565f5f60430156c8a1b158de23f7ee74b69204057b384e396445be",
+      "size": 13721,
+      "uri": "skill://fleet-skills-maintain-verification/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://fleet-skills-maintain-verification/flake.lock"
+    },
+    {
+      "digest": "sha256:2efc874c75d266440ba28fb9aa8346adf999bf43291c5ba84d59a2b25d1053a9",
+      "size": 860,
+      "uri": "skill://fleet-skills-maintain-verification/flake.nix"
+    },
+    {
+      "digest": "sha256:0b2f5a4b9dcf01dc5c7b401198a41be343380b9093385a453fd0b9a8802a98f8",
+      "size": 2690,
+      "uri": "skill://fleet-skills-maintain-verification/references/provenance-and-basis.md"
+    },
+    {
+      "digest": "sha256:22f97d2e25914106662b56bed889a913189f7739efefb5c2f7bb9051d194600c",
+      "size": 3058,
+      "uri": "skill://fleet-skills-maintain-verification/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Upkeep pass for an app verification skill and its feature map: read every mapped feature from source, drive every feature live at least once, then fix only proven drift in the skill, the map, or its harness. Use when asked to audit a verify skill, when an app changed after its feature map was written, or when a verify skill's steps stopped working. Not for creating a verification skill from scratch; that is fleet-skills-generate-verification.",
+    "license": "MIT",
+    "name": "fleet-skills-maintain-verification"
+  },
+  "uri": "skill://fleet-skills-maintain-verification/SKILL.md"
+}

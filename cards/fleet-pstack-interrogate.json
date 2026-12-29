@@ -1,0 +1,57 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f4bcd03fc064703476c7b7f28a050c2ab259e75883ecd6992b76d7fa90f177c0"
+  },
+  "files": [
+    {
+      "digest": "sha256:c55b4dbaa9f2dc26e2fc5070e15c8e9cf78b86d863ffcc887423ff7d3093b002",
+      "size": 3712,
+      "uri": "skill://fleet-pstack-interrogate/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:f4bcd03fc064703476c7b7f28a050c2ab259e75883ecd6992b76d7fa90f177c0",
+      "size": 4330,
+      "uri": "skill://fleet-pstack-interrogate/SKILL.md"
+    },
+    {
+      "digest": "sha256:59ee04cfb9e879bd8162443a0100fe0ab2516c4ec67c90681ddb05cc389af6b4",
+      "size": 10783,
+      "uri": "skill://fleet-pstack-interrogate/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c50bf5d874e3bdc285620a3ece0c2c317c57fd37ea935ed00fd9b1491b429a20",
+      "size": 1426,
+      "uri": "skill://fleet-pstack-interrogate/references/provenance-and-basis.md"
+    },
+    {
+      "digest": "sha256:9d6cc6d603bdc5da5a2e6cf1b0c253216f6255bdd80888461b5aed3430362baa",
+      "size": 2707,
+      "uri": "skill://fleet-pstack-interrogate/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Adversarial multi-seat review of a change or design: adversaries try to break it, and only findings proven by a run survive. Use for 'interrogate', 'adversarial review', 'challenge this', 'stress test this', 'find blind spots', or 'tear this apart'. Not for fixing; findings are reported, fixes are a separate act. Not for a bakeoff between candidate solutions; that is fleet-pstack-arena.",
+    "license": "MIT",
+    "name": "fleet-pstack-interrogate"
+  },
+  "uri": "skill://fleet-pstack-interrogate/SKILL.md"
+}

@@ -1,0 +1,57 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "027aee5f6631816ebc53e8175b05f4e309e9fb1944911bab4b686b504d6f6367"
+  },
+  "files": [
+    {
+      "digest": "sha256:135e62f20a7cf650d302f01ed99659b2cbdbf5044822e64d5771cc5712e865be",
+      "size": 3700,
+      "uri": "skill://fleet-pstack-swarm/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:027aee5f6631816ebc53e8175b05f4e309e9fb1944911bab4b686b504d6f6367",
+      "size": 4845,
+      "uri": "skill://fleet-pstack-swarm/SKILL.md"
+    },
+    {
+      "digest": "sha256:bf25fdd3040819104fc62d6e47659e105e3c505ae731200cc377558c91f4ca7a",
+      "size": 11138,
+      "uri": "skill://fleet-pstack-swarm/evals/evals.json"
+    },
+    {
+      "digest": "sha256:2f3931436b951a89ff5931ff70663a19e158dee70ba9f7810b00ad90a054743d",
+      "size": 1482,
+      "uri": "skill://fleet-pstack-swarm/references/provenance-and-basis.md"
+    },
+    {
+      "digest": "sha256:b5d507ab86fdb05d16c02cd8100d6017d1627efb932f91e575dad2ef1c0c5f10",
+      "size": 2792,
+      "uri": "skill://fleet-pstack-swarm/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Fan out N lanes on partitioned slices or identical race briefs, drain them, and return one consolidated report. Use when asked to swarm a task, or for parallel coverage, races, gauntlets, and exploration across independent slices. Not for a single sequential task, and not for picking and grafting competing full attempts; that is fleet-pstack-arena.",
+    "license": "MIT",
+    "name": "fleet-pstack-swarm"
+  },
+  "uri": "skill://fleet-pstack-swarm/SKILL.md"
+}

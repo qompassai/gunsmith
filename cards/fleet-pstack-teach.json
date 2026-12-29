@@ -1,0 +1,57 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "db390ebff5806a6c7d38fb7a9f685176e2c3128db6d371b5f5f19bc2578e0972"
+  },
+  "files": [
+    {
+      "digest": "sha256:962ba2f7464aa1ffad190b25e4960c724e9deed0541211f0de4a8fa1c2ce27ad",
+      "size": 3700,
+      "uri": "skill://fleet-pstack-teach/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:db390ebff5806a6c7d38fb7a9f685176e2c3128db6d371b5f5f19bc2578e0972",
+      "size": 5366,
+      "uri": "skill://fleet-pstack-teach/SKILL.md"
+    },
+    {
+      "digest": "sha256:ab9f8f80d5e79402fab6f8165b65d690a8cf85121f963ba14fe6bd13c1752fd3",
+      "size": 10716,
+      "uri": "skill://fleet-pstack-teach/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f7ed6034dcd7a9455d14a462ad8d3d8560908e70d487efd57a6b017cfb09d9d9",
+      "size": 1530,
+      "uri": "skill://fleet-pstack-teach/references/provenance-and-basis.md"
+    },
+    {
+      "digest": "sha256:bc228957f50d5f6684460ee95aa52dea5e821a5c43b2e8841da872c9a0b54708",
+      "size": 2683,
+      "uri": "skill://fleet-pstack-teach/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Explain a body of work plainly so a person actually understands it: what it is, how it works, and why it is built that way, woven into one account at the person's pace. Use for 'teach me this', 'help me really understand X', or 'explain this change or subsystem to me'. Not for doing the work, reviewing it adversarially, or producing a reference dump of functions and constants.",
+    "license": "MIT",
+    "name": "fleet-pstack-teach"
+  },
+  "uri": "skill://fleet-pstack-teach/SKILL.md"
+}

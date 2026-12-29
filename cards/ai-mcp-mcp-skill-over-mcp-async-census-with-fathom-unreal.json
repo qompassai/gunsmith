@@ -1,0 +1,116 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "387f62b6ff5d7871ac8b12f3ff160a3664ef3a87482d58c15252c24ff3cb147b"
+ },
+ "files": [
+  {
+   "digest": "sha256:5638900c55d4362df2625e38be4e95726475ca4f14a9f9def7f137b2b36ada18",
+   "size": 5763,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:387f62b6ff5d7871ac8b12f3ff160a3664ef3a87482d58c15252c24ff3cb147b",
+   "size": 32431,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/SKILL.md"
+  },
+  {
+   "digest": "sha256:54c17795be12bc9dea9f09b069031cd7da7a45fc5e1f6a75d91b86899d442501",
+   "size": 19442,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/evals/evals.json"
+  },
+  {
+   "digest": "sha256:75233552e549010c2e4b229c04a4a88cb8bd2a698673a0d3353292ef1ae51b37",
+   "size": 70,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/evals/files/execute-exe-refusal/code/note.txt"
+  },
+  {
+   "digest": "sha256:7fbe550392003af63e1dad6f32a8805fad88df4f13dd934a38923346e65a7551",
+   "size": 61,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/evals/files/extract-no-trigger/code/note.txt"
+  },
+  {
+   "digest": "sha256:f0f6addcd5b42d6e67fa8d8c71b03d83928c21067a9042af8786b60931db6711",
+   "size": 37,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/evals/files/iostore-inspect-contract/code/note.txt"
+  },
+  {
+   "digest": "sha256:2a44dbb9b79a83831fde09dc6d9b4af572b8301e1a620efafac97a2d338e5710",
+   "size": 60,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/evals/files/pak-inspect-contract/code/note.txt"
+  },
+  {
+   "digest": "sha256:c5345efdeda4b92061dd9e9b5432f23ab438c7b4bc67f081289b81bdd9d114ea",
+   "size": 62,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/evals/files/pak-no-key-refusal/code/note.txt"
+  },
+  {
+   "digest": "sha256:2eca876cb3a2b34d40381fc5362601bf23162f20918b020a63ce954f561b0673",
+   "size": 60,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/evals/files/recover-schema-contract/code/note.txt"
+  },
+  {
+   "digest": "sha256:80c4ad613b73b54adef0f37e8af70d0e2119d900fff324d5991fb09c3c8753f6",
+   "size": 72,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/evals/files/uasset-census-contract/code/note.txt"
+  },
+  {
+   "digest": "sha256:3a417e8ec3ad122949301ee82587b6713674fc153fe89fcf7ce8742f6e3f1f3f",
+   "size": 97,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/evals/files/uasset-package-inspect/code/note.txt"
+  },
+  {
+   "digest": "sha256:153a815e1a76bf314b53739db789200235644306dde046177910a7fb1fc61a30",
+   "size": 54,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/evals/files/zen-census-contract/code/note.txt"
+  },
+  {
+   "digest": "sha256:2306ef465862796469dde0bbaeab1a8e3975a92ae2a4c89b0dee684944caf59b",
+   "size": 92,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/evals/files/zen-schema-mismatch/code/note.txt"
+  },
+  {
+   "digest": "sha256:c2f97320ee21c458ca7de572ae5b224f00b70fc6ea935e82636609d9501f6cc0",
+   "size": 1406,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/references/ground-truth.md"
+  },
+  {
+   "digest": "sha256:6dd3857b2291f4eca0f31564c064dd8f5f7687fe087d5827ced313901278e0b1",
+   "size": 8333,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/references/live-schema.md"
+  },
+  {
+   "digest": "sha256:4c9c0ec0a0bf0276a8ba2b26c4168b2033c6e50f96d2bf02898bb29cf18e1c12",
+   "size": 1015,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:19bdea4918203f1f06c99ee93a201c3aa523859bfd61ac4227f760ed57595005",
+   "size": 4388,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Census Unreal Engine artefacts with fathom's read-side Unreal tools: one .uasset package's summary map and export property payloads, one Zen (IoStore) package through the shared export core, one .utoc container's chunk directory, one .pak archive's SHA-1-verified index, and recovery of a .usmap Zen schema from a shipping executable's reflection data. Covers 6 fathom tools, each with a full section (call shape, worked example, verification, near-miss neighbours, failure modes). Use when an Unreal title's packages, Zen/IoStore containers, or paks must be censused \u2014 a package's map or property payloads read, a Zen package walked with or without a schema, a container's chunk directory read, a pak's index verified, or a .usmap schema recovered from the shipping executable. Trigger keywords: census_uasset, census_zen_package, inspect_iostore_container, inspect_uasset_package, inspect_unreal_pak, recover_zen_schema, uasset, Zen package, IoStore, utoc, unreal pak, usmap, schema recovery.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unreal/SKILL.md"
+}

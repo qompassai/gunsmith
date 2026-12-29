@@ -1,0 +1,126 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "4bfbeda4867276d36f468fc4e886e6fd12ca6e3064ed1f67e6b1bae1e7eb6c4c"
+ },
+ "files": [
+  {
+   "digest": "sha256:589720f0e98c9d4ca08a340870d44c397dfc349faeb27f41aad359ecca953c5b",
+   "size": 5212,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:4bfbeda4867276d36f468fc4e886e6fd12ca6e3064ed1f67e6b1bae1e7eb6c4c",
+   "size": 32454,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/SKILL.md"
+  },
+  {
+   "digest": "sha256:77dcfe0e1c18353c6b9ad05eb89a9131cfa2a1889d98ca2c712aa5a9b7ba537d",
+   "size": 19108,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/evals/evals.json"
+  },
+  {
+   "digest": "sha256:8d9165cc61074054b3b5cf72f0444b82c8bb8e2c6cc1ddad6a63763dc7740517",
+   "size": 109,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/evals/files/audio-tree-census/code/tree/note.txt"
+  },
+  {
+   "digest": "sha256:2cff0fffaebf3e9ed2b888beed491355d91fe9737acb539c42f9b6a1b9b8b9a1",
+   "size": 58,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/evals/files/bad-magic-refusal/code/note.txt"
+  },
+  {
+   "digest": "sha256:cdfa8d9069b0c380d1ac1145049e307b1f4d61f87ad678bfc2bd8a5dfb526ff9",
+   "size": 127,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/evals/files/bink-bulk-census/code/note.txt"
+  },
+  {
+   "digest": "sha256:9545f2f09655969907b5ed1faad0fe1b5352b9237a9ca12e37fd78b37d6843e9",
+   "size": 64,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/evals/files/container-not-audio/code/note.txt"
+  },
+  {
+   "digest": "sha256:a8e730f2e46cb1e9070049b68977ec51af28e35516a652f833a27493dc27e8b1",
+   "size": 85,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/evals/files/fsb5-bank-census/code/note.txt"
+  },
+  {
+   "digest": "sha256:b0fe1d8483b23acb20e03b6d38dd00164144a4dcbe7955d5e7ce5eb8fdf9f029",
+   "size": 68,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/evals/files/fsb5-native-decode/code/note.txt"
+  },
+  {
+   "digest": "sha256:ffd37430a2e735a05c3f61dd4d90a6aee7e53e9d62882e32df800c1e8947cc8c",
+   "size": 94,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/evals/files/fsb5-stream-extract/code/note.txt"
+  },
+  {
+   "digest": "sha256:2fb11cd31c31deda9e6445adfe23a37daa4adc592a9c52f634bca673865b4f84",
+   "size": 126,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/evals/files/mga-identification/code/note.txt"
+  },
+  {
+   "digest": "sha256:66ff9a2a2275518ca2586995151c6aed1b193dcc63a46712df9469bc253fac99",
+   "size": 107,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/evals/files/mga-zip-assumption/code/note.txt"
+  },
+  {
+   "digest": "sha256:2ad0c67bfa1f62268b3651bc43c05881ba1dfc18902c598f0a0a11154667c4bf",
+   "size": 76,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/evals/files/playback-refusal/code/note.txt"
+  },
+  {
+   "digest": "sha256:7c20cdf768b0114af912358eb6dd4cfe573f8a53b2a48f8a7340640a1447754a",
+   "size": 69,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/evals/files/truncated-wav-partial/code/note.txt"
+  },
+  {
+   "digest": "sha256:b4820fd447cd949987f3f1d8e893d5785955709cb75053e5495b2afe2b491a4c",
+   "size": 97,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/evals/files/wav-measurements/code/note.txt"
+  },
+  {
+   "digest": "sha256:5c03db852b92daa5e79fed00edefd5c61b51ddbe0d0a872506c9ba8e4db3fde0",
+   "size": 3129,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/references/ground-truth.md"
+  },
+  {
+   "digest": "sha256:b00c0d0e9d5202305a5543fe0df8a329a932b19a7a8252ea2d7d49585c209461",
+   "size": 8087,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/references/live-schema.md"
+  },
+  {
+   "digest": "sha256:14eaedcef1fe1a1cf46fe1a0488ec12123f733e80cd792800e382f5096571635",
+   "size": 1047,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:a7c71510dd833d6b253d9131c19021866a736987f91e69b76024e182f329988a",
+   "size": 5837,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Work a game's audio with fathom's audio family: header-only census of a tree's audio files, measured analysis of one audio file, the FSB5 container census, and the two FSB5 output routes \u2014 the native decoder and the stream extractor \u2014 whose PCM outputs are proven byte-identical. Covers 6 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `census_audio_tree`, `analyze_audio_file`, `census_fsb5_container`, `decode_fsb5`, `extract_fsb5_audio`, `census_bink_audio`. Use when a game tree's audio must be inventoried from headers, one audio file's measurements are needed, an FSB5 bank must be censused, or a bank's subsounds must be decoded or extracted to files. Trigger keywords: census_audio_tree, analyze_audio_file, census_fsb5_container, decode_fsb5, extract_fsb5_audio, FSB5, FMOD bank, audio census, WAV measurements, vgmstream branch, census_bink_audio, Bink Audio, ubulk, binka, ueba, MGAUDIO, .mga, mgAudioUnpack.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-game-audio/SKILL.md"
+}

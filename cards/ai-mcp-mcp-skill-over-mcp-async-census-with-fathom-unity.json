@@ -1,0 +1,116 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "dcb27a3c3e5ff29bf98f5bc908ce2e1ac6530fd7587d157055fde890b3a7c731"
+ },
+ "files": [
+  {
+   "digest": "sha256:f4eebbc4023bb54e4d6d7efc89ef771dd5c035770498704d714217da23a91079",
+   "size": 9734,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:dcb27a3c3e5ff29bf98f5bc908ce2e1ac6530fd7587d157055fde890b3a7c731",
+   "size": 34757,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/SKILL.md"
+  },
+  {
+   "digest": "sha256:4d7dfaceb009aaefcb9c1b897cf83a6e892555afbdaa1e7358c61976c8824b63",
+   "size": 19814,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/evals/evals.json"
+  },
+  {
+   "digest": "sha256:c5011e219569867220dc33d4c5c84e4ee92c6d24edca1ee3ccc9df1ca325b6fc",
+   "size": 102,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/evals/files/addressables-missing-catalog/code/Fixture_Data/note.txt"
+  },
+  {
+   "digest": "sha256:f26858e2449adea339d9771411f038736f9dbfb8a464c87a8e6ee5bd6c448308",
+   "size": 67,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/evals/files/ambiguous-path-id/code/note.txt"
+  },
+  {
+   "digest": "sha256:74b70b9e3ef3e889f8cfd4ab3cf2839a6a1a6c85d6100c40719607e2a0a1a09a",
+   "size": 111,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/evals/files/clips-census/code/Fixture_Data/note.txt"
+  },
+  {
+   "digest": "sha256:a5c11239faaff609064ccae1684427dc9fcff33e2f52ae66774c9e76a00a898e",
+   "size": 124,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/evals/files/expand-monobehaviours/code/Fixture_Data/note.txt"
+  },
+  {
+   "digest": "sha256:1e7e9c404fe96dba751bb8c3a5c45757e5c95d1eba92c9b3cf91a7126d66e886",
+   "size": 89,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/evals/files/fabricate-catalog/code/note.txt"
+  },
+  {
+   "digest": "sha256:5a7014778614f4163702542aa1ccec4a2c2e7678cc2450ff14fb93666637512c",
+   "size": 58,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/evals/files/file-for-directory-census/code/note.txt"
+  },
+  {
+   "digest": "sha256:221378743a4628a41327a4244bb19098bc89d02a4df6d48c95161866cd29aabd",
+   "size": 90,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/evals/files/il2cpp-directory-refusal/code/Fixture_Data/note.txt"
+  },
+  {
+   "digest": "sha256:4bb15b389c17d81523261b243f6d8ead0ce020d3c3c10130d84bcbef41626a52",
+   "size": 45,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/evals/files/media-extract-no-trigger/code/Fixture_Data/note.txt"
+  },
+  {
+   "digest": "sha256:8dd59f2eecaaab40bfe318e7a1020a5f99d0ce76755e9242a464da85fb7c7f22",
+   "size": 81,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/evals/files/missing-target-refusal/code/note.txt"
+  },
+  {
+   "digest": "sha256:822a1687eccb6d42d8fd62a1a640019aa9371a62c1df4d6ba4bf18215b8c73da",
+   "size": 124,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/evals/files/monobehaviours-census/code/Fixture_Data/note.txt"
+  },
+  {
+   "digest": "sha256:61e657e5f48304c3644110b221921091f86bcd6cf5b631e7058135956b9f9b21",
+   "size": 1446,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/references/ground-truth.md"
+  },
+  {
+   "digest": "sha256:67b17ff3c56f97e235d800fef0b2272b7ee9cfbcd1232a06df1b2ed03e76c954",
+   "size": 9436,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/references/live-schema.md"
+  },
+  {
+   "digest": "sha256:f8fd8d40b06faedd31236aa02a9adadaeb9ef829c1305bd0785834c8c1bf36a9",
+   "size": 1240,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:6b7206499cf9695716d9785745dbf7238f4312518ba3a86f3d51b923ae362932",
+   "size": 6427,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Census the Unity artefacts the first games tranche did not reach: an Addressables catalog's address map, an IL2CPP global-metadata.dat's header and section table, the typetree-independent MonoBehaviour census of a *_Data directory and its expansion into named field values, and the AnimationClip census of every SerializedFile under a Unity data directory. Covers 5 fathom tools, each with a full section (call shape, worked example, verification, near-miss neighbours, failure modes). Use when a Unity title's Addressables catalog, IL2CPP metadata, MonoBehaviour population (headers or expanded field values), or AnimationClip population must be censused \u2014 after the games census has fingerprinted the title and located its *_Data directories. Trigger keywords: census_addressables, census_il2cpp_metadata, census_unity_monobehaviours, census_unityfs_clips, expand_unity_monobehaviours, Addressables catalog, global-metadata.dat, MonoBehaviour census, UnityFS clips, AnimationClip census.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-unity/SKILL.md"
+}

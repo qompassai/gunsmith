@@ -1,0 +1,61 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "3a438db2961a23edc2f63e494bba90ce613f7b79f9c6e0663b32cd4e702a2e6a"
+ },
+ "files": [
+  {
+   "digest": "sha256:3a438db2961a23edc2f63e494bba90ce613f7b79f9c6e0663b32cd4e702a2e6a",
+   "size": 8389,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-coordinate-character-production/SKILL.md"
+  },
+  {
+   "digest": "sha256:77132224b5b46688262f1d05357368d5536fb4b2390df468605d5a2557658287",
+   "size": 11123,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-coordinate-character-production/evals/evals.json"
+  },
+  {
+   "digest": "sha256:b650b896243e3edb34e44f018e0428db96b9fed0eb1214cc5f48697c13e20069",
+   "size": 479,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-coordinate-character-production/references/provenance.md"
+  },
+  {
+   "digest": "sha256:5c6e988765a34a4709eaea56c1d7ee450d71edf2f3a24faffb8db95f0f218304",
+   "size": 1025,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-coordinate-character-production/references/tools-and-gates.md"
+  },
+  {
+   "digest": "sha256:20d60f07eb70a72a256b9cc6f8240798f6ce135f7c4bc5a29ba9f4bfdf02e785",
+   "size": 308,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-coordinate-character-production/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:544e3752a17c7fa8740a2e94e3a0f41bb71054e89203598c785097b48646905a",
+   "size": 1783,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-coordinate-character-production/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Coordinate a character production in meister as a four-branch graph (head, body, hair, garments) with fitting review: parallel proposals, a single writer slot claimed on submission, matched comparison evidence required, approval only through review, paired-view fit comparisons with weakest-crop and held-out marks, and a fit review that cannot approve while any Fail or NotRun stands. Use when a game character is produced across specialists or a fit must be reviewed to a standard. Trigger keywords: meister_production_create, meister_production_branch_submit, meister_production_review, meister_production_compare, meister_production_fit_review.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-coordinate-character-production"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-coordinate-character-production/SKILL.md"
+}

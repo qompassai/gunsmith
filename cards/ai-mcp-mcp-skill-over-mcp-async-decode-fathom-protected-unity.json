@@ -1,0 +1,116 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "d31adf7d6fe8e54eb19c26ce9836bd973377bd255fa3eb76e325cde377a9b128"
+ },
+ "files": [
+  {
+   "digest": "sha256:3bf0eedc1646aad502bcacedc518644989bd313eee460f55c93273563540f05c",
+   "size": 6383,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:d31adf7d6fe8e54eb19c26ce9836bd973377bd255fa3eb76e325cde377a9b128",
+   "size": 30998,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/SKILL.md"
+  },
+  {
+   "digest": "sha256:c64859878d2935a2092f03ba1b29a0a09ec350a2756907282929a056438f4b3f",
+   "size": 19906,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/evals/evals.json"
+  },
+  {
+   "digest": "sha256:2c18c295a421bacb6d7ed531c02450cdb5b54beb793b4155dde69b305ff4e61b",
+   "size": 72,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/evals/files/census-no-trigger/code/Fixture_Data/note.txt"
+  },
+  {
+   "digest": "sha256:df30df05352d8bfa42a4fff577c561ededb7dff1268b41884da27e5f85664a81",
+   "size": 78,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/evals/files/decrypt-protected-bundle/code/note.txt"
+  },
+  {
+   "digest": "sha256:91e0923cc4e57242a7c6c871ad7ebd1ac72ec162417e32a29978260eb9460e29",
+   "size": 124,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/evals/files/extract-media-objects/code/Fixture_Data/note.txt"
+  },
+  {
+   "digest": "sha256:bbec5dac55f389e348b24651f4e47418ff7153523a91dd2869d5edba0062ca93",
+   "size": 90,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/evals/files/mhy1-decode-routes/code/note.txt"
+  },
+  {
+   "digest": "sha256:5ee037cd93c495f3dc524174c4120d6f803f4c662eac52ff2285a154e666b845",
+   "size": 71,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/evals/files/mhy1-inspect-refusal/code/note.txt"
+  },
+  {
+   "digest": "sha256:cb92a35a39eb00ea8b032ebd07533f0d43f6a5b4ac0ef20eb27c36a2928a9f8a",
+   "size": 59,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/evals/files/missing-target-refusal/code/note.txt"
+  },
+  {
+   "digest": "sha256:eafb45ed2ad1f2c92261b94ffb6bbe3ebf4a55ea1f9ed852a9542ddd5506835b",
+   "size": 80,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/evals/files/partial-output-demand/code/note.txt"
+  },
+  {
+   "digest": "sha256:52bf317c22ce491aac77b3854ffd32b1b18b03a35e3e5db81543649b14427711",
+   "size": 97,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/evals/files/protected-bundle-magic-refusal/code/note.txt"
+  },
+  {
+   "digest": "sha256:8b849006038527a96e3446963d4ab1ffc8c606edde0b7d87df37f3c28fc3f517",
+   "size": 88,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/evals/files/protected-metadata-stage-refusal/code/note.txt"
+  },
+  {
+   "digest": "sha256:8bb893ea477a2773d7224ec4de6483dcb0447db314c1afb920f19987ceb856f2",
+   "size": 68,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/evals/files/texture-pixels-branch/code/Fixture_Data/note.txt"
+  },
+  {
+   "digest": "sha256:d9bad8fcf2d6402789b935fa60dc3f281f5a2f3b5012053fc5e9eb5a2311f91d",
+   "size": 1578,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/references/ground-truth.md"
+  },
+  {
+   "digest": "sha256:fd39285fbfd5bea25396c429bc55ad0b3f798dceaa962faff92ba97b20a406fa",
+   "size": 6680,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/references/live-schema.md"
+  },
+  {
+   "digest": "sha256:db11af9b8ad8fd2b9874aa694ed0f3fba949352bdf27a624d6ea8cbc72b362b3",
+   "size": 1236,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:5fa0bf06c231da693db38dd957ed485b890789f9ab98e3135f754bd6249afbe4",
+   "size": 6225,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Work Unity's protected formats with fathom: inspect and decode miHoYo mhy1 (.blk) containers by either decoder route, census MPAB1/MPSC1 protected bundles without ever decrypting them, invert the vendor-protected IL2CPP metadata repack, and extract a *_Data directory's media objects with their per-class dispositions. Covers 6 fathom tools, each with a full section (call shape, worked example, verification, near-miss neighbours, failure modes). Use when a Unity title ships protected artefacts \u2014 an mhy1 .blk container to inspect or decode, an MPAB1/MPSC1 protected bundle to census, a repacked IL2CPP metadata file to invert \u2014 or a *_Data directory's media objects must be extracted with verbatim/disposition discipline. Trigger keywords: decode_mhy1_container, decode_mhy1_payload, decode_protected_metadata, extract_unity_media_objects, inspect_mhy1_container, inspect_protected_bundle, mhy1, .blk, MPAB1, MPSC1, protected bundle, protected metadata, repacked metadata, media object extraction.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-protected-unity/SKILL.md"
+}

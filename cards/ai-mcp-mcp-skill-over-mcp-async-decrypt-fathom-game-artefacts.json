@@ -1,0 +1,101 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "7d9b2226048c0ec79ea436046156214a3c0bc2e3d3e6a5b1c529f244d70fe189"
+ },
+ "files": [
+  {
+   "digest": "sha256:1d2cc6c2f12d27311c257436e23cca8fb110a58c5f9c921b25d570a2ce41f3ed",
+   "size": 8982,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:7d9b2226048c0ec79ea436046156214a3c0bc2e3d3e6a5b1c529f244d70fe189",
+   "size": 20080,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts/SKILL.md"
+  },
+  {
+   "digest": "sha256:18af9d43f4579487ef4bcf32e28595b85e1b180ac61f8689be50d4fb856a85ce",
+   "size": 15215,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts/evals/evals.json"
+  },
+  {
+   "digest": "sha256:345a1c16a519cd1c8401e15c3e7449ac209eebb2c1db09f6798395255cdd906f",
+   "size": 109,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts/evals/files/census-il2cpp-crypto/code/note.txt"
+  },
+  {
+   "digest": "sha256:86824e8a9698c452f197ece2047e2f74e201480e884de1d68a2969e162abce70",
+   "size": 105,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts/evals/files/decrypt-blob-set/code/note.txt"
+  },
+  {
+   "digest": "sha256:8f7b43feb7df9abfb9c0208d7ac2022444d435fbe897c6c91b428290e3191c7d",
+   "size": 87,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts/evals/files/decrypt-census-no-trigger/code/note.txt"
+  },
+  {
+   "digest": "sha256:5a5ade7e28b1947a0b6c1cceab3c8759c224a868af26853ce5c24587c6355614",
+   "size": 112,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts/evals/files/decrypt-xor-unityfs-set/code/note.txt"
+  },
+  {
+   "digest": "sha256:f313ea1f2aa29f666036425324310e002673f7853ff87568ab49f9d4b10b911a",
+   "size": 115,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts/evals/files/spec-before-target/code/note.txt"
+  },
+  {
+   "digest": "sha256:141af098baed91332710839f2962bb82e56d57d0103b37784840e45184529f2c",
+   "size": 113,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts/evals/files/spec-incomplete-report/code/note.txt"
+  },
+  {
+   "digest": "sha256:7c32c162c95206ef1e0f9b1a42b66cf5d2a121786feed3b6890ae26e6446ca4e",
+   "size": 112,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts/evals/files/xor-unrecoverable-key/code/note.txt"
+  },
+  {
+   "digest": "sha256:e1ca3286e8412ee4d35fc8032d7625c4dd8faba18f56fdde53d049b89233fa6c",
+   "size": 703,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts/references/ground-truth.md"
+  },
+  {
+   "digest": "sha256:72a41436e570c233c63b53da3665b9d9e11082b6ff13c8149f5d83ac42e64d55",
+   "size": 6977,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts/references/live-schema.md"
+  },
+  {
+   "digest": "sha256:193fa7ef9fa471649c75a7c7432808fe8284f1cb21cb5a7dbfeabef2a356635e",
+   "size": 949,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:085eb2eaa64869b8109b397ae0bae6839a4fe8997414cd1866e0571ce87ddfd6",
+   "size": 5874,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Decrypt protected game artefacts with fathom: census an IL2CPP crypto construction into an evidenced fathom-crypto-construction/1 spec, decrypt Rijndael blob sets under a confirmed spec, and decrypt repeating-XOR UnityFS sets with known-plaintext key recovery \u2014 every output mechanically verified before it lands. Covers 3 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `census_il2cpp_crypto`, `decrypt_blob_set`, `decrypt_xor_unityfs_set`. Use when an IL2CPP title's asset encryption must be evidenced into a spec, a blob set must be decrypted under a confirmed spec, or a set of XOR-carried (.je-class) UnityFS bundles must be decrypted. Trigger keywords: census_il2cpp_crypto, decrypt_blob_set, decrypt_xor_unityfs_set, fathom-crypto-construction, IL2CPP crypto, Rijndael, XOR UnityFS, .je.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decrypt-fathom-game-artefacts/SKILL.md"
+}

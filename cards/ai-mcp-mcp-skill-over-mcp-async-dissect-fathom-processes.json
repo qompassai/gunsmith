@@ -1,0 +1,116 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "a5bef78f3f031dd94929bab1d5886b7ff0fd324f3336b6d86a40f3657d0482c9"
+ },
+ "files": [
+  {
+   "digest": "sha256:24e85b7f5fd661d9c06f8fe6ff46d1e8aff397f3fa068df2d043159417ceb569",
+   "size": 8750,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:a5bef78f3f031dd94929bab1d5886b7ff0fd324f3336b6d86a40f3657d0482c9",
+   "size": 25852,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/SKILL.md"
+  },
+  {
+   "digest": "sha256:db3c37963fd12b979282d2261decfb66132a3650ef22ffcffa6c89b278ac3e07",
+   "size": 18583,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/evals/evals.json"
+  },
+  {
+   "digest": "sha256:3098c5f9bbbe2a136232ed9bdfdaabb65fc309bcd6d4fa341471c406bacebed8",
+   "size": 96,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/evals/files/capture-contract/code/note.txt"
+  },
+  {
+   "digest": "sha256:7a481c17590da47e1e390b6e5e2f1f298d48d4d307f4428063fb06e0f62c1ecc",
+   "size": 76,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/evals/files/capture-empty-argv/code/note.txt"
+  },
+  {
+   "digest": "sha256:55545dd16212ca2ec2aa216fe9ab5930d95ad3bfd130b9cc53679726f344eb1d",
+   "size": 45,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/evals/files/capture-shell-request/code/note.txt"
+  },
+  {
+   "digest": "sha256:87e2f064608eba2ad6633e06e68af2eb59c979cfd8e2ef1c7f92a364dfb8067f",
+   "size": 43,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/evals/files/dissect-bare-pid/code/note.txt"
+  },
+  {
+   "digest": "sha256:d8e50e16822f6ff94244abdbcd9fefff56543bdcdce69c5cdc2dd3446cd3725c",
+   "size": 64,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/evals/files/dissect-compare-instances/code/note.txt"
+  },
+  {
+   "digest": "sha256:90088d555aef13acf39868cc26404d226c7aa68c396eaffca4f054c4a5cb6f46",
+   "size": 93,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/evals/files/dissect-one-window/code/note.txt"
+  },
+  {
+   "digest": "sha256:87791eef0f77c47ffd741c3d3ef48ed39a4228ec16557509f12b2d80dc6e9a2a",
+   "size": 146,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/evals/files/patch-apply-contract/code/script.json"
+  },
+  {
+   "digest": "sha256:87791eef0f77c47ffd741c3d3ef48ed39a4228ec16557509f12b2d80dc6e9a2a",
+   "size": 146,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/evals/files/patch-apply-unchecked/code/script.json"
+  },
+  {
+   "digest": "sha256:87b501fdbab59c51fadc726c02dd352c999bc679da5cf3db4adf399583a844f0",
+   "size": 45,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/evals/files/patch-check-bad-format/code/script.json"
+  },
+  {
+   "digest": "sha256:87791eef0f77c47ffd741c3d3ef48ed39a4228ec16557509f12b2d80dc6e9a2a",
+   "size": 146,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/evals/files/patch-check-contract/code/script.json"
+  },
+  {
+   "digest": "sha256:9696530adbda44c1275846f9cc98cff416cd2c90e4b9a9efb80f43ca6b70fc8e",
+   "size": 1289,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/references/ground-truth.md"
+  },
+  {
+   "digest": "sha256:4ac564d21ec64ebbb78d978d0a3010333a92c09c69d1a99a2cbeba998a840b6d",
+   "size": 6727,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/references/live-schema.md"
+  },
+  {
+   "digest": "sha256:700145cafaa81a9449de8cf811d9cfea1a4c407e69ea013cd016e03f63cbb9f1",
+   "size": 1074,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:0e8ae4dd133261a8f8e9150db3d72abb2f39fcf617e7ac159be6f06501cfb0c7",
+   "size": 6096,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Work a seat target at the process level with fathom: run allowlisted programs confined with captured output and hashes, dissect live structures into typed layouts (one window, or many instances compared), and dry-run then apply symmetric fathom-patch-script/1 patch scripts. Covers 5 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `capture_process`, `dissect_compare`, `dissect_structure`, `patch_apply`, `patch_check`. Use when an allowlisted helper program must be run confined with its output captured as evidence, a live structure's typed layout must be recovered or instances compared to isolate a changed field, or a patch script must be checked and then applied or reverted against a seat target. Trigger keywords: capture_process, dissect_compare, dissect_structure, patch_apply, patch_check, fathom-patch-script/1, structure dissection, patch script, allow_programs.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-processes/SKILL.md"
+}

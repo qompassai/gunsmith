@@ -1,0 +1,96 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "e8db64ef3fbb479f805118d8865bd0af67cc9e89714da47a79fca3cb314dab78"
+ },
+ "files": [
+  {
+   "digest": "sha256:1fde0f883acd229d099aa9cba8e43e1486d4771c6dfe2425de1ac9e2e8166c01",
+   "size": 8774,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-wwise/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:e8db64ef3fbb479f805118d8865bd0af67cc9e89714da47a79fca3cb314dab78",
+   "size": 13184,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-wwise/SKILL.md"
+  },
+  {
+   "digest": "sha256:13bff9375ec0c5d3784f081ee6eb3d456dfcf09ee2f4624b83d32f8316f228e7",
+   "size": 11826,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-wwise/evals/evals.json"
+  },
+  {
+   "digest": "sha256:47599020791e012fe0ab45c1b2e26982687362ef4e32b98d28502187104d2410",
+   "size": 83,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-wwise/evals/files/akpk-container-contract/code/note.txt"
+  },
+  {
+   "digest": "sha256:47599020791e012fe0ab45c1b2e26982687362ef4e32b98d28502187104d2410",
+   "size": 83,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-wwise/evals/files/akpk-graph-contract/code/note.txt"
+  },
+  {
+   "digest": "sha256:cad726489fe61545e4d3f6dd42da269363e46c61356719ff8135b63b9be54682",
+   "size": 100,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-wwise/evals/files/akpk-reconcile-views/code/note.txt"
+  },
+  {
+   "digest": "sha256:aa72456e49f663a9fbaf8a22a6c1ea046895dc0f3764b441f2a252235a6d873e",
+   "size": 59,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-wwise/evals/files/extension-trust/code/note.txt"
+  },
+  {
+   "digest": "sha256:e2f2a62990f172bd04a5d704913c752207f596bbfcc8da352b0ab18105ef4add",
+   "size": 84,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-wwise/evals/files/extract-or-play-refusal/code/note.txt"
+  },
+  {
+   "digest": "sha256:ec209d2d25171806624b4748bf8e3b3fa8b06d2947ea36f34edc558c643949df",
+   "size": 67,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-wwise/evals/files/fsb5-no-trigger/code/note.txt"
+  },
+  {
+   "digest": "sha256:94c2a1323461de24300662b6e0be0ca21c08690f35175960e2c30d0e8d6c9a3e",
+   "size": 881,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-wwise/references/ground-truth.md"
+  },
+  {
+   "digest": "sha256:350617d878a784782681a804c4b31e520681d7652ce66251becb0bbe6c6ca472",
+   "size": 3635,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-wwise/references/live-schema.md"
+  },
+  {
+   "digest": "sha256:43a64dfa91d0d3191623d8b216efc0a77c2797ce783580271feefe40f24cf50c",
+   "size": 953,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-wwise/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:03af76e06848dc89368ea105d39302a26b699f34ec8ed90a09c61e33cc9d17a5",
+   "size": 5582,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-wwise/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Census Wwise AKPK packages with fathom's two read-class Wwise tools: the container census (header/table reconciliation, language table, per-bank chunk inventory, wem tables) and the event\u2192sound graph census (HIRC objects, Event Actions, wem resolution, cross-bank references). Covers 2 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `census_akpk_container`, `census_akpk_event_graph`. Use when a Wwise AKPK package (.pck) must be inventoried \u2014 its banks, chunks, languages, and wem tables \u2014 or its event\u2192sound graph must be censused to learn which events resolve to which wem media and which references leave the package. Trigger keywords: census_akpk_container, census_akpk_event_graph, Wwise, AKPK, pck, sound bank, HIRC, wem, event graph, BKHD.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-wwise"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-wwise/SKILL.md"
+}

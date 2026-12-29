@@ -1,0 +1,106 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "ac7425c6b998012ae7a4ff4a0e84c262a4dcea77161f8233ef6e5e84b0bcdc31"
+ },
+ "files": [
+  {
+   "digest": "sha256:4edbe7f9d6fc274db7e32d3660fe399ae53e67e7b21407917cb7090ce540756c",
+   "size": 7270,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:ac7425c6b998012ae7a4ff4a0e84c262a4dcea77161f8233ef6e5e84b0bcdc31",
+   "size": 24089,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/SKILL.md"
+  },
+  {
+   "digest": "sha256:52f55a9a5c70fb164b0094ae555633a157f0bbf54fde279e8a5eaa1b02013705",
+   "size": 15405,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/evals/evals.json"
+  },
+  {
+   "digest": "sha256:4fcb82971d603106a1225a37d6a214db9e2ec3e3d77b00dd755526aafdbadce3",
+   "size": 77,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/evals/files/android-before-transcode/code/holding/note.txt"
+  },
+  {
+   "digest": "sha256:1556c941873c8a92c3f4e44c5b39b21d6ba91ea4375499b83f9572aeaec450ce",
+   "size": 115,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/evals/files/android-convert-contract/code/holding/note.txt"
+  },
+  {
+   "digest": "sha256:cac2825cd20cae9395833fb793c3fdcfc9f2491a2e9a4fe855843261ef467716",
+   "size": 92,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/evals/files/audio-transcode/code/www/note.txt"
+  },
+  {
+   "digest": "sha256:2976334e8bccdc962b65ce6371de31d9a6a49c75c39222b363d19274fbf9b004",
+   "size": 72,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/evals/files/census-no-trigger/code/tree/note.txt"
+  },
+  {
+   "digest": "sha256:1c7abc4c27601b2b23f10640d0c72c8c29992b8638b5dd7d9c0d46e2a273994a",
+   "size": 61,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/evals/files/converted-means-verified/code/note.txt"
+  },
+  {
+   "digest": "sha256:0d67a71e220db2ae3342f7dad87213ac1e244d43db51426db88ce430acef9db8",
+   "size": 86,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/evals/files/desktop-convert/code/holding/note.txt"
+  },
+  {
+   "digest": "sha256:8a25b93a0cf352fefc0887736d1561f3b3075ae9e368c825de625941e320fc08",
+   "size": 81,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/evals/files/desktop-verify-contract/code/note.txt"
+  },
+  {
+   "digest": "sha256:d5f9d0fbdc4a35e578c6f0253c48792bc665458dc3f412a6924abf602adca481",
+   "size": 67,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/evals/files/key-and-inplace-refusal/code/holding/note.txt"
+  },
+  {
+   "digest": "sha256:2aba0417a2de403edd570d59a2c2c04814bfda37f3174c3038bfe3967712a298",
+   "size": 1168,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/references/ground-truth.md"
+  },
+  {
+   "digest": "sha256:5ada03292f4c16d1e7d3dd07c5898c59918df0dbcff13ae69d74a7e201f8d08c",
+   "size": 6805,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/references/live-schema.md"
+  },
+  {
+   "digest": "sha256:90adda54877bf0204311c003f04770cdb26169990568f2dc7b18024e35c93478",
+   "size": 960,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:b1edf23213a2c76c5768831d88aac33fcbcf704e3623503aa0c7c0e5dc6e3e22",
+   "size": 6151,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Convert an RPG Maker MV holding into runnable builds with fathom's conversion family: the audio transcode that produces the Android route's .rpgmvm tree, the NW.js desktop conversion, the Cordova/Android conversion with its AVD boot discipline, and the screenshot pixel-compare verification of a desktop build against the vendor build. Covers 4 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `convert_mv_android`, `convert_mv_desktop`, `transcode_mv_audio`, `verify_mv_desktop`. Use when an RPG Maker MV holding must become a runnable Linux desktop build or a booting Android build, its encrypted audio must be transcoded for the Android route, or a converted desktop build must be verified against the vendor build before it is called equivalent. Trigger keywords: convert_mv_android, convert_mv_desktop, transcode_mv_audio, verify_mv_desktop, RPG Maker MV conversion, NW.js build, rpgmvm, Android APK conversion, MV verify, build-manifest.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-convert-fathom-rpgmaker/SKILL.md"
+}

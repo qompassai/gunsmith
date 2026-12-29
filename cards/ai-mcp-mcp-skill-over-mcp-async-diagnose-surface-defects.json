@@ -1,0 +1,61 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "654568d0855fba662e8b4c153f497230cac544e7fd14ce0b06dd4d3cc2792f00"
+ },
+ "files": [
+  {
+   "digest": "sha256:654568d0855fba662e8b4c153f497230cac544e7fd14ce0b06dd4d3cc2792f00",
+   "size": 5246,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-diagnose-surface-defects/SKILL.md"
+  },
+  {
+   "digest": "sha256:aa9a45ef5722446fe6250bfb72a92828f94fbc9862a149aa149b482bf2c84b5f",
+   "size": 10856,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-diagnose-surface-defects/evals/evals.json"
+  },
+  {
+   "digest": "sha256:b650b896243e3edb34e44f018e0428db96b9fed0eb1214cc5f48697c13e20069",
+   "size": 479,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-diagnose-surface-defects/references/provenance.md"
+  },
+  {
+   "digest": "sha256:e0cedd031368b04b6310894edb37dbeecaec4e0760cb55d6a5c45afab55beddd",
+   "size": 527,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-diagnose-surface-defects/references/tools-and-gates.md"
+  },
+  {
+   "digest": "sha256:cb9d562299bd093d9176efae3638da06fee8e3fc16c0d91dc5ffc18fcf110ef4",
+   "size": 307,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-diagnose-surface-defects/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:f05dc77bc9b7db6bfbf78185c0475ae0e951c00dd9543a32156a3a421b99ae1e",
+   "size": 1756,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-diagnose-surface-defects/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Diagnose surface defects on lumen characters by cause before any corrective work: read the fit instrument's both-direction statistics, its density caveat, and section readings, classify the defect shape (outlier, systematic offset, sparse-sampling artefact, section miss), and only then correct at the cause. Use when a character surface looks wrong, a fit report disagrees with an impression, or a fix is about to be applied to an unmeasured defect. Trigger keywords: diagnose surface defect, lumen-fit refgap, GapReport, density caveat, cause before brush, section measurement.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-diagnose-surface-defects"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-diagnose-surface-defects/SKILL.md"
+}

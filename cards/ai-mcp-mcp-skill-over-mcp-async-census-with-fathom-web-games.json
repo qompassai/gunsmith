@@ -1,0 +1,106 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "163484b6ff135b4377df324da2da6f6771f146ec36e7024c57b0462df3822192"
+ },
+ "files": [
+  {
+   "digest": "sha256:6843f22c044d9319e51942755c7109c8a3bd4cd87148b14f099420df1e882c0b",
+   "size": 8675,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:163484b6ff135b4377df324da2da6f6771f146ec36e7024c57b0462df3822192",
+   "size": 13324,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/SKILL.md"
+  },
+  {
+   "digest": "sha256:d587875544c460d4fae20c102fd4e526a428f5a77e0dbd8201d95cf0f2fc72d3",
+   "size": 16208,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/evals/evals.json"
+  },
+  {
+   "digest": "sha256:d08c0da95f4ed172ed4f34cd8dba453bb4b7390c96493d6617e10da071403446",
+   "size": 107,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/evals/files/census-html5-shell/code/note.txt"
+  },
+  {
+   "digest": "sha256:923f165b2c5c3349a0cd104bdc25130b6c81427a8310076b00e11547a173a7c3",
+   "size": 104,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/evals/files/census-web-tree/code/note.txt"
+  },
+  {
+   "digest": "sha256:925767cfd893f109407d273b4d637f049ee36ac77ab3e1a3400831d3700db520",
+   "size": 105,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/evals/files/shell-key-value/code/note.txt"
+  },
+  {
+   "digest": "sha256:0f7bd3bc056f49a19b6810666c76be700c0469c3314e14ad845a864636c8cc28",
+   "size": 116,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/evals/files/shell-manifest-conflict/code/note.txt"
+  },
+  {
+   "digest": "sha256:505a05b5c5af475c6284f94c8dac283a5b305f64a9d18445dbf4684afdc5555e",
+   "size": 100,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/evals/files/shell-nwjs-markers/code/note.txt"
+  },
+  {
+   "digest": "sha256:518fb9b1380ca7087f9ebdbbd7bbfc81da58d858315b34ae5e1dbfe1a49243fd",
+   "size": 86,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/evals/files/web-bundle-no-trigger/code/note.txt"
+  },
+  {
+   "digest": "sha256:34742c1b3c3f71ee4d2c251cb5f872f5a713017df54545bad08feb9520f64b5e",
+   "size": 102,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/evals/files/web-single-document/code/note.txt"
+  },
+  {
+   "digest": "sha256:f255bb1e3d80d5d9022c728af914e6a673d2ac94a7dbbd3a1c43f7adac5e3be3",
+   "size": 108,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/evals/files/web-unclassified/code/note.txt"
+  },
+  {
+   "digest": "sha256:bef10b794896f7f52d243b8b1a7000ba5433e54eaa517b35effb19caa4b8474d",
+   "size": 412,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/references/ground-truth.md"
+  },
+  {
+   "digest": "sha256:c2da239b4115268e178723933281aea73131fc7e842eaf9af417d6f97bdb271a",
+   "size": 4580,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/references/live-schema.md"
+  },
+  {
+   "digest": "sha256:f70046ae3fea53173aa887f3480f5a96edb146493704eacbd3e7432181dd274e",
+   "size": 917,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:6ea7f821fc0a5156f1f8f6c33dddd2f376056ebc0d3770e8a39bd9116e3b1fb5",
+   "size": 5240,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Census web-delivered games with fathom: the NW.js/Electron shell census (runtime family, manifest claims vs structure, payload family) and the web-tree census (classification, entry documents, script and style inventories). Nothing is executed or rendered. Covers 2 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `census_html5_shell`, `census_web_tree`. Use when an HTML5, NW.js, or Electron game tree must be censused \u2014 its shell and payload family identified, its manifest claims checked against structure, or its documents/scripts/styles inventoried. Trigger keywords: census_html5_shell, census_web_tree, HTML5 game, NW.js, Electron shell, package.json manifest, web export, payload family.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-web-games/SKILL.md"
+}

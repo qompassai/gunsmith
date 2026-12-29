@@ -1,0 +1,71 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "d54a1aa3771b13b1a69d814facb08cefd5cbdb1fab64a75c321cbc939e39bbb7"
+ },
+ "files": [
+  {
+   "digest": "sha256:6472480473dd01cb3f99a48560c77a6030d9dd2aef804e78430c4054d0eb431a",
+   "size": 9487,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-packed-metadata/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:d54a1aa3771b13b1a69d814facb08cefd5cbdb1fab64a75c321cbc939e39bbb7",
+   "size": 10998,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-packed-metadata/SKILL.md"
+  },
+  {
+   "digest": "sha256:400bb2bfcdd59e2994eb54bd6b083e0969a74039a0b16c36db57ee6717eecc6a",
+   "size": 15687,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-packed-metadata/evals/evals.json"
+  },
+  {
+   "digest": "sha256:d768e890192a0d0094c7989dd03fcd0ffd5739fb88ce51ef8b2c914a8f7579cd",
+   "size": 247,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-packed-metadata/evals/files/corrupted-input-control/NOTICE.md"
+  },
+  {
+   "digest": "sha256:c492424a4155e545ea5fc8767a880f5da0eef32552803d3b348a41bd10e90073",
+   "size": 156,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-packed-metadata/evals/files/decode-mhy-packed-title/NOTICE.md"
+  },
+  {
+   "digest": "sha256:579b73398ef037bc1ac68898dfede5d40f16f1b087dfdf1657aef4e490dfe073",
+   "size": 236,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-packed-metadata/evals/files/decode-mhy-packed-title/inputs.md"
+  },
+  {
+   "digest": "sha256:a3dbddf54b98edf3e4d5eb192666daab4cb29cff7685caa552875dc4d3dad289",
+   "size": 1165,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-packed-metadata/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:545a782698fd1ce1d0012678726788fbf3274571634a0c56a9294f2fbe879aae",
+   "size": 4535,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-packed-metadata/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Decode packed IL2CPP metadata of the miHoYo packing class (MHY-headed global-metadata.dat + startup-metadata.dat) with fathom's decode_packed_il2cpp_metadata tool: descriptor location by signature and self-validation, descriptor-derived tables, per-record-class transforms, loud-failure identities, decoded.json + manifest.json outputs. Proven on one instance (the ZZZ build decoded by the M5 static-RE lane). Use when a lane faces an MHY-packed IL2CPP title's metadata, needs its image/method tables or token-to-name resolution, or is checking whether a new build still matches the packing class. Trigger keywords: packed IL2CPP, MHY metadata, global-metadata.dat, startup-metadata.dat, decode_packed_il2cpp_metadata, packed metadata descriptor.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-decode-fathom-packed-metadata"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-decode-fathom-packed-metadata/SKILL.md"
+}

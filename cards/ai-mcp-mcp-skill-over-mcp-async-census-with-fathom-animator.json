@@ -1,0 +1,111 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "84bbd43a6a3e94413fe0b0c20690921ea086e66fa4458a38b31df49ffdc6b61c"
+  },
+  "files": [
+    {
+      "digest": "sha256:558fe279cec1b747a7a575b5ca5810432073c4552e6931da1205ac6624e176db",
+      "size": 9278,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:84bbd43a6a3e94413fe0b0c20690921ea086e66fa4458a38b31df49ffdc6b61c",
+      "size": 15330,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/SKILL.md"
+    },
+    {
+      "digest": "sha256:1a5e26e6219d50ffc1e5a8fac2f563c32165b29a3f9678c8cdde4e04605741d1",
+      "size": 17464,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/evals/evals.json"
+    },
+    {
+      "digest": "sha256:47fd96b114e9b3cc634773ecf4b090af1cb8296ebb66aff75558c6354a5dc97c",
+      "size": 110,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/evals/files/census-animator-graph/code/note.txt"
+    },
+    {
+      "digest": "sha256:9cdfc5e5d61f8a8e52d05cef2a93a1ea7080d4840b800eee9ca82276e90fc54d",
+      "size": 111,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/evals/files/census-animator-states/code/note.txt"
+    },
+    {
+      "digest": "sha256:521618c88fe4fa84fdb16d33676f424a7049f3fe7c4de7866d2ee9204a4aea34",
+      "size": 103,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/evals/files/census-ui-tree/code/note.txt"
+    },
+    {
+      "digest": "sha256:099d6b50da04ddeb42fe6e774b3addf697035cff04839abc057cfd1c17a9b224",
+      "size": 82,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/evals/files/gguf-no-trigger/code/note.txt"
+    },
+    {
+      "digest": "sha256:445a079c4ac9a23cb3d108e47bb6b6d1f07eaf9a87da32e930411334b88482b8",
+      "size": 116,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/evals/files/graph-dangling-named/code/note.txt"
+    },
+    {
+      "digest": "sha256:560fbaae94792bc7a32355a50fa49eff50dbc89f328e7f7e50a2f3440e2bf371",
+      "size": 101,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/evals/files/graph-file-target/code/note.txt"
+    },
+    {
+      "digest": "sha256:8c9f92ef9ccc52463219c1396fda69d379c3f366aa9b3ac799776a9b88c67068",
+      "size": 120,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/evals/files/states-drop-gaps/code/note.txt"
+    },
+    {
+      "digest": "sha256:343f4e8b27a062ca36650f3fe8b3aa07e9454ab2508e876051affe2e24a0a768",
+      "size": 99,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/evals/files/states-no-serializedfiles/code/note.txt"
+    },
+    {
+      "digest": "sha256:f6716bde9f6312f6458e561d2a016516ba333ab7f421bda85932cd6bde88d434",
+      "size": 99,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/evals/files/ui-tree-limits/code/note.txt"
+    },
+    {
+      "digest": "sha256:5c6f567f33645e9c5423c57e21e85fef514e5701018e67bc8e9d2a09d877e6dd",
+      "size": 457,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:ff73109723560fd4b08ea14406982c3a8ec28aa736c82839d179a2f0d1343316",
+      "size": 5307,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:464a2ee9cfc26dcede31271a215adc3c23eed97d344d442a584d20794161cda3",
+      "size": 945,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:1c95a9b118762a55ddaabf28fa0f833d3d94ff5684b7b34814f09949e456ae0c",
+      "size": 5941,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Census Unity animation control and game UI construction with fathom: AnimatorController topology over extracted YAML, the state-grain AnimatorController census over bundles/SerializedFiles with clip binding resolution, and the cross-engine UI-tree census. Covers 3 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `census_animator_graph`, `census_animator_states`, `census_ui_tree`. Use when an AnimatorController's topology, parameters, transitions, or clip bindings must be censused, or a game tree's UI construction (screens, plugins, web UI) must be inventoried with its limits named. Trigger keywords: census_animator_graph, census_animator_states, census_ui_tree, AnimatorController, state machine, clip binding, UI tree, Ren'Py screens, RPG Maker plugins.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-animator/SKILL.md"
+}

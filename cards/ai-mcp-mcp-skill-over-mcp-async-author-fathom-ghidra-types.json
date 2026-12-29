@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "259082e106f14da286e1700136445020e63f0761a07aebd437fa8c7021972263"
+  },
+  "files": [
+    {
+      "digest": "sha256:8d043385a1a44c956f10070e4f897c043af149d0801b9dd182b7d453d7b934d1",
+      "size": 8568,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:259082e106f14da286e1700136445020e63f0761a07aebd437fa8c7021972263",
+      "size": 9971,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/SKILL.md"
+    },
+    {
+      "digest": "sha256:1196046f4c21b9fc564992b0cd15445f0791b7742b7db7ac8829c00d1acc4636",
+      "size": 19069,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/evals/evals.json"
+    },
+    {
+      "digest": "sha256:084f7c42859fb123cc1217026bcf1204b882d621a50f226b2b06f8966df2de52",
+      "size": 72,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/evals/files/category-and-apply/code/note.txt"
+    },
+    {
+      "digest": "sha256:7719380197c9d35d2688e0a270dbea3cbf3f6b3367b9b6fd488bf48de4de2e91",
+      "size": 52,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/evals/files/delete-type-blind/code/note.txt"
+    },
+    {
+      "digest": "sha256:1e4fd4b3ff658292e5c4aa39d749aa7283df531caa975ccefdfe3788dedad053",
+      "size": 45,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/evals/files/derived-constructors/code/note.txt"
+    },
+    {
+      "digest": "sha256:6b09c0798f6d10ded0bb8a93cf2a59cc3f24247f90065758350136311a09f0d5",
+      "size": 57,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/evals/files/modify-field-fit-rollback/code/note.txt"
+    },
+    {
+      "digest": "sha256:5c3577e065aebc3d7e6abecfccb427342bbb0df95ec925b244382a343169c2c0",
+      "size": 56,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/evals/files/rename-overwrite-blind/code/note.txt"
+    },
+    {
+      "digest": "sha256:67ea2dfe5cec98582406daa7517ccffcd5f6d38aeb0f39fc8239e262f46e4ab4",
+      "size": 83,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/evals/files/struct-lifecycle/code/note.txt"
+    },
+    {
+      "digest": "sha256:20a62463e4512c1993167887a6f827d5b8146eb956eca0d07c03240d2aaaba1a",
+      "size": 29,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/evals/files/type-size-not-authoring/code/note.txt"
+    },
+    {
+      "digest": "sha256:8566cb688c0c479acf7b6c61e0991f51b45cc9faf43fff050369e300a2291c64",
+      "size": 74,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/evals/files/typedef-lifecycle/code/note.txt"
+    },
+    {
+      "digest": "sha256:d1490f0c5b2b842185a0448f8f912ccc6855917019bde71948f2c84777cbb820",
+      "size": 60,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/evals/files/typedef-over-int-f1/code/note.txt"
+    },
+    {
+      "digest": "sha256:734101cf5a1f5941067fb38be0fe004dd7ce2fd033a20afbf718a6dad2ee7e2a",
+      "size": 1873,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:2a8d0f3b6d91a8c3ad2c435690a7a77a65fdf214b2571aad29ac39248565cd6b",
+      "size": 10937,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:1c9c160391fd6685cd80a560b4d3bcd82960f29459a562f67cd8611a9197fb61",
+      "size": 9206,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/references/tool-catalogue.md"
+    },
+    {
+      "digest": "sha256:0810d9093ea3da4ccc5024df6dd25f5ecf3b1bf263f96b86a3cb8a066295e119",
+      "size": 1200,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d443d784db2f2820a3824e2e18cb2a846a41c1942f505fbdde626485ff3a9d51",
+      "size": 6243,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Author Ghidra data types through fathom: structs, unions, enums, typedefs, pointers, arrays and categories \u2014 create, clone, rename, move, delete, field-level struct editing, and applying types at addresses, under the program-DTM resolution rule (GHIDRA-F1). Covers 15 fathom tools (full section each): `add_struct_field`, `apply_data_type`, `clone_data_type`, `create_array_type`, `create_data_type_category`, `create_enum`, `create_pointer_type`, `create_struct`, `create_typedef`, `create_union`, `delete_data_type`, `modify_struct_field`, `move_data_type_to_category`, `remove_struct_field`, `rename_data_type`. Use when a Ghidra program needs a type created, cloned/renamed/moved/deleted, a struct field added, re-typed or removed, a category created, or a type applied at an address. Trigger keywords: create_struct, create_typedef, create_enum, create_union, add_struct_field, modify_struct_field, apply_data_type, ghidra data types, GHIDRA-F1, data type manager.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-fathom-ghidra-types/SKILL.md"
+}

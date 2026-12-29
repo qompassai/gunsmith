@@ -1,0 +1,101 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "54331f1c7c6cbe70f77ee84c75c319506e14074476b92eccb8703daaa578cde9"
+  },
+  "files": [
+    {
+      "digest": "sha256:6df0d566c311483b751cda5e16e60710192cb012cea40b313d66a9ccef1e8b84",
+      "size": 9403,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:54331f1c7c6cbe70f77ee84c75c319506e14074476b92eccb8703daaa578cde9",
+      "size": 20356,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names/SKILL.md"
+    },
+    {
+      "digest": "sha256:7fa0b51fcb9e26f251099cc41bc35cb403f4b56882ad0c35ab6b89c8025a4028",
+      "size": 14565,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names/evals/evals.json"
+    },
+    {
+      "digest": "sha256:aa991b872462928f7d788b152fdbf12eef3b2e0e40ee6d438c3ac2ed790e27a7",
+      "size": 81,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names/evals/files/calling-conventions/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:a3daf7ca65c1062c64c9c66fcccfaf01b41ffd8043f370109e2371c2e8b207ee",
+      "size": 93,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names/evals/files/class-members-absence/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:ef6345cb84f6518023b306a57755c17e8a614f6ffebff8c2c201d71ac1d84f92",
+      "size": 106,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names/evals/files/externals-census-and-lookup/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names/evals/files/internal-not-external/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names/evals/files/no-imports-means-clean/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:7b42aac0b9057d8bb3b3342c2ec0c25bb96a00d87dac36d1bf902a0107f34edb",
+      "size": 97,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names/evals/files/structure-census/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:96cef9b6438aa4cc95514f095bdd665876e4e3f1827d2a9359afeb1d24ff0ad8",
+      "size": 106,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names/evals/files/symbol-inventory/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:8323f37e4167a08ed680f77b2a4876852b2b55975d5772108cf5de8455ebc9ce",
+      "size": 991,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:de2a3808a3bd9a1a2d742b605e922f134e4cc0bcd08f869e1cbeadbcb88ba318",
+      "size": 5461,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:29d176d2485b4114871f5cda3d70320863394d1a9a3f9bda957bdb58ec437765",
+      "size": 1035,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:0b0f039788e4280abc6be61ddec50905e0c63a2eb9b835a7030f532964d1c653",
+      "size": 4243,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Census a Ghidra program's naming structure: the symbol inventory, namespaces, classes and their members, external (imported) locations, and the compiler spec's calling conventions \u2014 with honest empties for native binaries. Covers 7 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `get_external_location`, `list_calling_conventions`, `list_class_members`, `list_classes`, `list_external_locations`, `list_names`, `list_namespaces`. Use when a program's symbols must be inventoried, its namespace/class structure mapped, its imports (external locations) enumerated or looked up, or the calling conventions of its compiler spec listed. Trigger keywords: fathom ghidra symbols, list_names, list_namespaces, list_classes, external locations, calling conventions, class members, symbol inventory.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-ghidra-names/SKILL.md"
+}

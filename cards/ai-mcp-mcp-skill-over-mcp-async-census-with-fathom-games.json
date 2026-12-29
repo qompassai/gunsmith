@@ -1,0 +1,111 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "641cdecf5d43b2d8d9c242faa30d38ff24e2ac3f2d5c0fd5cd7468fad9470bef"
+  },
+  "files": [
+    {
+      "digest": "sha256:c1e3c04c80b04f159d3b83edd5be2368c5dc6b6d055ff7e7c985fcc481b05145",
+      "size": 7595,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:641cdecf5d43b2d8d9c242faa30d38ff24e2ac3f2d5c0fd5cd7468fad9470bef",
+      "size": 28083,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/SKILL.md"
+    },
+    {
+      "digest": "sha256:1356cd8155136601ac22926456f73e64146ead0997e77acf031d284f71127bac",
+      "size": 17215,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c46b5660b49bd5691c5f64ebaf75962340fc4af82c30642f2eb476c713e0c7e3",
+      "size": 96,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/evals/files/asset-tree-classes/code/assets/note.txt"
+    },
+    {
+      "digest": "sha256:dc162b9eac237633f3e7eea89e93f06403ad298d1bb77f888dceedd673058521",
+      "size": 92,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/evals/files/bundle-inspect/code/note.txt"
+    },
+    {
+      "digest": "sha256:129d7756b0ce5b2bae9d3172d4d66980606d3a45b743b8fc2e0f592f9fec5065",
+      "size": 107,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/evals/files/game-tree-fingerprint/code/tree/note.txt"
+    },
+    {
+      "digest": "sha256:4e0ef3da39e3c0be4a309c602f106fe7b4c47d5d1466590d91476d241a382716",
+      "size": 44,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/evals/files/gguf-no-trigger/code/note.txt"
+    },
+    {
+      "digest": "sha256:7a55cd05cb021421354972e4218990fc9c42d90ea0a3169aae887c2a2c96e95f",
+      "size": 95,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/evals/files/intake-artifact-routing/code/note.txt"
+    },
+    {
+      "digest": "sha256:5a7014778614f4163702542aa1ccec4a2c2e7678cc2450ff14fb93666637512c",
+      "size": 58,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/evals/files/media-census-file-target/code/note.txt"
+    },
+    {
+      "digest": "sha256:ee10aafcd13e2d14f8b9d697fc60cd4266b2b61dd78598f959986102ec9401c7",
+      "size": 82,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/evals/files/media-objects-census/code/Fixture_Data/note.txt"
+    },
+    {
+      "digest": "sha256:d7069678abbd4235a1ae45e9866ca0b5a0e796f1427f8dfb630b98f5646cae74",
+      "size": 73,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/evals/files/missing-tree-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:f5ffc72ecb636319571496238943634cc4930721caf82e475f2ce31b6ba62b4e",
+      "size": 54,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/evals/files/size-lie-is-fact/code/note.txt"
+    },
+    {
+      "digest": "sha256:f79535ee26578b3f874bc6f28cbde285b96524c675f565fbf248fc0fb4eab341",
+      "size": 1553,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:de32426c524138d03c747a1a6c7af39131464a6ba14c6af378fc8e08aaaf8365",
+      "size": 7725,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:c4d32c08d6f230defb596a3052b8def145252dd952d9f5e3a3c70353b9dc5d1b",
+      "size": 1188,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:9f887b44834d55fc42a5c8b74f7cfa7271aa2ced5cc2dced20f8e622306f38bb",
+      "size": 4291,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Census shipped game trees and Unity artefacts with fathom's read-side games tools: whole-tree engine fingerprinting with its evidence, per-file asset classification that names what a standard bundle load skips, the Unity media-object census, and single-bundle inspection. Covers 5 fathom tools, each with a full section (call shape, worked example, verification, near-miss neighbours, failure modes). Use when a game title or Unity artefact must be censused before extraction \u2014 its engine fingerprinted, its asset tree classed, its media objects counted, or one bundle's layout inspected \u2014 and the census claims will be the record later legs verify against. Trigger keywords: census_game_tree, census_asset_tree, census_unity_media_objects, inspect_unity_bundle, game tree census, engine fingerprint, asset classification, UnityFS inspect, media objects census, route_intake_artifact, intake routing, signature routing.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-games/SKILL.md"
+}

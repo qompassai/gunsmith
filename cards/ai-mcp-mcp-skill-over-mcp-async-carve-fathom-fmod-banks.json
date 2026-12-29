@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "fcc1985c25fe0d8f39ea29bf993152cc7514478d672228083c803d8037a18ee6"
+  },
+  "files": [
+    {
+      "digest": "sha256:c2d9f1f92ed98543a75756049ea2b7835cd49be0675f5bffcc24a2a3eef015d1",
+      "size": 676,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-carve-fathom-fmod-banks/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:fcc1985c25fe0d8f39ea29bf993152cc7514478d672228083c803d8037a18ee6",
+      "size": 7879,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-carve-fathom-fmod-banks/SKILL.md"
+    },
+    {
+      "digest": "sha256:1d49537525a27e1535e7c4a9d351200fc31d2ca32c79bd1b929cbe25c8c066e9",
+      "size": 15260,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-carve-fathom-fmod-banks/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ba04e2cea10dd363ad4df5de9c45ed5cae7a4072f6957b0ddb92f931a620127b",
+      "size": 1985,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-carve-fathom-fmod-banks/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:1286131fa9ab20871225ac797620a61447ef4051a271d513ceb6518fb9cca6fa",
+      "size": 3168,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-carve-fathom-fmod-banks/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Get from an FMOD Studio .bank file (a RIFF/FEV wrapper) to a censused FSB5 payload: derive the FSB5 offset per bank by locating the FSB5 magic inside the wrapper \u2014 never assume an offset \u2014 carve byte-exact to the bank end, prove the carve by hash-identity against any independent carve of record, then run fathom's FSB5 header census over the carved payload (vorbis subsound names, durations, rates), and hold the honest HELD posture when no decoder exists on the box. Use when a title's audio ships as .bank files and `census_fsb5_container` refuses the wrapper at offset 0, when a closure census must account for bank-resident audio, or when a prior lane's carve must be re-verified against a new holding. The raw-FSB5 census/decode/extract tools themselves are the sibling game-audio skill. Trigger keywords: FMOD bank, .bank, RIFF FEV wrapper, FSB5 carve, census_fsb5_container refusal, bank-resident audio, vgmstream absent, audio HELD.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-carve-fathom-fmod-banks"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-carve-fathom-fmod-banks/SKILL.md"
+}

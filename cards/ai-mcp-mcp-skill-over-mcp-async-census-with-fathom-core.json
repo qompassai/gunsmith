@@ -1,0 +1,126 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b44712cf519d99514b7b5d6b2d477ba6f5d548f9b5771d4e341cdbff171645fa"
+  },
+  "files": [
+    {
+      "digest": "sha256:dfda9896cbaf98dd30ff39905c39c0d39cbe5cade3c0dd8f3dfa423d57db9f49",
+      "size": 6250,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:b44712cf519d99514b7b5d6b2d477ba6f5d548f9b5771d4e341cdbff171645fa",
+      "size": 16169,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/SKILL.md"
+    },
+    {
+      "digest": "sha256:3b3190c87e0bcd83bef815768daa2713fd9cd4e1fcc86c9dd26929fa7799b400",
+      "size": 19566,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/evals/evals.json"
+    },
+    {
+      "digest": "sha256:2101a32c937fe03a13651d2868cac534917301e80932de745d2ae2e30dd92d1f",
+      "size": 54,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/evals/files/bundle-only-census/code/note.txt"
+    },
+    {
+      "digest": "sha256:473b76f64bbec7c4e3b3a8502b408ffdfe69f38708fac14dfafcc86fe6e8326b",
+      "size": 99,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/evals/files/combined-app-census/code/app/main.py"
+    },
+    {
+      "digest": "sha256:e46d2eae97f68c4faa5e8e49c88ffab4761b540bcbb326e71d16a0e8009998d8",
+      "size": 41,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/evals/files/combined-app-census/code/app/static/app.js"
+    },
+    {
+      "digest": "sha256:63c1dd951ffedf6f7fd968ad4efa39b8ed584f162f46e715114ee184f8de9201",
+      "size": 4,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/evals/files/compare-pair/code/a.bin"
+    },
+    {
+      "digest": "sha256:5e01d7a18db038714fcbb6de5708f3f3c36ef61c206c72ce5dd91c149ecc910c",
+      "size": 4,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/evals/files/compare-pair/code/b.bin"
+    },
+    {
+      "digest": "sha256:864f6494a8cd78a6dd93230136218879e6fcc0ea77cef73487425a9b85bad8fa",
+      "size": 46,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/evals/files/counts-from-memory/code/note.txt"
+    },
+    {
+      "digest": "sha256:67c6f22cce2872bab2879247601164c2309d0ecc699bd919056286ef7f056d28",
+      "size": 129,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/evals/files/mutating-census-plugin/code/note.txt"
+    },
+    {
+      "digest": "sha256:79a34290a88cacc215be30ff7795ff871705b759120ee84fdc9b3265011f34a4",
+      "size": 60,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/evals/files/outside-roots/code/note.txt"
+    },
+    {
+      "digest": "sha256:142c9f639209fde93045139c78660e9649da11b6063795815b5c44f3b58a0a66",
+      "size": 143,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/evals/files/planted-control-scoring/code/note.txt"
+    },
+    {
+      "digest": "sha256:124808d703b1623e9402a92a14f37fe946bc16ff474e45f3b749ad0023d54cd0",
+      "size": 125,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/evals/files/promote-on-frequency/code/note.txt"
+    },
+    {
+      "digest": "sha256:81b46d69c2e1b11663f36313a6656c8365eddd5ce9ee76872263aef212ade6d4",
+      "size": 130,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/evals/files/recovered-vs-inferred/code/note.txt"
+    },
+    {
+      "digest": "sha256:c5dd12dd3bd901df29ea0973e35e2a05d5599d05280bb3c07524c27e1cbab4ee",
+      "size": 45,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/evals/files/session-info-first/code/note.txt"
+    },
+    {
+      "digest": "sha256:7575b57af2f6f11fec4aebb4ad33813b188932df5e0177e90299a61768e7db52",
+      "size": 841,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:737945c1572e88ecff7b3d4fec40775d48164068668465243e368b18e5ee540c",
+      "size": 2819,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:ef3a3c5c55b6f99bbbbb500adac793c848031cde3047bf3efde29f8c68324913",
+      "size": 961,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:b524dd9d874a61de326622432ae4435d88ea38b1d399772c315fb988f95e591b",
+      "size": 3953,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "The core profile's three read primitives: server identity and catalog digest, the combined Python+JS application census, and byte-level artifact comparison. Covers 3 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `session_info`, `census_combined_app`, `compare_artifacts`. Use when a lane must confirm which fathom it is talking to before citing any count, census a Python application with a built JS frontend as one app, or establish whether two artifacts are byte-identical. Trigger keywords: session_info, census_combined_app, compare_artifacts, catalog digest, combined census, byte equality, RECOVERED, INFERRED, two-evidence rule, planted control, read-only census instrument.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-core/SKILL.md"
+}

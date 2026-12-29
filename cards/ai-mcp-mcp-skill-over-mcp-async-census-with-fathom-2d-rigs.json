@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c93dd7bdca2b4472e720fe23c9c7f602fa011f4f156dbaf7bb0320b00134b5df"
+  },
+  "files": [
+    {
+      "digest": "sha256:12cc397ff91283e79784ed0358c389e4daf2b180e650450239a22be828f4ed7b",
+      "size": 5254,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:c93dd7bdca2b4472e720fe23c9c7f602fa011f4f156dbaf7bb0320b00134b5df",
+      "size": 26162,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/SKILL.md"
+    },
+    {
+      "digest": "sha256:d4a65724b52702a2fa4b90d92fa3ecc7490ffb626161941d350ae95b2f012850",
+      "size": 21427,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/evals/evals.json"
+    },
+    {
+      "digest": "sha256:fedecfaeb0f1847ac8135517401e723ef21a79a86b20a841a35a19923c04eff7",
+      "size": 108,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/evals/files/census-cubism-model/code/note.txt"
+    },
+    {
+      "digest": "sha256:994c2fb6a9efc37bffeb5ef3928a3196ae9bfaaa985b82a9cfb5dc7ae8b1025a",
+      "size": 107,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/evals/files/census-dragonbones/code/note.txt"
+    },
+    {
+      "digest": "sha256:f6beaa4dbc4cfa59fa5d204a5a915f19b1b1bbc912f99a876f8832a315e8e4a9",
+      "size": 121,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/evals/files/census-spine-interaction-grammar/code/note.txt"
+    },
+    {
+      "digest": "sha256:1d75def2466d5471c59b7aa753405e93b28b653af356901184b879fe038547f0",
+      "size": 106,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/evals/files/census-spine-json/code/note.txt"
+    },
+    {
+      "digest": "sha256:2e2f29a103d8f90b5dfcce5f51691eab3a4488b4e42dd7a5e102e317c6ce654a",
+      "size": 103,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/evals/files/cubism-no-moc3/code/note.txt"
+    },
+    {
+      "digest": "sha256:e78badb2fc7005c8302de9787be5de5e0aa101d4384e9329843c2ac51ce697ef",
+      "size": 104,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/evals/files/read-spine-skel/code/note.txt"
+    },
+    {
+      "digest": "sha256:0ae2d9136c0fce9332521021e26b2eb037bbc36506d1c73684c53046008b7046",
+      "size": 110,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/evals/files/recover-cubism-models/code/note.txt"
+    },
+    {
+      "digest": "sha256:5d82cbee3f2b266e7d830d0d4c5b6309abad7f2736c3898af78a1694ca02e4f7",
+      "size": 113,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/evals/files/recover-no-execution/code/note.txt"
+    },
+    {
+      "digest": "sha256:e879a7e3cb9b3ea85cacb30e3638b2e84d3b6ce91b26364a65a8e207861e91ae",
+      "size": 111,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/evals/files/skel-json-input/code/note.txt"
+    },
+    {
+      "digest": "sha256:b3bb65c9d8ad62860123bf76424859c9eeaa18b6b8f42eb91522ac1cec979e5c",
+      "size": 94,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/evals/files/spine-version-gate/code/note.txt"
+    },
+    {
+      "digest": "sha256:ab7b61f977ccdd799431a8ebb451bb280b0791709540f1b9afa0832db75d2ef8",
+      "size": 736,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:8ec7bdfa3e94f5ce289701543d9dc5aa106aa623da19633db9497957f59577be",
+      "size": 9301,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:4f71587f90496c2b13fdbd50861e542c6bd3ba266e79a9967efe535235572900",
+      "size": 1024,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:c56bc6de23f909861c9d88862b5f8cfab220d2c146b75c306f7b8b3816ef3399",
+      "size": 4084,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Census 2D rigs with fathom's rig family: a loose Live2D Cubism model's moc3/model3 census, DragonBones and Spine JSON censuses, the Spine interaction-grammar census, the binary .skel reader, and recovery of Cubism model sets out of Unity installs, loose directories, or zips. Covers 6 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `census_cubism_model`, `census_dragonbones`, `census_spine_interaction_grammar`, `census_spine_json`, `read_spine_skel`, `recover_cubism_models`. Use when a 2D rig must be censused or recovered \u2014 a Cubism model's parts/parameters, a DragonBones or Spine skeleton's structure or interaction grammar, a binary .skel's contents, or Cubism model sets pulled out of a Unity title. Trigger keywords: census_cubism_model, census_dragonbones, census_spine_interaction_grammar, census_spine_json, read_spine_skel, recover_cubism_models, Live2D, Cubism, moc3, DragonBones, Spine skeleton, skel.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-2d-rigs/SKILL.md"
+}

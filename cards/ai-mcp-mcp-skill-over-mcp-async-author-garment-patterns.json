@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "088e227d3d9fcb8d43d2b3c578abacf0f85b2f1f6d7c6129641f9c8950cbd086"
+  },
+  "files": [
+    {
+      "digest": "sha256:088e227d3d9fcb8d43d2b3c578abacf0f85b2f1f6d7c6129641f9c8950cbd086",
+      "size": 5162,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-garment-patterns/SKILL.md"
+    },
+    {
+      "digest": "sha256:bd29b2608309a71bfb30a495cd8451bb048eac63771299f2a24b4ed1266bba33",
+      "size": 11178,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-garment-patterns/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b650b896243e3edb34e44f018e0428db96b9fed0eb1214cc5f48697c13e20069",
+      "size": 479,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-garment-patterns/references/provenance.md"
+    },
+    {
+      "digest": "sha256:fc9f1e66503a521a6b78c53f1a97f9ca7d07d05e79a8b3a6c320f04e60baefa2",
+      "size": 731,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-garment-patterns/references/tools-and-gates.md"
+    },
+    {
+      "digest": "sha256:dcc400e7297eb93ddba29c0144eb71ddc7b242fdfadc5d60f8724abf1b72f9a5",
+      "size": 291,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-garment-patterns/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:23e26c7e12c5f5729e0c6c2a63385952da0f17dedaeaa4418834f9d81b50720c",
+      "size": 1751,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-garment-patterns/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Author garment patterns as data for lumen characters: panels in absolute millimetres under the garment-pattern/1 format, sew pairs verified for edge-length agreement at parse time, a per-panel bind-or-simulate placement decision, and bend-at-joint fit checks over a posed figure. The panel class vocabulary is closed and SFW-only. Use when a garment must be specified, sewn, and fitted measurably instead of sculpted by eye. Trigger keywords: lumen-garment, garment-pattern/1, PatternDoc, GTM-PATTERN, sew pair, bend line, bind simulate.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-author-garment-patterns"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-author-garment-patterns/SKILL.md"
+}

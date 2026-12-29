@@ -1,0 +1,101 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "24ee001d11265d81c7c9488b960004a89a58bd1030328fed7a16a377c9d6341b"
+  },
+  "files": [
+    {
+      "digest": "sha256:7b9d3ca666a7c7f217716deaebfbc7c90c4f8690ab2cd65547a43e7b33db526c",
+      "size": 6733,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:24ee001d11265d81c7c9488b960004a89a58bd1030328fed7a16a377c9d6341b",
+      "size": 14194,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple/SKILL.md"
+    },
+    {
+      "digest": "sha256:27ad8cfddfe6b3e3500d7c4bac6bf24b37c07c08efd48db234fc08664bb7e0ea",
+      "size": 13355,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple/evals/evals.json"
+    },
+    {
+      "digest": "sha256:812f8b4055dcbf40e9b882418da34023bd35011252263bc3d095eba8c0c7d30a",
+      "size": 80,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple/evals/files/census-boundary-refusals/code/note.txt"
+    },
+    {
+      "digest": "sha256:00da2ca39c3ac43db8370f30f0e7b80152bb02a32c659e5f13e3a6544bcc48cb",
+      "size": 117,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple/evals/files/census-fail-closed/code/note.txt"
+    },
+    {
+      "digest": "sha256:01f196171113e3656a208190a028cda85f26e6900f41fe96ff5889cc6349f1c9",
+      "size": 94,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple/evals/files/census-macho/code/note.txt"
+    },
+    {
+      "digest": "sha256:9c06d5c14c1fbc43328811333f63bd31dc12ebf0dd8c1983fff74a6e38b8e197",
+      "size": 95,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple/evals/files/census-plist-and-archive/code/note.txt"
+    },
+    {
+      "digest": "sha256:e56ba763200550bb6ed4055465fdee0c9588b7a0220465297d9b22d57e055d74",
+      "size": 74,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple/evals/files/census-summary-view/code/note.txt"
+    },
+    {
+      "digest": "sha256:d166146af82585cc0ac1e2c42a373eaeb5855727100afcf5f6e969d53c744213",
+      "size": 72,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple/evals/files/demangle-known/code/note.txt"
+    },
+    {
+      "digest": "sha256:8387f1e092abf61ae4d74650f7a8c64001ba59a10f09b5be2960d7bb95093072",
+      "size": 69,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple/evals/files/demangle-mixed-batch/code/note.txt"
+    },
+    {
+      "digest": "sha256:5b9a10dafc15b6f60415d1341b8e99eed702b333da083e8b76989a3257722d9e",
+      "size": 1088,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:62e5db83a049f5208141032643745f94eb22398c71241d67299ec06ba4028f4c",
+      "size": 2875,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:bd9073c9d759bd99df808a35d7631f0b8e42ae9bfa479703bbff026edccdeb65",
+      "size": 921,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:7ce1eef215261d9c50ea221cdefd5d13a4e39c5faf111eaeae1bc82cd192a863",
+      "size": 4078,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Census Apple-format targets with fathom's apple pack \u2014 Mach-O slices and load commands with ObjC/Swift inventories, XML and binary plists, NSKeyedArchiver object graphs \u2014 under fail-closed decoders returning partial ok=false findings instead of fabricating structure, and demangle Swift symbol lists per symbol (demangled / unchanged / invalid-with-reason). Covers 2 fathom tools, a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `census_apple_target`, `demangle_swift_symbols`. Use when an Apple artefact (Mach-O binary, plist, NSKeyedArchiver archive, NIB, asset catalog) must be censused before deeper work, or mangled Swift symbols \u2014 from a binary, a crash log, or a census \u2014 must become readable declarations with per-symbol honesty. Trigger keywords: census_apple_target, demangle_swift_symbols, Mach-O census, plist projection, NSKeyedArchiver, keyed archive, Swift demangle, $s symbols, _Tt symbols, apple_census summary view.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-apple/SKILL.md"
+}

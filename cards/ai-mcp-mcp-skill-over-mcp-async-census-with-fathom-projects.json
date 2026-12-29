@@ -1,0 +1,136 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4ee4a22263937345f18930d73657cf9cce0d37c65fc895f0d8952112b9130334"
+  },
+  "files": [
+    {
+      "digest": "sha256:ed41776718372986f76c55f80493f4cc2a20b7b5ac27607fa72e8c3b6ad14409",
+      "size": 5901,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:4ee4a22263937345f18930d73657cf9cce0d37c65fc895f0d8952112b9130334",
+      "size": 25776,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/SKILL.md"
+    },
+    {
+      "digest": "sha256:a733af4508ac2573e9ba268138e8efdfc3f6f5f444bc9755c6c568fb6ad04be7",
+      "size": 21449,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0b97c0cbcdb49280c4c44d70c256e78a845c484ea4d41083e390ed8c4a49353b",
+      "size": 118,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/evals/files/blend-backend-unconfigured/code/note.txt"
+    },
+    {
+      "digest": "sha256:29a399422d2c9cdd6d2e0c1965ee8b02839967817fe8a8b9811d22f78b5a269a",
+      "size": 108,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/evals/files/blend-script-execution/code/note.txt"
+    },
+    {
+      "digest": "sha256:0e573e8174c02f6e10320e94be307a06cf96034fc1f580a00776b07a457a4165",
+      "size": 106,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/evals/files/census-blend-file/code/note.txt"
+    },
+    {
+      "digest": "sha256:d7bd674372fab075210ee611bfef39b07c05ab7a988665534f12939017566bbc",
+      "size": 109,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/evals/files/census-pgmmv-project/code/note.txt"
+    },
+    {
+      "digest": "sha256:5d6b66784f1bdce0d1887d2829087d5f99186e7404a2f0ecd9e6f11e6b32b44f",
+      "size": 106,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/evals/files/census-python-app/code/note.txt"
+    },
+    {
+      "digest": "sha256:e511a30b76798e4a880a0e6854a7c5affd286f47571254056fb2526dc43665d8",
+      "size": 108,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/evals/files/census-tauri-assets/code/note.txt"
+    },
+    {
+      "digest": "sha256:64b2833c94bef79bfc7760a44cc365cf24a0cd022071e3a8d1d4106b54110189",
+      "size": 112,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/evals/files/inspect-python-artifact/code/note.txt"
+    },
+    {
+      "digest": "sha256:b1cd20598bc426746ff7360ad292122282aaa22dc64d673f62422916366f82e7",
+      "size": 140,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/evals/files/pgmmv-enc-derivation/code/note.txt"
+    },
+    {
+      "digest": "sha256:32765cee73e237f191158e9385421320d2efb3ff4218f320050928bb8dae6bd0",
+      "size": 128,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/evals/files/pgmmv-raw-key-shortcut/code/note.txt"
+    },
+    {
+      "digest": "sha256:077a6c622944c5a55a846894b3647cbf813fbb1b3d9ad6641b12e055a29356b7",
+      "size": 91,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/evals/files/projects-extract-no-trigger/code/note.txt"
+    },
+    {
+      "digest": "sha256:2b86b3cca90ab93038e63731d602eab9ec8b43fcbf0a56e3700ae305fe70f124",
+      "size": 94,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/evals/files/pyc-marshal-scope/code/note.txt"
+    },
+    {
+      "digest": "sha256:463897e2eed6228d3587cb75fb5ff0c1ebefc876826521b098a43f27f0dba1a4",
+      "size": 98,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/evals/files/tauri-not-elf/code/note.txt"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/flake.lock"
+    },
+    {
+      "digest": "sha256:b1d415c0c0714926c7ecb05a7fd1e5b51dafdf710749f8ae9e4e94b23a513a6b",
+      "size": 1106,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/flake.nix"
+    },
+    {
+      "digest": "sha256:7dbd2bf04b269c352df8803d9f356508a4385e99ec5b62129c5f965d7be7d09b",
+      "size": 778,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:b628e34e3ea6d3e7d7816049587c9c20b55c747ece4eac76127e6944352f5c78",
+      "size": 7684,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:d1b217a144c3326eae2cee481fd7edfa8fc7b77cf3ac485c5b5a910e6bbf31db",
+      "size": 1379,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:3919a7f94b6a8bd05f12922b68f0c0f9f492230fcf1b4566f641a349e7aa72de",
+      "size": 5864,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Census project-shaped artefacts with fathom: one mesh file through the configured Blender backend, a Pixel Game Maker MV project document, a Python application tree, a Tauri v2 ELF's embedded assets, and a single Python artifact (.pyc or PyInstaller archive) in depth. Covers 5 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `census_blend_file`, `census_pgmmv_project`, `census_python_app`, `census_tauri_assets`, `inspect_python_artifact`. Use when a mesh file must be censused through Blender, a PGMMV project document inventoried, a Python app tree censused, a Tauri binary's embedded assets manifested, or one .pyc / PyInstaller archive read in depth. Trigger keywords: census_blend_file, census_pgmmv_project, census_python_app, census_tauri_assets, inspect_python_artifact, Blender census, Pixel Game Maker MV, AGTK, PGMMV enc, Weakfish, Twofish key derivation, pyc, PyInstaller, Tauri assets.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-with-fathom-projects/SKILL.md"
+}

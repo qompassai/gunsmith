@@ -1,0 +1,92 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "190af66a9da030580e7c9f1c24fedd2a98d98004c09aea1387623752526ce5ae"
+  },
+  "files": [
+    {
+      "digest": "sha256:9345c9ae1c5a489d473f1f9cf5e77e263a8ae3146913e47b0d64208ee47b8b07",
+      "size": 3653,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-build-godot-scenes/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:190af66a9da030580e7c9f1c24fedd2a98d98004c09aea1387623752526ce5ae",
+      "size": 5839,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-build-godot-scenes/SKILL.md"
+    },
+    {
+      "digest": "sha256:0acd1d413470e67dc9745e0e7cd4b36a5be281bf355ca4b9770ef2ab36f35045",
+      "size": 12305,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-build-godot-scenes/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ba4caf744e5cd7d849aa36e7862e3dd6b22cf224a4cd673e4805e0124e1d06fa",
+      "size": 400,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-build-godot-scenes/evals/files/build-arena-from-spec/code/scene-spec.md"
+    },
+    {
+      "digest": "sha256:8997a68a1c779bb425ef967bee978fb9e352bb6ba979da7e0d653390ee70daed",
+      "size": 392,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-build-godot-scenes/evals/files/collision-shape-never-null/code/scene-spec.md"
+    },
+    {
+      "digest": "sha256:db38ae7cfc68c1357655e794a511535e641f99ac552ef2e925980ed06ddd4300",
+      "size": 285,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-build-godot-scenes/evals/files/node-count-overrun-stop/code/expander-note.md"
+    },
+    {
+      "digest": "sha256:f2c97693be544b560026f06869e614132f61f4e13a55d786ab43cbb8c3c1776b",
+      "size": 263,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-build-godot-scenes/evals/files/node-count-overrun-stop/code/scene-spec.md"
+    },
+    {
+      "digest": "sha256:8902732deb53afbc9ce36211c220a6eac7532de66c2e2a739c92b8ed7de00aa5",
+      "size": 384,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-build-godot-scenes/evals/files/review-scene-against-draft/code/built-scene.md"
+    },
+    {
+      "digest": "sha256:f1c47729e472ac94b33c92932680378eceec790601f355210813eaa5eb7c8908",
+      "size": 237,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-build-godot-scenes/evals/files/review-scene-against-draft/code/draft-tree.md"
+    },
+    {
+      "digest": "sha256:e82420c451cf96c1a787746237b50a72062bdf8b5ecd623e0379d79184473996",
+      "size": 1076,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-build-godot-scenes/references/REFERENCES.md"
+    },
+    {
+      "digest": "sha256:821edc89c1ad243c9bd1fcea5bb4e253f5c24db2def0029882935e77110f0868",
+      "size": 1078,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-build-godot-scenes/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:a73ef67548323693876f5a03d305cb19ce193afff822fb4953747e24915afe20",
+      "size": 5198,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-build-godot-scenes/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build scenes from a written spec, never by improvisation: draft the node/entity tree first, create the container, add children in order, set every required property explicitly (collision shapes are never left null), use project-relative paths only, then run the result to verify. Written for torogao's estate-scene-spec/1 loader as the write-side mirror of fathom's Godot census. Use when generating a scene from a spec in any estate tool, or reviewing an agent-built scene. Trigger keywords: scene builder, plan tree, build from spec, create scene, add node, scene manifest, run to verify.",
+    "license": "Apache-2.0",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-build-godot-scenes"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-build-godot-scenes/SKILL.md"
+}

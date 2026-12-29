@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f30648262d11e5f197d9a6a56cf5c0ab443b4ee067eca5943cbec2ba5bcce163"
+  },
+  "files": [
+    {
+      "digest": "sha256:e54b4ce9825c23721e4e243456f565f6327749259bccd7eafca560177dba06ff",
+      "size": 645,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-fathom-shaders/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:f30648262d11e5f197d9a6a56cf5c0ab443b4ee067eca5943cbec2ba5bcce163",
+      "size": 12935,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-fathom-shaders/SKILL.md"
+    },
+    {
+      "digest": "sha256:43763465d8521ccd89531ffe7b8b9224542f1b383c3644843abb7bc8b91ea56a",
+      "size": 15597,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-fathom-shaders/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a5d6fa4b105322e3398947cf135beb3b631372bf3e88c759e78f2b65a032f341",
+      "size": 2547,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-fathom-shaders/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:175721df9c47ff230fdc08ffaae26adc62cd8f1ee97679b01625e8be0fb51a2b",
+      "size": 1700,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-fathom-shaders/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:58a9da2952ad314d7fde26891dbaf12a83817a1ea5ea55357ee615aed3a5391d",
+      "size": 3471,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-fathom-shaders/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Census, extract, resolve, and disassemble the compiled shaders of a Unity title with fathom's four shader tools: `census_unity_shaders` (class-48 payload identity, the program-marker census, and the Material -> Shader binding join), `extract_unity_shaders` (verbatim payloads, census documents, and container carving), `resolve_unity_shaders` (the compiled-blob tail \u2014 compiler-platform table plus LZ4 segments \u2014 carved to DXBC containers and decompiled via the system vkd3d-compiler / spirv-cross route), and `disassemble_shader_bytecode` (DXBC containers and SPIR-V modules: RDEF reflection, signature tables, entry points, debug names). Use when a Unity title's shaders must be inventoried, their property contracts read, their programs recovered or disassembled, or a closure census must account for the shader class. Trigger keywords: census_unity_shaders, extract_unity_shaders, resolve_unity_shaders, disassemble_shader_bytecode, class 48, DXBC, SPIR-V disassembly, Unity-wrapped.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-census-fathom-shaders"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-census-fathom-shaders/SKILL.md"
+}

@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "9f7fddfb52e63956dc5fb96fd7c7573f94907731f36dc4df9d5c12bd48506c15"
+  },
+  "files": [
+    {
+      "digest": "sha256:74ae281f704997ce828d7220b83369e9998cac9254caabc1ebacc0cfe82cd7ad",
+      "size": 842,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-periscope/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:9f7fddfb52e63956dc5fb96fd7c7573f94907731f36dc4df9d5c12bd48506c15",
+      "size": 9863,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-periscope/SKILL.md"
+    },
+    {
+      "digest": "sha256:29b7e40409b77f0c910b37f694c76b86a06b5dc7c41ea64462e35d65489357a1",
+      "size": 14648,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-periscope/evals/evals.json"
+    },
+    {
+      "digest": "sha256:fc3d82fc107bfab10526e7ec2e6b0398ddcb6b5b0a1bd638c8ce117eebfa5bad",
+      "size": 235,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-periscope/evals/files/add-brokered-read-tool/tool-sketch.md"
+    },
+    {
+      "digest": "sha256:5ff9ffe8f570841c413e5eeb788b2b9cd98d2ad4dbc0f4b1ea071fe44e336c1e",
+      "size": 127,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-periscope/evals/files/format-without-write/buffer.lua"
+    },
+    {
+      "digest": "sha256:15f5e125c52f6b952b1d469912b49e5107396b22c54516a60b8b4dc7e3d456a6",
+      "size": 229,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-periscope/evals/files/version-register-recross/version-surfaces.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-periscope/flake.lock"
+    },
+    {
+      "digest": "sha256:42fb45e2ddcf1a0425f600075f2eedad391951343fbd08967efd7cc7910c6a9d",
+      "size": 1027,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-periscope/flake.nix"
+    },
+    {
+      "digest": "sha256:21bd5d927cb66e7cf1bc5e1e5dff5e7aa5841760bce40689901647c72c90356a",
+      "size": 890,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-periscope/references/charter-boundaries-20261220.md"
+    },
+    {
+      "digest": "sha256:d6cd0d1083dc7b13a699aa2d4a9d78c08c6a8fb9e3b605364b3ffd67f9dab180",
+      "size": 1554,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-periscope/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8d3867242049265e9246582fc7f1c0fc96f9170c44995c715ee312084a90ce9f",
+      "size": 3246,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-periscope/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Periscope, the MCP server that brokers to a real Neovim running the user's actual diver config (ai.qompass/periscope): MCP clients query the same language servers, formatter and linter registries and DAP tree the user edits with, in managed or attach mode, plus the MATE joint-attention board. Use when editing periscope code, docs or tests, adding a brokered tool, debugging the msgpack-RPC bridge or a managed/attach session, or syncing its version surfaces. Trigger keywords: periscope, ai.qompass/periscope, Neovim broker, managed mode, attach mode, attention board, MATE.",
+    "name": "ai-mcp-mcp-skill-async-develop-periscope"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-async-develop-periscope/SKILL.md"
+}

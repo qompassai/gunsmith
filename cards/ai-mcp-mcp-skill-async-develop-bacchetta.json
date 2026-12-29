@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a0b40ee85e1d537dbfa0bb8d1aaf8c2575a596b96c96e577ef1a89f118fdf6e0"
+  },
+  "files": [
+    {
+      "digest": "sha256:b6b899937d01d8354e59f68281f03e5d946af7e6f067957af035369770acd9b9",
+      "size": 972,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-bacchetta/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:a0b40ee85e1d537dbfa0bb8d1aaf8c2575a596b96c96e577ef1a89f118fdf6e0",
+      "size": 13977,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-bacchetta/SKILL.md"
+    },
+    {
+      "digest": "sha256:f197057e15ce6baf566ee96dff75e0e9533df957684aaf53fc8869877ce69a6e",
+      "size": 15334,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-bacchetta/evals/evals.json"
+    },
+    {
+      "digest": "sha256:22b3b2ffe1a004298285a07cacc19ea52a9004ee39fb4240b90c53aca4639c79",
+      "size": 344,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-bacchetta/evals/files/add-gated-mutation-tool/tool-sketch.md"
+    },
+    {
+      "digest": "sha256:d2aaabb4b191ddf80335c4e7c31817c86c14ac3b0c920d275acbd0be8291f992",
+      "size": 251,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-bacchetta/evals/files/capability-check-denial/device-record.md"
+    },
+    {
+      "digest": "sha256:10615f2f4a9e042aa00c98f039ce79b0a0e4212c9cdc7b8670ab865f7089c80f",
+      "size": 438,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-bacchetta/evals/files/version-surface-sync/version-surfaces.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-bacchetta/flake.lock"
+    },
+    {
+      "digest": "sha256:1d4fb305df52998b17fb8543ed87e1e112e60c2df248009645c28b7985d26393",
+      "size": 1111,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-bacchetta/flake.nix"
+    },
+    {
+      "digest": "sha256:aa6fb31434ccd1ea79d4f3dc15c3c5765b1e51c80ca877b849b3e3b3a162c4ef",
+      "size": 4962,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-bacchetta/references/live-census-20261219.md"
+    },
+    {
+      "digest": "sha256:5f18e0b43bde6abe39b762ecdbf3d09ff38db09cea05461cb53795f6d5065518",
+      "size": 2796,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-bacchetta/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8d1ccb2e0b9fd9ebc86cabb785708e9eaab28d916c5b71dba37776199332a7ac",
+      "size": 4058,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-bacchetta/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Bacchetta, Qompass AI's remote device provisioning MCP server (ai.qompass/bacchetta, version 0.3.0, 25 tools in eight groups): device inventory and diagnostics across Android, Windows and iOS, package install/update and reboot only through the pure decide() operator-approval gate, a real iOS MDM (check-in, command queue, SCEP identity, APNs push), the registry \u2014 an unchartered landed Snipe-IT-domain clean-room asset/custody/licence-seat layer \u2014 and the curriculum read tools serving an IT job-prep programme. Use when editing bacchetta code, docs or tests, adding a bacchetta_* tool, exercising the gate, checking STAGE0/STAGE1 fences, or syncing its version surfaces. Trigger keywords: bacchetta, ai.qompass/bacchetta, device provisioning, MDM, operator approval gate, BACCHETTA_HOME, registry custody, curriculum tools.",
+    "name": "ai-mcp-mcp-skill-async-develop-bacchetta"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-async-develop-bacchetta/SKILL.md"
+}

@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "343add6ded6209433ddb31c9130f8dce8a49049b11c53e67c89269f13389cf5c"
+  },
+  "files": [
+    {
+      "digest": "sha256:343add6ded6209433ddb31c9130f8dce8a49049b11c53e67c89269f13389cf5c",
+      "size": 26478,
+      "uri": "skill://ai-mcp-mcp-app-async-author-app-surfaces/SKILL.md"
+    },
+    {
+      "digest": "sha256:c5b296766f7470d9296172e0bbe2c780608dc7bbb7e1f51a551c53c8f0edf5e1",
+      "size": 20754,
+      "uri": "skill://ai-mcp-mcp-app-async-author-app-surfaces/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e2b42ceea5a77a1672a96d59ada22f5aee8c5c918db56fc1b3f28d0713839e82",
+      "size": 162,
+      "uri": "skill://ai-mcp-mcp-app-async-author-app-surfaces/evals/files/add-census-surface/NOTICE.md"
+    },
+    {
+      "digest": "sha256:7645d8a7a093fc82e89e409d79b9fbb0e046507561b3173415b5908544498d3a",
+      "size": 353,
+      "uri": "skill://ai-mcp-mcp-app-async-author-app-surfaces/evals/files/add-census-surface/server-notes.md"
+    },
+    {
+      "digest": "sha256:f7951c52cdafb20d61f2c236ebca8bffcbe194723d142444a575f7e8f9eef512",
+      "size": 162,
+      "uri": "skill://ai-mcp-mcp-app-async-author-app-surfaces/evals/files/fix-era-guard-resources/NOTICE.md"
+    },
+    {
+      "digest": "sha256:6949e573b05fcf8596973623fe525ee0edcc761b13b2b1251dd3fc025da34434",
+      "size": 322,
+      "uri": "skill://ai-mcp-mcp-app-async-author-app-surfaces/evals/files/fix-era-guard-resources/guard-snippet.rs"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-app-async-author-app-surfaces/flake.lock"
+    },
+    {
+      "digest": "sha256:f66ada18f926af8521bf3121d1fea3c62d7f766ea6dd2db0ffbe86ce8f9f50b2",
+      "size": 1151,
+      "uri": "skill://ai-mcp-mcp-app-async-author-app-surfaces/flake.nix"
+    },
+    {
+      "digest": "sha256:fde8f043e4689df73dd946a986e32d6505432ec3fe8cf7ea0bafb7782f168139",
+      "size": 7412,
+      "uri": "skill://ai-mcp-mcp-app-async-author-app-surfaces/references/pilot-pattern.md"
+    },
+    {
+      "digest": "sha256:cbe30e664b2956a5ba9ca9830281d1189656fe4b175604d94400c98ac29d63df",
+      "size": 17165,
+      "uri": "skill://ai-mcp-mcp-app-async-author-app-surfaces/references/primary-sources.md"
+    },
+    {
+      "digest": "sha256:b0ca3448a8b372f352f77654d39e13841b259180cf24f43a63471d9ca0070de2",
+      "size": 4659,
+      "uri": "skill://ai-mcp-mcp-app-async-author-app-surfaces/references/protocol-proof.md"
+    },
+    {
+      "digest": "sha256:065f7d3f62f39a55c2cea26a2b57bab2850cea3cc6087f87f51e9afc9eeba4a1",
+      "size": 1063,
+      "uri": "skill://ai-mcp-mcp-app-async-author-app-surfaces/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:5c1bcacf7b7b30d54ff18a2c8051784b82655c6e431e04aba8eec1c0d8c3d6f8",
+      "size": 878,
+      "uri": "skill://ai-mcp-mcp-app-async-author-app-surfaces/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Author MCP Apps surfaces (the io.modelcontextprotocol/ui extension, SEP-1865) on estate MCP servers, following the gunsmith pilot pattern of record: advertise the extension with mimeTypes [\"text/html;profile=mcp-app\"], enable resources, serve ONE ui:// surface per server rendered at read time from live data, link it from the backing tool's _meta.ui.resourceUri, keep the tool's text result byte-identical with or without the extension (structural degradation), CSP with no external origins and no host permissions, the modern-era guard fix for resources methods, and the two-session protocol proof as the acceptance gate. Reconciled 2026-12-09 against the primary sources (ext-apps Stable specification 2026-01-26 and the eleven sibling MCP repositories); see references/primary-sources.md. Use when adding, reviewing, or ruling fit for an Apps surface on any fleet MCP server, or when running a Phase-2 rollout lane. Trigger keywords: MCP Apps, SEP-1865, io.modelcontextprotocol/ui, ui://, mcp-app, census dashboard.",
+    "name": "ai-mcp-mcp-app-async-author-app-surfaces"
+  },
+  "uri": "skill://ai-mcp-mcp-app-async-author-app-surfaces/SKILL.md"
+}

@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f4da3d628b4951c48a200681ca8152c9cbebdfffd7924e54a3dec5bff76b829a"
+  },
+  "files": [
+    {
+      "digest": "sha256:f4da3d628b4951c48a200681ca8152c9cbebdfffd7924e54a3dec5bff76b829a",
+      "size": 4112,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-glass/SKILL.md"
+    },
+    {
+      "digest": "sha256:a22bdb4c7fcbb4006018c29fefcb0a6052f3a91fba03d9c90665160051a3e474",
+      "size": 13741,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-glass/evals/evals.json"
+    },
+    {
+      "digest": "sha256:cddda4b88bcb55da7159e0c3b16c22fa0b09ded1f34ae38a04d5a4197625c182",
+      "size": 319,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-glass/evals/files/add-observation-tool/tool-list.md"
+    },
+    {
+      "digest": "sha256:3fee8cecd0a141645e814ded607a6a237a8b253b6f48fa4a20a9a5950fc5fabd",
+      "size": 237,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-glass/evals/files/capability-report-new-platform/platform-notes.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-glass/flake.lock"
+    },
+    {
+      "digest": "sha256:52ee8e8faaa6bec68f9f56ae2a63f15e7924b7f88f9531199283bdb2a3150b5d",
+      "size": 959,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-glass/flake.nix"
+    },
+    {
+      "digest": "sha256:26d28e147808bf49abe3cb639c535439e37f5add10db0515ae9d239e697a8097",
+      "size": 999,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-glass/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Glass \u2014 the secure remote portal's fleet faces (install of record). Use when working on Qompass AI Glass (the hbbs rendezvous / hbbr relay server, qompassai/glass) or its glass-face crate: MCP + A2A + TUI + GUI faces, server status/doctor observation, render/compute capability reporting, and XDG path conformance.",
+    "name": "ai-mcp-mcp-skill-async-develop-glass"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-async-develop-glass/SKILL.md"
+}

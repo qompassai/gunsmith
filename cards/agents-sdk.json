@@ -1,0 +1,176 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0a99788937e01447a4c82bc96381cd66a65ef96aec6f6e5afafbd1ecd4e08c3a"
+  },
+  "files": [
+    {
+      "digest": "sha256:31cb072cadee5d317a5ab515d6f693f44e650ff021bd2367040afb5e11ddee5d",
+      "size": 3573,
+      "uri": "skill://agents-sdk/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "size": 11357,
+      "uri": "skill://agents-sdk/LICENSE"
+    },
+    {
+      "digest": "sha256:0a99788937e01447a4c82bc96381cd66a65ef96aec6f6e5afafbd1ecd4e08c3a",
+      "size": 13637,
+      "uri": "skill://agents-sdk/SKILL.md"
+    },
+    {
+      "digest": "sha256:233f3abe61136a5cf7531f67c21123bbdb5397236bd55c6f3e449088367e0c8b",
+      "size": 10157,
+      "uri": "skill://agents-sdk/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://agents-sdk/flake.lock"
+    },
+    {
+      "digest": "sha256:f3f58823e584d7d1c08b0df44cd7e10f68eff0c0a3ac6662b834e07893da73b5",
+      "size": 963,
+      "uri": "skill://agents-sdk/flake.nix"
+    },
+    {
+      "digest": "sha256:c78beb4ce000b40284f7fc90988471d06ac4db3c553878f29cc3276bbbfecfeb",
+      "size": 1627,
+      "uri": "skill://agents-sdk/references/browse-the-web.md"
+    },
+    {
+      "digest": "sha256:422e6587c8fd458942a1c0bc310cebca63195b7acfd4b8525e47d8815c027e2c",
+      "size": 2121,
+      "uri": "skill://agents-sdk/references/callable.md"
+    },
+    {
+      "digest": "sha256:fa5720b4a332e5d3c2c2d0cacfa28a767978537bc4d7d4c52ca91c0e30d28ad2",
+      "size": 1224,
+      "uri": "skill://agents-sdk/references/client-sdk.md"
+    },
+    {
+      "digest": "sha256:bcc04b7787a7dc3ac6d2f35eb2889ac5ef88e7bece273a575e0cfe027b443f48",
+      "size": 2916,
+      "uri": "skill://agents-sdk/references/codemode.md"
+    },
+    {
+      "digest": "sha256:a915d1737d1cf2d069d002cd1ad99b02ce51de3c5eb417d1ec8e16e636c998bf",
+      "size": 2000,
+      "uri": "skill://agents-sdk/references/configuration.md"
+    },
+    {
+      "digest": "sha256:ca48b1fdaa3f09267012bf4e62a9f5e6b2f8bb2dcd5240e5b406b9abe1e1aca4",
+      "size": 1711,
+      "uri": "skill://agents-sdk/references/durable-execution.md"
+    },
+    {
+      "digest": "sha256:46949c59a96ba0ca072674d2bbcac067686c3b55a5ae073c1e61f5f5606d34f8",
+      "size": 3568,
+      "uri": "skill://agents-sdk/references/email.md"
+    },
+    {
+      "digest": "sha256:c7218262731f17ea557ca23bd4b8fa3cca4bc6a26c02492009120f8bbe0ba493",
+      "size": 4234,
+      "uri": "skill://agents-sdk/references/estate-intake-notes.md"
+    },
+    {
+      "digest": "sha256:61c5d197067f5238ce06d2912b385cb979e53dee6f8963babf09e4ec42b1f390",
+      "size": 941,
+      "uri": "skill://agents-sdk/references/human-in-the-loop.md"
+    },
+    {
+      "digest": "sha256:fdc0cb2e434da4750e892bfee9fd325a25d6bf113578892b0b4a3eaa4aded394",
+      "size": 1325,
+      "uri": "skill://agents-sdk/references/mcp.md"
+    },
+    {
+      "digest": "sha256:505bfe84e1afe7ec6132073eb1caf82770e8453d4a7dd57c1af0cf7c0e728f49",
+      "size": 1341,
+      "uri": "skill://agents-sdk/references/observability.md"
+    },
+    {
+      "digest": "sha256:7df070c6e9521a32e599353d1aea3783702f2eec1648584145e899d33d5a73e3",
+      "size": 1445,
+      "uri": "skill://agents-sdk/references/queue-retries.md"
+    },
+    {
+      "digest": "sha256:87f1ca19cd4849996ce0bb050893b12ed963454c48ebfcc8cfd8eaee8f2b6b97",
+      "size": 1834,
+      "uri": "skill://agents-sdk/references/routing.md"
+    },
+    {
+      "digest": "sha256:a4d980f3a233f9e30f85def9960c81a6d44c2554662183d51b38ccae48ce3c01",
+      "size": 880,
+      "uri": "skill://agents-sdk/references/server-driven-messages.md"
+    },
+    {
+      "digest": "sha256:4398b5597999dba7d0887bb62c30b8f917e78ab11600e2c8038dfe7a4d617392",
+      "size": 2787,
+      "uri": "skill://agents-sdk/references/skill-feedback.md"
+    },
+    {
+      "digest": "sha256:2419a0d2263c97cde29b370f0ffd7e44bda4101d20747a42497630fd5fd8a62f",
+      "size": 1526,
+      "uri": "skill://agents-sdk/references/state-scheduling.md"
+    },
+    {
+      "digest": "sha256:eba6e6e0e35e1e4f2ecdc119211dd59be1bfb41da38c01a3246cc58668e73d01",
+      "size": 1470,
+      "uri": "skill://agents-sdk/references/streaming-chat.md"
+    },
+    {
+      "digest": "sha256:9ad3c294f7feef292cdbe6ece0ac916054e4604af00e91fd02a4216fc4ad9df5",
+      "size": 2933,
+      "uri": "skill://agents-sdk/references/think.md"
+    },
+    {
+      "digest": "sha256:4645568f1f5b811840c48bdf72730376e922fe3552ba53704053de98e16d2698",
+      "size": 2316,
+      "uri": "skill://agents-sdk/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8beef66cdc18a9117bcfd22cf42c7af3cb606e6639826b565c4c6a9a04f68f02",
+      "size": 1930,
+      "uri": "skill://agents-sdk/references/voice.md"
+    },
+    {
+      "digest": "sha256:be803fac894dc3112ccd6bc667314a6e3860afe2034d6b0276f7fba4eacf4fe1",
+      "size": 1922,
+      "uri": "skill://agents-sdk/references/webhooks-push.md"
+    },
+    {
+      "digest": "sha256:e073a081f0494d583f1ea380f6e75389131e198e2b11c44f623d9d50011687f2",
+      "size": 2330,
+      "uri": "skill://agents-sdk/references/workflows.md"
+    },
+    {
+      "digest": "sha256:8cc242163f4ab2de0dace4471953d7ad5cd01d78edcb7dfa1d610e09c3cb29c4",
+      "size": 6511,
+      "uri": "skill://agents-sdk/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build, debug, or review Cloudflare Agents SDK applications using the agents package.",
+    "name": "agents-sdk"
+  },
+  "uri": "skill://agents-sdk/SKILL.md"
+}

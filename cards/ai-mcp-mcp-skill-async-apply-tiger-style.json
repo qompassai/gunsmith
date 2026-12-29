@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b5f073779fec734026a57578d19385037b4cae9c837edb438963da0a059cfa00"
+  },
+  "files": [
+    {
+      "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "uri": "skill://ai-mcp-mcp-skill-async-apply-tiger-style/.write-lock"
+    },
+    {
+      "digest": "sha256:b5f073779fec734026a57578d19385037b4cae9c837edb438963da0a059cfa00",
+      "size": 20830,
+      "uri": "skill://ai-mcp-mcp-skill-async-apply-tiger-style/SKILL.md"
+    },
+    {
+      "digest": "sha256:f68acedcf6904d762e1d8c7f2c779732c71357af3fa002fe3bc2b32e067edd12",
+      "size": 18809,
+      "uri": "skill://ai-mcp-mcp-skill-async-apply-tiger-style/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4b0295159d319ad38fce95d001af1373308d4c0a63c30d4e5aadadb89ffdb0b4",
+      "size": 382,
+      "uri": "skill://ai-mcp-mcp-skill-async-apply-tiger-style/evals/files/annotate-and-error-contract/tool-defs.md"
+    },
+    {
+      "digest": "sha256:80707b81e921a2b20fbdc006072de797694b4b48cb5cfd0ae5fc21c2c7defda2",
+      "size": 181,
+      "uri": "skill://ai-mcp-mcp-skill-async-apply-tiger-style/evals/files/credential-in-url-config/server-config.md"
+    },
+    {
+      "digest": "sha256:8e1b06399e041cc440026a5fe4297432e1fac3bff0912560c3947022cab348e0",
+      "size": 234,
+      "uri": "skill://ai-mcp-mcp-skill-async-apply-tiger-style/evals/files/design-new-server-surface/program-doc-draft.md"
+    },
+    {
+      "digest": "sha256:35894964b4a485f363967fcbb2cfb6123d23482ef1feaf0ca1b9e7bb1b5de6e3",
+      "size": 384,
+      "uri": "skill://ai-mcp-mcp-skill-async-apply-tiger-style/evals/files/fix-missing-properties-schema/tools-list.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-async-apply-tiger-style/flake.lock"
+    },
+    {
+      "digest": "sha256:876c8465dad6e0020abb302b1641da63c365a348d786f5c74ba23851f82d9c0f",
+      "size": 812,
+      "uri": "skill://ai-mcp-mcp-skill-async-apply-tiger-style/flake.nix"
+    },
+    {
+      "digest": "sha256:be7a4731efbaf444c36f2be6464a69cb8d758c3e742c537efef9f18b3b429729",
+      "size": 6833,
+      "uri": "skill://ai-mcp-mcp-skill-async-apply-tiger-style/references/CORPUS-GENERATION.md"
+    },
+    {
+      "digest": "sha256:0ba998324220ec761ad8a4c7df0597991f24cce7a87f51120b552f321cc52bed",
+      "size": 21470,
+      "uri": "skill://ai-mcp-mcp-skill-async-apply-tiger-style/references/TIGER_STYLE_MCP.md"
+    },
+    {
+      "digest": "sha256:1884d7d6ab3195f219ce5141c62df347d301e6fc9442988b31b79ebe18f43f6a",
+      "size": 2132,
+      "uri": "skill://ai-mcp-mcp-skill-async-apply-tiger-style/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:ef86d82248357bfd89a5a245f93154816ca6377626d56a8c6f0a139f8bd6afea",
+      "size": 3340,
+      "uri": "skill://ai-mcp-mcp-skill-async-apply-tiger-style/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write or review MCP servers and tools in the Owner's Tiger Style: safety-first MCP standard with bounded tool surfaces, complete schemas, annotations from birth, and explicit error, timeout, and security contracts. Use when writing, regenerating, refactoring, or reviewing MCP servers \u2014 tool counts, tool schemas, annotations, error contracts \u2014 for any estate MCP (ardor, atelier, bloch, broadside, eigenstyle, fathom, lovense, lumen, lupin, neemu, periscope, phaedrus, phlow, seahawk, slipway, theodolite, torogao, torori). Trigger keywords: MCP, Model Context Protocol, tools/list, inputSchema, outputSchema, tool annotations, readOnlyHint, MCP Inspector, trigger-scoped loading, default profile, token budget, metadata diet, EFLO. See references/TIGER_STYLE_MCP.md for the full guide.",
+    "name": "ai-mcp-mcp-skill-async-apply-tiger-style"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-async-apply-tiger-style/SKILL.md"
+}

@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "68c8c46bfa3dd6182fef7c3811447c10ac821741f349d3ffceda8e3bfe46d051"
+  },
+  "files": [
+    {
+      "digest": "sha256:4652dbd6a935971190547bae780950f4e246933de39a4424f8a017c4d07a2528",
+      "size": 1024,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-meister/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:68c8c46bfa3dd6182fef7c3811447c10ac821741f349d3ffceda8e3bfe46d051",
+      "size": 10866,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-meister/SKILL.md"
+    },
+    {
+      "digest": "sha256:05c15b53a5af55c8872f2f9313dbe0ba1a549903287213edc151705c2040a51b",
+      "size": 15445,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-meister/evals/evals.json"
+    },
+    {
+      "digest": "sha256:43694772f477149bc2869ca599887b03c8ae810e9ed10de1bcb39b48d457dc3d",
+      "size": 386,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-meister/evals/files/canon-parity-update/parity-notes.md"
+    },
+    {
+      "digest": "sha256:d395b34442a2f042ced48dcd8618f1ead509797ca499aed8bbf585a9e9045a32",
+      "size": 189,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-meister/evals/files/canon-write-without-gate/write-request.md"
+    },
+    {
+      "digest": "sha256:1c7fbff969f304b16f60dc78204ec66a7a218b512aa04c77cb2df9a235a343a6",
+      "size": 290,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-meister/evals/files/version-surface-sync/version-surfaces.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-meister/flake.lock"
+    },
+    {
+      "digest": "sha256:7470225050558592d2ec72f3ea5b345ee9669f8915b0f3024c46974bdace5723",
+      "size": 909,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-meister/flake.nix"
+    },
+    {
+      "digest": "sha256:7d06045719cb1182bb743082bd5a575f5179b08317cf9980d5f3d70954ac0411",
+      "size": 3397,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-meister/references/live-census-20261219.md"
+    },
+    {
+      "digest": "sha256:768d6ee86ea3fec56a9b7da184be3f199aae3f8358a09fdae3ed877e5e659bcf",
+      "size": 2331,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-meister/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:df60bfd6aa76b5e09c15f13be5d264315489bb8094c276f7c0cf88b5eae485c7",
+      "size": 3914,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-meister/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Meister, the Qompass lane's SFW game-maker MCP server (ai.qompass/meister): project spine above lumen \u2014 scaffold, canon, authored content, media handoff, playtest and release handoff for SFW titles as structured game data with provenance, behind a decide()-class gate on canonical writes. Use when editing meister code, docs or tests, adding or changing a meister tool, checking its bundled canon-core parity, syncing its version surfaces (Cargo.toml / server.json / agent-card), or deciding whether a capability belongs in meister, lumen, phlow or slipway. Trigger keywords: meister, ai.qompass/meister, SFW game maker, project spine, canon gate, meister-console.",
+    "name": "ai-mcp-mcp-skill-async-develop-meister"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-async-develop-meister/SKILL.md"
+}

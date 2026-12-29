@@ -1,0 +1,112 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b66dffce82eae349d63b2e10a1570780e016dc400b655d7a8c5195d1fab6a742"
+  },
+  "files": [
+    {
+      "digest": "sha256:0dffefd463d7d75050aa9c6044aa31797f849d55ba5b4ed65949f7a5fce11b78",
+      "size": 4277,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:b66dffce82eae349d63b2e10a1570780e016dc400b655d7a8c5195d1fab6a742",
+      "size": 11581,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/SKILL.md"
+    },
+    {
+      "digest": "sha256:f9e7313cbf6eb62c3dc47e7161afe7689e7d94449d03acef67ff0677a3190195",
+      "size": 13407,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b5e9b6cbfb21cf256f3e47180d6c2641ef38082af202dcb56aad0ef249242004",
+      "size": 217,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/evals/files/draft-names-nonexistent-tool/code/capability-draft.md"
+    },
+    {
+      "digest": "sha256:3a02c12a92b700cca68b784810dba4b9ac2f9135917e5e6fd19cdc781f80ec35",
+      "size": 251,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/evals/files/draft-names-nonexistent-tool/code/tools.json"
+    },
+    {
+      "digest": "sha256:aceaed92951f57bb4154474eae23fe3a7b4cd794a5f84f2fd101b7583950b4b7",
+      "size": 301,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/evals/files/draft-new-server-instructions/code/capability-draft.md"
+    },
+    {
+      "digest": "sha256:c7c002a0d00a3f5206a3b4994139a4914dc045d22b526c9e82106c02d9d4a907",
+      "size": 278,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/evals/files/draft-new-server-instructions/code/tools.json"
+    },
+    {
+      "digest": "sha256:63d5274a554d0d34fa1fe7a6e19fa4d27562e74ad73cfa78e87e1ed596a7843c",
+      "size": 2901,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/evals/files/fix-overlimit-one-line-string/code/instructions.md"
+    },
+    {
+      "digest": "sha256:5af4082174053f774d149924c2c34dd205486926b527d728afa7884cfea1ca48",
+      "size": 289,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/evals/files/fix-overlimit-one-line-string/code/server-snippet.rs"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/flake.lock"
+    },
+    {
+      "digest": "sha256:bb3b861f9d9ae13225ccb9bc484aa9bbfd9fa7653c431a4dd6ad1a17caafa066",
+      "size": 836,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/flake.nix"
+    },
+    {
+      "digest": "sha256:1b687afe071647d62630d6c8362474417e1e160f5bff034793e883194d59b119",
+      "size": 4450,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/references/shipped-limits-test.md"
+    },
+    {
+      "digest": "sha256:8384d8e136caa49a8af1f72f3f1892bd1dc7c0bed67f893f353abb85f28e8c87",
+      "size": 3513,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/references/survey-evidence.md"
+    },
+    {
+      "digest": "sha256:6714923c5cac31138a9c50955411a4d8540ab4b027aa38e1691ca6b838d5fa51",
+      "size": 1278,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:cc06c06b844d76574893f134cbe0dac6a219ca6e6614891dcda29925710943a0",
+      "size": 6283,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/skill-card.md"
+    },
+    {
+      "digest": "sha256:eda8c1d99511daa9e20431aeba7583caad6149a9144089d7136a357ec1ab551b",
+      "size": 894,
+      "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Author and wire the MCP server `instructions` string on estate MCP servers: front-load the single most important rule into a self-sufficient first line of at most 250 chars, keep the whole string at or under the 2,048-char client truncation ceiling, plain prose for purpose and short imperative lines for rules, call rules paired with skip rules, embed the text with include_str! from src/instructions.md and set it in get_info, and ship the limits test (non-empty / total \u22642,048 / first line \u2264250 / no nonexistent tool names). Use when wiring MCP instructions, drafting or redrafting a server's instructions string, fixing an over-limit or single-line instructions string, or reviewing a capability doc's \u00a71 draft. Trigger keywords: MCP instructions, server instructions, get_info instructions, wire MCP instructions, instructions.md, include_str!, 2048 chars, first line 250, Context7, deferred server.",
+    "license": "Apache-2.0",
+    "name": "ai-mcp-mcp-skill-async-author-server-instructions"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-async-author-server-instructions/SKILL.md"
+}

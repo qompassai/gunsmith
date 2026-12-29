@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "fc80f7f72cb72a76e3730c3108f5af39193818bc0cb5e8d0d346b6235db4c82e"
+  },
+  "files": [
+    {
+      "digest": "sha256:c49d452722a788a7a585d0afd1049d6f701c2b3eb50e959ec99874dd436ca402",
+      "size": 964,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-phlow/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:fc80f7f72cb72a76e3730c3108f5af39193818bc0cb5e8d0d346b6235db4c82e",
+      "size": 17373,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-phlow/SKILL.md"
+    },
+    {
+      "digest": "sha256:1af51a5c4d8972e855a578686236d5eb72d60403624dc1acea1373d16c123d09",
+      "size": 16311,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-phlow/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ef7543b93aaa725a87d710aee4a9df1e2479d2e0e0b3cd34522341ae842e1d9c",
+      "size": 273,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-phlow/evals/files/add-flow-tool/tool-specs-note.md"
+    },
+    {
+      "digest": "sha256:4ced0d9c4f71ff8e8f7c7c75dbea711c9a58478a16faebaa3a540635d5680db9",
+      "size": 230,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-phlow/evals/files/attention-lease-bounds/lease-request.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-phlow/flake.lock"
+    },
+    {
+      "digest": "sha256:4c7931e0fbb005501f86d0d3072ee82ec63d693282a1be66542e6f94754613aa",
+      "size": 1313,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-phlow/flake.nix"
+    },
+    {
+      "digest": "sha256:0b20b93c87964b124be499c496efc0dbb1a525bec8fb0af55cb3a47ca293087e",
+      "size": 2777,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-phlow/references/live-census-20261219.md"
+    },
+    {
+      "digest": "sha256:cad12fe9a22fea9cf2902b2448023db83cd9069d58630bfd7d96d5b4c3e14cd8",
+      "size": 1675,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-phlow/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:82a2096a181f1a3e1ffe8cc994d17e772abe79f8c5412e66f156621cf5c495c0",
+      "size": 4049,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-phlow/skill-card.md"
+    },
+    {
+      "digest": "sha256:e79226195870ad799554ef63313d3a136f021cc98cda7fe6b8d3a07dd0562679",
+      "size": 602,
+      "uri": "skill://ai-mcp-mcp-skill-async-develop-phlow/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on phlow, the Owner''s agent runtime (Rust workspace only; the legacy Python tree was removed 2026-12-19): bounded planner\u2192coder\u2192reviewer workflows with a shared safe runtime for CLI, TUI, MCP, and the A2A face, plus operator-approved checks. Use when editing phlow crates or its MCP surface (the eight phlow_* tools), or when debugging the phlow\u2194rose MCP/editor link.",
+    "name": "ai-mcp-mcp-skill-async-develop-phlow"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-async-develop-phlow/SKILL.md"
+}

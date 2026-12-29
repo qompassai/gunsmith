@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-28",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "663def5ff09b5b55d3c3ccb28ccfb2dc72537e15f4939234543cbb9d327be41b"
+  },
+  "files": [
+    {
+      "digest": "sha256:663def5ff09b5b55d3c3ccb28ccfb2dc72537e15f4939234543cbb9d327be41b",
+      "size": 5714,
+      "uri": "skill://ai-mcp-mcp-client-async-maintain-sf-client/SKILL.md"
+    },
+    {
+      "digest": "sha256:f1e8f5899d3a0c8acc0335b83e1f6e14816958c7eef764448d05a5836bcda3a0",
+      "size": 16146,
+      "uri": "skill://ai-mcp-mcp-client-async-maintain-sf-client/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ad03b506fdcbff7a54b25e2fc39451c0e221c28e463b32250ecd6062f9aa42d3",
+      "size": 210,
+      "uri": "skill://ai-mcp-mcp-client-async-maintain-sf-client/evals/files/edit-mcp-module/NOTICE.md"
+    },
+    {
+      "digest": "sha256:da7a7a7b160df82f135a0c11a1949f18a7e5d0e09f56388bf4c8b9bb38ffc1d1",
+      "size": 432,
+      "uri": "skill://ai-mcp-mcp-client-async-maintain-sf-client/evals/files/edit-mcp-module/mcp-excerpt.lua"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://ai-mcp-mcp-client-async-maintain-sf-client/flake.lock"
+    },
+    {
+      "digest": "sha256:8e40f7ff3b69af3cc3fe1ef27dd9fc2a5b4b2ce15aa58a3f05c0a0f6dd26c494",
+      "size": 1031,
+      "uri": "skill://ai-mcp-mcp-client-async-maintain-sf-client/flake.nix"
+    },
+    {
+      "digest": "sha256:1584c7a0dbbf16eeb1e2619cf95ec99dfc540da003b21bb0a2a6e6572f59dc56",
+      "size": 1200,
+      "uri": "skill://ai-mcp-mcp-client-async-maintain-sf-client/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:0935c9a4171fb4059ec2f2fb904773c4979e8dc4143b3c22fe7c823d57e942e8",
+      "size": 599,
+      "uri": "skill://ai-mcp-mcp-client-async-maintain-sf-client/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on sf-mcp, the Neovim client module for Salesforce''s Hosted MCP servers: Lua client over Streamable HTTP, OAuth 2.0 + PKCE via an External Client App, pass-held credentials, and the :SfMcp* commands. Use when editing sf-mcp''s lua/salesforce/mcp.lua, wiring it into an editor, or walking its one-time org-side setup. Not the sf CLI, not Code Analyzer, not AgentScript.",
+    "name": "ai-mcp-mcp-client-async-maintain-sf-client"
+  },
+  "uri": "skill://ai-mcp-mcp-client-async-maintain-sf-client/SKILL.md"
+}

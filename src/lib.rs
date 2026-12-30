@@ -38,6 +38,7 @@ pub mod skillcard;
 pub mod skillstore;
 pub mod snapshot;
 pub mod skills;
+pub mod skillscan;
 pub mod skillserve;
 pub mod taskexport;
 pub mod taskgate;

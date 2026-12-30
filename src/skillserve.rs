@@ -247,9 +247,50 @@ fn build_manifest(skill: &SkillDir) -> Option<Vec<ServedFile>> {
     Some(files)
 }
 
+/// Record a serve-time skillscan hold: one JSONL line in the
+/// data dir, so the hold surfaces for an Owner ruling instead
+/// of the skill silently vanishing from the served set.
+fn record_hold(cfg: &Config, skill: &SkillDir, scan: &crate::skillscan::Scan) {
+    let line = json!({
+        "at": crate::now_utc(),
+        "skill": skill.name,
+        "uri": format!("skill://{}/SKILL.md", skill.uri_path),
+        "verdict": "BLOCK",
+        "score": scan.report["score"],
+        "findings": scan.report["findings"],
+    });
+    let path = cfg.data_dir.join("skillscan-holds.jsonl");
+    let _ = std::fs::create_dir_all(&cfg.data_dir);
+    if let Ok(mut f) = std::fs::OpenOptions::new()
+        .create(true)
+        .append(true)
+        .open(&path)
+    {
+        use std::io::Write;
+        let _ = writeln!(f, "{line}");
+    }
+}
+
+/// The serve-time skillscan gate over one skill: `true` when
+/// the skill may be served. A BLOCK verdict withholds it and
+/// records the hold; an unavailable checker does not hold
+/// (already-enrolled skills keep serving — see `skillscan`).
+fn serve_allowed(cfg: &Config, gate: &crate::skillscan::Gate, skill: &SkillDir) -> bool {
+    match gate.scan(&skill.dir) {
+        Ok(scan) if scan.verdict == crate::skillscan::Verdict::Block => {
+            record_hold(cfg, skill, &scan);
+            false
+        }
+        _ => true,
+    }
+}
+
 /// One skill's entry, exactly as `skills/list` and `skills/get`
 /// carry it. `None` when the skill is withheld.
-fn entry(skill: &SkillDir) -> Option<Value> {
+fn entry(cfg: &Config, gate: &crate::skillscan::Gate, skill: &SkillDir) -> Option<Value> {
+    if !serve_allowed(cfg, gate, skill) {
+        return None;
+    }
     let files = build_manifest(skill)?;
     Some(json!({
         "uri": format!("skill://{}/SKILL.md", skill.uri_path),
@@ -264,8 +305,12 @@ fn entry(skill: &SkillDir) -> Option<Value> {
 /// Every servable entry, sorted by URI (deterministic order is
 /// what makes cursor pagination stable across calls).
 fn all_entries(cfg: &Config) -> Vec<Value> {
+    let gate = crate::skillscan::Gate::from_env();
     let index = skill_index(cfg);
-    let mut entries: Vec<Value> = index.iter().filter_map(entry).collect();
+    let mut entries: Vec<Value> = index
+        .iter()
+        .filter_map(|skill| entry(cfg, &gate, skill))
+        .collect();
     entries.sort_by(|a, b| a["uri"].as_str().cmp(&b["uri"].as_str()));
     entries
 }
@@ -348,7 +393,7 @@ pub fn get(cfg: &Config, params: &Value) -> SkillResult<Value> {
     let Some(skill) = index.iter().find(|s| s.uri_path == path) else {
         return Err(SkillError::invalid_params(format!("unknown skill: {uri}")));
     };
-    match entry(skill) {
+    match entry(cfg, &crate::skillscan::Gate::from_env(), skill) {
         Some(entry) => Ok(json!({"resultType": "complete", "skill": entry})),
         None => Err(SkillError::invalid_params(format!("unknown skill: {uri}"))),
     }
@@ -382,9 +427,13 @@ pub(crate) fn mime_for(rel: &str) -> Option<&'static str> {
 /// sorted by URI. `SKILL.md` resources carry the skill's name
 /// and frontmatter description (SEP-2640 Resource Metadata).
 fn all_resources(cfg: &Config) -> Vec<Resource> {
+    let gate = crate::skillscan::Gate::from_env();
     let index = skill_index(cfg);
     let mut out: Vec<Resource> = Vec::new();
     for skill in &index {
+        if !serve_allowed(cfg, &gate, skill) {
+            continue;
+        }
         let Some(files) = build_manifest(skill) else {
             continue;
         };
@@ -898,9 +947,13 @@ pub fn content_label_of(frontmatter: &Value) -> Option<String> {
 /// against the manifest (a file that changed under the census
 /// drops its skill rather than serving unverified bytes).
 pub fn collect_served(cfg: &Config) -> Vec<CollectedSkill> {
+    let gate = crate::skillscan::Gate::from_env();
     let index = skill_index(cfg);
     let mut out: Vec<CollectedSkill> = Vec::new();
     for skill in &index {
+        if !serve_allowed(cfg, &gate, skill) {
+            continue;
+        }
         let Some(manifest) = build_manifest(skill) else {
             continue;
         };

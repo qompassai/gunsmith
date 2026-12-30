@@ -37,6 +37,14 @@ pub struct FileConfig {
     /// Gunsmith's own state dir (env `GUNSMITH_DATA_DIR` outranks
     /// this; the XDG data-home derivation sits below this file).
     pub data_dir: Option<PathBuf>,
+    /// The skillscan checker binary (env `GUNSMITH_SKILLSCAN_BIN`
+    /// outranks this; see `skillscan`).
+    pub skillscan_bin: Option<PathBuf>,
+    /// Gunsmith's own skillscan intel cache (env
+    /// `GUNSMITH_SKILLSCAN_INTEL` outranks this). Each server
+    /// keeps its own cache; refresh with
+    /// `skillscan --intel <cache> refresh`.
+    pub skillscan_intel: Option<PathBuf>,
 }
 
 /// Resolve the config file path: an explicit `--config` path wins;

@@ -2204,7 +2204,7 @@ pub fn skill_ingest(cfg: &Config, args: &Value) -> OpResult {
     } else {
         let source_key = arg_str(args, "source_key")?;
         let root = arg_str(args, "root")?;
-        skillstore::ingest_root(&mut store, source_key, Path::new(root), &date)
+        skillstore::ingest_root(&mut store, source_key, Path::new(root), &date, &crate::skillscan::Gate::from_env())
     }
     .map_err(skill_err)?;
     skillstore::save_store(&cfg.data_dir, &mut store).map_err(skill_err)?;

@@ -389,9 +389,46 @@ pub fn ingest_tree(
     source_key: &str,
     tree: &TreeSkill,
     date: &str,
+    gate: &crate::skillscan::Gate,
 ) -> SkillResult<Value> {
     check_label(&tree.name, tree.label.as_deref())?;
     let existed = find_record(store, &tree.name).is_some();
+    // skillscan gate (see `skillscan`): BLOCK refuses the enrol;
+    // an unavailable checker fails closed for a NEW skill and is
+    // recorded, not hidden, for an already-enrolled one. Gate::Off
+    // is the explicit no-gate value: no scan, no stamp.
+    let gate_off = matches!(gate, crate::skillscan::Gate::Off);
+    let scan = if gate_off {
+        None
+    } else {
+        match gate.scan(&tree.dir) {
+            Ok(scan) if scan.verdict == crate::skillscan::Verdict::Block => {
+                return Err(SkillError::new(
+                    "GUN-SKILLSCAN-BLOCK",
+                    format!(
+                        "skillscan BLOCK for {}: score {} findings {}",
+                        tree.name, scan.report["score"], scan.report["findings"]
+                    ),
+                ));
+            }
+            Ok(scan) => Some(scan),
+            Err(detail) if !existed => {
+                return Err(SkillError::new(
+                    "GUN-SKILLSCAN-UNAVAILABLE",
+                    format!(
+                        "skillscan unavailable; refusing new enrolment of {}: {detail}",
+                        tree.name
+                    ),
+                ));
+            }
+            Err(detail) => {
+                // Already enrolled: the stamp below records
+                // `unavailable` on the record; proceed.
+                eprintln!("skillscan: {detail}");
+                None
+            }
+        }
+    };
     if !existed {
         let origin = format!("source:{source_key}");
         let record = blank_record(&tree.name, "skill", &origin, date);
@@ -415,6 +452,20 @@ pub fn ingest_tree(
             "path": tree.dir.display().to_string(),
             "declared_label": tree.label,
         });
+        if !gate_off {
+            record["skillscan"] = match &scan {
+                Some(scan) => json!({
+                    "verdict": match scan.verdict {
+                        crate::skillscan::Verdict::Clean => "CLEAN",
+                        crate::skillscan::Verdict::Findings => "FINDINGS",
+                        crate::skillscan::Verdict::Block => "BLOCK",
+                    },
+                    "score": scan.report["score"],
+                    "findings": scan.report["findings"],
+                }),
+                None => json!({"verdict": "unavailable"}),
+            };
+        }
         record["provenance"]["last_reconciled"] = json!(date);
         if changed {
             let state = record["lifecycle"]["state"]
@@ -448,6 +499,7 @@ pub fn ingest_root(
     source_key: &str,
     root: &Path,
     date: &str,
+    gate: &crate::skillscan::Gate,
 ) -> SkillResult<Value> {
     if !root.is_dir() {
         return Err(SkillError::new(
@@ -459,7 +511,7 @@ pub fn ingest_root(
     let mut ingested: Vec<Value> = Vec::new();
     let mut refused: Vec<Value> = Vec::new();
     for tree in &trees {
-        match ingest_tree(store, source_key, tree, date) {
+        match ingest_tree(store, source_key, tree, date, gate) {
             Ok(report) => ingested.push(report),
             Err(e) => refused.push(json!({
                 "skill": tree.name, "code": e.code, "message": e.message,
@@ -2457,7 +2509,14 @@ mod tests {
                 .into_iter()
                 .find(|t| t.name == *name)
                 .unwrap();
-            ingest_tree(&mut store, "primo-home", &tree, "2026-12-18").unwrap();
+            ingest_tree(
+                &mut store,
+                "primo-home",
+                &tree,
+                "2026-12-18",
+                &crate::skillscan::Gate::off(),
+            )
+            .unwrap();
         }
         store
     }
@@ -2468,7 +2527,14 @@ mod tests {
         write_skill(&dir, "nsfw-fixture", Some("nsfw"), None);
         let mut store = load_store(&dir).unwrap();
         let tree = enumerate_tree_root(&dir).into_iter().next().unwrap();
-        let err = ingest_tree(&mut store, "hatch", &tree, "2026-12-18").unwrap_err();
+        let err = ingest_tree(
+            &mut store,
+            "hatch",
+            &tree,
+            "2026-12-18",
+            &crate::skillscan::Gate::off(),
+        )
+        .unwrap_err();
         assert_eq!(err.code, "GUN-SKILL-LANE");
         assert!(err.message.contains("nsfw-fixture"), "{}", err.message);
         assert!(find_record(&store, "nsfw-fixture").is_none());
@@ -2481,7 +2547,14 @@ mod tests {
         let mut store = store_with(&dir, &[("idem-skill", Some("sfw"), Some(5))]);
         let before = find_record(&store, "idem-skill").unwrap().clone();
         let tree = enumerate_tree_root(&dir).into_iter().next().unwrap();
-        ingest_tree(&mut store, "primo-home", &tree, "2026-12-19").unwrap();
+        ingest_tree(
+            &mut store,
+            "primo-home",
+            &tree,
+            "2026-12-19",
+            &crate::skillscan::Gate::off(),
+        )
+        .unwrap();
         let mut after = find_record(&store, "idem-skill").unwrap().clone();
         after["eval"]["last_checked"] = json!("2026-12-18");
         after["provenance"]["last_reconciled"] = json!("2026-12-18");
@@ -2826,7 +2899,14 @@ mod tests {
         )
         .unwrap();
         let mut store = load_store(&dir).unwrap();
-        ingest_root(&mut store, "hatch", &hatch, "2026-12-18").unwrap();
+        ingest_root(
+            &mut store,
+            "hatch",
+            &hatch,
+            "2026-12-18",
+            &crate::skillscan::Gate::off(),
+        )
+        .unwrap();
         let report = reconcile(&store, &hatch, &primo, &snapshot);
         assert_eq!(report["source_counts"]["primo-home"], json!(2));
         assert!(

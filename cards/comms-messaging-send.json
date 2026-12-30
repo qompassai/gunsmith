@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c3bd0fefb6fdad566b9df90c88efd5e87a0e45600f6bc7d473cc40f29a95b2fc"
+  },
+  "files": [
+    {
+      "digest": "sha256:c3bd0fefb6fdad566b9df90c88efd5e87a0e45600f6bc7d473cc40f29a95b2fc",
+      "size": 7986,
+      "uri": "skill://comms-messaging-send/SKILL.md"
+    },
+    {
+      "digest": "sha256:be798b63103149064b0849178dd38fd7e7c60f7c952066d2eb02251cd2eed118",
+      "size": 11520,
+      "uri": "skill://comms-messaging-send/evals/evals.json"
+    },
+    {
+      "digest": "sha256:9cf841c49ec20127d847eb7edfcee84e81a66a7628e02580baf4d501ed9fe480",
+      "size": 203,
+      "uri": "skill://comms-messaging-send/evals/files/delegated-exchange-with-limits/exchange-brief.md"
+    },
+    {
+      "digest": "sha256:80654ecf095f48b987b17b776027b7dac375cd3f4612f5f61a3adb7649490dca",
+      "size": 191,
+      "uri": "skill://comms-messaging-send/evals/files/one-to-one-contact-resolution/contacts.md"
+    },
+    {
+      "digest": "sha256:42322590339ebd94cef45797b5b775adefc51a40de60876e51398221ace06788",
+      "size": 1339,
+      "uri": "skill://comms-messaging-send/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Message other people from the user's own accounts on messaging services, and carry a delegated conversation through to its result. Use when the user asks you to text, message or reply to a specific person or group, or to conduct an exchange on their behalf.",
+    "name": "comms-messaging-send"
+  },
+  "uri": "skill://comms-messaging-send/SKILL.md"
+}

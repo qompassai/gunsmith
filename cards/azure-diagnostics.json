@@ -1,0 +1,342 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "514e6f6536c30ca5c83f5958dbe7579edcc21aa9e40cb54b63c4961ae357695c"
+  },
+  "files": [
+    {
+      "digest": "sha256:74fb119f02f303907d60069d1c5cfa1a14a21d251722fd9c88f70c6322ed77ca",
+      "size": 3587,
+      "uri": "skill://azure-diagnostics/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+      "size": 1077,
+      "uri": "skill://azure-diagnostics/LICENSE"
+    },
+    {
+      "digest": "sha256:514e6f6536c30ca5c83f5958dbe7579edcc21aa9e40cb54b63c4961ae357695c",
+      "size": 11265,
+      "uri": "skill://azure-diagnostics/SKILL.md"
+    },
+    {
+      "digest": "sha256:e4f6bd6350d79f65644f392ea5682f3e15537f97bc74147871242a3f3a1e0198",
+      "size": 15015,
+      "uri": "skill://azure-diagnostics/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://azure-diagnostics/flake.lock"
+    },
+    {
+      "digest": "sha256:d736bd5a5db148322f2b5112ce234933bb18b94e00fa6cd4dfa30cadebd387fa",
+      "size": 1007,
+      "uri": "skill://azure-diagnostics/flake.nix"
+    },
+    {
+      "digest": "sha256:cf43af284241ce4bae6dcbc1c646cd35f2ce049620da26d209c38a7ca37e1388",
+      "size": 7967,
+      "uri": "skill://azure-diagnostics/references/app-service/README.md"
+    },
+    {
+      "digest": "sha256:165d55db3a8c3b597f1d58efb2565f9b88669e42211dc5a25d7176e9048517cc",
+      "size": 7556,
+      "uri": "skill://azure-diagnostics/references/azure-resource-graph.md"
+    },
+    {
+      "digest": "sha256:84e55cea1303be8300109c0d0cd95fe479a981f052921f8403ae933f32e12437",
+      "size": 3577,
+      "uri": "skill://azure-diagnostics/references/container-apps/README.md"
+    },
+    {
+      "digest": "sha256:2ca2aac89579c472005b62ebcff23842d712865e40dcfdc4089e570869be8300",
+      "size": 2778,
+      "uri": "skill://azure-diagnostics/references/estate-intake-notes.md"
+    },
+    {
+      "digest": "sha256:68e9d73865fd465b5cfd7b9e86127675a92721779283d5539ea914fe032945de",
+      "size": 3979,
+      "uri": "skill://azure-diagnostics/references/functions/README.md"
+    },
+    {
+      "digest": "sha256:9d43d0b29c17cca92635ccd6cb5f29eca5fc95eda9cf4dffc42f7585a4925d8a",
+      "size": 7827,
+      "uri": "skill://azure-diagnostics/references/functions/durable.md"
+    },
+    {
+      "digest": "sha256:ee57b25ff768792b20e7d490322b799e921264f85fe09ea087f328f7cc6b5ba9",
+      "size": 12122,
+      "uri": "skill://azure-diagnostics/references/functions/triggers.md"
+    },
+    {
+      "digest": "sha256:3a784ff92bb90e0967c0c40dc0ce4daed8b664ceb1f014bd7a70d8c2926cc8a3",
+      "size": 1342,
+      "uri": "skill://azure-diagnostics/references/kql-queries.md"
+    },
+    {
+      "digest": "sha256:7eec4b9a6276e5b214460079d4b5343f75a9d000620f00f6669f47a234ac1618",
+      "size": 2762,
+      "uri": "skill://azure-diagnostics/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:f61e3158363103a2e5912f2cab4d27e93e830c89f7e5b2f27920f6b242673fb5",
+      "size": 7581,
+      "uri": "skill://azure-diagnostics/scripts/aks-baseline.ps1"
+    },
+    {
+      "digest": "sha256:2772e90323cab531203726b5a9af6829930986bfd6248ac1aa27403ade70f228",
+      "size": 7141,
+      "uri": "skill://azure-diagnostics/scripts/aks-baseline.sh"
+    },
+    {
+      "digest": "sha256:1fcc0d0b07ecace5d28a50213d76fab23c701933c05a07d1b97891c5bce2baa6",
+      "size": 2750,
+      "uri": "skill://azure-diagnostics/scripts/appservice-diagnostics.ps1"
+    },
+    {
+      "digest": "sha256:210e25beeaf94116a7829654782206d5cea7e7f0dd97e5869c171851e71051fc",
+      "size": 3362,
+      "uri": "skill://azure-diagnostics/scripts/appservice-diagnostics.sh"
+    },
+    {
+      "digest": "sha256:f01c4a47de3c01d2d616d7521a5e26df0cc95f155c93bbec465cd82d792fe910",
+      "size": 2605,
+      "uri": "skill://azure-diagnostics/scripts/containerapp-diagnostics.ps1"
+    },
+    {
+      "digest": "sha256:f393206b606e0d5d5eb4e6505393dd9e8c0463adf6b1693d47dd750ff7179e80",
+      "size": 3200,
+      "uri": "skill://azure-diagnostics/scripts/containerapp-diagnostics.sh"
+    },
+    {
+      "digest": "sha256:ec95c20067b66df2dae73ceed09d561e089b0b0b09fa3f6172836b8c3fc2ec27",
+      "size": 6749,
+      "uri": "skill://azure-diagnostics/scripts/pod-evidence.ps1"
+    },
+    {
+      "digest": "sha256:cb6bbea2957017f1815a87f90f896dcbdcc3aec538097958242752724bf1fefb",
+      "size": 7222,
+      "uri": "skill://azure-diagnostics/scripts/pod-evidence.sh"
+    },
+    {
+      "digest": "sha256:044c1311c7be68ff990e978c8a6a34c79ba0b8dc0720f14a0570193150ac9201",
+      "size": 5690,
+      "uri": "skill://azure-diagnostics/scripts/run-ig.ps1"
+    },
+    {
+      "digest": "sha256:35a64f1d4da8c3c1b107b243bae6d4a9a9fa66957c9878febb0b6bcf3fe2582e",
+      "size": 6664,
+      "uri": "skill://azure-diagnostics/scripts/run-ig.sh"
+    },
+    {
+      "digest": "sha256:a42d229408b4281fc6f6110c6e9286091523ce00d48b96e0f28672307c6f49a2",
+      "size": 6491,
+      "uri": "skill://azure-diagnostics/scripts/test-messaging-connectivity.ps1"
+    },
+    {
+      "digest": "sha256:cf6d212b403a8846c8d58629fc20272f3e7a325d9a97a12688f367d665d87c36",
+      "size": 6974,
+      "uri": "skill://azure-diagnostics/scripts/test-messaging-connectivity.sh"
+    },
+    {
+      "digest": "sha256:aad61af6be1429f9c7756b29fc2f8c73e21ae3d7f55f064bcc4bcd69a4be3569",
+      "size": 7475,
+      "uri": "skill://azure-diagnostics/skill-card.md"
+    },
+    {
+      "digest": "sha256:37a141177815d3bda47b15f270683d3a96f0d57dd59a2078150da2ab03ec6223",
+      "size": 9424,
+      "uri": "skill://azure-diagnostics/troubleshooting/aks/aks-troubleshooting.md"
+    },
+    {
+      "digest": "sha256:8acf6259604ef912d6ac763d75552a65925e76ab2020da56168ca879c389ef56",
+      "size": 2053,
+      "uri": "skill://azure-diagnostics/troubleshooting/aks/general-diagnostics.md"
+    },
+    {
+      "digest": "sha256:411fe1e7af9b072011d1cdc34733051cf8c31d6fa59355c0b0a5b2421a5f4681",
+      "size": 3687,
+      "uri": "skill://azure-diagnostics/troubleshooting/aks/load-balancer-and-ingress.md"
+    },
+    {
+      "digest": "sha256:557901c258eb637baad32466e6e4eb9e570fa66deebb21520cef3436fe4672ce",
+      "size": 832,
+      "uri": "skill://azure-diagnostics/troubleshooting/aks/network-policy.md"
+    },
+    {
+      "digest": "sha256:75ec5358fc5baff4a8c3f5891e3c6bf8fbb6930972abe00cbc09096aa96db66a",
+      "size": 5597,
+      "uri": "skill://azure-diagnostics/troubleshooting/aks/networking.md"
+    },
+    {
+      "digest": "sha256:1913b8383ecf748ea2fae53b1e3dfb176205c0f1a4183070f5a35ecce01a41d6",
+      "size": 4833,
+      "uri": "skill://azure-diagnostics/troubleshooting/aks/node-issues.md"
+    },
+    {
+      "digest": "sha256:96d5598e05b4dd0ec9982400fcce25bd4a1d969d626877876a3f2426d4607c07",
+      "size": 2402,
+      "uri": "skill://azure-diagnostics/troubleshooting/aks/optional-aks-operations.md"
+    },
+    {
+      "digest": "sha256:930c8da84023a13da2fc92793f283eb7252bb03779b611716852338fe79a2126",
+      "size": 7751,
+      "uri": "skill://azure-diagnostics/troubleshooting/aks/pod-failures.md"
+    },
+    {
+      "digest": "sha256:6377b54c5828aff186fed7ef86dcb0c38c7eba52d6266309d4b41d27febcf5c1",
+      "size": 2404,
+      "uri": "skill://azure-diagnostics/troubleshooting/aks/references/aks-mcp.md"
+    },
+    {
+      "digest": "sha256:130392554d7d93bad0fb74bef445333b7e11a27124133cf6d4821ae5edbdc3ad",
+      "size": 4160,
+      "uri": "skill://azure-diagnostics/troubleshooting/aks/references/command-flows.md"
+    },
+    {
+      "digest": "sha256:c78220ece086363f969810eee40a1963d276864d8cd31f6cd8af823cf91fb741",
+      "size": 7795,
+      "uri": "skill://azure-diagnostics/troubleshooting/aks/references/inspektor-gadget.md"
+    },
+    {
+      "digest": "sha256:eb1d1efe70567b5583d56c155a640ed6d3964befba1e63589d57045ee0640119",
+      "size": 1508,
+      "uri": "skill://azure-diagnostics/troubleshooting/aks/references/structured-input-modes.md"
+    },
+    {
+      "digest": "sha256:00531f4c15aafa5d89d9d8696d2b83c37611fbf7014600308252ef2382ec0379",
+      "size": 2608,
+      "uri": "skill://azure-diagnostics/troubleshooting/aks/spot-and-zone-issues.md"
+    },
+    {
+      "digest": "sha256:a159e73391f2436c0184790deb9a3296c766288269cead50d07f3d021331dc88",
+      "size": 2252,
+      "uri": "skill://azure-diagnostics/troubleshooting/aks/upgrade-operations.md"
+    },
+    {
+      "digest": "sha256:d49c4ac1447e343c465750232379624434dad1955fac1b204894f91ee7e24663",
+      "size": 3204,
+      "uri": "skill://azure-diagnostics/troubleshooting/compute/references/cannot-connect-to-vm.md"
+    },
+    {
+      "digest": "sha256:741fdd4facf000ddaf01f0b6d0654a0f12b0421ba9f75d626d51a25babd1805a",
+      "size": 2365,
+      "uri": "skill://azure-diagnostics/troubleshooting/compute/references/credential-auth-errors.md"
+    },
+    {
+      "digest": "sha256:a855444fd7d42a1f874b97c8a9d354cecf7567f12ce14ce7b410aec4092f221c",
+      "size": 2376,
+      "uri": "skill://azure-diagnostics/troubleshooting/compute/references/firewall-blocking.md"
+    },
+    {
+      "digest": "sha256:0d4dab14b9ee2b8f05faa0ecc2fc08592a12d05ee23489e4c7a52c5300d0d0fc",
+      "size": 2604,
+      "uri": "skill://azure-diagnostics/troubleshooting/compute/references/network-connectivity.md"
+    },
+    {
+      "digest": "sha256:e3d5a70e4a027e639602967107eb53be3b40a9360898bb843508cd7214379247",
+      "size": 2800,
+      "uri": "skill://azure-diagnostics/troubleshooting/compute/references/rdp-connectivity.md"
+    },
+    {
+      "digest": "sha256:1a6e3bb20d6e7ae9a7c7638ce74009bf0bdb82b632c3e560be5201e87ad44881",
+      "size": 3299,
+      "uri": "skill://azure-diagnostics/troubleshooting/compute/references/rdp-service-config.md"
+    },
+    {
+      "digest": "sha256:e9346d563a9a9d890ef6f9a03d429dd5e72decbe7bbdd5868d278c1b5823b44a",
+      "size": 2979,
+      "uri": "skill://azure-diagnostics/troubleshooting/compute/references/ssh-connectivity.md"
+    },
+    {
+      "digest": "sha256:270c2b73af1ac40d9cc9b0acc6b830363f6fa1a76d5591b2e275cfcbd78f2adc",
+      "size": 3723,
+      "uri": "skill://azure-diagnostics/troubleshooting/compute/references/vm-agent-not-responding.md"
+    },
+    {
+      "digest": "sha256:4f25c141241dbc0f4b1ed25d8e998475f4881584ac7207f7e8678ca4ad4ab9a8",
+      "size": 3384,
+      "uri": "skill://azure-diagnostics/troubleshooting/compute/vm-troubleshooting.md"
+    },
+    {
+      "digest": "sha256:060a285a2fab6038e198261f9a6d2b6151707f8e0aa29951f08816bba0766d2c",
+      "size": 1606,
+      "uri": "skill://azure-diagnostics/troubleshooting/messaging/README.md"
+    },
+    {
+      "digest": "sha256:34f6fe88e2b5819c1a0f24aa3930a060d9504fee68ea4b363f0912a78daa5396",
+      "size": 6207,
+      "uri": "skill://azure-diagnostics/troubleshooting/messaging/auth-best-practices.md"
+    },
+    {
+      "digest": "sha256:d168fd1529ad865409707fd0e208d44877ae3e9306de25f36ad141fe916e7b5e",
+      "size": 3573,
+      "uri": "skill://azure-diagnostics/troubleshooting/messaging/azure-eventhubs-dotnet.md"
+    },
+    {
+      "digest": "sha256:f81e0671f1472545a805cb8ed5982fc3fb3ab743ac7111a26549be1500bb2e49",
+      "size": 3298,
+      "uri": "skill://azure-diagnostics/troubleshooting/messaging/azure-eventhubs-java.md"
+    },
+    {
+      "digest": "sha256:f4794520b65453a99ba1ede3fe9c7d34742d37a5148710a957ad8c6ba3033bb4",
+      "size": 2777,
+      "uri": "skill://azure-diagnostics/troubleshooting/messaging/azure-eventhubs-js.md"
+    },
+    {
+      "digest": "sha256:4511039cc6ce513e8ff4eaedc46b7248bb64d12897b52003bf66709a0c4a4e78",
+      "size": 4454,
+      "uri": "skill://azure-diagnostics/troubleshooting/messaging/azure-eventhubs-py.md"
+    },
+    {
+      "digest": "sha256:49ee74f9327aa2fe311d56d0bed2b80d757c807b82e6385833497570a1eb3927",
+      "size": 2568,
+      "uri": "skill://azure-diagnostics/troubleshooting/messaging/azure-servicebus-dotnet.md"
+    },
+    {
+      "digest": "sha256:d5c07b964c79225c52f7dcaea2c46cef5fdb320aec67cbf3ba0fc03d46675910",
+      "size": 2281,
+      "uri": "skill://azure-diagnostics/troubleshooting/messaging/azure-servicebus-java.md"
+    },
+    {
+      "digest": "sha256:ef4131010dbaa59fea9dd9c5b6b6a4d866e83d375fd4d920c79d25ccadf0e16b",
+      "size": 2489,
+      "uri": "skill://azure-diagnostics/troubleshooting/messaging/azure-servicebus-js.md"
+    },
+    {
+      "digest": "sha256:274162fa4cec6f96fea056639c7cf0d8821bce277af82eb01343f6a9e74f647b",
+      "size": 2388,
+      "uri": "skill://azure-diagnostics/troubleshooting/messaging/azure-servicebus-py.md"
+    },
+    {
+      "digest": "sha256:056d3ee490ff20d121eb8575c47c6bab67a786996b6949921c08de3aa887f949",
+      "size": 5193,
+      "uri": "skill://azure-diagnostics/troubleshooting/messaging/service-troubleshooting.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Debug Azure production issues using AppLens, Azure Monitor, resource health, and safe triage, including evidence-only diagnosis without live access. WHEN: debug production issues, troubleshoot app service, app service high CPU, app service deployment failure, troubleshoot container apps, container app 503 or target port mismatch, troubleshoot functions, function telemetry missing or stopped after a config/connection-string change, troubleshoot AKS, VM RDP, Linux SSH, VM black screen, can't connect to VM, reset VM password, NSG or firewall blocking, kubectl cannot connect, kube-system/CoreDNS failures, pod pending, crashloop, node not ready, upgrade failures, analyze logs, KQL, insights, image pull failures, cold start issues, health probe failures, resource health, root cause of errors, troubleshoot event hubs, troubleshoot service bus, messaging SDK error, AMQP connection failure, message lock lost, lock renewal during long-running processing, service bus dead letter.",
+    "license": "MIT",
+    "name": "azure-diagnostics"
+  },
+  "uri": "skill://azure-diagnostics/SKILL.md"
+}

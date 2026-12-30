@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "3d6942754f9343c56eddf801dec32716160000392e1ba332031f12d264addee7"
+  },
+  "files": [
+    {
+      "digest": "sha256:3d6942754f9343c56eddf801dec32716160000392e1ba332031f12d264addee7",
+      "size": 12968,
+      "uri": "skill://business-briefs-produce/SKILL.md"
+    },
+    {
+      "digest": "sha256:e955c9d8ae792824eca035412a8b14923c995c85c796f45dde611556838de057",
+      "size": 12112,
+      "uri": "skill://business-briefs-produce/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f1f2a863959d21d8077bce2399bc169066c942ef4fe85710b078783d511c271c",
+      "size": 231,
+      "uri": "skill://business-briefs-produce/evals/files/autonomous-run-with-differ/run-figures.md"
+    },
+    {
+      "digest": "sha256:9bc0efedf12020326e23c79d2145e216db1ed41472a11054a57e6929a1e06c60",
+      "size": 227,
+      "uri": "skill://business-briefs-produce/evals/files/preview-one-business-brief/business-notes.md"
+    },
+    {
+      "digest": "sha256:0ca093cd2648d7a7c3177a420945b16774b4bfd51a3fe23076232fbdc835c602",
+      "size": 244,
+      "uri": "skill://business-briefs-produce/evals/files/private-messages-as-source/notes-with-instructions.md"
+    },
+    {
+      "digest": "sha256:f7c2728cf5aa02c4d3aadfb6d487b2be097f8d2efb33845840b6c7f0f480cc0b",
+      "size": 249,
+      "uri": "skill://business-briefs-produce/evals/files/recurring-brief-setup/recorded-choices.md"
+    },
+    {
+      "digest": "sha256:aceaf6f3b84921a3cb0a52d3628dbcc80afe2a1d70e329cbe5ed8637494a95b7",
+      "size": 1330,
+      "uri": "skill://business-briefs-produce/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Produce a short, decision-first brief for one exact business: the finding that changes what the owner should do next, with date, source and next step. Use for a one-off business brief, a preview, or setting up and running a recurring brief on an approved schedule.",
+    "name": "business-briefs-produce"
+  },
+  "uri": "skill://business-briefs-produce/SKILL.md"
+}

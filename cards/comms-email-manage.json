@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7ff4ecaf64eedc785b80c1494a1e2f7dbd0566531c650037c77bf6305d46916b"
+  },
+  "files": [
+    {
+      "digest": "sha256:7ff4ecaf64eedc785b80c1494a1e2f7dbd0566531c650037c77bf6305d46916b",
+      "size": 9652,
+      "uri": "skill://comms-email-manage/SKILL.md"
+    },
+    {
+      "digest": "sha256:26a825167a25548c603e54f7404f5af96709cfadb910ab434ae6ab1962f2b5e2",
+      "size": 11445,
+      "uri": "skill://comms-email-manage/evals/evals.json"
+    },
+    {
+      "digest": "sha256:6a796ef43897b6e5c53d0690d371ed755057c22096bda94610437a7593bc1626",
+      "size": 185,
+      "uri": "skill://comms-email-manage/evals/files/full-history-search-one-sender/search-notes.md"
+    },
+    {
+      "digest": "sha256:1e32e5728222b545469594709fa616b1b1a5ba4b054592467b8e37a8a1f40272",
+      "size": 227,
+      "uri": "skill://comms-email-manage/evals/files/reply-in-original-thread/thread.md"
+    },
+    {
+      "digest": "sha256:6a82190ccb2e63cfd1b6adfa7413dedb6004de7e775d7859cf1ba945c2f71d6a",
+      "size": 1301,
+      "uri": "skill://comms-email-manage/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Find, triage, draft, send and clean up email from the right mailbox, keeping the thread, the recipients and the user's approval exact. Use for inbox questions, searching mail and attachments, replying, forwarding, drafting, counting unread mail, and archiving or labelling messages.",
+    "name": "comms-email-manage"
+  },
+  "uri": "skill://comms-email-manage/SKILL.md"
+}

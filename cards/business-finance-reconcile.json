@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4ab1c8babbcb52bb1486ed302cd78b2062e5dec6862808b4ea312168ae2a63f8"
+  },
+  "files": [
+    {
+      "digest": "sha256:4ab1c8babbcb52bb1486ed302cd78b2062e5dec6862808b4ea312168ae2a63f8",
+      "size": 6850,
+      "uri": "skill://business-finance-reconcile/SKILL.md"
+    },
+    {
+      "digest": "sha256:2bb91daf140212d09176cab4c06367c3cf1baa7c6519c5e6b2d8db25d13068d4",
+      "size": 13715,
+      "uri": "skill://business-finance-reconcile/evals/evals.json"
+    },
+    {
+      "digest": "sha256:98448d00cf3ef28e174c63a119e659056f5b1cf3935f74c3c772145f58a3926f",
+      "size": 195,
+      "uri": "skill://business-finance-reconcile/evals/files/draft-invoice-not-live/invoice-details.md"
+    },
+    {
+      "digest": "sha256:c453a2475733cbfd3cc7c6493726ab2bd2781094a1708a656697fd4fa2f45073",
+      "size": 285,
+      "uri": "skill://business-finance-reconcile/evals/files/reconcile-three-views-of-one-sale/march-records.md"
+    },
+    {
+      "digest": "sha256:5d95a2a9392bfa704c6a7a95595985c374bcbaa4c431534978c4ab26689eaa20",
+      "size": 1327,
+      "uri": "skill://business-finance-reconcile/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Bookkeeping and invoicing: reconcile ledger, payment processor and bank records, explain differences, and create, send and chase invoices safely. Use for company reports, receivables, reconciliation questions, draft or live invoices, payment reminders, refunds and payout checks.",
+    "name": "business-finance-reconcile"
+  },
+  "uri": "skill://business-finance-reconcile/SKILL.md"
+}

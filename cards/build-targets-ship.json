@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0da187e7c16c46b460ca2f58ea4faaddb079c2f6c187cd38e52e25133dcd1e2b"
+  },
+  "files": [
+    {
+      "digest": "sha256:0da187e7c16c46b460ca2f58ea4faaddb079c2f6c187cd38e52e25133dcd1e2b",
+      "size": 6703,
+      "uri": "skill://build-targets-ship/SKILL.md"
+    },
+    {
+      "digest": "sha256:5338b4b5fc5df18f7495804a3e8c6ef34496d07c8505d6ae8092e7fe64cefa50",
+      "size": 15262,
+      "uri": "skill://build-targets-ship/evals/evals.json"
+    },
+    {
+      "digest": "sha256:943db073240cb3a47d294b59d6d7a3f592d28370d4835dbdadfc613e050a77a6",
+      "size": 423,
+      "uri": "skill://build-targets-ship/evals/files/cross-compile-proof-audit/build-record.md"
+    },
+    {
+      "digest": "sha256:fd0ea6419c8ead6172a19fb54eb8fb22bc15c6967661f332077af0cefb18d097",
+      "size": 392,
+      "uri": "skill://build-targets-ship/evals/files/scaffold-three-target-title/title-brief.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://build-targets-ship/flake.lock"
+    },
+    {
+      "digest": "sha256:09eb634f8386f90587f4d1345a30f12d8df8ada0b4d875765b386b9021e725c5",
+      "size": 937,
+      "uri": "skill://build-targets-ship/flake.nix"
+    },
+    {
+      "digest": "sha256:7a4d9ff66cb34bd73a474131e64a41eb50a4b0f05502d0c120c96d9197ef8760",
+      "size": 1892,
+      "uri": "skill://build-targets-ship/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build and ship estate games/apps for Android, Linux, and Windows from one deterministic core: where the three targets genuinely differ (windowing and input, packaging, GPU API, perf budgets, filesystem rules) and where a single practice serves all three (spec-driven content, frozen deterministic artefacts, census-gated inventories). Includes the rustup cross-target std check and the freshness-no-op trap for cross-compile steps. Use when scaffolding a title's three-target build, reviewing a build battery, choosing a packaging route, or writing per-target UI/input guidance. Trigger keywords: cross-target, Android build, Windows PE, aarch64, rustup target, packaging, three-target proof.",
+    "name": "build-targets-ship"
+  },
+  "uri": "skill://build-targets-ship/SKILL.md"
+}

@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "27ad0d077ab7bdda7a9794f24964277e24e2f2dd7ec9c55b7b8d33fc81c9d9af"
+  },
+  "files": [
+    {
+      "digest": "sha256:27ad0d077ab7bdda7a9794f24964277e24e2f2dd7ec9c55b7b8d33fc81c9d9af",
+      "size": 8090,
+      "uri": "skill://business-outreach-run/SKILL.md"
+    },
+    {
+      "digest": "sha256:550096288593d6377600dc8c4d286c8fdf47d5db1d6173b4bbfb1d42dbdfdc25",
+      "size": 14495,
+      "uri": "skill://business-outreach-run/evals/evals.json"
+    },
+    {
+      "digest": "sha256:053a30330c71fdd772be06fbebdfa4feb5106a0fef99be4f9b7996c341e4ca2e",
+      "size": 225,
+      "uri": "skill://business-outreach-run/evals/files/measure-pilot-by-replies/pilot-results.md"
+    },
+    {
+      "digest": "sha256:62d9bc7dc3be67c55b4ba529bc4e83dbb32f77c8ee64c22ed7aaad5d00b83c9d",
+      "size": 237,
+      "uri": "skill://business-outreach-run/evals/files/newsletter-to-opted-in-list/campaign-brief.md"
+    },
+    {
+      "digest": "sha256:bc3362b1c77913bb63ff7735f126cb60885921becf433e1458a0657469c9e225",
+      "size": 1319,
+      "uri": "skill://business-outreach-run/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Plan, write, approve, send and measure customer outreach: audience and channel choice, consent and opt-out handling, message drafting, test sends, delivery reporting and follow-up. Use for newsletters, email or text campaigns, automations, win-back messages and small personal mailings.",
+    "name": "business-outreach-run"
+  },
+  "uri": "skill://business-outreach-run/SKILL.md"
+}

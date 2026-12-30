@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0e276790785e128eb1975a7effa8e83807d795a245c34b0afc817806779689fa"
+  },
+  "files": [
+    {
+      "digest": "sha256:fd00df580a453e8eba3befa4266c929ad955c81fb76deafc05db313459d6aa60",
+      "size": 3599,
+      "uri": "skill://comms-plain-repitch-run/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+      "size": 1068,
+      "uri": "skill://comms-plain-repitch-run/LICENSE"
+    },
+    {
+      "digest": "sha256:0e276790785e128eb1975a7effa8e83807d795a245c34b0afc817806779689fa",
+      "size": 4450,
+      "uri": "skill://comms-plain-repitch-run/SKILL.md"
+    },
+    {
+      "digest": "sha256:a5563bec79735d1651cfb4785c150796afe3ea3fd1726b505b5bbdd98efda2f6",
+      "size": 9289,
+      "uri": "skill://comms-plain-repitch-run/evals/evals.json"
+    },
+    {
+      "digest": "sha256:2a7345ef025e3c0ceaf87a2ed99678a86aaf99f1bc8cd18006c250fb8e4e8333",
+      "size": 1014,
+      "uri": "skill://comms-plain-repitch-run/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:757621fcdf3d4fa531c5a53e1638ed2d5aebd5ca51a20cd3edbc44845936db5d",
+      "size": 2035,
+      "uri": "skill://comms-plain-repitch-run/references/upstream-provenance.md"
+    },
+    {
+      "digest": "sha256:8e27cc63d22890f98455872eac39dba93d34e8830e21c8c53c2617a6f9f05d43",
+      "size": 3210,
+      "uri": "skill://comms-plain-repitch-run/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Stop. That last message did not land: re-pitch it. User-invoked only \u2014 fires when the human says the last message did not land ('wait, what?', 'I don't follow', 'say that again plainly'), never on the model's own judgement. The re-pitch adds the missing context, speaks plainly with every term defined in the same breath, and changes the presentation only \u2014 never the facts, the numbers, or the decision being pitched. Simplification is the doorway, not the ceiling: the mechanism-level depth follows the plain opening.",
+    "name": "comms-plain-repitch-run"
+  },
+  "uri": "skill://comms-plain-repitch-run/SKILL.md"
+}

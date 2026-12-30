@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e38a791405128c9cd7dfc8d8f23be73b841e47d0e9ea0b7672088317d66220f2"
+  },
+  "files": [
+    {
+      "digest": "sha256:e38a791405128c9cd7dfc8d8f23be73b841e47d0e9ea0b7672088317d66220f2",
+      "size": 11065,
+      "uri": "skill://comms-social-analyse/SKILL.md"
+    },
+    {
+      "digest": "sha256:27cb2a6e87b9476c9faf1dad33f41f976c86c8e724b4f221dba17166818ea199",
+      "size": 13866,
+      "uri": "skill://comms-social-analyse/evals/evals.json"
+    },
+    {
+      "digest": "sha256:69513fbc6904552dd9c7b768f1757276d0c7a99562da4fff1c69fe88da71cb22",
+      "size": 272,
+      "uri": "skill://comms-social-analyse/evals/files/caption-only-quick-ask/brief.md"
+    },
+    {
+      "digest": "sha256:f47cc2287a5fe5a5e097f58895e788a08631d4456e14e568dd6d44892faa5d12",
+      "size": 272,
+      "uri": "skill://comms-social-analyse/evals/files/top-posts-last-quarter/account-brief.md"
+    },
+    {
+      "digest": "sha256:a40b6bf30970926ea68f22edd176af2f50e97892c224984aef42626e29996a4e",
+      "size": 801,
+      "uri": "skill://comms-social-analyse/evals/files/top-posts-last-quarter/metrics-export.md"
+    },
+    {
+      "digest": "sha256:9297c194293d9ff323ce4ea31339c0a6c1a07ed78864e8366c3eaa540299b5ce",
+      "size": 1307,
+      "uri": "skill://comms-social-analyse/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Answer questions about how organic content performs on social accounts the user owns or manages: reach, views, engagement, follower growth, best posting times, audits, drops, and what to post next. Use also for quick caption or hashtag requests for those accounts. Not for paid advertising, publishing, or simple lookups of a post or follower list.",
+    "name": "comms-social-analyse"
+  },
+  "uri": "skill://comms-social-analyse/SKILL.md"
+}

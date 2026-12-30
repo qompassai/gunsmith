@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4e8f0fe47f60e14f2062dbe41e25b686fdac9001340a05c745e9d948109cad54"
+  },
+  "files": [
+    {
+      "digest": "sha256:d0f1a66f87501be069b91f10c5cf167a522572ab13ee4a0febcfb4cd1af6c84c",
+      "size": 944,
+      "uri": "skill://bunker-binary-cache-operate/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:4e8f0fe47f60e14f2062dbe41e25b686fdac9001340a05c745e9d948109cad54",
+      "size": 10391,
+      "uri": "skill://bunker-binary-cache-operate/SKILL.md"
+    },
+    {
+      "digest": "sha256:d52a73863d4385335aa4ff8dd0a642735425c5eb2e7f412c142d8b4c201f8ea1",
+      "size": 14681,
+      "uri": "skill://bunker-binary-cache-operate/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://bunker-binary-cache-operate/flake.lock"
+    },
+    {
+      "digest": "sha256:764c6d488973f2a3faedecf606014b103518cde460b12d852dfc4571867b08f6",
+      "size": 926,
+      "uri": "skill://bunker-binary-cache-operate/flake.nix"
+    },
+    {
+      "digest": "sha256:56674bb120ba1083def2abc9126f66b817284bfeb1c7993cacf482578515024c",
+      "size": 4267,
+      "uri": "skill://bunker-binary-cache-operate/references/live-census-20261219.md"
+    },
+    {
+      "digest": "sha256:3398cc6a22c07179b3d6b458fc0cb8073890f4be81c71edc5f78e74cf6910f2a",
+      "size": 1889,
+      "uri": "skill://bunker-binary-cache-operate/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:ea0fb4f9f96f9888324d6e0d3974f0c04e54e6671bbbc945268c016fc8ee255d",
+      "size": 3920,
+      "uri": "skill://bunker-binary-cache-operate/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work with bunker, the estate's Nix binary cache with post-quantum hybrid signing, from its current state: five binaries at primo /opt/bunker/bin (bunker, bunker-mcp, bunker-proxy, bunkeradm, bunkerd), the 8-tool MCP face (artifact_prune included, landed 2026-12-15) with MCP Tasks wiring on artifact_push + path_push, the triple-sign law (Ed25519 compatibility arm, advertised hybrid Ed25519+ML-DSA identity, SPHINCS+ third arm), the classical_public_key rule for stock-Nix consumers, file-based key custody, the bunker-proxy TLS front, and the production service at bunker.qompass.ai:4430 live since 2026-12-12. Use when a lane touches bunker caches, signing, custody, the bunker MCP face, the proxy, or the /opt install. Trigger keywords: bunker, bunkerd, bunkeradm, bunker-proxy, triple-sign, classical_public_key, narinfo, hybrid signing, SPHINCS.",
+    "name": "bunker-binary-cache-operate"
+  },
+  "uri": "skill://bunker-binary-cache-operate/SKILL.md"
+}

@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "bb4dc0d4073d01464daf925d9e5b63470d19c8d99affe5c6c3c61ff1090e0a39"
+  },
+  "files": [
+    {
+      "digest": "sha256:bb4dc0d4073d01464daf925d9e5b63470d19c8d99affe5c6c3c61ff1090e0a39",
+      "size": 13658,
+      "uri": "skill://business-advertising-run/SKILL.md"
+    },
+    {
+      "digest": "sha256:24b2003aefbcc754419bb777fe6bc8534241cd961c9d75f3c9cc6ab8ab7dde36",
+      "size": 15846,
+      "uri": "skill://business-advertising-run/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8dfb7a2536a6bf5ec6560d75e85f947d1f30c2453e7eaf8de9cba54f7d5aedf5",
+      "size": 535,
+      "uri": "skill://business-advertising-run/evals/files/evaluate-returned-results/results-table.md"
+    },
+    {
+      "digest": "sha256:3b048cfe831d8d33ba3ebf3edca41c6f609eb271fb69a00c94dfd02977fdf1be",
+      "size": 383,
+      "uri": "skill://business-advertising-run/evals/files/plan-first-campaign/brief.md"
+    },
+    {
+      "digest": "sha256:61e321baab4edaf058133b1f61f25a47fd2b95ff1f2a07b5331f469d4e781ca2",
+      "size": 1345,
+      "uri": "skill://business-advertising-run/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Plan, launch, change and evaluate paid advertising: business goal, audience, channel choice, creative, budget, staged approval and performance analysis. Use for any request to write, create or improve an ad, and for whether an image, claim, logo, likeness or copy may be used in advertising.",
+    "name": "business-advertising-run"
+  },
+  "uri": "skill://business-advertising-run/SKILL.md"
+}

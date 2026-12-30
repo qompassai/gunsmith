@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a6fab19a0fdd58a916b1e3312beefb97b96735a325fe23762dec9b05ce1fd158"
+  },
+  "files": [
+    {
+      "digest": "sha256:a6fab19a0fdd58a916b1e3312beefb97b96735a325fe23762dec9b05ce1fd158",
+      "size": 7110,
+      "uri": "skill://business-store-operate/SKILL.md"
+    },
+    {
+      "digest": "sha256:412773c98663d35440a70332963d7bdd5e330585d45d9112b5a00ebba06fbccc",
+      "size": 11656,
+      "uri": "skill://business-store-operate/evals/evals.json"
+    },
+    {
+      "digest": "sha256:68dd8e14ecb231136fe03fedf903a8898bfb50e768e86e61a967a71a7d2e6dfc",
+      "size": 216,
+      "uri": "skill://business-store-operate/evals/files/bulk-price-change-with-idempotency/ceramics-list.md"
+    },
+    {
+      "digest": "sha256:a93743eb66d40d44d112d6907afa4165474e275a8d6d5fdd71239db02a717278",
+      "size": 168,
+      "uri": "skill://business-store-operate/evals/files/partial-refund-exact-items/order-1042.md"
+    },
+    {
+      "digest": "sha256:92b97ca557f6b800c8af20667b5dea53cc53e9c14173c36f52085c5af39ac8eb",
+      "size": 205,
+      "uri": "skill://business-store-operate/evals/files/pod-listing-margin-check/hoodie-costs.md"
+    },
+    {
+      "digest": "sha256:177a7ac567db9cab42e72c70513f9a035db37afceafac5aac00a3e0ecfa1d4c4",
+      "size": 1343,
+      "uri": "skill://business-store-operate/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run an online store day to day: catalog, inventory, orders, refunds, and fulfillment. Use for store operations, product changes, stock changes, order handling, partial refunds, print-on-demand listings, and freight.",
+    "name": "business-store-operate"
+  },
+  "uri": "skill://business-store-operate/SKILL.md"
+}

@@ -45,6 +45,14 @@ pub struct FileConfig {
     /// keeps its own cache; refresh with
     /// `skillscan --intel <cache> refresh`.
     pub skillscan_intel: Option<PathBuf>,
+    /// The skillcompat checker binary (env
+    /// `GUNSMITH_SKILLCOMPAT_BIN` outranks this; see
+    /// `skillcompat`).
+    pub skillcompat_bin: Option<PathBuf>,
+    /// The skillcompat dispositions file (env
+    /// `GUNSMITH_SKILLCOMPAT_DISPOSITIONS` outranks this;
+    /// see `skillcompat`).
+    pub skillcompat_dispositions: Option<PathBuf>,
 }
 
 /// Resolve the config file path: an explicit `--config` path wins;
@@ -74,8 +82,7 @@ pub fn load(explicit: Option<&std::path::Path>) -> Result<FileConfig, String> {
     }
     let text = std::fs::read_to_string(&path)
         .map_err(|e| format!("gunsmith: cannot read config {}: {e}", path.display()))?;
-    toml::from_str(&text)
-        .map_err(|e| format!("gunsmith: invalid config {}: {e}", path.display()))
+    toml::from_str(&text).map_err(|e| format!("gunsmith: invalid config {}: {e}", path.display()))
 }
 
 #[cfg(test)]
@@ -84,10 +91,9 @@ mod tests {
 
     #[test]
     fn parses_known_keys_and_rejects_unknown() {
-        let cfg: FileConfig = toml::from_str(
-            "opt_root = \"/srv/opt\"\nmirror_roots = [\"/a\", \"/b\"]\n",
-        )
-        .expect("valid file parses");
+        let cfg: FileConfig =
+            toml::from_str("opt_root = \"/srv/opt\"\nmirror_roots = [\"/a\", \"/b\"]\n")
+                .expect("valid file parses");
         assert_eq!(cfg.opt_root, Some(PathBuf::from("/srv/opt")));
         assert_eq!(
             cfg.mirror_roots,

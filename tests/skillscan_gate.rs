@@ -98,8 +98,15 @@ fn enrol_refuses_block_records_findings_and_passes_clean() {
     let mut store = skillstore::load_store(&base).unwrap();
 
     // BLOCK at enrol: refused by code, no record created.
-    let err = skillstore::ingest_tree(&mut store, "hatch", &tree_of(&evil), "2026-12-30", &gate)
-        .unwrap_err();
+    let err = skillstore::ingest_tree(
+        &mut store,
+        "hatch",
+        &tree_of(&evil),
+        "2026-12-30",
+        &gate,
+        &gunsmith::skillcompat::Gate::off(),
+    )
+    .unwrap_err();
     assert_eq!(err.code, "GUN-SKILLSCAN-BLOCK");
     assert!(
         serde_json::to_string(&store)
@@ -110,7 +117,15 @@ fn enrol_refuses_block_records_findings_and_passes_clean() {
     );
 
     // FINDINGS below block: enrolled, findings recorded on the record.
-    skillstore::ingest_tree(&mut store, "hatch", &tree_of(&warned), "2026-12-30", &gate).unwrap();
+    skillstore::ingest_tree(
+        &mut store,
+        "hatch",
+        &tree_of(&warned),
+        "2026-12-30",
+        &gate,
+        &gunsmith::skillcompat::Gate::off(),
+    )
+    .unwrap();
     let record = store["records"]
         .as_array()
         .unwrap()
@@ -122,7 +137,15 @@ fn enrol_refuses_block_records_findings_and_passes_clean() {
     assert_eq!(record["skillscan"]["findings"][0]["rule"], "CNT-TEST-WARN");
 
     // CLEAN: enrolled, verdict recorded.
-    skillstore::ingest_tree(&mut store, "hatch", &tree_of(&clean), "2026-12-30", &gate).unwrap();
+    skillstore::ingest_tree(
+        &mut store,
+        "hatch",
+        &tree_of(&clean),
+        "2026-12-30",
+        &gate,
+        &gunsmith::skillcompat::Gate::off(),
+    )
+    .unwrap();
     let record = store["records"]
         .as_array()
         .unwrap()
@@ -145,8 +168,15 @@ fn enrol_fails_closed_when_checker_missing() {
         intel: None,
     };
     let mut store = skillstore::load_store(&base).unwrap();
-    let err = skillstore::ingest_tree(&mut store, "hatch", &tree_of(&clean), "2026-12-30", &gate)
-        .unwrap_err();
+    let err = skillstore::ingest_tree(
+        &mut store,
+        "hatch",
+        &tree_of(&clean),
+        "2026-12-30",
+        &gate,
+        &gunsmith::skillcompat::Gate::off(),
+    )
+    .unwrap_err();
     assert_eq!(err.code, "GUN-SKILLSCAN-UNAVAILABLE");
     let _ = std::fs::remove_dir_all(&base);
 }

@@ -390,6 +390,7 @@ pub fn ingest_tree(
     tree: &TreeSkill,
     date: &str,
     gate: &crate::skillscan::Gate,
+    compat_gate: &crate::skillcompat::Gate,
 ) -> SkillResult<Value> {
     check_label(&tree.name, tree.label.as_deref())?;
     let existed = find_record(store, &tree.name).is_some();
@@ -425,6 +426,52 @@ pub fn ingest_tree(
                 // Already enrolled: the stamp below records
                 // `unavailable` on the record; proceed.
                 eprintln!("skillscan: {detail}");
+                None
+            }
+        }
+    };
+
+    // skillcompat gate (see `skillcompat`): INCOMPATIBLE for
+    // any listed agent refuses the enrol unless a recorded
+    // disposition covers every blocking (agent, rule) pair;
+    // an unavailable checker fails closed for a NEW skill and
+    // is recorded, not hidden, for an already-enrolled one.
+    // Gate::Off is the explicit no-gate value: no check, no
+    // stamp.
+    let compat_off = matches!(compat_gate, crate::skillcompat::Gate::Off);
+    let compat = if compat_off {
+        None
+    } else {
+        match compat_gate.check(&tree.dir, &tree.name) {
+            Ok(check) if check.blocked() => {
+                let pairs: Vec<String> = check
+                    .hard
+                    .iter()
+                    .map(|(agent, rule)| format!("{agent}:{rule}"))
+                    .collect();
+                return Err(SkillError::new(
+                    "GUN-SKILLCOMPAT-BLOCK",
+                    format!(
+                        "skillcompat INCOMPATIBLE for {}: {}",
+                        tree.name,
+                        pairs.join(", ")
+                    ),
+                ));
+            }
+            Ok(check) => Some(check),
+            Err(detail) if !existed => {
+                return Err(SkillError::new(
+                    "GUN-SKILLCOMPAT-UNAVAILABLE",
+                    format!(
+                        "skillcompat unavailable; refusing new enrolment of {}: {detail}",
+                        tree.name
+                    ),
+                ));
+            }
+            Err(detail) => {
+                // Already enrolled: the stamp below records
+                // `unavailable` on the record; proceed.
+                eprintln!("skillcompat: {detail}");
                 None
             }
         }
@@ -466,6 +513,28 @@ pub fn ingest_tree(
                 None => json!({"verdict": "unavailable"}),
             };
         }
+
+        if !compat_off {
+            record["skillcompat"] = match &compat {
+                Some(check) => json!({
+                    "verdict": match check.verdict {
+                        crate::skillcompat::Verdict::Compatible => "COMPATIBLE",
+                        crate::skillcompat::Verdict::Warnings => {
+                            "COMPATIBLE-WITH-WARNINGS"
+                        }
+                        crate::skillcompat::Verdict::Incompatible => "INCOMPATIBLE",
+                    },
+                    "hard": check
+                        .hard
+                        .iter()
+                        .map(|(a, r)| json!({"agent": a, "rule": r}))
+                        .collect::<Vec<_>>(),
+                    "warnings": check.warnings,
+                    "covered_by_disposition": check.covered,
+                }),
+                None => json!({"verdict": "unavailable"}),
+            };
+        }
         record["provenance"]["last_reconciled"] = json!(date);
         if changed {
             let state = record["lifecycle"]["state"]
@@ -500,6 +569,7 @@ pub fn ingest_root(
     root: &Path,
     date: &str,
     gate: &crate::skillscan::Gate,
+    compat_gate: &crate::skillcompat::Gate,
 ) -> SkillResult<Value> {
     if !root.is_dir() {
         return Err(SkillError::new(
@@ -511,7 +581,7 @@ pub fn ingest_root(
     let mut ingested: Vec<Value> = Vec::new();
     let mut refused: Vec<Value> = Vec::new();
     for tree in &trees {
-        match ingest_tree(store, source_key, tree, date, gate) {
+        match ingest_tree(store, source_key, tree, date, gate, compat_gate) {
             Ok(report) => ingested.push(report),
             Err(e) => refused.push(json!({
                 "skill": tree.name, "code": e.code, "message": e.message,
@@ -2515,6 +2585,7 @@ mod tests {
                 &tree,
                 "2026-12-18",
                 &crate::skillscan::Gate::off(),
+                &crate::skillcompat::Gate::off(),
             )
             .unwrap();
         }
@@ -2533,6 +2604,7 @@ mod tests {
             &tree,
             "2026-12-18",
             &crate::skillscan::Gate::off(),
+            &crate::skillcompat::Gate::off(),
         )
         .unwrap_err();
         assert_eq!(err.code, "GUN-SKILL-LANE");
@@ -2553,6 +2625,7 @@ mod tests {
             &tree,
             "2026-12-19",
             &crate::skillscan::Gate::off(),
+            &crate::skillcompat::Gate::off(),
         )
         .unwrap();
         let mut after = find_record(&store, "idem-skill").unwrap().clone();
@@ -2905,6 +2978,7 @@ mod tests {
             &hatch,
             "2026-12-18",
             &crate::skillscan::Gate::off(),
+            &crate::skillcompat::Gate::off(),
         )
         .unwrap();
         let report = reconcile(&store, &hatch, &primo, &snapshot);

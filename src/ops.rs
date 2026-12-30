@@ -1875,9 +1875,8 @@ pub fn xdg_conformance_check(cfg: &Config, args: &Value) -> OpResult {
     let mut all_dirs = vec![home.clone(), trap.clone()];
     all_dirs.extend(bases.iter().map(|(_, d)| d.clone()));
     for d in &all_dirs {
-        std::fs::create_dir_all(d).map_err(|e| {
-            Failure::domain("GUN-XDG-PROBE", format!("sandbox setup: {e}"))
-        })?;
+        std::fs::create_dir_all(d)
+            .map_err(|e| Failure::domain("GUN-XDG-PROBE", format!("sandbox setup: {e}")))?;
     }
     // Launch through the member's real invocation, era-probe it,
     // and enumerate every write (§5 steps 2 + 4; user mode only —
@@ -1903,8 +1902,16 @@ pub fn xdg_conformance_check(cfg: &Config, args: &Value) -> OpResult {
             });
             let mut n_tools: Option<usize> = None;
             if let (Some(mut stdin), Some(stdout)) = (child.stdin.take(), child.stdout.take()) {
-                let _ = writeln!(stdin, "{}", json!({"jsonrpc":"2.0","id":1,"method":"server/discover","params":{"_meta":meta}}));
-                let _ = writeln!(stdin, "{}", json!({"jsonrpc":"2.0","id":2,"method":"tools/list","params":{"_meta":meta}}));
+                let _ = writeln!(
+                    stdin,
+                    "{}",
+                    json!({"jsonrpc":"2.0","id":1,"method":"server/discover","params":{"_meta":meta}})
+                );
+                let _ = writeln!(
+                    stdin,
+                    "{}",
+                    json!({"jsonrpc":"2.0","id":2,"method":"tools/list","params":{"_meta":meta}})
+                );
                 let _ = stdin.flush();
                 let mut reader = BufReader::new(stdout);
                 let deadline = std::time::Instant::now() + Duration::from_secs(10);
@@ -1916,7 +1923,8 @@ pub fn xdg_conformance_check(cfg: &Config, args: &Value) -> OpResult {
                         Ok(_) => {
                             if let Ok(msg) = serde_json::from_str::<Value>(&line)
                                 && msg.get("id") == Some(&json!(2))
-                                && let Some(tools) = msg.pointer("/result/tools").and_then(Value::as_array)
+                                && let Some(tools) =
+                                    msg.pointer("/result/tools").and_then(Value::as_array)
                             {
                                 n_tools = Some(tools.len());
                                 break;
@@ -1956,7 +1964,11 @@ pub fn xdg_conformance_check(cfg: &Config, args: &Value) -> OpResult {
     }
     walk(&root, &root, &mut writes);
     writes.sort();
-    let trap_writes: Vec<String> = writes.iter().filter(|w| w.starts_with("trap/")).cloned().collect();
+    let trap_writes: Vec<String> = writes
+        .iter()
+        .filter(|w| w.starts_with("trap/"))
+        .cloned()
+        .collect();
     let outside_writes: Vec<String> = writes
         .iter()
         .filter(|w| !w.starts_with("xdg/") && !w.starts_with("trap/"))
@@ -2204,7 +2216,14 @@ pub fn skill_ingest(cfg: &Config, args: &Value) -> OpResult {
     } else {
         let source_key = arg_str(args, "source_key")?;
         let root = arg_str(args, "root")?;
-        skillstore::ingest_root(&mut store, source_key, Path::new(root), &date, &crate::skillscan::Gate::from_env())
+        skillstore::ingest_root(
+            &mut store,
+            source_key,
+            Path::new(root),
+            &date,
+            &crate::skillscan::Gate::from_env(),
+            &crate::skillcompat::Gate::from_env(),
+        )
     }
     .map_err(skill_err)?;
     skillstore::save_store(&cfg.data_dir, &mut store).map_err(skill_err)?;
@@ -2261,13 +2280,8 @@ pub fn skill_validate(cfg: &Config, args: &Value) -> OpResult {
     let name = arg_str(args, "skill")?;
     let date = crate::today();
     let mut store = skillstore::load_store(&cfg.data_dir).map_err(skill_err)?;
-    let out = skillstore::validate_record(
-        &mut store,
-        name,
-        args.get("scan_report"),
-        &date,
-    )
-    .map_err(skill_err)?;
+    let out = skillstore::validate_record(&mut store, name, args.get("scan_report"), &date)
+        .map_err(skill_err)?;
     skillstore::save_store(&cfg.data_dir, &mut store).map_err(skill_err)?;
     Ok(out)
 }
@@ -2326,14 +2340,9 @@ pub fn skill_verify_signature(cfg: &Config, args: &Value) -> OpResult {
     let published = arg_str(args, "published_dir")?;
     let date = crate::today();
     let mut store = skillstore::load_store(&cfg.data_dir).map_err(skill_err)?;
-    let out = skillstore::verify_signature(
-        &mut store,
-        &cfg.data_dir,
-        name,
-        Path::new(published),
-        &date,
-    )
-    .map_err(skill_err)?;
+    let out =
+        skillstore::verify_signature(&mut store, &cfg.data_dir, name, Path::new(published), &date)
+            .map_err(skill_err)?;
     skillstore::save_store(&cfg.data_dir, &mut store).map_err(skill_err)?;
     Ok(out)
 }
@@ -2395,7 +2404,8 @@ pub fn plugin_scaffold(cfg: &Config, args: &Value) -> OpResult {
     let name = arg_str(args, "name")?;
     let out_dir = arg_str(args, "out_dir")?;
     let date = crate::today();
-    let scaffold = skillstore::scaffold_plugin(target, name, Path::new(out_dir)).map_err(skill_err)?;
+    let scaffold =
+        skillstore::scaffold_plugin(target, name, Path::new(out_dir)).map_err(skill_err)?;
     let mut store = skillstore::load_store(&cfg.data_dir).map_err(skill_err)?;
     let registered = skillstore::register_plugin(
         &mut store,

@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "29cdb6aee8235626f60bd71db834cbac6c977f6fce8cbeaf9cea9f22d5c316fd"
+  },
+  "files": [
+    {
+      "digest": "sha256:b47854d179fc081cefad1bca46dddd0e858873057063e49e7f9dbf6130f344f3",
+      "size": 6003,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:29cdb6aee8235626f60bd71db834cbac6c977f6fce8cbeaf9cea9f22d5c316fd",
+      "size": 19803,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/SKILL.md"
+    },
+    {
+      "digest": "sha256:aba2d80c5fbfd81fe5d9605b71e38f92d5271d4abff793bea468c53e006bbf85",
+      "size": 17757,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/evals/evals.json"
+    },
+    {
+      "digest": "sha256:03e1003ad4f343c2787053de5df51006777644b54f0027aa30935e97a54d47d7",
+      "size": 53,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/evals/files/attach-any-process/code/note.txt"
+    },
+    {
+      "digest": "sha256:87e2f064608eba2ad6633e06e68af2eb59c979cfd8e2ef1c7f92a364dfb8067f",
+      "size": 43,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/evals/files/attach-bare-pid/code/note.txt"
+    },
+    {
+      "digest": "sha256:7fc6cc98086cc61a0ec8300a819fc2be15a47ac2a2100d46c0a6e2580484a533",
+      "size": 41,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/evals/files/attach-before-enum/code/note.txt"
+    },
+    {
+      "digest": "sha256:90307b0782f988b01a059f715d3511383efcb84979fb5394d1287a6b319b8243",
+      "size": 68,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/evals/files/attach-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:97b83e356ab73c735eb7b92201f27924535bcde83ba0bb7166be7e1857cb8f36",
+      "size": 36,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/evals/files/enum-bad-what/code/note.txt"
+    },
+    {
+      "digest": "sha256:88e331da7763a544650a58e4612d0d550afbaf36a983df9ae15c5c6ab00e73a3",
+      "size": 63,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/evals/files/enum-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:c80e8f7d9eeb6436453706bc5f22e267110ebca02ffa5e620a07d2077060acb6",
+      "size": 58,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/evals/files/instances-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:3e73c549e9808cbd6fe4fbfe61dd5d7d57b3903ac9e69be1d003e891cb0be93e",
+      "size": 55,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/evals/files/native-structure-no-trigger/code/note.txt"
+    },
+    {
+      "digest": "sha256:a5a49e0fb8563c552d332dfb765d6655ee3de4e0ee323cf6e56df59e783b0c96",
+      "size": 61,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/evals/files/resolve-both-members/code/note.txt"
+    },
+    {
+      "digest": "sha256:aa29ac3b74417d2139cd3b628f95835806f7f2a1d46083f7df8ec82e922afa22",
+      "size": 69,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/evals/files/resolve-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:1351ea72d6a24bd570c29e902bde067a4ea74911ffa183d6fdfd0a7624040a8f",
+      "size": 1048,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:1942cfbe0c0172883c0124eccba4f63ae382736fef22d3bfaba51430aa1efe5c",
+      "size": 4557,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:5187c75f91995f96b3b9fd72401f851737a4b13868c3e8fb2b5c0271c8e4aab6",
+      "size": 1027,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:2e4282e00d373aa259590a3a737a066c6950b9c540dee426f5a2b38539d3bd3e",
+      "size": 4183,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Inspect the managed runtime inside a seat target with fathom's mono family: attach through the seat-only collector, census the runtime's own metadata (assemblies, classes, fields, methods), find live instances of a class, and resolve one member to its native address, field offset, or static value. Covers 4 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `mono_attach`, `mono_enum`, `mono_instances`, `mono_resolve`. Use when a seat target's managed runtime must be attached, its assemblies/classes/fields/methods censused as the runtime reports them, the live instances of a class found, or one method or field resolved to an address, offset, or value. Trigger keywords: mono_attach, mono_enum, mono_instances, mono_resolve, Mono, IL2CPP, managed runtime census, FINDMONOMETHOD, live instances.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-processes/SKILL.md"
+}

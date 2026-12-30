@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d66093daccd01f136b3812f637a3ce4b7394947b350b4b4dc60f7f87178dfed4"
+  },
+  "files": [
+    {
+      "digest": "sha256:8d9250820450ad4899814633306106d3951423a5f2e941826b4325cec7d58318",
+      "size": 9483,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:d66093daccd01f136b3812f637a3ce4b7394947b350b4b4dc60f7f87178dfed4",
+      "size": 27122,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/SKILL.md"
+    },
+    {
+      "digest": "sha256:60ec12e33a55c6eba20556b3dc26c91889f75704ca11d2fa9ffdeb10e2f8575b",
+      "size": 21996,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/evals/evals.json"
+    },
+    {
+      "digest": "sha256:1a5b6136e4af4707109c4135b7d250ceaef9227212422a6308b5d0de35a5d279",
+      "size": 104,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/evals/files/aotopsy-analyze/code/note.txt"
+    },
+    {
+      "digest": "sha256:daf9284f64fd3f4804eccca9326bc5e937031ba51243a9ad4c523131acbe638d",
+      "size": 99,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/evals/files/beam-header-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:288b60e90079a58e96b1ba373ae1a375d664c84cfe536fafeecaa8093ea76024",
+      "size": 104,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/evals/files/blutter-analyze/code/note.txt"
+    },
+    {
+      "digest": "sha256:4ab83394897163dfe73497646c25630cfe5c74814837eb65896580df18d1328e",
+      "size": 104,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/evals/files/blutter-frida-device/code/note.txt"
+    },
+    {
+      "digest": "sha256:a0e7c651ddaf348ebe5811a7695ac0cde8bfb3f4f21865235775dbc482f29f1a",
+      "size": 105,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/evals/files/inspect-artifact/code/note.txt"
+    },
+    {
+      "digest": "sha256:82fa6501abecd000583bdc53a98f4fa3ff867ac0b6e84810375c5c62e92d6be6",
+      "size": 108,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/evals/files/inspect-beam-module/code/note.txt"
+    },
+    {
+      "digest": "sha256:2d19ecb4b6e2e5d5cb063e93b9a6da63d23adba26ba1ca00b934bf177184d8e8",
+      "size": 112,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/evals/files/inspect-gpu-code-object/code/note.txt"
+    },
+    {
+      "digest": "sha256:f741385679ad0e8e0876f37004f801498711a46dedbd717201b558744716c1da",
+      "size": 106,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/evals/files/inspect-rgs-scene/code/note.txt"
+    },
+    {
+      "digest": "sha256:a7ec47c069d2dd0eb0b293a3e08afc555d0b8f4663afbe7dc09f7d2ebac06930",
+      "size": 105,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/evals/files/jadart-decompile/code/note.txt"
+    },
+    {
+      "digest": "sha256:fe817b37d8a5cc418590d93cce73855dbff35d3b027d8f8cf7b25ed9409c9a11",
+      "size": 93,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/evals/files/specialist-tree-no-trigger/code/note.txt"
+    },
+    {
+      "digest": "sha256:c47b8d08d86da1b165417ec6acd45c10e5874093bf988e799ca6b4df88a6f675",
+      "size": 857,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:d23560aa9390b28714dd096bb917a40a71577177cf29e26e7b6a4a9b02c757c0",
+      "size": 7076,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:609c8e733ef7e98a193e339b2e296a957373480ef253dd5f2fa022e51c53b91a",
+      "size": 1044,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:ecfe598cbfe4a6824b375a5467f0b240df470d7a32e621961d58f1879018301f",
+      "size": 5395,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Route single-format artefacts to fathom's specialist analysers: aotopsy and blutter for Flutter/Dart AOT, jadart for pseudo-Dart decompilation, and the BEAM, GPU code-object, and Fyrox .rgs censuses \u2014 with inspect_artifact as the identification step that routes to them. Covers 7 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `aotopsy_analyze`, `blutter_analyze`, `inspect_artifact`, `inspect_beam_module`, `inspect_gpu_code_object`, `inspect_rgs_scene`, `jadart_decompile`. Use when an artefact belongs to one specialist format \u2014 a Flutter app (libapp.so pair, APK/IPA), a BEAM module, an AMDGPU/offload code object, a Fyrox .rgs scene \u2014 or an unknown artefact must be identified before routing. Trigger keywords: aotopsy_analyze, blutter_analyze, inspect_artifact, inspect_beam_module, inspect_gpu_code_object, inspect_rgs_scene, jadart_decompile, Flutter, Dart AOT, libapp.so, BEAM, AMDGPU, Fyrox.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-specialist/SKILL.md"
+}

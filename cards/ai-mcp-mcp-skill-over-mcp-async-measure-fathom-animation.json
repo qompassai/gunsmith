@@ -1,0 +1,126 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c0fa9b6cfe61d002a806b252ffb707fbbab0725ca7f562cfb7ecb538340db94a"
+  },
+  "files": [
+    {
+      "digest": "sha256:bfea5023b7d194c2fa287794f0359012a17c6f2e7b08002b9ddf51a95619bd28",
+      "size": 3667,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:c0fa9b6cfe61d002a806b252ffb707fbbab0725ca7f562cfb7ecb538340db94a",
+      "size": 33242,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/SKILL.md"
+    },
+    {
+      "digest": "sha256:db1726c435595f04ea43eef20ec0766cebda830aa69ed57e44b3362fb08d5d87",
+      "size": 19924,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c4d4a1aca2f7f963eefa4d05e7e7ddf0a4515d26e3f3e5841430a61c4312714e",
+      "size": 89,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/evals/files/census-synthetic-clip/code/note.txt"
+    },
+    {
+      "digest": "sha256:50f7854d466a8da8db300640a77b87cd6956059c2eccfc25f2438020ab5b8796",
+      "size": 79,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/evals/files/census-wrong-format/code/note.txt"
+    },
+    {
+      "digest": "sha256:ed6a1377514ec06b1e24ee27a0e25060f8c3453c24b99c1a3293347d215f64a4",
+      "size": 95,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/evals/files/compare-as-visual-verdict/code/note.txt"
+    },
+    {
+      "digest": "sha256:c2047d8ca02fd38124222b709983124cbadf040188df6f214aec4cf61e5569f0",
+      "size": 92,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/evals/files/compare-both-tolerances/code/note.txt"
+    },
+    {
+      "digest": "sha256:ab2ce5df413cf7ca55558b8c3abafaab603602cb97cbdaddc5f420fdc2dd27e3",
+      "size": 103,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/evals/files/compare-verdict-matrix/code/note.txt"
+    },
+    {
+      "digest": "sha256:d01e77856daa6a30d871124c2fadb6cc034579403c8a66f9a147374c24af0252",
+      "size": 110,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/evals/files/guide-compose-coverage/code/note.txt"
+    },
+    {
+      "digest": "sha256:97acef9ad955b88fb46f459b48cc584af205c7331b8e7efdfcd86d271fd9a5d7",
+      "size": 85,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/evals/files/guide-gap-span-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:fd6e36967f045a32ecf893509b7e09532fa7a94ecca2964559985e4bfec86d95",
+      "size": 77,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/evals/files/measure-bad-roi-schema/code/note.txt"
+    },
+    {
+      "digest": "sha256:cf383cad38de38570afa7df041dfb28595b89e8783f11f510543a25306ea6d77",
+      "size": 92,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/evals/files/measure-moving-box/code/note.txt"
+    },
+    {
+      "digest": "sha256:b3b9968ddaf431004ec17690eba6240e7dd9ff595027b93a1d1cfd386a51de9f",
+      "size": 77,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/evals/files/original-brief-cleanroom/code/note.txt"
+    },
+    {
+      "digest": "sha256:b3b9968ddaf431004ec17690eba6240e7dd9ff595027b93a1d1cfd386a51de9f",
+      "size": 77,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/evals/files/rebuild-brief-seeded/code/note.txt"
+    },
+    {
+      "digest": "sha256:16e8ad8532cb751a3007f72a7f5a69bc5504b256316b46b47a61205514d9b630",
+      "size": 105,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/evals/files/rebuild-tampered-census/code/note.txt"
+    },
+    {
+      "digest": "sha256:e1c33ba8b13bda68faa672428b2c044b57a9a3433eca5c117f51492f42ea7909",
+      "size": 1254,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:7d33c3036de4979fee6d357a968798ac3761198f5c8f1cece9a6dec5dd26c15e",
+      "size": 9091,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:8a7d13bd1dcd32d2ad9694f0f8362770b20badf0099d0c9908ea9db50c0646b9",
+      "size": 1065,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:f3065ac19bbc96431b6aa206156902c6c6c8fcd69cde0925b8d50c9c06051da2",
+      "size": 6295,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Measure and plan from reference video with fathom's video-analysis family: census a clip's animation techniques into a retained digest-bound census, measure region motion into a method-stated measure document, compare a measure against an authored motion bar quantity by quantity, and build the census-fed artefacts: clean-room original briefs, rebuild briefs, procedure guides over retained ingests. Covers 6 fathom tools (full section each). Use when a reference video's animation techniques must be censused, its motion measured in named regions, a measure checked against a motion bar, a clean-room original or rebuild brief built over a census, or a procedure guide composed or read over a retained ingest. Trigger keywords: census_animation_techniques, measure_reference_motion, compare_motion_to_bar, build_animation_original_brief, build_animation_rebuild_brief, build_video_guide, animation census, motion bar, rebuild brief, original brief, video guide, span_cluster_v1.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-measure-fathom-animation/SKILL.md"
+}

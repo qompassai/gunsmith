@@ -1,0 +1,106 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "8561713842841e2b122fe167f5109843f5ff3c101cc9e56a3440d63c37c89a96"
+  },
+  "files": [
+    {
+      "digest": "sha256:7e4b2bd190932f8471731f62746f3217ba8e88ca9a653663216a4775e7f098f4",
+      "size": 5518,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:8561713842841e2b122fe167f5109843f5ff3c101cc9e56a3440d63c37c89a96",
+      "size": 14811,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/SKILL.md"
+    },
+    {
+      "digest": "sha256:feac8363f3870a28fb2e04448258900974c039a443cdd38fc3802fecafdeffb9",
+      "size": 15612,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/evals/evals.json"
+    },
+    {
+      "digest": "sha256:86716750f5028be9658b14dc1d918fc0607c5ff7fe4c17589170bb87487253ea",
+      "size": 104,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/evals/files/afa-magic-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:f0f6a7b958d38a0fe69f2d0cd983a20d9a3125b0ad1649023840ba77800c8397",
+      "size": 102,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/evals/files/ain-key-disclosure/code/note.txt"
+    },
+    {
+      "digest": "sha256:1d7133e5f8db5f9ca965424cca3f1bb0d57b9c584b1de168e0838d1d9bd138ed",
+      "size": 104,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/evals/files/ain-tiling-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:26e904ce64400d8f0f839e1b21b9dc7f6894c8e52b257642b041775d100dd599",
+      "size": 100,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/evals/files/ex-head-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:a8f709a1e001df8a475c7639ff99043f59d972bbae6feb7843b51b7df23efce0",
+      "size": 108,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/evals/files/inspect-system4-afa/code/note.txt"
+    },
+    {
+      "digest": "sha256:ba5da5b1b936ee811328e6e82e714e6b086519c6f1acf4f3fbd525bcbd258bbb",
+      "size": 108,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/evals/files/inspect-system4-ain/code/note.txt"
+    },
+    {
+      "digest": "sha256:cd0284a41ae35dc173d3e66f639161e07a61df4d1e142602e0f4bc694b1b8174",
+      "size": 107,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/evals/files/inspect-system4-ex/code/note.txt"
+    },
+    {
+      "digest": "sha256:a83f28d3ced1250f91234c69d7d9000298a121a4cf114e4fd26626ceefe96fc5",
+      "size": 85,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/evals/files/system4-xp3-no-trigger/code/note.txt"
+    },
+    {
+      "digest": "sha256:baf96e75425379569bd9ca6cb7869415b40f5a1967417f34c3f35483f127e935",
+      "size": 688,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:a3113c668bf1f930b8209832ab86ccd31ec28a968cade0f3fbdf9f4edaff06a0",
+      "size": 3240,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:011b4a7ba9429bb53f67dcbbc00ba65b83c290cdbb06edd7075dd19b8b94a89f",
+      "size": 956,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:93d9c6484361051ee87742e6e589b9991bb7c02dc020c77242003829e28cad73",
+      "size": 5057,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Inspect AliceSoft System4 artefacts with fathom: the .afa archive census (encrypted index reported as such, signature carve of plain data), the .ain scenario census (section tiling, MSG layer state), and the EX data-table census (HEAD/DATA tiling, grammar counts, content never emitted). Covers 3 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `inspect_system4_afa`, `inspect_system4_ain`, `inspect_system4_ex`. Use when an AliceSoft System4 title's .afa archive, .ain scenario, or EX data table must be censused \u2014 structure, tiling, carve signatures, field families, and counts. Trigger keywords: inspect_system4_afa, inspect_system4_ain, inspect_system4_ex, System4, AliceSoft, AFAH, AIN, AI2, EX HEAD, EXTF.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-system4/SKILL.md"
+}

@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "14ace7cc526d0b7d9e15a592c13334d67db9b0f8468305dc13e8922732b9109b"
+  },
+  "files": [
+    {
+      "digest": "sha256:c1a063028deb84700455e789f91e59f5ed2060c454018150dc68f11a0591419d",
+      "size": 5279,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:14ace7cc526d0b7d9e15a592c13334d67db9b0f8468305dc13e8922732b9109b",
+      "size": 23982,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/SKILL.md"
+    },
+    {
+      "digest": "sha256:0236be18535c14c13f391fde3e19f3a7dabe510e7fc91cf1c78cd5f0e042fe4a",
+      "size": 18424,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0ad9f9505ec0b737496cb05b28938dea957a9fdda35a19e1ce8546d1f10e6cf4",
+      "size": 73,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/evals/files/acb-census-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:0ad9f9505ec0b737496cb05b28938dea957a9fdda35a19e1ce8546d1f10e6cf4",
+      "size": 73,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/evals/files/acb-extract-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:66c498887d17316a4a9125eaf555da1b8961f92b8494d2f4bd9ebda2e057ec25",
+      "size": 70,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/evals/files/decrypt-usm-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:37bb66cc7430d7b985fd4ccfc79e72c73972c9bbff3fd3114fba67c7f9681b52",
+      "size": 72,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/evals/files/demuxed-means-playable/code/note.txt"
+    },
+    {
+      "digest": "sha256:2e4b1b517c2e309ccd0fe8aceec7121f09d24f6b8dc789798686a3197daa51aa",
+      "size": 50,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/evals/files/fsb5-bytes-routing/code/note.txt"
+    },
+    {
+      "digest": "sha256:4d41e43a4cc5a572779139fb6771963832a9ca2131a4a7895352a68866216ed8",
+      "size": 63,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/evals/files/fsb5-census-no-trigger/code/note.txt"
+    },
+    {
+      "digest": "sha256:9256cbaf21381fb98208a27e544f458f160f3422037075d5ffe0b4a1503df2ba",
+      "size": 70,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/evals/files/usm-census-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:9256cbaf21381fb98208a27e544f458f160f3422037075d5ffe0b4a1503df2ba",
+      "size": 70,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/evals/files/usm-demux-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:9256cbaf21381fb98208a27e544f458f160f3422037075d5ffe0b4a1503df2ba",
+      "size": 70,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/evals/files/vp9-repair-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:f91aa84a6690dcac0c75b5190d6098ec7737606968437c3ee298af68702bcce5",
+      "size": 59,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/evals/files/vp9-repair-wrong-codec/code/note.txt"
+    },
+    {
+      "digest": "sha256:af9b6b00e090179220aa4b88c259c1b8f100bec5d13fa02f61c805ce7687d6b3",
+      "size": 945,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:26f07ebc04d94cd66c65cd3bd401c4b28ce2bf5778fb02c4ffcbbf037293eafb",
+      "size": 6384,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:d1ff8e805842973f21f25aef8c4db20013ae2758a923a3b6e3e03acc78a4633d",
+      "size": 980,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:4f2380dfd8a590f4e04110fee9ef7cd6b327e82608c1c8c6b6d69694c87844d2",
+      "size": 5515,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate fathom's CRI Middleware family: census and extract CRI Atom ACB cue sheets (@UTF tables, AFS2 wave archive), census CRI Sofdec USM containers (chunk walk, stream codecs, encrypted-payload naming), demux USM elementary streams verbatim, and repair USM VP9 streams into IVF. Covers 5 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `census_cri_acb`, `census_cri_usm`, `demux_cri_usm`, `extract_cri_acb`, `repair_cri_usm_vp9`. Use when a CRI Atom ACB cue sheet must be censused or its AFS2 streams extracted, a Sofdec USM container must be censused or demuxed, or a USM's VP9 streams must be repaired into IVF. Trigger keywords: census_cri_acb, census_cri_usm, demux_cri_usm, extract_cri_acb, repair_cri_usm_vp9, CRI, ACB, AFS2, USM, Sofdec, CRID, @UTF, VP9 repair, HCA.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-cri/SKILL.md"
+}

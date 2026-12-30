@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "de4673818907ce7edbbc34a9288ddd747e1d22a74f02b9c5b82790527b72e8e3"
+  },
+  "files": [
+    {
+      "digest": "sha256:de4673818907ce7edbbc34a9288ddd747e1d22a74f02b9c5b82790527b72e8e3",
+      "size": 13495,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-runtime/SKILL.md"
+    },
+    {
+      "digest": "sha256:3d689634066aaa04e8cfc3181b00adb4fc7b99ae4109a9f9d5023cec4f023af4",
+      "size": 17395,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-runtime/evals/evals.json"
+    },
+    {
+      "digest": "sha256:10b94f2ce97e21103f87f596b9a5bcef28c07b7c10038f58fde322bd7635d82d",
+      "size": 277,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-runtime/evals/files/attach-and-census/NOTICE.md"
+    },
+    {
+      "digest": "sha256:06fab2992127c26d0e8cffe6a4d8aca399fb07afd88cea98a5afb2863bb9b35a",
+      "size": 439,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-runtime/evals/files/attach-and-census/seat-note.md"
+    },
+    {
+      "digest": "sha256:8deaea2de97b14e39e7b5fc5f54fa7b4b6a28e12868df85e0fc912446d7f8344",
+      "size": 873,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-runtime/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Inspect a managed runtime (Mono or IL2CPP) inside a seat target with fathom's mono family (mono_attach / mono_enum / mono_instances / mono_resolve) over seat-session handles, through the seat-only collector the target was launched with: runtime census with content-derived census ids, live instance search with its mechanism and bound named, and member resolution \u2014 methods to native addresses, instance fields to byte offsets, static fields to values. Use when a lane faces a Unity/Mono/IL2CPP target and needs the managed view CE's Mono dissector gives: what classes exist, where their instances live, and how their fields are laid out. Trigger keywords: mono_attach, mono_enum, mono_instances, mono_resolve, mono, il2cpp, unity, managed runtime, fathom_mono.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-runtime"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-mono-runtime/SKILL.md"
+}

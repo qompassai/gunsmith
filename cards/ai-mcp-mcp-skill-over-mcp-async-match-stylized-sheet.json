@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "8f30926ed1843050f40e1e64bbfd488eb4878eda50da3e7219169c6929be6e25"
+  },
+  "files": [
+    {
+      "digest": "sha256:8f30926ed1843050f40e1e64bbfd488eb4878eda50da3e7219169c6929be6e25",
+      "size": 8243,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-match-stylized-sheet/SKILL.md"
+    },
+    {
+      "digest": "sha256:c5f13549d5741cf7349585d8c1711433c70c1eec0bd72cc2ce38ab07edd59e3f",
+      "size": 17847,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-match-stylized-sheet/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b650b896243e3edb34e44f018e0428db96b9fed0eb1214cc5f48697c13e20069",
+      "size": 479,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-match-stylized-sheet/references/provenance.md"
+    },
+    {
+      "digest": "sha256:dd0fd15b27cfe2041d6d1b2763a98e3c202434875c2e1be943551cb4df6c7f55",
+      "size": 1497,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-match-stylized-sheet/references/tools-and-gates.md"
+    },
+    {
+      "digest": "sha256:b3ae04d8014009d73ba6bc996700838cca29a9a9491505dfbb35591398f05dc8",
+      "size": 314,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-match-stylized-sheet/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:16c91b370cb7138c69cbdf2ae434741c6a3458da01f3337ddc9e6a42a8e50781",
+      "size": 1798,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-match-stylized-sheet/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Match a stylised character to its standing drawing sheet with lumen-fit's sheet module: drawing-replay fitting that derives 3D landmarks from the sheet's marks (head ratio, eye-line fraction, jaw taper, named lock shapes) before any custom work, register separation recorded as three independent decisions (head, proportions, fill) that must agree on one stylised register, and verification that re-measures the marks from front and profile projections with the refgap instrument. Use when a cel or stylised-real character must hold its sheet's marks measurably. Trigger keywords: lumen-fit sheet, fit_from_drawing, DrawingMarks, RegisterDecisions, verify_fit, register separation, cel, stylised-real, angle weights, priority normalised, strictness instruction.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-match-stylized-sheet"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-match-stylized-sheet/SKILL.md"
+}

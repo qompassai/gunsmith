@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c3dbd36d77acb5ff62e926940ee84b6295a8cf3683edfc4146c7f3ff1c940b12"
+  },
+  "files": [
+    {
+      "digest": "sha256:97601ee3dee0d1413ca29de89affc8803361d21acbd48b119e6780e05dd091cc",
+      "size": 5161,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-eigenstyle/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:c3dbd36d77acb5ff62e926940ee84b6295a8cf3683edfc4146c7f3ff1c940b12",
+      "size": 5008,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-eigenstyle/SKILL.md"
+    },
+    {
+      "digest": "sha256:9af4d3299e223997b068393afadc343f4423e9689152cb74a4d416d4f6e19a5c",
+      "size": 14680,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-eigenstyle/evals/evals.json"
+    },
+    {
+      "digest": "sha256:054e0ea671d4d84f819b77854d8fa9caccee0b2b1e47a8ef416a77b63273d2d4",
+      "size": 252,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-eigenstyle/evals/files/check-draft-with-source/NOTICE.md"
+    },
+    {
+      "digest": "sha256:4a2ab45ef169a460f3412dda97169f1c1b1e470dc1cb21efbaa6e2e50ea5a2c4",
+      "size": 257,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-eigenstyle/evals/files/check-draft-with-source/draft.md"
+    },
+    {
+      "digest": "sha256:69f0aa0f1cdb6d471e9b36c647e7469d1759fad0ce9a9eaed57b47ab6437c9b3",
+      "size": 307,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-eigenstyle/evals/files/check-draft-with-source/source.md"
+    },
+    {
+      "digest": "sha256:8eea4006fb6df14e4bd23b347e075302d66b6463b17e1c30e80a267633d606e7",
+      "size": 161,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-eigenstyle/evals/files/ingest-sample/NOTICE.md"
+    },
+    {
+      "digest": "sha256:3317df7d8429999bcb41fde1571cbb167ded86aedc5edcf869c915acf4defc93",
+      "size": 202,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-eigenstyle/evals/files/ingest-sample/sample.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-eigenstyle/flake.lock"
+    },
+    {
+      "digest": "sha256:f8f7e56f82f1d5e4f8642c6c93e0ecbcebceb9f4096b64dd215fe767e2367b11",
+      "size": 929,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-eigenstyle/flake.nix"
+    },
+    {
+      "digest": "sha256:afd3dadcb455fb5a1e8aa9b5020272d6702d9b3ce63e13ed0c47304153328a92",
+      "size": 996,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-eigenstyle/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate the eigenstyle MCP server \u2014 the Owner's measured writing fingerprint as a tool: check_draft (CLOSE / DRIFTING / OFF-VOICE / UNRELIABLE verdicts with source number/URL accounting), get_exemplars, get_profile, ingest_sample, list_corpus, recompute_fingerprint. Use when scoring a draft against the server (not the Python reference), adding corpus samples with explicit attribution, or previewing a fingerprint recompute. Trigger keywords: eigenstyle, check_draft, ingest_sample, recompute_fingerprint, fingerprint bands, OFF-VOICE, exemplar bank.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-eigenstyle"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-eigenstyle/SKILL.md"
+}

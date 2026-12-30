@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c8ee2c5c337989470a1264e1c49eeafa41bfb561da6c31dc4548a01c97b83b47"
+  },
+  "files": [
+    {
+      "digest": "sha256:a371f65c2d3dfbe7c01d30e528a5eaff3ec384871192e073ff31335a742284a5",
+      "size": 5087,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-broadside/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:c8ee2c5c337989470a1264e1c49eeafa41bfb561da6c31dc4548a01c97b83b47",
+      "size": 9442,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-broadside/SKILL.md"
+    },
+    {
+      "digest": "sha256:f1e956cf53df0f291ce82661b6be771685566f3ab2132decc61ea0690dd9e6bd",
+      "size": 12357,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-broadside/evals/evals.json"
+    },
+    {
+      "digest": "sha256:801ff1deac49ed66ba3f91dc18dba13ee3374ddba0913b93f56328b5b6eecd16",
+      "size": 218,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-broadside/evals/files/report-known-state/NOTICE.md"
+    },
+    {
+      "digest": "sha256:5bed30c876ddb76ce270549f85d99a8687693bf02ea151953755e5a87cf461f2",
+      "size": 513,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-broadside/evals/files/report-known-state/census-note.md"
+    },
+    {
+      "digest": "sha256:a7d68ff2bc5af3b1c331d8fda5f51b6180cb05871fef7ffc8f584c63c4ef78f9",
+      "size": 2483,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-broadside/references/live-census-20261219.md"
+    },
+    {
+      "digest": "sha256:7e3ebae0f3f966570467743df34b99ef5a620b8086ad788c991e5c84ba77758f",
+      "size": 1647,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-broadside/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:79bc7b3b623010018d67a9121afa4092bf3f2478b0b653731d430949a612fbd7",
+      "size": 3058,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-broadside/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Broadside \u2014 the deterministic build, verify and deploy MCP for qompass.ai: 5 tools (broadside_status, broadside_live_check, broadside_build, broadside_verify, broadside_deploy) and 3 resources at version 0.2.0, registry identity ai.qompass/broadside. Every operation appends to the append-only broadside.receipt v1 log; broadside_deploy ships exactly one dist hash only behind a passing verify receipt for that identical hash, confirm:true on the call (per-call Owner confirmation, flowguard_broadside_deploy), and a live read-back. Use when broadside is named, when the qompass.ai site pipeline runs, or when a deploy, receipt, JWKS or canary question must be answered. Trigger keywords: broadside, broadside_deploy, broadside_verify, broadside_build, broadside_status, broadside_live_check, ai.qompass/broadside, dist hash, receipt log.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-broadside"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-broadside/SKILL.md"
+}

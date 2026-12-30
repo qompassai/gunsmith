@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4fb07f6a0c7cb86821bf570ec1d40d150879d476cff12a68415a4f2406a68481"
+  },
+  "files": [
+    {
+      "digest": "sha256:6a13eff4c6bfd7022819a76c9f3147633247cc607875347aab7f06b7676aac10",
+      "size": 5436,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-decepticon/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:4fb07f6a0c7cb86821bf570ec1d40d150879d476cff12a68415a4f2406a68481",
+      "size": 11218,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-decepticon/SKILL.md"
+    },
+    {
+      "digest": "sha256:21a5d2c7e8fadce104267338533bf20e35851a576b715c595316fc1b66e83746",
+      "size": 15533,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-decepticon/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-decepticon/flake.lock"
+    },
+    {
+      "digest": "sha256:208abc0b9b68e4df3462fc7a37cd13778995589876c8e82fc02bbf7abdd6c1f7",
+      "size": 1055,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-decepticon/flake.nix"
+    },
+    {
+      "digest": "sha256:5c0688504cdd474b2358c25dbd6c3548415783f2fce43506056fef53489f1189",
+      "size": 2975,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-decepticon/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:111797f63156daf23dc3e407f5578489bb387d134d05725157486458da0f9411",
+      "size": 491,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-decepticon/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate Decepticon (BitterSecurity, Apache-2.0), the autonomous red-team agent: operator-approved targets and read-only Rules of Engagement, Soundwave planning vs OPPLAN execution, specialist agents by kill-chain phase, two-network Kali sandbox, and its MCP server and operator skill. Written authorization only. Use when planning or running a Decepticon engagement. Trigger keywords: Decepticon, autonomous red team, RoE, OPPLAN, Soundwave, Sliver.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-decepticon"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-decepticon/SKILL.md"
+}

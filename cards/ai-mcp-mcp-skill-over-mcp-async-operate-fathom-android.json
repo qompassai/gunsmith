@@ -1,0 +1,126 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "2369c9bb1c34b96b301443421f33edca779bbec9e0c710642376c0abab3d4a8b"
+  },
+  "files": [
+    {
+      "digest": "sha256:d3d013389fd1bc0529aa14fb99a2ccaef217724ff4418b4483c192cbc585a8b0",
+      "size": 5796,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:2369c9bb1c34b96b301443421f33edca779bbec9e0c710642376c0abab3d4a8b",
+      "size": 31703,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/SKILL.md"
+    },
+    {
+      "digest": "sha256:c01e726c62ce9f804cebdc86bce32b53ab2a87acd0563559066ebe57e76ccb38",
+      "size": 18235,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/evals/evals.json"
+    },
+    {
+      "digest": "sha256:449d46491132bf8006187953a85ee0374cebe4d5e3cb03eb09a06285b6be7fd6",
+      "size": 625,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/evals/files/apk-inventory/code/app.apk"
+    },
+    {
+      "digest": "sha256:da8e86ade18f1df33a9adbeb323b77c32eec27f52f3de95b4e85efd7e617c19a",
+      "size": 31,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/evals/files/apk-non-zip/code/not-an-apk.bin"
+    },
+    {
+      "digest": "sha256:68e49b0acffd159ad009a54afbc84b96e618e973a7d3d67e2e48f4b92c0e6da8",
+      "size": 45,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/evals/files/browser-example-domain/code/note.txt"
+    },
+    {
+      "digest": "sha256:2048d1faf5761f0c571408047777fc0b6dd451bc3062939f98da2546ddaacd6d",
+      "size": 47,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/evals/files/browser-file-scheme/code/note.txt"
+    },
+    {
+      "digest": "sha256:a1eb219cd0383199cfe94e4710f2f9d20dde195e598e1bf7f46e5940c373e1ed",
+      "size": 73,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/evals/files/device-census-no-device/code/note.txt"
+    },
+    {
+      "digest": "sha256:1ef796ee52ebeffe56d81e2f4bfb58d3abe4fcf29d126d9c7b046fac481cd06d",
+      "size": 46,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/evals/files/force-stop-no-device/code/note.txt"
+    },
+    {
+      "digest": "sha256:fbc243d22bcc23da1b1cb8d38afd27e21a0c548cea3f250c0d42ba942094c58b",
+      "size": 86,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/evals/files/install-no-device/code/app.apk"
+    },
+    {
+      "digest": "sha256:57cb44c8af3161c267106ded7ebc50b1cde910216eef67921a519aeb2a68659c",
+      "size": 70,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/evals/files/launch-no-device/code/note.txt"
+    },
+    {
+      "digest": "sha256:a1eb219cd0383199cfe94e4710f2f9d20dde195e598e1bf7f46e5940c373e1ed",
+      "size": 73,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/evals/files/logcat-no-device/code/note.txt"
+    },
+    {
+      "digest": "sha256:61e58a8903cc64f2823d2b0f386c51a2cd6a4429414f1375c597e62e7f2f94ee",
+      "size": 65,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/evals/files/pull-no-device/code/note.txt"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/flake.lock"
+    },
+    {
+      "digest": "sha256:0852072b1e4c46e4c8b122ea24d6c7aba42c2dd77354609d619c231a81d80173",
+      "size": 1075,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/flake.nix"
+    },
+    {
+      "digest": "sha256:e232b9a147a29534a71d0792a369abe86faba22b909490e7d9fe08f00f705ec4",
+      "size": 1548,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:88f2552f6755a7647d3c407b355ea5e467aa893a91862972f9884f5611e86785",
+      "size": 6923,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:b79c51b5f70673597710d7f5f50b4bf6e1764a0fa355335160fabbeec6dd341e",
+      "size": 1284,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:baad97b5124b9f3c235e0ea36c69d9cc565d31a1f30f282ea3056ed4e42679d3",
+      "size": 5722,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate an attached Android device and its artefacts with fathom: census the device over adb, statically inventory APK files, install and pull APKs, launch and force-stop packages, read bounded logcat, and observe web pages in headless Chromium. Covers 8 fathom tools, each with a full section (call shape, worked example, verification, near-miss neighbours, failure modes). Use when an Android device must be censused or operated through fathom, an APK must be inventoried, installed, or pulled, an app must be launched or force-stopped, a device's logcat must be read, or a web page's DOM must be observed. Trigger keywords: census_android_device, force_stop_android_app, inspect_android_apk, install_android_apk, launch_android_activity, observe_browser, pull_android_apk, read_android_logcat, adb, APK inventory, logcat, headless Chromium DOM.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-android/SKILL.md"
+}

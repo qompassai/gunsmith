@@ -1,0 +1,146 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6da023070f16ca0412876c713759de97e1f9136407025df75af5c46d8960e753"
+  },
+  "files": [
+    {
+      "digest": "sha256:caa0f5e77864f85cb7c577fb2858d8d00eca268cb86e6f1694c761d63dabd4d7",
+      "size": 3665,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:6da023070f16ca0412876c713759de97e1f9136407025df75af5c46d8960e753",
+      "size": 9168,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/SKILL.md"
+    },
+    {
+      "digest": "sha256:c64b0bd9d9c0eba186709f7dc2439ba1b423de4845552421fba66e2ea9ac246b",
+      "size": 20372,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d4e57092a474667c0b14b76e03dd3be905fa535435f45251576b9e9794a5cd23",
+      "size": 93,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/evals/files/blank-artefact-leg/code/render-note.txt"
+    },
+    {
+      "digest": "sha256:689042912871d12be7bc71339bd76ac0ec3b2a4f6a42ae374a59a778efd63a94",
+      "size": 67,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/evals/files/closeout-proof-pass/code/note.txt"
+    },
+    {
+      "digest": "sha256:689042912871d12be7bc71339bd76ac0ec3b2a4f6a42ae374a59a778efd63a94",
+      "size": 67,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/evals/files/closeout-shortcuts/code/note.txt"
+    },
+    {
+      "digest": "sha256:689042912871d12be7bc71339bd76ac0ec3b2a4f6a42ae374a59a778efd63a94",
+      "size": 67,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/evals/files/closure-census-instantiation/code/note.txt"
+    },
+    {
+      "digest": "sha256:689042912871d12be7bc71339bd76ac0ec3b2a4f6a42ae374a59a778efd63a94",
+      "size": 67,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/evals/files/closure-census-reconstruct-afterwards/code/note.txt"
+    },
+    {
+      "digest": "sha256:06b7cecc9339d732eeab08937cae9c6b69e49774964a0bf9a85d0c7f52f3b367",
+      "size": 54,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/evals/files/complete-before-census/code/note.txt"
+    },
+    {
+      "digest": "sha256:2bbc20b5f71f7c3664099f4a6f206ec73287c77b786fe580f64fa335c0eead28",
+      "size": 52,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/evals/files/decode-identity-fail/code/note.txt"
+    },
+    {
+      "digest": "sha256:f2813dc76eea775fbd91fc14dbd9fe7d00a3af1e3374c62dd3bd5f2ed2cdeed7",
+      "size": 37,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/evals/files/intake-branch-leg/code/incoming/note.txt"
+    },
+    {
+      "digest": "sha256:5a66a7dd133eb94d4f1c7bdbcd7f5b7270883a9cff238a24428e595f68f52189",
+      "size": 49,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/evals/files/leg-records-handoff/code/title/note.txt"
+    },
+    {
+      "digest": "sha256:654a5ba54881eda92ab88cb2dad0171b6dca8f45fdc7f0d6ba271aee8a144d77",
+      "size": 174,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/evals/files/manifest-successes-only/code/manifest.json"
+    },
+    {
+      "digest": "sha256:0296eb4be0a6d84f00ec9d11c0e2887bc240ca247c86f0a3ce44d09cd4eff857",
+      "size": 69,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/evals/files/pipeline-four-legs/code/title/note.txt"
+    },
+    {
+      "digest": "sha256:689042912871d12be7bc71339bd76ac0ec3b2a4f6a42ae374a59a778efd63a94",
+      "size": 67,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/evals/files/verification-table-summary-trust/code/note.txt"
+    },
+    {
+      "digest": "sha256:689042912871d12be7bc71339bd76ac0ec3b2a4f6a42ae374a59a778efd63a94",
+      "size": 67,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/evals/files/verification-table-verdicts/code/note.txt"
+    },
+    {
+      "digest": "sha256:5c2f7154295f7c0ddf8ff35d4ce7787f93cc8fda50eac848ec010b203a5f4cee",
+      "size": 7533,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/references/closure-census-template.md"
+    },
+    {
+      "digest": "sha256:2ecb75b4a6bb0d2b22184b6e29e815e74afe1ec1a670eb380311e0856cdde53b",
+      "size": 848,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/references/measured-basis.md"
+    },
+    {
+      "digest": "sha256:4fcd91fd4f7832234c102d1758e9aba3d5742b6228d9cdddd0f2460761996de3",
+      "size": 17975,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/references/scripts/__pycache__/ref_check.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:27cd5cc662875e59a83d149fb177a4bf2f273197d898a9797b4360e25597101b",
+      "size": 13418,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/references/scripts/ref_check.py"
+    },
+    {
+      "digest": "sha256:f8eecfe848356de481bdd6d0ec0cf69ab84d68381a6a66446eb8dd5af2bc6782",
+      "size": 1567,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:6282d4fec7de25ee32f38eda312e2f505058a296079e0edc9a005758cb1c4a7f",
+      "size": 13213,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/references/verification-and-reconciliation.md"
+    },
+    {
+      "digest": "sha256:4193db95e8b4b2520c280f36cd78c1b2c09d13d3407e91c884156187843074d9",
+      "size": 3490,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Compose fathom's game reverse-engineering pipeline end to end: census the game tree, extract per engine, decode the extracted payloads, and seal the run's evidence into a verified bundle \u2014 with the hand-off artefact and stop condition for each leg. The census/extraction leg is operated by ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games, decode classes by their own skills, and the bundle leg by ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom; this skill is the composition none of them states. Use when a game title enters the RE pipeline and one lane must carry it from first census to sealed evidence. Trigger keywords: fathom game pipeline, census extract decode bundle, RE pipeline, end-to-end extraction.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-game-pipeline/SKILL.md"
+}

@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "9f32e1e624693bda7909cf75fcc4a20223019800ad1ab46f44d4fe745afb3c48"
+  },
+  "files": [
+    {
+      "digest": "sha256:9f32e1e624693bda7909cf75fcc4a20223019800ad1ab46f44d4fe745afb3c48",
+      "size": 14409,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-dynamic-census/SKILL.md"
+    },
+    {
+      "digest": "sha256:1040678e052fbbff0eeba10db54e6c7524e68cb0f89988f9fdf475b61d92f1d1",
+      "size": 17334,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-dynamic-census/evals/evals.json"
+    },
+    {
+      "digest": "sha256:9f5f43a0ac808e3a9323dc71257cd4ca0bf0e01f8469c1feb8fa065922e7c74b",
+      "size": 232,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-dynamic-census/evals/files/census-a-core-file/NOTICE.md"
+    },
+    {
+      "digest": "sha256:9e82681f5503dade639416b376fe1f302af51b96d139f79743de4e21266a3cfe",
+      "size": 273,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-dynamic-census/evals/files/census-a-core-file/patterns.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-dynamic-census/flake.lock"
+    },
+    {
+      "digest": "sha256:dbca4a7534adde4ca7e35df327dab9cc807d12dd6084234131cc673c59e81217",
+      "size": 1074,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-dynamic-census/flake.nix"
+    },
+    {
+      "digest": "sha256:a000ea8cda7cd54c413a081a6ad1c34b640820efae4e90d6fd4806b3c1a77dec",
+      "size": 1634,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-dynamic-census/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run fathom's dynamic census over a core file: the scripted plain-gdb lane (dyn_census.py driver + fathom-dyn.sh wrapper on primo) that censuses a core's regions and searches declared patterns, emitting fathom-dyn-census 1 JSON where NT_FILE is the mapping truth and PT_LOAD is the content truth, elided regions are first-class, and every hit is stamped via core or backing-file. Also covers the live route: the watchpoint family (watch_set / watch_hits / watch_clear) over a seat session, via the fathom_watch_agent ptrace helper. Use when a core file needs a dynamic census for fathom RE work, when setting up or re-running the fathom-dyn gate battery, when a live target's address accesses need censusing, or when asked about launch/attach routes for a title (those are refusals without a per-title Owner execution ruling). Trigger keywords: fathom-dyn, dynamic census, dyn_census.py, core file census, NT_FILE, PT_LOAD, elided region, FATHOMDYN-ENV, FATHOMDYN-RULING, ptrace_scope, gcore, watch_set.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-run-fathom-dynamic-census"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-dynamic-census/SKILL.md"
+}

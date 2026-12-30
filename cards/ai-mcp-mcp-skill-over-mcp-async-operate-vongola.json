@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c56b356217e255ac443830cd6d1c8ae06c970a5b94df7c18dd43204dc9acf2f5"
+  },
+  "files": [
+    {
+      "digest": "sha256:1b0a4fa0d762ee6e0a30850649adfa73673a22b770456f7c7e9a232eeb8c5005",
+      "size": 5427,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-vongola/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:c56b356217e255ac443830cd6d1c8ae06c970a5b94df7c18dd43204dc9acf2f5",
+      "size": 9196,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-vongola/SKILL.md"
+    },
+    {
+      "digest": "sha256:339c27de95dd0fc895d3b2f68bc10e2aec440a48f25a61bf8b0793f7c66afdc2",
+      "size": 14342,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-vongola/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a58528baca82a236f9b758f6b7ec9753d1071f516be5117717aef78697b919ac",
+      "size": 181,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-vongola/evals/files/cert-and-upstream-check/NOTICE.md"
+    },
+    {
+      "digest": "sha256:a0e306fc001a5378e286021d43417c3f7be37f7d4f4f72689285b7bde0eb2a99",
+      "size": 553,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-vongola/evals/files/cert-and-upstream-check/daemon-state.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-vongola/flake.lock"
+    },
+    {
+      "digest": "sha256:b132338d8382cae0ba06df58b5b34f8eefb6317832f42ed31ed6c17933ad8b6d",
+      "size": 917,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-vongola/flake.nix"
+    },
+    {
+      "digest": "sha256:a2621d35c4c6764549a48d236379b1e45dfe07847aa91aa4cfdbaa240dca0999",
+      "size": 9234,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-vongola/references/live-census-20261219.md"
+    },
+    {
+      "digest": "sha256:d456da56c92592b5588d010c7cb7e6a468c3020adadbc12da31e9053ba6da720",
+      "size": 3277,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-vongola/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:55cef8a854a1e2514daed75f01d616f6e6d49d44071faad3d1a15ab22075fd95",
+      "size": 4104,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-vongola/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate vongola-mcp, the read-only operator instrumentation for the vongola TLS gateway: cert_status, log_counters, routes_list, tls_stats, upstream_health. Use when checking gateway certificate state, route/upstream health, or TLS statistics, and when reasoning about the gateway itself (Pingora clean-room proxy, TLS 1.3 + ML-KEM hybrid, never a Tor exit). Trigger keywords: vongola, vongola-mcp, cert_status, upstream_health, tls_stats, gateway daemon, daemon.unavailable.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-vongola"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-vongola/SKILL.md"
+}

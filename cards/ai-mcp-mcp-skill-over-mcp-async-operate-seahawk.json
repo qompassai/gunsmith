@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f79c77214d2cc20ebb8df360d1bf6831ae07eb7053c6f6fa454b6ab30fdfc975"
+  },
+  "files": [
+    {
+      "digest": "sha256:6829ebc226dc2613c2f6b66c0e82c54037b48da804b3894c21d4f2ef754da57b",
+      "size": 5559,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-seahawk/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:f79c77214d2cc20ebb8df360d1bf6831ae07eb7053c6f6fa454b6ab30fdfc975",
+      "size": 10246,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-seahawk/SKILL.md"
+    },
+    {
+      "digest": "sha256:55261b18d30570e0ee42871ae0913ffb935285cf5f9819985f0562596720d198",
+      "size": 14719,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-seahawk/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-seahawk/flake.lock"
+    },
+    {
+      "digest": "sha256:7407af6b15cd20506a83dbdda614fc7b296a2c26593912520987870a09ddc443",
+      "size": 917,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-seahawk/flake.nix"
+    },
+    {
+      "digest": "sha256:1611e67af7f5cf66f3eef0d6d501ed2e4ab33bf125bd7425af0852875c52b188",
+      "size": 5735,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-seahawk/references/live-census-20261219.md"
+    },
+    {
+      "digest": "sha256:eb3d66c163ff15a8cb8934647dc5b017afc6a65e5bb032315339ca1a6a12c6d1",
+      "size": 1628,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-seahawk/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:c1286ad09f8e328628db072ef5c87ea5998269064d7ca52baf975f038d0cdaff",
+      "size": 4386,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-seahawk/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate seahawk, the estate's authenticated MCP broker: Unreal Engine's built-in MCP behind token auth and class curation (read/write/execute, execute default-deny), the S4 computer-use provider, the Blender provider packs, and the TargetAdapter packs (Unity, Godot, generic-GUI floor) \u2014 all under an append-only op log. The deployed primo config serves the full 42-tool profile by default; the core profile is 4 tools. Use when brokering editor or GUI actions through seahawk, enabling an execute-class tool, or auditing what was applied. Trigger keywords: seahawk, broker, agent_token, operator_token, execute default-deny, op log, tool_profile, code.feedback, target.list, seahawk_fetch.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-seahawk"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-seahawk/SKILL.md"
+}

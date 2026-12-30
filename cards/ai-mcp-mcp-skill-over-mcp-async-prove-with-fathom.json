@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "5d75e4f88271b4d76c9191ee9bfb9595a6587eebf1ba1fa281e6827fed612310"
+  },
+  "files": [
+    {
+      "digest": "sha256:970944b371f1a4cf8725d89f8888a56602c22503c9b4add7891135fb6124b9ff",
+      "size": 3651,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:5d75e4f88271b4d76c9191ee9bfb9595a6587eebf1ba1fa281e6827fed612310",
+      "size": 26692,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/SKILL.md"
+    },
+    {
+      "digest": "sha256:fd74add44e08a7aaa47de2f0f1388659c9447967a848b47de07ccf0e3c769bd9",
+      "size": 14441,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/evals/evals.json"
+    },
+    {
+      "digest": "sha256:746e9df5aaedcd1f57e828e4f9a6dceb4719c3f1cac39a0a3b53384a3bc764f9",
+      "size": 114,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/evals/files/bundle-roundtrip/code/envelope.json"
+    },
+    {
+      "digest": "sha256:b5fefbd32bf4187d6de4b87d1b13df1accb5fcb2e29a7d428e39aadf94ddaa1c",
+      "size": 65,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/evals/files/bundle-tamper/code/digest.txt"
+    },
+    {
+      "digest": "sha256:f2d36928fd1d520411352edd71dc2d4fbac7dbbc7cf0406a42609b6ccd6bd5c9",
+      "size": 20,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/evals/files/bundle-tamper/code/subject.txt"
+    },
+    {
+      "digest": "sha256:088abd5db910dd92cb8a6ac06d834289067758633ba0d57e5df4bceeaba38df2",
+      "size": 71,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/evals/files/delete-proof-operator/code/proof.txt"
+    },
+    {
+      "digest": "sha256:ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "size": 3,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/evals/files/ledger-bind-coverage/code/subject.bin"
+    },
+    {
+      "digest": "sha256:44ab7e8c1d4821b9c89245c6b93e27ac7ec3cb44f881e284ac37024f16dd4ac1",
+      "size": 122,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/evals/files/spec-validate/code/spec.json"
+    },
+    {
+      "digest": "sha256:82c24682794bcff85f39ce40039116e74779e7f0906f88bed7613bae627a3604",
+      "size": 63,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/evals/files/spec-write-source/code/envelope.json"
+    },
+    {
+      "digest": "sha256:088abd5db910dd92cb8a6ac06d834289067758633ba0d57e5df4bceeaba38df2",
+      "size": 71,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/evals/files/verify-proof-fresh/code/proof.txt"
+    },
+    {
+      "digest": "sha256:ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "size": 3,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/evals/files/zip-not-bundle/code/a.json"
+    },
+    {
+      "digest": "sha256:ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "size": 3,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/evals/files/zip-not-bundle/code/b.json"
+    },
+    {
+      "digest": "sha256:08fd12fec1a525b40fdf8c98f54a435b7c693c7d525247ac6e612caf397de8e2",
+      "size": 1234,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:ec9d50e1aef2325cc7caa8b50bb55a242db7c91edab65e3bc3cae6ad7fba7d3c",
+      "size": 7337,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:f973a3c99dc8cd367ecdfad1207db296ac85688cebfdf51bdaa0907a47c34452",
+      "size": 1064,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:4eb1d28c022367dddd18ba91b02de37761d581d9171d7f10fa98b530c0f6e1b6",
+      "size": 3927,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Package evidence into digest-sealed bundles, bind reconstruction claims into stored proofs, verify either one fresh, and write fathom-spec/1 spec records. Covers 6 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `export_evidence_bundle`, `verify_evidence_bundle`, `build_reconstruction_obligation_ledger`, `verify_reconstruction_proof`, `delete_reconstruction_proof`, `spec_record`. Use when evidence envelopes must be sealed into a verifiable bundle, a reconstruction's claims must be bound to its retained export as a proof and re-checked, a stored proof must be deleted by an operator, or a spec record must be written, validated, or diffed. Trigger keywords: export_evidence_bundle, verify_evidence_bundle, build_reconstruction_obligation_ledger, verify_reconstruction_proof, delete_reconstruction_proof, spec_record, reconstruction proof, obligation ledger, evidence bundle.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-prove-with-fathom/SKILL.md"
+}

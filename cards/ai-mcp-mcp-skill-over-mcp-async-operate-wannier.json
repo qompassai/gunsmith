@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d9db0be3fd2e07b61a9045aa22ed3dbd80bb160ca08e58bdce8de9b2b9fed063"
+  },
+  "files": [
+    {
+      "digest": "sha256:15f706ff231b6a9e11486bf8d219a773369f6c8dacdf815672deb9d712942e75",
+      "size": 4546,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-wannier/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:d9db0be3fd2e07b61a9045aa22ed3dbd80bb160ca08e58bdce8de9b2b9fed063",
+      "size": 8451,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-wannier/SKILL.md"
+    },
+    {
+      "digest": "sha256:2a9a241dbdb0afeba1f1ad9334f0f6bf3801a6390242b10fabdd1791bd7c490e",
+      "size": 13580,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-wannier/evals/evals.json"
+    },
+    {
+      "digest": "sha256:3232babf5512fed25dc686e19c9b549c11edea285c089ade8c39064b5c7933f8",
+      "size": 185,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-wannier/evals/files/enrol-new-sfw-template/NOTICE.md"
+    },
+    {
+      "digest": "sha256:c785491cc4deed08c52d618ad09e6eb39865b14ba6a14e5a69057a585695b512",
+      "size": 219,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-wannier/evals/files/enrol-new-sfw-template/template-note.md"
+    },
+    {
+      "digest": "sha256:dafb3e06e063b6ad9cfed008c18fca43f1f11808e3bbf4ac1953192d5c412b0b",
+      "size": 141,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-wannier/evals/files/scaffold-from-sfw-catalogue/NOTICE.md"
+    },
+    {
+      "digest": "sha256:98d5fc1196d780e5ef489a8410f695cfcfa3df6fe574bf7270f066680e8c9701",
+      "size": 223,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-wannier/evals/files/scaffold-from-sfw-catalogue/scaffold-request.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-wannier/flake.lock"
+    },
+    {
+      "digest": "sha256:0131badd1294846f8557eca48faa58eb270125ace0788cef72ef23e8091a9f34",
+      "size": 908,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-wannier/flake.nix"
+    },
+    {
+      "digest": "sha256:2cd73114a3f08853cf090a68d1de0ee264ad0d1f2dcca9d43df2986ed6813281",
+      "size": 4491,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-wannier/references/live-census-20261219.md"
+    },
+    {
+      "digest": "sha256:f7ad6e555ef0f270ee5fdf1309bb9afb8f398db2a91d1881f360c123d5430db2",
+      "size": 1753,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-wannier/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:87e56a8b08571f5499021b5772fa516ae611f3fa860e6c82247fb88625590267",
+      "size": 3690,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-wannier/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work with wannier, the Qompass sibling of boudoir: a deterministic CLI scaffolder over the Qompass template catalogue AND an rmcp MCP server (the boudoir-pattern five tools over wannier's own catalogue; the CLI stays whole as the hand surface). Installed at /opt/wannier (0.4.0, verified 2026-12-19). Use when scaffolding from the Qompass catalogue, checking wannier's surface state, or citing the Bloch split (Qompass scaffolds and catalogue here; the other lane's templates live in boudoir). Trigger keywords: wannier, Qompass scaffolder, catalogue, template, boudoir sibling, flake.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-wannier"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-wannier/SKILL.md"
+}

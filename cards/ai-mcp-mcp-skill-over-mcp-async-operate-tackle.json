@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "1260ba8d58c1a3291d3e604126fe7a58035bb12591a3f9f54721fdebcb3b0eaf"
+  },
+  "files": [
+    {
+      "digest": "sha256:f0c2448f4b360e317a78d2905aa651aec2e2219e9cc0834852e913a11c9858ab",
+      "size": 5136,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-tackle/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:1260ba8d58c1a3291d3e604126fe7a58035bb12591a3f9f54721fdebcb3b0eaf",
+      "size": 7238,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-tackle/SKILL.md"
+    },
+    {
+      "digest": "sha256:aa70971d43a1b0e21efc144e2417e49ef4e97a6f3528563af09e02e94f8346ea",
+      "size": 13932,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-tackle/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a8324e79ebd1a4fc26ebc5f3ac28d6992902e03a385742d1e2833734a1c66836",
+      "size": 149,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-tackle/evals/files/inspect-live-scene/NOTICE.md"
+    },
+    {
+      "digest": "sha256:ca4eb8112978dae0a4682ea1abcd9284c25bcb64eadc1258c98548027ac08bc3",
+      "size": 144,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-tackle/evals/files/inspect-live-scene/scene-request.md"
+    },
+    {
+      "digest": "sha256:d38a173b739bede7f6f1771cccdc5b774d7c4219f50cc1585f0aa13be31e7360",
+      "size": 140,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-tackle/evals/files/write-session-gates/NOTICE.md"
+    },
+    {
+      "digest": "sha256:c0c1070f0cc427c8473feb9fb9a5fbbc45f2a7caf4c24cf52920ecf437d352ed",
+      "size": 299,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-tackle/evals/files/write-session-gates/project-state.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-tackle/flake.lock"
+    },
+    {
+      "digest": "sha256:8c2b12ecdbdcceda1dee2173e5f501f11dd6a4e9728e6bfbdce98a2083c6c5c6",
+      "size": 981,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-tackle/flake.nix"
+    },
+    {
+      "digest": "sha256:e2065e57de93bf847b97e049a7da1c6f669fcab75089463523dd1c63a86b23af",
+      "size": 4251,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-tackle/references/live-census-20261219.md"
+    },
+    {
+      "digest": "sha256:92e7a84da3dc062d20f38dd2b562d3049a2342432929cdaaf812d1e0b2e4db50",
+      "size": 2172,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-tackle/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:f627b6ad5f25c1444997181f562448ba5e9b3a8c12d817a7d2b881808b6bdcad",
+      "size": 3992,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-tackle/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate tackle, the live game-editor broker MCP: a running Unity editor connects to tackle's local bridge \u2014 the port is configurable (9770 is only the first-try default) and the address of record is the capability file the server publishes \u2014 and tackle exposes its scene and objects over stdio: 18 tools, U1 read core, U2 undo-grouped write core. Use when an agent needs to inspect or modify a live Unity scene through the broker instead of batchmode, or when checking tackle's standardization state. Trigger keywords: tackle, live editor broker, U1 read core, U2 write core, editor bridge, capability file, TACKLE_PORT.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-tackle"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-tackle/SKILL.md"
+}

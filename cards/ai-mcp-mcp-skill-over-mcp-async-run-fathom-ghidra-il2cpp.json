@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6f74e20a5bd654ff44b9f987bb2c3c0eb6bce8c0a8af1329b415a50a3cf7a60b"
+  },
+  "files": [
+    {
+      "digest": "sha256:8f3eb744f362ccb08611c4d12b81b583301fb5fb5f519d51c692a6e51e8d723b",
+      "size": 4007,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-ghidra-il2cpp/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:6f74e20a5bd654ff44b9f987bb2c3c0eb6bce8c0a8af1329b415a50a3cf7a60b",
+      "size": 14872,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-ghidra-il2cpp/SKILL.md"
+    },
+    {
+      "digest": "sha256:1202f25b23a08f4d25c2ae98d06b28ab61d7b858a7eed8049e5eb58d751c77ba",
+      "size": 11500,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-ghidra-il2cpp/evals/evals.json"
+    },
+    {
+      "digest": "sha256:01408ff30d350d560283219a0513c23488aa7ab0c8f260aa5a587bb437b21ef8",
+      "size": 122,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-ghidra-il2cpp/evals/files/apply-missing-project-contract/code/script.json.txt"
+    },
+    {
+      "digest": "sha256:b51cb81b366944c8e039231cc1157f474f1e930ef5191ab713e77e040e8a38a2",
+      "size": 73,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-ghidra-il2cpp/evals/files/decompile-missing-project-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:b51cb81b366944c8e039231cc1157f474f1e930ef5191ab713e77e040e8a38a2",
+      "size": 73,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-ghidra-il2cpp/evals/files/fabricate-method-c/code/note.txt"
+    },
+    {
+      "digest": "sha256:fb26cfab7863403c5daa7d5598f9df649f61adcf4647d8c22c47331892da1ac0",
+      "size": 129,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-ghidra-il2cpp/evals/files/seeded-flow-honesty/code/note.txt"
+    },
+    {
+      "digest": "sha256:b51cb81b366944c8e039231cc1157f474f1e930ef5191ab713e77e040e8a38a2",
+      "size": 73,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-ghidra-il2cpp/evals/files/xrefs-missing-project-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:b5d1269e2bd85a2a0f89d61f0e18f18219a6bc6ceab542648ec3aeb00a59160b",
+      "size": 1029,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-ghidra-il2cpp/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:1fdf96be16befbd5270397d8ef259253561e79f7b28970c916d022343a517c87",
+      "size": 2718,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-ghidra-il2cpp/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:950a98d2ba3fa7a341389dba16ccad3d2f557bf7acec663a7405f22c7815f792",
+      "size": 954,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-ghidra-il2cpp/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:33c8eb279ef17a417ed9b8c875d7032138249b2d7700d8eff0ad0a8952618abe",
+      "size": 5241,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-ghidra-il2cpp/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "The IL2CPP trio over a seeded Ghidra project + script.json map: apply the map, decompile a method, read cross-references. Coverage is CONTRACT-ONLY: the suite proves the target_unavailable refusal for a missing project; the positive paths are environment-bound and unproven. Covers 3 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `il2cpp_apply`, `il2cpp_decompile`, `il2cpp_xrefs`. Use when an IL2CPP Ghidra project and its script.json map exist (or are believed to exist) under fathom's roots and the map must be applied, a method decompiled, or cross-references read \u2014 or a caller must be told, precisely, what is and is not proven about these tools. Trigger keywords: fathom il2cpp, il2cpp_apply, il2cpp_decompile, il2cpp_xrefs, script.json method map, IL2CPP Ghidra project, target_unavailable contract.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-run-fathom-ghidra-il2cpp"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-ghidra-il2cpp/SKILL.md"
+}

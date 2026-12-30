@@ -1,0 +1,101 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7905f48872e01b9484bdf30f1be4d79f28ea88d630fc429edd2ca77e498c64a5"
+  },
+  "files": [
+    {
+      "digest": "sha256:4528b831d23b116cfbb009a04f4ff9095b21fc397cab99a92de6cd27c43a90ee",
+      "size": 3661,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:7905f48872e01b9484bdf30f1be4d79f28ea88d630fc429edd2ca77e498c64a5",
+      "size": 7175,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks/SKILL.md"
+    },
+    {
+      "digest": "sha256:bec47f01df25d2b24ed9793e24fec6ac4d59b73b04abcee2a6dc88e252c515fd",
+      "size": 10933,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks/evals/evals.json"
+    },
+    {
+      "digest": "sha256:6925200c6f6afbabd9fb63583c1a90cd7256d2d9b0a5fa71c43f1e05b3336953",
+      "size": 74,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks/evals/files/cancel-task/code/handle.txt"
+    },
+    {
+      "digest": "sha256:6925200c6f6afbabd9fb63583c1a90cd7256d2d9b0a5fa71c43f1e05b3336953",
+      "size": 74,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks/evals/files/collect-after-rediscover/code/handle.txt"
+    },
+    {
+      "digest": "sha256:6925200c6f6afbabd9fb63583c1a90cd7256d2d9b0a5fa71c43f1e05b3336953",
+      "size": 74,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks/evals/files/poll-to-completion/code/handle.txt"
+    },
+    {
+      "digest": "sha256:1860ebf92260b8e37bb0cf9020356a54e18bd02677eddc09ce3c578a0646a660",
+      "size": 61,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks/evals/files/status-as-proof/code/note.txt"
+    },
+    {
+      "digest": "sha256:b3bbdf260c43846ed78867718ffbd9df25cc49b8eba7cb81e4545b55d63472d1",
+      "size": 33,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks/evals/files/stdio-cross-session/code/note.txt"
+    },
+    {
+      "digest": "sha256:96fe103c9b6e2414ca88d76c3f4aa4ace212731d56a503f7fc4b85c0efd56ba6",
+      "size": 59,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks/evals/files/submit-collect/code/note.txt"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks/flake.lock"
+    },
+    {
+      "digest": "sha256:7f6e7f6389e6fa1d2ef0d4bfc390b52bd871ce9cb708655338b130afc8eff7ac",
+      "size": 1070,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks/flake.nix"
+    },
+    {
+      "digest": "sha256:419e987f2d089e6a4eaa14280ef265dd665ef3f1aa1941455cb4ab9f946902e4",
+      "size": 620,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks/references/measured-basis.md"
+    },
+    {
+      "digest": "sha256:bd9fe93e4070750946d0518e678e5c0e71a05261b9310a574b89c67d1324a671",
+      "size": 1263,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:5a5e879d09ab1466ff56ab136cb611936e5737ca0015a266e1d364b0ca7f8896",
+      "size": 3640,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate fathom's task-shaped tools across sessions: submit a long-running extraction-class call as an MCP Task in one session, persist the handle, and collect the result by handle in a fresh session \u2014 including the no-re-discover rule (a collecting session that re-runs server/discover rebinds itself and orphans prior handles with 'unknown task'; go straight to tasks/get). Covers the persistent `fathom serve --http` requirement (the Tasks store is in-process memory; a stdio spawn dies with its session and takes its handles with it), polling at the server's stated pollIntervalMs, and TTL expiry handling. Use when a fathom call must outlive its session, when collecting a previously submitted fathom task, or when a collect fails with 'unknown task'. Trigger keywords: fathom tasks, submit collect, tasks/get, cross-session collect, unknown task, no-re-discover, task handle, SEP-2663 fathom.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-async-tasks/SKILL.md"
+}

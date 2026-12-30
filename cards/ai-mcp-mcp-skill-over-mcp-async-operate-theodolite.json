@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4396a26b50c14cfd986e15a712dbaa243434332ecfe6e82f3ace549aa87c47d8"
+  },
+  "files": [
+    {
+      "digest": "sha256:ed98580c64c766e0d55be265d09044ffc9bb85c61d553a356e28a0233b1ac898",
+      "size": 4999,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-theodolite/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:4396a26b50c14cfd986e15a712dbaa243434332ecfe6e82f3ace549aa87c47d8",
+      "size": 13780,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-theodolite/SKILL.md"
+    },
+    {
+      "digest": "sha256:d48ed5b6c48cf4f247cb6c29cfd8c4bf807d3d9cd98c0a1c487f94206c49d3ad",
+      "size": 15428,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-theodolite/evals/evals.json"
+    },
+    {
+      "digest": "sha256:77086d425c4546633dccfa5fb70d9405c190ea8f2e11760e788f9c85b48624a9",
+      "size": 269,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-theodolite/evals/files/diagnostics-gate-with-controls/NOTICE.md"
+    },
+    {
+      "digest": "sha256:36ee1497a40aafdda2e27f9577b9ee017e87617a243a04a9528a02ed6bde6a1e",
+      "size": 162,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-theodolite/evals/files/diagnostics-gate-with-controls/code/clean.rs"
+    },
+    {
+      "digest": "sha256:b22ca7db8d1e4ac6ae498e33ca8eaa1203a38d460203fc8e3dd3a5ba76ad8bbd",
+      "size": 136,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-theodolite/evals/files/diagnostics-gate-with-controls/code/with-error.rs"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-theodolite/flake.lock"
+    },
+    {
+      "digest": "sha256:f06169221606760e1b32b7fac197280855ca5e5927debd14068b8073339c6128",
+      "size": 1055,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-theodolite/flake.nix"
+    },
+    {
+      "digest": "sha256:4ed8ff5148f74c69d239f99be37ba92ba75b1e88c4e649d08ff0e6954961287a",
+      "size": 4436,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-theodolite/references/live-census-20261219.md"
+    },
+    {
+      "digest": "sha256:541b2be2f2c5c845a5c7977ed410d85b2170dd16576a3dc5c22ecca75be63f21",
+      "size": 1986,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-theodolite/references/live-census-20261222.md"
+    },
+    {
+      "digest": "sha256:a8339b0d1d5d6041c17970649c89fac51365effea6936bac641730f902f86f2c",
+      "size": 4931,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-theodolite/references/live-census-restore-20261222.md"
+    },
+    {
+      "digest": "sha256:5cde942392eb5467420efd45043aa459f867e1e0ffc6ac5bd4a94f126ff11542",
+      "size": 2351,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-theodolite/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d52a13ad0e65a243ef4043ba507b4d5ffcd61e595d4876cce145cc15a10f12a3",
+      "size": 4139,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-theodolite/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Use theodolite, the estate's headless LSP bridge MCP \u2014 15 read tools over pinned LSP sessions (session_status, diagnostics, hover, definition, declaration, type_definition, implementation, references, document_symbols, workspace_symbols, completion, formatting, code_actions listing-only, rename_preview, session_restart), plus two apply tools under the mutation gate (deployed bridge.toml: mutation = \"off\" \u2014 read-only by config, not by construction). The deployed config is the estate config (byte-identical to the repo fixture `tests/fixtures/deployed-bridge.toml`): 75 servers / 23 checkers at the 2026-11-30 merge, extended 2026-12-22 with the diver-spec Python set (basedpyright, ty, pyrefly, ruff, jedi, ruff-check) and 20 languages (Nix and Markdown first by Owner ruling). Use when a lane needs LSP diagnostics or semantics without an editor, when choosing theodolite vs periscope, or when a zero-diagnostics result must be verified. Trigger keywords: theodolite, bridge.toml, mutation gate.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-theodolite"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-theodolite/SKILL.md"
+}

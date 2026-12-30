@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4d2c080ca5f1611b67157735dda90e733b94bc8d1543fe715bcbdf7a4aa3ce69"
+  },
+  "files": [
+    {
+      "digest": "sha256:f3364308c93c57f491a5bcdd50663f487d00f51390e8767eab171891a034a93e",
+      "size": 4594,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-slipway/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:4d2c080ca5f1611b67157735dda90e733b94bc8d1543fe715bcbdf7a4aa3ce69",
+      "size": 4904,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-slipway/SKILL.md"
+    },
+    {
+      "digest": "sha256:be19723f49b37da711121a3a5dd923e7c237be71dbec20a0d58b538e86092020",
+      "size": 14238,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-slipway/evals/evals.json"
+    },
+    {
+      "digest": "sha256:9db9d98680a6bd8a9baf7b9cf9afceeedeb3a54a39c06d809ec406cae92f4035",
+      "size": 198,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-slipway/evals/files/certify-verdict-as-returned/certify-context.md"
+    },
+    {
+      "digest": "sha256:dd112acb270f27fa4d8ca4a9fcc792afc960f26a714c4176382ba18897fd43c0",
+      "size": 177,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-slipway/evals/files/read-class-first/project-note.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-slipway/flake.lock"
+    },
+    {
+      "digest": "sha256:00b0337a0c56af9dad25de851aee05febc1e2ce97a86d41c194a7e2d9d8ef37e",
+      "size": 985,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-slipway/flake.nix"
+    },
+    {
+      "digest": "sha256:eeffc8dfc455a62824f53a746e003287160426a6b3ad283859a92bb618cb6758",
+      "size": 1245,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-slipway/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate slipway, the deterministic release MCP for the Owner's own Android apps: 15 tools in class order \u2014 read (slipway_status, toolchain, inspect, verify, release_check, certify, bundle_check), execute (build, install, device_open, device_verify, device_close, drive_app), consequential (sign, release) gated by the signed-authority chain, every action on the slipway.receipt log. Use when building, verifying, signing, or preparing a release of an estate Android app, or checking certification verdicts. Trigger keywords: slipway, release MCP, slipway_sign, slipway_release, certify, not_certified, receipt log, signed-authority.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-slipway"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-slipway/SKILL.md"
+}

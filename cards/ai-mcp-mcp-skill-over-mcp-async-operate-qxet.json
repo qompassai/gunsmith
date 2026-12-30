@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "2f903b390b0f44c9d0c1c364f1d74605a34d81f62151a8d37a058e9624d5f862"
+  },
+  "files": [
+    {
+      "digest": "sha256:fd4be17d0b0338699e80aa53e572737445335d73e73f50c4943e7232829c9a4c",
+      "size": 4659,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qxet/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:2f903b390b0f44c9d0c1c364f1d74605a34d81f62151a8d37a058e9624d5f862",
+      "size": 9233,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qxet/SKILL.md"
+    },
+    {
+      "digest": "sha256:1e018e6c22c36cb653039d61b921322d2e66edb27e976911cacd103cf4a59896",
+      "size": 14246,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qxet/evals/evals.json"
+    },
+    {
+      "digest": "sha256:5e7e41f2896a3bca3d57864863cf1920829bf638c7fffb4e751246cc37c62d21",
+      "size": 198,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qxet/evals/files/corrupt-chunk-fail-closed/NOTICE.md"
+    },
+    {
+      "digest": "sha256:8107eb0a63903cd0aceb3ef6ffb1e190599f13c506aea00c600d17e0ad83523a",
+      "size": 96,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qxet/evals/files/corrupt-chunk-fail-closed/store/chunks/aa/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "digest": "sha256:174ac767cd4924322601352db959700dc4df3b8adf47704fc60528116eb7d078",
+      "size": 322,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qxet/evals/files/corrupt-chunk-fail-closed/store/manifest.json"
+    },
+    {
+      "digest": "sha256:251cd18eb54bb0fa6e6bfcd572df811aa9657f839e0eb3fe8641e4bdb1daafae",
+      "size": 129,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qxet/evals/files/put-and-record-content-id/NOTICE.md"
+    },
+    {
+      "digest": "sha256:2a6f2076c1b3adb1812c02deea7ac76e3da629ff0d2e3770e8de972a6c789f3c",
+      "size": 52,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qxet/evals/files/put-and-record-content-id/checkpoint.bin"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qxet/flake.lock"
+    },
+    {
+      "digest": "sha256:f93be9f8cd1ce6e755956405017e250b4074cc80ff0b9d57005f7769c531adcb",
+      "size": 973,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qxet/flake.nix"
+    },
+    {
+      "digest": "sha256:3c0ed341634601e18ffec768e66b02781a8df8ed0dc440c62149b7a0265dd212",
+      "size": 992,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qxet/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d3e6e9c2dca4dd0600d51fc37cd24eb7a280657aa2307e21d48defd360aa6f2d",
+      "size": 789,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qxet/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Qxet \u2014 the fleet's content-addressed store for large binary artifacts (model weights, datasets, checkpoints): FastCDC chunking, SHA-256-addressed deduplicated chunks, canonical-JSON manifests, hash-verified fail-closed reads. Faces: the qxet CLI (qxet-cli) and qxet-serve (MCP modern era 2026-07-28 + A2A on 127.0.0.1:8735 + CLI verbs over one shared dispatch). Use when storing, fetching, listing, verifying, or garbage-collecting large artifacts with content IDs, or wiring qxet into a pipeline.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-qxet"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qxet/SKILL.md"
+}

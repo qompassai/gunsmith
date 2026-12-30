@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f0b3cf4be277bef857312098083740bcc7f6336476aad7e216500f57ef96980b"
+  },
+  "files": [
+    {
+      "digest": "sha256:ac1f22d5ae939da4c90a940d3ff954ec5250b3c609c359f40349e04336b2bb8d",
+      "size": 899,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-maglia/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:f0b3cf4be277bef857312098083740bcc7f6336476aad7e216500f57ef96980b",
+      "size": 13886,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-maglia/SKILL.md"
+    },
+    {
+      "digest": "sha256:8b7a0e6ce8d62055dd25414cf3ad954265c32cf681ceb9cc54923eb6b32e75c2",
+      "size": 12235,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-maglia/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0b3dd839c927105a140b60a3d4b98074e32e9f9e459eea9716c9f54c5a1f461c",
+      "size": 4644,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-maglia/references/live-census-20261220.md"
+    },
+    {
+      "digest": "sha256:ed6a7ea678f62217438f0d47db310085ca6b7dbfbe6eebb5f677bbe4c651124b",
+      "size": 4080,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-maglia/references/read_session.py"
+    },
+    {
+      "digest": "sha256:89d7a543f76fd81ee859b7552af7f30a2b614ced066807fe65c5716e5045ca5b",
+      "size": 2472,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-maglia/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:1c2e1b08fc95f3c92d30bab7b2723b59b4d57d26b08cae575bde2a882f911e96",
+      "size": 4319,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-maglia/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Maglia \u2014 the estate's post-quantum VPN coordination plane (kernel WireGuard data plane, Rosenpass hybrid key plane, estate-built coordination plane): six maglia_* tools at 0.1.0, registry identity ai.qompass/maglia-mcp, served by the maglia-mcp stdio wrapper (modern era only, 2026-07-28) fronting maglia-coord on primo. Read the signed netmap and the audit chain; record presence, rotation schedule and audit alerts; enrol devices only behind a single-use Owner approval artefact bound to the device's public-key fingerprints, with the device pinned in the git-held policy. Use when maglia is named, when mesh membership, peer certificates or the audit chain must be read, or when a device enrolment is proposed. Trigger keywords: maglia, maglia-mcp, maglia-coord, maglia_enrol, maglia_netmap, maglia_presence, maglia_schedule, maglia_audit_dump, maglia_audit_alert, netmap, mesh enrolment. Not the WireGuard data plane itself (kernel) and not vongola (the gateway) \u2014 maglia is the coordination plane only.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-maglia"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-maglia/SKILL.md"
+}

@@ -1,0 +1,111 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b355697460543fcd540cc3b5e2166a6a7d1bc3ecc5a0890024d30660417da3c8"
+  },
+  "files": [
+    {
+      "digest": "sha256:1bdf5661dc64fef7ca4a2f9b96196d3348aadd05c7f7a50258deeadef773f7ec",
+      "size": 4904,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:b355697460543fcd540cc3b5e2166a6a7d1bc3ecc5a0890024d30660417da3c8",
+      "size": 21658,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/SKILL.md"
+    },
+    {
+      "digest": "sha256:49baab3d8bffa1d564a3f23c9ce53584e1bb536304364d3b809785e791d9041d",
+      "size": 13347,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ecf5c40a06b0779cdeee2e74d156ae982ce7fc6820d8825dc2e3aaf4507f294a",
+      "size": 101,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/evals/files/cue-after-extraction/code/manifest-line.json"
+    },
+    {
+      "digest": "sha256:6b2412e82ac7778e0aad12f226f4552fd3ba1010023d8623380c05b0712b6036",
+      "size": 17,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/evals/files/declare-corpus/code/item1.txt"
+    },
+    {
+      "digest": "sha256:e493229ca05c2237bcd03adf3a21d2c20f410eff35719a6ed9fca931be5a50ef",
+      "size": 30,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/evals/files/declare-corpus/code/item2.bin"
+    },
+    {
+      "digest": "sha256:4e0ef3da39e3c0be4a309c602f106fe7b4c47d5d1466590d91476d241a382716",
+      "size": 44,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/evals/files/gguf-single-file/code/note.txt"
+    },
+    {
+      "digest": "sha256:f541f7a21810e23146bbb726e3443f174e7c380f6f2ad72770fdbb852bff4197",
+      "size": 265,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/evals/files/preflight-refusal/code/refusal.json"
+    },
+    {
+      "digest": "sha256:6c24f1316fd29924da6a7be48f1fc5d61e81698bb83d966e2030afcce2a0ccb1",
+      "size": 372,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/evals/files/screen-held-verdict/code/screen-envelope.json"
+    },
+    {
+      "digest": "sha256:c691655ff8733926197b30b94c3bf8ae453da13275167b5455a064339dfdbd6f",
+      "size": 42,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/evals/files/screen-without-declare/code/note.txt"
+    },
+    {
+      "digest": "sha256:faa4d3ce8a9013bfea09630c703345861da272fc69f1b930c2e529dcd0d90825",
+      "size": 206,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/evals/files/verify-declaration-drift/code/declaration.json"
+    },
+    {
+      "digest": "sha256:ac44ab8401f20dc12803494210a82904c6f41004b8175fda0534cf935df09f71",
+      "size": 16,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/evals/files/verify-declaration-drift/code/item1.txt"
+    },
+    {
+      "digest": "sha256:a70f9b369655c84b60df81bc8a0880b655216075b95d06d70908786dce63a263",
+      "size": 1926,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:ca75c95f5881d3e65c2e00bce9273c1aa5a1895d6024213d3485193e0a53c1ea",
+      "size": 5223,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:cf837c0fea59196ea98d81e6611694b8de875a1981ba545ddfdc25a7a195ece9",
+      "size": 999,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:27c3bf69ac1c1b4d66a1305fdbb49de19aa45e4eafae2ad814e88258e9cc8b2f",
+      "size": 3793,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate fathom's corpus intake gate: sandbox preflight, corpus declaration, screening into quarantine, declaration verification, and the post-extraction translation cue. Covers 5 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `intake_preflight`, `intake_declare`, `intake_screen`, `intake_verify_declaration`, `intake_cue_translation`. Use when an artefact or corpus must enter the estate through fathom's gate, a declaration must be built or checked, a screen verdict must be read, or a completed extraction must emit its ardor cue. Trigger keywords: fathom intake, intake_preflight, intake_declare, intake_screen, intake_verify_declaration, intake_cue_translation, corpus declaration, SCREEN verdict, quarantine.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-intake/SKILL.md"
+}

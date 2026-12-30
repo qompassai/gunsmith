@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "9dc95d94acc0390efb6b63044311473eba34f3f59ec8226040d6463a6fee679d"
+  },
+  "files": [
+    {
+      "digest": "sha256:1cffb99fa49523c01f6ffcdebfd7ce8e8d309b12e3d47178d2922bcdc60f53dd",
+      "size": 5081,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ghost/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:9dc95d94acc0390efb6b63044311473eba34f3f59ec8226040d6463a6fee679d",
+      "size": 8936,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ghost/SKILL.md"
+    },
+    {
+      "digest": "sha256:0eabc1a3ef5ba355a2a1fd9318b60437ddd68070666491ef4a8b23ba74300ea9",
+      "size": 12503,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ghost/evals/evals.json"
+    },
+    {
+      "digest": "sha256:26bfba2877c03d328d24f346fff01a4a523373b952d11a6a76b4aad107f35693",
+      "size": 218,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ghost/evals/files/report-known-state/NOTICE.md"
+    },
+    {
+      "digest": "sha256:eded9c4c49453094ddf998a55cb1b171108c3a82b72c655adae23fb82e355b9d",
+      "size": 614,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ghost/evals/files/report-known-state/census-note.md"
+    },
+    {
+      "digest": "sha256:697af825dd08ed6c48949234a20f18a81ff191fc60123d8f8bbba75121be57c6",
+      "size": 2238,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ghost/references/live-census-20261219.md"
+    },
+    {
+      "digest": "sha256:999c77e7be935e82d755c992eefa83659c290341474ac19fb46cd9f6b3c8e26b",
+      "size": 2805,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ghost/references/s4-doctrine-entry-DRAFT.md"
+    },
+    {
+      "digest": "sha256:0e59a536c124bb2bdddea328e5abb372c7863c83d3a98c681d6538903f820646",
+      "size": 1859,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ghost/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:98e38f2cb847673db0ae3fe4340efd61a0648e999ffb69e6b2d035da5d36e99f",
+      "size": 3176,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ghost/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Ghost \u2014 the control plane for the Ghost mail host (dovecot / postfix / rspamd): 21 ghost_* tools at version 0.1.0, registry identity ai.qompass/ghost, served by ghostd over MCP stdio (modern era only, 2026-07-28). Observe freely, act under the guard: observe-class tools are read-only; every action-class tool runs only behind a valid operator approval bound to the action's digest, or an in-scope Owner-flipped autonomy window \u2014 some actions are never autonomy-eligible in v1. Use when ghost is named, when mail, filter or host state on the Ghost host must be read, or when a guarded mail/host action is proposed. Trigger keywords: ghost, ghostd, ghost_status, ghost_mail_queue, ghost_dovecot_who, ghost_rspamd_stat, ghost_service_restart, ai.qompass/ghost. Not ghostpop (the frame-check instruments) \u2014 a name collision only.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-ghost"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ghost/SKILL.md"
+}

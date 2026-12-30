@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "256baf17768c5a5873e9aece9117fdf2d79cb08a4666c4aa835119d81dcbe1af"
+  },
+  "files": [
+    {
+      "digest": "sha256:539398cf2115657384d9240d1ab023a4aaa833ac7962acb012d707b0d8a12f25",
+      "size": 5301,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-itchpack/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:256baf17768c5a5873e9aece9117fdf2d79cb08a4666c4aa835119d81dcbe1af",
+      "size": 9287,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-itchpack/SKILL.md"
+    },
+    {
+      "digest": "sha256:58d33020d74ff64d2f8c1266c3e653d202c63646596a8af6b13d205aaeaaa8d4",
+      "size": 14700,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-itchpack/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-itchpack/flake.lock"
+    },
+    {
+      "digest": "sha256:345c27a017fa530697cd9b8f08a713c693af0904190ef4a619cd61776a843fbb",
+      "size": 1053,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-itchpack/flake.nix"
+    },
+    {
+      "digest": "sha256:18298d89c5aa81367044958d6c247402fa2b8ab5c444c127aec0036f1081f74e",
+      "size": 6500,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-itchpack/references/census-20261220.md"
+    },
+    {
+      "digest": "sha256:f43fcb533d7307ae3704f9b755f35221224a4c81d729d03e82f2949de0e5991c",
+      "size": 2066,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-itchpack/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:cddf20965bb06d7ae9d7c2c06f1a224de66e4843127ba4134683351371972f1f",
+      "size": 4515,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-itchpack/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate itchpack, the estate's itch.io packaging tool (CLI first + MCP face): validate a pack spec (itchpack-pack/1), run the D-1364 \u00a74 policy gate over declared classes, stage a deterministic exact-set pack with hash manifests, verify it against its manifest, and prepare page-payload.json \u2014 then STOP. The upload is never itchpack's: the staged, verified pack hands off to the Owner-act butler push documented in the custom.ntranch connector doc. Use when planning, packaging, or verifying an itch pack, when a policy gate refusal needs reading, or when preparing a release up to \u2014 never past \u2014 the push. Trigger keywords: itchpack, itchpack_plan, itchpack_package, itchpack_verify_pack, pack spec, itchpack-pack/1, D-1364 policy gate, pack-manifest.json, page-payload.json, receipt.json, exact-set staging, butler handoff.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-itchpack"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-itchpack/SKILL.md"
+}

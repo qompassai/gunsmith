@@ -1,0 +1,111 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "40fb48a74e6102a44a3ba986303c70eed1fab8437baf86b349341e219ec21019"
+  },
+  "files": [
+    {
+      "digest": "sha256:e78acdd6c90f197f98ff9748208aa3c45bbb542bce09478af2bb51c2b8e85b72",
+      "size": 9775,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:40fb48a74e6102a44a3ba986303c70eed1fab8437baf86b349341e219ec21019",
+      "size": 9772,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/SKILL.md"
+    },
+    {
+      "digest": "sha256:e30c9ca7dec15483e625e6c4fa6ecd9b419d98c3f4e2e6f1d772004dbd0b80c0",
+      "size": 17156,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/evals/evals.json"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/evals/files/analysis-state/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:2dd034ab040ba5700e3fb3f90855868d70f72bf625ca435954f306e47ca80116",
+      "size": 72,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/evals/files/gguf-no-trigger/code/note.txt"
+    },
+    {
+      "digest": "sha256:cafcbde5f21d7c829d9f8018673c4466495f1b0e44be88b273ad63a7ccade38c",
+      "size": 79,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/evals/files/missing-target-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:fc345f041d128c6a8322754379f0d240e990909d8dd818d19d2e010dd9d5fea4",
+      "size": 127,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/evals/files/open-a-binary/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:4af99989c89df4f6c16811db4c5c0f9813591a70af733cfcbea22c94f17ff520",
+      "size": 71,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/evals/files/open-programs-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/evals/files/options-census/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:1f4b8650eb83bf266895eb2cb4d801fbee9165737357567b6957c4e5f7391c6b",
+      "size": 110,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/evals/files/project-files-honest-empty/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:1be715b3c69e4cbeb860d090de75d0bae8cdde411bae3e0df1298aba536a3150",
+      "size": 68,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/evals/files/unimportable-stub-refusal/code/subject.bin.txt"
+    },
+    {
+      "digest": "sha256:a5f6a08fcfba0078dde794c38b2869406da08f3168dbe60a1d7e5875a0a89e34",
+      "size": 1225,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:e195761446a006ee6cdbf82af335cc684effb1a6ee059c1715b54544b019efff",
+      "size": 6918,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:6841c9766ab34d9a6080efda8b03456efd0a9853a00516eeb07accbdc5b0ae69",
+      "size": 23515,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/references/tool-catalogue.md"
+    },
+    {
+      "digest": "sha256:2f11e4dc2a715d085dcb07d6bba582e5437336b2facaf57f7310af80be9607a1",
+      "size": 1101,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bfe51427b20992a16a7107977c60be0fd172b4d81d927e0acecbb60484417e19",
+      "size": 6031,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Open a binary through fathom's Ghidra read side: program overview, project and cache state, analysis status, analyzer and option censuses \u2014 and the one deliberately unimplemented tool, list_open_programs, whose refusal is the contract. Covers 10 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `analysis_status`, `binary_overview`, `get_program_options`, `get_project_info`, `list_analyzers`, `list_open_programs`, `list_option_groups`, `list_project_files`, `list_projects`, `project_info`. Use when a binary must be opened or identified through Ghidra, its analysis state or analyzer/option configuration must be read, a cached project's contents must be censused, or a caller expects an open-programs listing that this build refuses by design. Trigger keywords: fathom ghidra project, binary_overview, analysis_status, list_projects, project_info, list_open_programs, get_program_options, list_analyzers, Ghidra cache, auto-analysis state.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-ghidra-projects/SKILL.md"
+}

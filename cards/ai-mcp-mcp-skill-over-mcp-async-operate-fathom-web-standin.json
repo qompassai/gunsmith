@@ -1,0 +1,121 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c4ebf323fb99b9ad0ca4396b4110d0b14af8d241c57d57e36c34fc5e2ecde130"
+  },
+  "files": [
+    {
+      "digest": "sha256:19c47c2351af4bfe1bd42e7e7eab05ba0acbc98a0893bfc4de1565c8ba5d8b7d",
+      "size": 5964,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:c4ebf323fb99b9ad0ca4396b4110d0b14af8d241c57d57e36c34fc5e2ecde130",
+      "size": 27819,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/SKILL.md"
+    },
+    {
+      "digest": "sha256:449e8efd030ad776d408810436babcd40c1d772c51ea3148cfa3193b8061adfd",
+      "size": 18567,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d64a2e15a22aa64108fb4f9b65d074600d4b622c22a0b07fb477d1f2f77999e4",
+      "size": 91,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/evals/files/inspect-har/code/note.txt"
+    },
+    {
+      "digest": "sha256:6629fd03ccd60f50ba02e7499a293d2b453a6f12543cf477880d4554ee53898a",
+      "size": 95,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/evals/files/lifecycle-start-stop/code/note.txt"
+    },
+    {
+      "digest": "sha256:07ce36eb0930c52e8cf6a504a8ed3700aa5f20e39478f9af5db5479053d4c227",
+      "size": 144,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/evals/files/notion-contract-check/code/note.txt"
+    },
+    {
+      "digest": "sha256:2382744a1fe9b0ba46e962d10bbfb8dc9a645b48387b7441288847894b210cb4",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/evals/files/notion-refusal-contracts/code/note.txt"
+    },
+    {
+      "digest": "sha256:8a8f61e8d0438804a940d0c5219e50f334bf5e790b01ae4986eda7ddfc3acefa",
+      "size": 129,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/evals/files/record-loopback/code/note.txt"
+    },
+    {
+      "digest": "sha256:5a15b40f0388bfe40b721e14c23f2355a185ee499d56d401fe019ddb8e77a513",
+      "size": 80,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/evals/files/record-request-refusals/code/note.txt"
+    },
+    {
+      "digest": "sha256:84fc10fe83d16e472dbef4f5d777d2ce7dfbc2bd6d56e24a10dfc0e79ae403af",
+      "size": 96,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/evals/files/replay-state-refusals/code/note.txt"
+    },
+    {
+      "digest": "sha256:ae286b532a77ff2011f9032b4bfb14b35efa77fe07e9b6ba928276a6836d1dd0",
+      "size": 126,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/evals/files/verify-tampered-traversal/code/note.txt"
+    },
+    {
+      "digest": "sha256:643ea8c1be4e52ee7e444072eec16f5c1fc06b75a50c811a7672a57d280e13dd",
+      "size": 93,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/evals/files/verify-valid/code/note.txt"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/flake.lock"
+    },
+    {
+      "digest": "sha256:214fe9d0dcf3f1ee04fa2b766616c6ebf46418687d84a1bdf09cadf773f6379d",
+      "size": 1079,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/flake.nix"
+    },
+    {
+      "digest": "sha256:d88e50e50f93124be42d8d1ac687a37bfd8392b30f48629a7f131aafc6d59930",
+      "size": 1130,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:81c2bcd1724e32096ec85bfc5ccb2d4db0edc9d7866fc3de9287c6e5dda3c986",
+      "size": 5839,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:e7ef3ffa1aee4449a7856b47545887603a2978b52c47acf7b881a89895fc3b36",
+      "size": 1280,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:2f6188c456eb1f77229246502c90b782a0e1a377449fd65061fbd6fddd194146",
+      "size": 5931,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work fathom's web pack: inspect HAR captures (inventory plus derived payload-exposure flags), and run the stand-in lifecycle \u2014 record a site's answers into a digest-sealed fathom-standin/1 recording (credential-shaped headers dropped at record time), verify it, replay it as a loopback-only mock server, and stop it with served/refused counts. web_notion_tree is covered on its pre-fetch refusal contracts only; no positive extraction is proven. Covers 6 fathom tools (full section each). Use when a HAR capture must be inventoried and its payload exposures assessed, a site's answers recorded into a replayable stand-in, a recording verified, or a verified recording replayed locally and stopped with its counts. A public Notion page's tree reaches only web_notion_tree's proven contracts. Trigger keywords: inspect_web_capture, web_notion_tree, web_standin_record, web_standin_start, web_standin_stop, web_standin_verify, HAR inventory, payload exposure, fathom-standin, stand-in recording, mock replay.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-web-standin/SKILL.md"
+}

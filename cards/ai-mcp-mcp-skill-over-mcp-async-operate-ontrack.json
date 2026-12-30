@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "09646f6d076a87cbeab696ff57f5a159763bddd64360f65b53f29ef5b9f6bfbe"
+  },
+  "files": [
+    {
+      "digest": "sha256:ac11d443b87c44d2c0e2d8307bbee0e8840edc34184a27714a0f9845c6bdddcd",
+      "size": 4854,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ontrack/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:09646f6d076a87cbeab696ff57f5a159763bddd64360f65b53f29ef5b9f6bfbe",
+      "size": 7695,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ontrack/SKILL.md"
+    },
+    {
+      "digest": "sha256:cadf0cf89399ef2b1a235f2a27d8023286240dbb7e6a6a7a00ca87113e780466",
+      "size": 12437,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ontrack/evals/evals.json"
+    },
+    {
+      "digest": "sha256:11976cfae50c88103cfa392d84f1c8be4c0eed83149fb32647af3ab842188721",
+      "size": 240,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ontrack/evals/files/report-known-state/NOTICE.md"
+    },
+    {
+      "digest": "sha256:fe5e8d10ef3e0f8f2bb1820956fd7729df4b7a1cc77d8548f936131d1da219bc",
+      "size": 684,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ontrack/evals/files/report-known-state/census-note.md"
+    },
+    {
+      "digest": "sha256:4afe231236fde7117adad51e3d1e3b50b1a59ebd9f6a55e9575c011f9f530c4f",
+      "size": 2177,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ontrack/references/live-census-20261219.md"
+    },
+    {
+      "digest": "sha256:12729f600df80a45cd12f7c6d6d2f5a90bfe33ff7b33b6d64454a38abeab8020",
+      "size": 1733,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ontrack/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:e446ab154f3d718b11e62d5c272af4f5e5222de0de5348208905dee9db23f3b0",
+      "size": 3081,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ontrack/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "OnTrack \u2014 Qompass AI's route-optimisation MCP server: 6 tools (app_status, parse_stop_file, geocode_stops, distance_matrix, optimize_route, export_route_csv) at version 0.2.0, registry identity ai.qompass/ontrack, over ontrack-core \u2014 parse \u2192 geocode \u2192 distance matrix \u2192 TSP solve (nearest-neighbour + 2-opt) \u2192 export, bounded at 64 stops, with haversine (offline, deterministic), osrm and google matrix backends, open/closed routes and a depot index, plus a loopback Streamable HTTP mode with bearer auth for the mobile bridge and an MCP Apps status board. Use when ontrack is named or a stop list must become an optimised route. Not the release skill: ontrack-release-publish (SK-0513) governs publishing the app and never mentions this server. Trigger keywords: ontrack, ontrack-mcp, optimize_route, parse_stop_file, geocode_stops, distance_matrix, export_route_csv, app_status, ai.qompass/ontrack.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-ontrack"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-ontrack/SKILL.md"
+}

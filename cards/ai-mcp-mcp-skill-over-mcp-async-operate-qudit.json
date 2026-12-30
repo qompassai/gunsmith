@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a7bcb37686e5d84526a96fe1685d4dfce50d18adfc16509eb58604d9f70e32c4"
+  },
+  "files": [
+    {
+      "digest": "sha256:d20e60736ce66bd9113b525f4817a5af2c400b67f3f038222e83bb4728227b57",
+      "size": 5040,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qudit/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:a7bcb37686e5d84526a96fe1685d4dfce50d18adfc16509eb58604d9f70e32c4",
+      "size": 8267,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qudit/SKILL.md"
+    },
+    {
+      "digest": "sha256:7f6633692e35585739087deb305cabe82441bd815bd08cefbfc1b047cca13c9a",
+      "size": 12778,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qudit/evals/evals.json"
+    },
+    {
+      "digest": "sha256:7f46573e4e218c9f9d441a2657dc96a4d7613723d4fd3a864b3792367cbb7518",
+      "size": 236,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qudit/evals/files/report-known-state/NOTICE.md"
+    },
+    {
+      "digest": "sha256:f2a6daa7b3454671c010f66efff078a680c1f3e2be7579c23157c340ccecdb4e",
+      "size": 562,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qudit/evals/files/report-known-state/census-note.md"
+    },
+    {
+      "digest": "sha256:82dc6be60017dc2b0eeeaf63545602e6813470fc7101b0e2cbd9e583dff64cf2",
+      "size": 2416,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qudit/references/live-census-20261219.md"
+    },
+    {
+      "digest": "sha256:0499c829451bb710628c40f07f5d2ed0434f66ae2266ae8f1b6083922a5d97c4",
+      "size": 1886,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qudit/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d5fb123954127ea7d6ea9a25dc7e6f16db3a481e63a3e3e34d79fb32e46f6b58",
+      "size": 3117,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qudit/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Qudit \u2014 Qompass AI's PC/laptop builder for SMB on-prem workstations, microservers and AI rigs: 6 tools (build_quote, build_validate, catalog_get_part, catalog_list_laptops, catalog_list_parts, qudit_status) at version 0.1.0, registry identity ai.qompass/qudit, over qudit-core \u2014 a parts catalog with per-record source citations, laptop repairability facts, build-script validation against the compatibility engine, and build-sheet generation. The same binary serves an A2A face (a2a-serve, loopback HTTP) and a paths doctor verb. Invocation is fail-closed: the --catalog requirement and XDG config defaults are part of operating it. Use when qudit is named, when a build sheet, compatibility validation, catalog or repairability question must be answered, or when its pricing-provider state matters. Trigger keywords: qudit, qudit-mcp, build_quote, build_validate, catalog_list_parts, catalog_list_laptops, qudit_status, ai.qompass/qudit.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-qudit"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qudit/SKILL.md"
+}

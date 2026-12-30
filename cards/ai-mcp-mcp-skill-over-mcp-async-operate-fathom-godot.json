@@ -1,0 +1,126 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e0c0d0691baf3aa62688c50e22bac7d71f04c54ba52f2f4f64dc4cf8cdfa7795"
+  },
+  "files": [
+    {
+      "digest": "sha256:d81a3431affa9747f3ac139b094389d7100358b4121442be220dd2a877830991",
+      "size": 5995,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:e0c0d0691baf3aa62688c50e22bac7d71f04c54ba52f2f4f64dc4cf8cdfa7795",
+      "size": 33551,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/SKILL.md"
+    },
+    {
+      "digest": "sha256:284dc5d5729cc9f52d24129dbbb9512fe80aa17bd30a909a7424b27afd638a8c",
+      "size": 19537,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c696812448d636591c5193ae0d3132197b649f7b392b08356b2eda676deaef05",
+      "size": 107,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/evals/files/audio-transcode/code/project/note.txt"
+    },
+    {
+      "digest": "sha256:9c122b90ad7eaa075f57b2585049f41fb5218958f186d9c63395631c91641677",
+      "size": 75,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/evals/files/encrypted-unknowns-branch/code/note.txt"
+    },
+    {
+      "digest": "sha256:d3781ea5aa86717c45d6cb69d0626f30a09edebe6ac6b445aea66d3aa840714e",
+      "size": 60,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/evals/files/execute-project-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:329be9df3d60daf63d7aa641f8aac2e512376ad91f63182a9e6753dfb7d7a35c",
+      "size": 84,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/evals/files/md5-gate-branch/code/note.txt"
+    },
+    {
+      "digest": "sha256:321a2cec20c8ad7286f4dd27ee66c643b2aeef4ec5276e03bd0a3c36de7554d7",
+      "size": 58,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/evals/files/pck-extract-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:30cef557cd6a418c2a77467c48d44a96d71381d653f764d1513328a1837c97af",
+      "size": 94,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/evals/files/pck-inspect-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:374e37efbb7d434b4eb43293229ba18768b1b1851ee84205561345f6a6f2ffb2",
+      "size": 112,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/evals/files/project-census/code/project/note.txt"
+    },
+    {
+      "digest": "sha256:60ab1eb6ffd6ca869e4d3b0ee6c34a73936611a9189d07479a5efe024d4c81a4",
+      "size": 106,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/evals/files/save-decode/code/note.txt"
+    },
+    {
+      "digest": "sha256:120802b52ec2590af7aade34dbb565fb2be8dd5e783d0a8107fe6538bcae12ed",
+      "size": 99,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/evals/files/textures-honest-zero/code/project/note.txt"
+    },
+    {
+      "digest": "sha256:4c6e973934a9470840e8639a23d79ea8209c502d608faa0e2b2fdae6557bed7a",
+      "size": 59,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/evals/files/unity-bundle-no-trigger/code/note.txt"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/flake.lock"
+    },
+    {
+      "digest": "sha256:931da1d7c91cbc140796960554e0a1f6ee4d005d783096ce68e8d1f5d7b554d1",
+      "size": 1065,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/flake.nix"
+    },
+    {
+      "digest": "sha256:9b390c9e99fa50a122ce9072f443a1879ba932febe256b2283e102ffbb2aed4a",
+      "size": 1596,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:533345850d298779981e50e78bd87d46c414053e7506a328cee60e9a1b671b87",
+      "size": 8904,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:9e691a30a32185785178f7864b5be5f915f739a069ad8486baccdab090927a32",
+      "size": 1260,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:f08b970473012a4359c8def1dce96b7e0371fc55f05f5ec5b03c6681aba0950d",
+      "size": 6113,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate fathom's Godot family: inventory a PCK archive with MD5 cross-checks, extract its MD5-verified files, census the extracted project tree into estate-scene-spec/1 scenes, and read project saves, GST2 textures, and audio wrappers to typed documents, PNGs, and transcoded audio. Covers 6 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `census_godot_project`, `decode_godot_save`, `decode_godot_textures`, `extract_godot_pck`, `inspect_godot_pck`, `transcode_godot_audio`. Use when a Godot title must be worked with fathom \u2014 its PCK inventoried or extracted, its project tree censused, or its saves, textures, or audio wrappers decoded \u2014 as individual legs or as the pack-to-project flow. Trigger keywords: census_godot_project, decode_godot_save, decode_godot_textures, extract_godot_pck, inspect_godot_pck, transcode_godot_audio, Godot PCK, GDPC, project.godot, estate-scene-spec, .ctex, oggvorbisstr, Godot save decode.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-godot/SKILL.md"
+}

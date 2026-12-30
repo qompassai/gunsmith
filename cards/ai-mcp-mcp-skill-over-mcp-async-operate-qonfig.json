@@ -1,0 +1,111 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "21888002c0a695d7e2983fe1280171a785bd622c9772518189b9c32c405064b5"
+  },
+  "files": [
+    {
+      "digest": "sha256:d57f63872e742cd3cffaff944df708a94b811c2d9b64e2ee00b7f5dbdfc3d3ca",
+      "size": 5735,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:21888002c0a695d7e2983fe1280171a785bd622c9772518189b9c32c405064b5",
+      "size": 5091,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/SKILL.md"
+    },
+    {
+      "digest": "sha256:b66ea0499cbe3d6eb20364d9e563c0deb77c12518a4f063f1aa15cb7b43ae00a",
+      "size": 16248,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/evals/evals.json"
+    },
+    {
+      "digest": "sha256:af1c5d7447e29a542eef36009ff6bfb90a12123407b05d578829e8a07529a50d",
+      "size": 144,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/evals/files/format-parity-twins/qonfig.jsonc"
+    },
+    {
+      "digest": "sha256:f0f9d2779945c1f536d321c0a2c932201e3537932121bd794d77b7fb7ed3f8c4",
+      "size": 83,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/evals/files/format-parity-twins/qonfig.yaml"
+    },
+    {
+      "digest": "sha256:d9d8b4fc61a835325466e093753cd2d9de610f636a106e3bedd01441a96c1ff6",
+      "size": 33,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/evals/files/link-semantics-edges/ok.conf"
+    },
+    {
+      "digest": "sha256:954438aa16cef6536329e3fb421ebbd713e670f7ff683a982b3eea278646c022",
+      "size": 194,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/evals/files/link-semantics-edges/qonfig.yaml"
+    },
+    {
+      "digest": "sha256:badbe2649d0ea83222bb6069389291d212d52e0b976d4caad95c0f780be207d2",
+      "size": 165,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/evals/files/plan-before-apply/NOTICE.md"
+    },
+    {
+      "digest": "sha256:0401cf65608801f96602ac1677b0767a033a620d4583a81b1a3c023b16be08fd",
+      "size": 48,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/evals/files/plan-before-apply/app.conf"
+    },
+    {
+      "digest": "sha256:2dcf508a919d0c684a6103e7da525bd37594fc7fa3c3f09ec76112d60caca915",
+      "size": 44,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/evals/files/plan-before-apply/data.toml"
+    },
+    {
+      "digest": "sha256:65c1248fd347a32fc9ee3ff17fd42989ea15bd0e7276cb86e836ce8b4b562a40",
+      "size": 97,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/evals/files/plan-before-apply/qonfig.yaml"
+    },
+    {
+      "digest": "sha256:b5456da68346632ace9e955c9b5faaf27c8251946a5caa4f79e7582763bb277c",
+      "size": 80,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/evals/files/render-3d-view/qonfig.yaml"
+    },
+    {
+      "digest": "sha256:703d4ae7cd262ed4c81118b74b36c803affc418add2602e07a3c49cd5c140666",
+      "size": 172,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/evals/files/shell-entries-need-allow-shell/qonfig.yaml"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/flake.lock"
+    },
+    {
+      "digest": "sha256:54a03f114a8e74c846918dbffc212bb44ffdfc2f33f6b47f6ef7433e70554030",
+      "size": 913,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/flake.nix"
+    },
+    {
+      "digest": "sha256:721fbc0de32d12a44525787debd8755fd490d744b105a371809d02c97ce1ae6d",
+      "size": 922,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Use qonfig, the estate's dotfile manager (Rust port): parse, validate, plan, and apply link/clean/create/shell configs in YAML, JSON, or JSONC via its CLI, MCP server (modern era only), or A2A face; view a config as a 3D scene in its TUI. Use when working with qonfig configs, previewing or applying dotfile changes, or wiring qonfig into fleet tooling.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-qonfig"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-qonfig/SKILL.md"
+}

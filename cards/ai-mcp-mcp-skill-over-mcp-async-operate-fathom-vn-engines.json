@@ -1,0 +1,111 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "08650168d7119498e5506d888e6108bc444343f1eded03e453473982420437fc"
+  },
+  "files": [
+    {
+      "digest": "sha256:9bbc9d269080377b7b89927337968345f13ad1787fce130862ecc795946ce569",
+      "size": 5337,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:08650168d7119498e5506d888e6108bc444343f1eded03e453473982420437fc",
+      "size": 20281,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/SKILL.md"
+    },
+    {
+      "digest": "sha256:f565bf07793cb8ad24fad6b08f90f1f1f041d753745861ab17699dc5a0b0cf35",
+      "size": 18228,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/evals/evals.json"
+    },
+    {
+      "digest": "sha256:7de19a11df8d0a405e7bae24205f8169e0a57299754afb66478dcdf84128c5f0",
+      "size": 103,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/evals/files/decompile-rpyc/code/note.txt"
+    },
+    {
+      "digest": "sha256:e6830b5559825d26cf43ef200b502a3282bf78a0b6defa2100807d10d2ec290a",
+      "size": 110,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/evals/files/extract-renpy-archive/code/note.txt"
+    },
+    {
+      "digest": "sha256:b553c05cd68af1afe7b08d516c2060c3aa7c8c7bbe836dce5507a773592d96d9",
+      "size": 108,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/evals/files/extract-xp3-archive/code/note.txt"
+    },
+    {
+      "digest": "sha256:0fde3a6b85769a9c64828d5de0f433ab0b1418d5d6f92980585a967c6c23df54",
+      "size": 110,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/evals/files/inspect-renpy-archive/code/note.txt"
+    },
+    {
+      "digest": "sha256:3af0221151788db46265117916eaf8171d641544a3d5c66d44bb127044e4568b",
+      "size": 108,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/evals/files/inspect-xp3-archive/code/note.txt"
+    },
+    {
+      "digest": "sha256:b5caa03d5d421ec678eef73dad432cb42655526c72b907532b13c9d5de5c030c",
+      "size": 100,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/evals/files/rpa-header-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:4c53d5ab76244b46aeaa212133ff3651c2a38c93a8ec17ec545cb60ca32a212d",
+      "size": 102,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/evals/files/rpa-no-content-anchor/code/note.txt"
+    },
+    {
+      "digest": "sha256:4f1b5187edfdba8076762de0c7c8fab3dab99d188c105b16c9eb60593a2a23dc",
+      "size": 101,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/evals/files/rpyc-real-unpickler/code/note.txt"
+    },
+    {
+      "digest": "sha256:db30441b0f15df4f4fdd21585dea87a9b8d9e9256cf3614ebe01df4c99f3a3ff",
+      "size": 101,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/evals/files/xp3-protected-entries/code/note.txt"
+    },
+    {
+      "digest": "sha256:aa6b392a8ddfceb1af402d7938582c2354e01f479e8bbc638445fde05ec429ea",
+      "size": 788,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:bfa1daffa4275ebd3bedcda98dab929254b46531f55c05e52110c03b10e63947",
+      "size": 4800,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:493aba1416445708b086dbd1e752f58711bd79f1cc539fb2af1457535d470968",
+      "size": 1007,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d0d7f9a0df3de5e21c95b67f442b3705dd4f4c20aca94a7154bd7a940ae41c90",
+      "size": 5539,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate the visual-novel engine formats with fathom: Ren'Py RPA archive census and extraction, .rpyc decompilation through the restricted pickle interpreter, and KiriKiri XP3 archive census and extraction \u2014 manifests throughout, protected and slot-2 content handled by rule, never by exception. Covers 5 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `decompile_rpyc`, `extract_renpy_archive`, `extract_xp3_archive`, `inspect_renpy_archive`, `inspect_xp3_archive`. Use when a Ren'Py RPA archive must be censused or extracted, .rpyc scripts decompiled to .rpy, or a KiriKiri XP3 archive censused or extracted. Trigger keywords: decompile_rpyc, extract_renpy_archive, extract_xp3_archive, inspect_renpy_archive, inspect_xp3_archive, Ren'Py, RPA, rpyc, RPC2, KiriKiri, XP3.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-operate-fathom-vn-engines/SKILL.md"
+}

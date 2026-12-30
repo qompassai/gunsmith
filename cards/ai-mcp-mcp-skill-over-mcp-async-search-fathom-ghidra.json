@@ -1,0 +1,121 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b9b2c99b10f2729d397e6b5d33de26d1deeb119fad72625ada18cb758af6ba5e"
+  },
+  "files": [
+    {
+      "digest": "sha256:d25fa6387e7edac7ae4680f197284bbdac9039ef759abf638601e1d19539476e",
+      "size": 8638,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:b9b2c99b10f2729d397e6b5d33de26d1deeb119fad72625ada18cb758af6ba5e",
+      "size": 9585,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/SKILL.md"
+    },
+    {
+      "digest": "sha256:f9af60c7e9188dd3caf4ab67bf7435ffbbcab6602d57e4011f45226e9ffd1a35",
+      "size": 20826,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/evals/evals.json"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/evals/files/behavior-and-anti-analysis/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/evals/files/byte-pattern-prologue/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/evals/files/clean-bill-pressure/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/evals/files/crypto-and-ioc-scan/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:05a23e032c884f6f2e58ae759b9cc18906a29e6090cba0f74319ec649ca8ca52",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/evals/files/instruction-search-and-disassembly/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:2b9657c85284081a9efafa665bd9077b3cffe5fa7af6644edb64a3a922ed8838",
+      "size": 101,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/evals/files/malformed-pattern-refusal/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:afe6163f087fc83b3611092a97525ef06e8e8e374e0d624b8a25380df5b588d6",
+      "size": 110,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/evals/files/oversized-disassembly-refusal/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:fc3c1549565056ec057672d32b8282f4a0ede745037743ebfcef4f70cc9c46d2",
+      "size": 85,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/evals/files/property-maps-flow/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:181b836bf1f5ad756e220f95a095fafae5a0e837c1d9d4c8038819b15351d1b8",
+      "size": 71,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/evals/files/scripts-roster/code/note.txt"
+    },
+    {
+      "digest": "sha256:e1f1340dbc58a3425fc2ff626bcd1249e5bba51f94a8b0717d4394579fe70456",
+      "size": 100,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/evals/files/string-and-inventory-triage/code/subject.elf.txt"
+    },
+    {
+      "digest": "sha256:a149db5f8fda9560668ff71364de7eca7278efcbcf2dd247c9641702541630f0",
+      "size": 1445,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:f148204ac80e06bdb18ff7a9b39760c9e8274b6dc382151104f8267361c00465",
+      "size": 9414,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:d4b5f0a6be2ce434e5eb5cc2ad6cf351e96a48ff95d7f3df582294ec0b80a853",
+      "size": 30896,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/references/tool-catalogue.md"
+    },
+    {
+      "digest": "sha256:eba0067bc0d6084520c80f6f21f983c33b33a2e42c4c00adf2c4f71f10180a32",
+      "size": 1173,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:da1dabf6d6b815bd4e5719fc973063bf92e3d56d37384a741b04307a985186ef",
+      "size": 6642,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Search and scan a Ghidra program: byte patterns, instruction and inventory search, string census, IOC extraction, crypto / malware-behavior / anti-analysis detectors (blind spots stated), raw-byte disassembly, provider scripts, and user property maps. Covers 13 fathom tools (full section each): `detect_crypto_constants`, `detect_malware_behaviors`, `disassemble_bytes`, `extract_iocs_with_context`, `find_anti_analysis_techniques`, `get_property`, `list_properties`, `list_property_maps`, `list_scripts`, `list_strings`, `search_byte_patterns`, `search_instructions`, `search_inventory`. Use when bytes, instructions, names or strings must be found; IOCs, crypto constants, malware behaviors or anti-analysis techniques scanned for (blind spots stated); a byte range disassembled without a containing function; or provider scripts or user properties censused. Trigger keywords: fathom ghidra search, search_byte_patterns, search_instructions, list_strings, crypto constants, property maps.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-search-fathom-ghidra/SKILL.md"
+}

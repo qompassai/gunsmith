@@ -1,7 +1,7 @@
 {
   "estate": {
     "audit": {
-      "date": "2026-12-18",
+      "date": "2026-12-30",
       "verdict": "unaudited"
     },
     "category_state": "pre-spine",
@@ -13,13 +13,13 @@
     },
     "eval": {
       "benchmark": "none",
-      "dataset": "absent"
+      "dataset": "present"
     },
-    "served_from": "qompass-skill-index/2",
+    "served_from": "gunsmith-skill-verify",
     "signature": {
       "oms": "absent"
     },
-    "skill_md_sha256": "dc2b5fbd923d08e782b0e5744b19c0cea9e54987d2ccefc83e2a9e0bbc915819"
+    "skill_md_sha256": "67d8ee8c94f310d9d70d51cec18c8c06449c27b01848ef538dd050806aa09c25"
   },
   "files": [
     {
@@ -33,19 +33,44 @@
       "uri": "skill://api-and-interface-design/PROVENANCE.md"
     },
     {
-      "digest": "sha256:dc2b5fbd923d08e782b0e5744b19c0cea9e54987d2ccefc83e2a9e0bbc915819",
-      "size": 15185,
+      "digest": "sha256:67d8ee8c94f310d9d70d51cec18c8c06449c27b01848ef538dd050806aa09c25",
+      "size": 17223,
       "uri": "skill://api-and-interface-design/SKILL.md"
     },
     {
-      "digest": "sha256:835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
+      "digest": "sha256:cd619e29ad516162cd5635e5e75120a56750a0fab88bad04ceb1722c03ea519f",
+      "size": 16014,
+      "uri": "skill://api-and-interface-design/evals/evals.json"
+    },
+    {
+      "digest": "sha256:7c86dd2d1fa6f94ca22f73ddb32cca49c73511c4516275961cd88ad944a1e5dc",
+      "size": 274,
+      "uri": "skill://api-and-interface-design/evals/files/contract-first-task-api/brief.md"
+    },
+    {
+      "digest": "sha256:46388c5bba08a456972ee781ae92c5cf1e1ed0cca08a308305a03fc96a5fa5da",
+      "size": 564,
+      "uri": "skill://api-and-interface-design/evals/files/honour-idempotency-key/charge-endpoint.ts"
+    },
+    {
+      "digest": "sha256:21faa67eb4b0d32597dc706eb9bf7b3e5bc88bbfb253f2832464303bdbe1d20a",
+      "size": 320,
+      "uri": "skill://api-and-interface-design/evals/files/untrusted-third-party-response/integration-sketch.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
       "size": 593,
       "uri": "skill://api-and-interface-design/flake.lock"
     },
     {
-      "digest": "sha256:5f84e09eb803706a8e8fd47b5db202bea3573714c00e931f2d28790bccb88e32",
+      "digest": "sha256:acb2912e15a898d486fb19278d61fcdf783cbbc2d61185452dc2ec21e489d3b9",
       "size": 821,
       "uri": "skill://api-and-interface-design/flake.nix"
+    },
+    {
+      "digest": "sha256:0a4e32bd39dc54a02bbc0af51f57b4e6bec516f3ac1d732cd842d2a058cfd816",
+      "size": 1078,
+      "uri": "skill://api-and-interface-design/references/touch-map.md"
     }
   ],
   "frontmatter": {

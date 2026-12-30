@@ -1,0 +1,101 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "2f99c61e16bc4b2067092cc321d81fa93b26aed660071af2b5557ab8485ddb8d"
+  },
+  "files": [
+    {
+      "digest": "sha256:2f99c61e16bc4b2067092cc321d81fa93b26aed660071af2b5557ab8485ddb8d",
+      "size": 17932,
+      "uri": "skill://ai-mcp-mcp-task-async-author-task-surfaces/SKILL.md"
+    },
+    {
+      "digest": "sha256:d31057fd5c26add2f1cb18d54c61cf5a9e14ae12d4881313950168c5ac1bec5f",
+      "size": 14886,
+      "uri": "skill://ai-mcp-mcp-task-async-author-task-surfaces/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f2dccda044319c8c744bada11309a51bf60d553ce1812d70311276413cd37db9",
+      "size": 70,
+      "uri": "skill://ai-mcp-mcp-task-async-author-task-surfaces/evals/files/author-task-surface-proof/NOTICE.md"
+    },
+    {
+      "digest": "sha256:4e38ff88493495be8285e0e8ab26f92b3fcd0020f3c80a7322c492aca7eae909",
+      "size": 158,
+      "uri": "skill://ai-mcp-mcp-task-async-author-task-surfaces/evals/files/author-task-surface-proof/server-notes.md"
+    },
+    {
+      "digest": "sha256:ef8994aa79fc0a71b84a72b21d37e76db552ac37c281ff05f1f315dab9e249ed",
+      "size": 61,
+      "uri": "skill://ai-mcp-mcp-task-async-author-task-surfaces/evals/files/degradation-byte-identical/NOTICE.md"
+    },
+    {
+      "digest": "sha256:5b3909f9dd52a19a993996613905f2505bd4250642377b2647025516d1b5be06",
+      "size": 133,
+      "uri": "skill://ai-mcp-mcp-task-async-author-task-surfaces/evals/files/degradation-byte-identical/baseline-notes.md"
+    },
+    {
+      "digest": "sha256:92fc22de3ddcc5e56afa8f9544ef75812979afe2d9b1d95a327c806c5371134b",
+      "size": 57,
+      "uri": "skill://ai-mcp-mcp-task-async-author-task-surfaces/evals/files/fit-test-long-running-call/NOTICE.md"
+    },
+    {
+      "digest": "sha256:e0347d7e28f2c06fbe41a3efac61317342800e64d47da3d4d4b7acebcd5c588d",
+      "size": 178,
+      "uri": "skill://ai-mcp-mcp-task-async-author-task-surfaces/evals/files/fit-test-long-running-call/call-notes.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-task-async-author-task-surfaces/flake.lock"
+    },
+    {
+      "digest": "sha256:f3785c192b5085bde332b150e93ff1b78dc2ac6fc6fe77f20fe5bc7a283a5975",
+      "size": 1048,
+      "uri": "skill://ai-mcp-mcp-task-async-author-task-surfaces/flake.nix"
+    },
+    {
+      "digest": "sha256:c37b122a580c9609c51488b5bfc6e5d7d1ff1c4e4381f528c110a56077fb549d",
+      "size": 3741,
+      "uri": "skill://ai-mcp-mcp-task-async-author-task-surfaces/references/conformance-tasks.md"
+    },
+    {
+      "digest": "sha256:8c3da27ed54369489b880b8d4ddeaac70ecfb02dd00b235a99c0d4e585854bb1",
+      "size": 3431,
+      "uri": "skill://ai-mcp-mcp-task-async-author-task-surfaces/references/task-lifecycle.md"
+    },
+    {
+      "digest": "sha256:e42d1fb3de68fae6ee0952dea9b7d5490bae60365b7a436a7003cf747649c234",
+      "size": 1209,
+      "uri": "skill://ai-mcp-mcp-task-async-author-task-surfaces/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:ec047ea6c5c32cd37686c4aa76fef5ae4f60cc05354f101bc9caa0fc42626c20",
+      "size": 976,
+      "uri": "skill://ai-mcp-mcp-task-async-author-task-surfaces/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Author MCP Tasks surfaces (the io.modelcontextprotocol/tasks extension, SEP-2663, Stable 2026-07-28) on estate MCP servers: task-augmented tools/call returning CreateTaskResult with resultType \"task\", server-sole-decider negotiation, the -32021 missing-capability refusal, the five-state lifecycle driven by tasks/get, tasks/update and tasks/cancel, ttlMs and pollIntervalMs discipline, and status notifications. Conversion of an existing synchronous call to task-shape is never a default: it requires the standing rule's recorded trial-and-compare on the same workload first. Use when adding, reviewing, or ruling fit for a Tasks surface on any fleet MCP server, or when a call's duration or approval-wait shape is being considered for task conversion. Trigger keywords: MCP Tasks, SEP-2663, io.modelcontextprotocol/tasks, CreateTaskResult, task-augmented, tasks/get, long-running tool call.",
+    "name": "ai-mcp-mcp-task-async-author-task-surfaces"
+  },
+  "uri": "skill://ai-mcp-mcp-task-async-author-task-surfaces/SKILL.md"
+}

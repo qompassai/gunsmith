@@ -1,0 +1,97 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "5213aa4ca34d57ee9981128e2318a4a479d7e7e5dc448097b960bd9486c98a2d"
+  },
+  "files": [
+    {
+      "digest": "sha256:5213aa4ca34d57ee9981128e2318a4a479d7e7e5dc448097b960bd9486c98a2d",
+      "size": 14873,
+      "uri": "skill://ai-mcp-mcp-tool-async-profile-annotations/SKILL.md"
+    },
+    {
+      "digest": "sha256:0ea1378d808f577b592ffba1c0e8fc31d5acad1da6271b3b8462076c0e1ef960",
+      "size": 15070,
+      "uri": "skill://ai-mcp-mcp-tool-async-profile-annotations/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a8dc09e717bc22df1dc7925f5f5c64675dc974f73282e6ffc04c1e295d15c2bd",
+      "size": 80,
+      "uri": "skill://ai-mcp-mcp-tool-async-profile-annotations/evals/files/audit-unannotated-server/NOTICE.md"
+    },
+    {
+      "digest": "sha256:245f684389fafa5141a533e95b3c0f4c750bd5810b15f4767b83a391a54e2bff",
+      "size": 281,
+      "uri": "skill://ai-mcp-mcp-tool-async-profile-annotations/evals/files/audit-unannotated-server/tools-list.md"
+    },
+    {
+      "digest": "sha256:de08648924dcec52733a88e57cf793246ba8131a3a350e20e8a06236ac0fd0dd",
+      "size": 82,
+      "uri": "skill://ai-mcp-mcp-tool-async-profile-annotations/evals/files/cure-blanket-write-profile/NOTICE.md"
+    },
+    {
+      "digest": "sha256:d56a19e3db2bbd8131437392b5d694f6f0cac31cbfba2de9142a9bdc01a7e095",
+      "size": 237,
+      "uri": "skill://ai-mcp-mcp-tool-async-profile-annotations/evals/files/cure-blanket-write-profile/write-tools.md"
+    },
+    {
+      "digest": "sha256:c6783a88f2505571c26eb0ef2173f16d273690cb51716f5f5412a9037701206a",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-tool-async-profile-annotations/evals/files/profile-verify-that-writes/NOTICE.md"
+    },
+    {
+      "digest": "sha256:9f71ab24f548e4ea76831d258cec35a30a5a36571ac99e966dfab740372756d7",
+      "size": 167,
+      "uri": "skill://ai-mcp-mcp-tool-async-profile-annotations/evals/files/profile-verify-that-writes/handler-notes.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ai-mcp-mcp-tool-async-profile-annotations/flake.lock"
+    },
+    {
+      "digest": "sha256:5dc0b8d2c358bcbebe3b3a77345c3f8ab025991ba36b2e865a1e6577dbea2401",
+      "size": 827,
+      "uri": "skill://ai-mcp-mcp-tool-async-profile-annotations/flake.nix"
+    },
+    {
+      "digest": "sha256:2081e61414af7e845edd7fd99bcdc41ada8cb8bff1e1a636708e924c78e8a1c7",
+      "size": 5215,
+      "uri": "skill://ai-mcp-mcp-tool-async-profile-annotations/references/fleet-failure-shapes.md"
+    },
+    {
+      "digest": "sha256:cb94092087b468c34657d2e5b52a6f2b184d485a15ac89d34df560b8671cdead",
+      "size": 1050,
+      "uri": "skill://ai-mcp-mcp-tool-async-profile-annotations/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:c37fbd81f0b7e67329c6204e9b2b9a81a647e65739fc887c0c7b9ca0a89b7fab",
+      "size": 954,
+      "uri": "skill://ai-mcp-mcp-tool-async-profile-annotations/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Profile and cure MCP tool annotations on estate MCP servers: the four hints (readOnlyHint, destructiveHint, idempotentHint, openWorldHint) with spec meanings and omitted-defaults (readOnly false, destructive true, idempotent false, openWorld true \u2014 so an unannotated pure read presents as a destructive open-world write), deriving each tool's true profile from its handler (filesystem writes and overwrites, network reach, repeat-call effects), the fleet failure shapes (blanket write profiles marking deletes non-destructive, posture formulas whose idempotent rule degenerates, read-only tools that write), and the caveat that annotations are hints, never guarantees. Use when annotating MCP tools, auditing or curing a server's annotation profile, writing a capability doc's \u00a73 table, or reviewing tools/list annotation output. Trigger keywords: annotate MCP tools, tool annotations, readOnlyHint, destructiveHint, idempotentHint, openWorldHint, ToolAnnotations, annotation profile, spec defaults.",
+    "license": "Apache-2.0",
+    "name": "ai-mcp-mcp-tool-async-profile-annotations"
+  },
+  "uri": "skill://ai-mcp-mcp-tool-async-profile-annotations/SKILL.md"
+}

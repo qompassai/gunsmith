@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "51db97e13622e7edae3959a77155578b131b41a33760d4635a2340ca122a3ea8"
+  },
+  "files": [
+    {
+      "digest": "sha256:51db97e13622e7edae3959a77155578b131b41a33760d4635a2340ca122a3ea8",
+      "size": 9669,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-scan-fathom-memory/SKILL.md"
+    },
+    {
+      "digest": "sha256:c9b19935f63443bb4c5b8b61576ee78b41c9194ecceb15adfd6132177c197579",
+      "size": 13989,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-scan-fathom-memory/evals/evals.json"
+    },
+    {
+      "digest": "sha256:611a3f85e164b9c4636cdc543d902330842c8cfef4f526a835fb18ab71a03737",
+      "size": 69,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-scan-fathom-memory/evals/files/aob-signature-scan/NOTICE.md"
+    },
+    {
+      "digest": "sha256:6541d9e777e56ae73ee4ffcffcd7102c1d55fd33d812d1ed3f7fd62921d6ebd0",
+      "size": 106,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-scan-fathom-memory/evals/files/aob-signature-scan/signature.md"
+    },
+    {
+      "digest": "sha256:39f10d0c7ad2f6de64b4b65f4b98ec3b56c61cf5257bf021092364f94a8636d2",
+      "size": 87,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-scan-fathom-memory/evals/files/narrow-known-health-value/NOTICE.md"
+    },
+    {
+      "digest": "sha256:99f3e6621286bfd716a8fcbff72261fd07193a9dcfe148bb2540f97c79cfcc1c",
+      "size": 153,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-scan-fathom-memory/evals/files/narrow-known-health-value/target-notes.md"
+    },
+    {
+      "digest": "sha256:5ab8af974f5ae37c86625d544270551671375febaed518d16e447fb82c2b7024",
+      "size": 65,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-scan-fathom-memory/evals/files/unknown-value-differential-chain/NOTICE.md"
+    },
+    {
+      "digest": "sha256:5faa680935828ec435c37b97deeddff8cecada60e61b75aa6c5a8d4fe840abe6",
+      "size": 144,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-scan-fathom-memory/evals/files/unknown-value-differential-chain/display-notes.md"
+    },
+    {
+      "digest": "sha256:af01c5523ad4fd4b7f53a97ac64afc864f44be07628744a46a33005c8f6c1fb8",
+      "size": 1984,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-scan-fathom-memory/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run memory scans against a running target with fathom's scan family (scan_new / scan_next / scan_results / scan_aob) over seat-session handles: first-scan type selection, unknown-value workflows, differential narrowing, AOB signature scans, and the session discipline that keeps a scan resumable and its artefact deterministic. Use when a lane needs a runtime value census \u2014 finding the address of a value that changes, identifying an unknown field by how it moves, or locating a byte signature in a live process. Trigger keywords: scan_new, scan_next, scan_results, scan_aob, seat session, memory scan, unknown initial value, increased by, AOB, fathom_memscan.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-scan-fathom-memory"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-scan-fathom-memory/SKILL.md"
+}

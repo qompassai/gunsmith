@@ -1,0 +1,126 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4301b022755a7eaf1bc0abd2a28872636cfcf2bc0b57661a15788255b14f3523"
+  },
+  "files": [
+    {
+      "digest": "sha256:4301b022755a7eaf1bc0abd2a28872636cfcf2bc0b57661a15788255b14f3523",
+      "size": 9555,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/SKILL.md"
+    },
+    {
+      "digest": "sha256:957d7654b2202f7d848ec34ca3e97cfd69a34be75253e636cff1f1e565e891cd",
+      "size": 18037,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/evals/evals.json"
+    },
+    {
+      "digest": "sha256:7e2c2e189ce7967e634a6c778b2987d559dfe3d30b4515fcfc354b664855932a",
+      "size": 199,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/evals/files/census-new-title/NOTICE.md"
+    },
+    {
+      "digest": "sha256:8ec837e06d7cd88bd3f164bcee74d07931390c7939993aab87eb5a5b6b8f7077",
+      "size": 130,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/evals/files/census-new-title/game.toml"
+    },
+    {
+      "digest": "sha256:52c630e92beb870e2e7a18c8fe00895743b7253863afc3e6b76daba6e9c19465",
+      "size": 202,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/evals/files/repin-after-change/NOTICE.md"
+    },
+    {
+      "digest": "sha256:004a6365ad8eed0f1552501c6922bb000b8bcbf854ee6fa1996bb16097982ce8",
+      "size": 190,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/evals/files/repin-after-change/game.toml"
+    },
+    {
+      "digest": "sha256:6bf7537b9bbffe49f57bd04a5b5cc8a26b0be3ea8d1617ac8852e331738ad1ab",
+      "size": 176,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/evals/files/skeleton-battery-freshness/NOTICE.md"
+    },
+    {
+      "digest": "sha256:f985ce93e886b8126854deaa1fe0a97e49c88737c58903ef9470ba8710b47749",
+      "size": 463,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/evals/files/skeleton-battery-freshness/steps.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/flake.lock"
+    },
+    {
+      "digest": "sha256:c75586a503b12390d00078b37c6d5a0c3daf0df0edd196924677c9ee304792f8",
+      "size": 1061,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/flake.nix"
+    },
+    {
+      "digest": "sha256:847f7e043c73fa362a973cde48934ccfffa3cd1bfa70180c5d702b8a6c4612ac",
+      "size": 3066,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:391bfb8d097186246c3df6321f0506f0177773afef74fcadb280e27c8077c83e",
+      "size": 4959,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/tools/__pycache__/census_constructs.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:0272cde3eee034804c4dbc461283e524d0cf82e71509bd5e6007064a6cea7c84",
+      "size": 8406,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/tools/__pycache__/derive_card.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:020a8e0aa0dbd84cb4c7cadae1ab14b9c04a2e90056901f7ef568423e9164101",
+      "size": 29607,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/tools/__pycache__/derive_sheet.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:b3d38c3abd944d4b6afdad6f5386ff49f2c1e6332f25d1d954e2134e196d6c7c",
+      "size": 8754,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/tools/__pycache__/repin_game_home.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:d9e8900c90a94c09c9df4ff84ecee37ca45e45e17e9074f89f929703ddacacca",
+      "size": 3636,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/tools/census_constructs.py"
+    },
+    {
+      "digest": "sha256:3db9d3817ad0334d2fd0efce166ac014314c4240cc56a82feee4fd311533555f",
+      "size": 7527,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/tools/derive_card.py"
+    },
+    {
+      "digest": "sha256:f4eadec3b31612b24d23dbe3b18db76af7c30b3b13b6276550ae28958542fec7",
+      "size": 21755,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/tools/derive_sheet.py"
+    },
+    {
+      "digest": "sha256:1bf376dc67091581e1d9c03972e90cb46897f52d5b690e65917549e1c6291f11",
+      "size": 6101,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/tools/repin_game_home.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run a Godot title through the estate pipeline: re-home census and inventory gates, PCK extraction, GST2 texture transcode to PNG via fathom decode_godot_textures under a seat config, the res://-path remap index, the three-target skeleton battery (Linux + Windows PE32+ + Android aarch64) with the freshness-no-op trap named, and the callable form of every step via the gantry MCP tools (pipeline_census, pipeline_transcode_textures, pipeline_skeleton_build, pipeline_inventory_validate). Proven end-to-end on Modification App 0.12.3 (6,999/6,999 textures, battery 9/9, checker --full CLEAN). Use when a Godot title enters the one-game-at-a-time pipeline, when a rung needs re-running, or when wiring a title's extraction outputs into its clean-room build. Trigger keywords: godot pipeline, GST2, ctex, scaledtex, decode_godot_textures, re-home, skeleton battery, remap index, check_game_home.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-godot-pipeline/SKILL.md"
+}

@@ -1,0 +1,106 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "5d1785e2bddeca9169adbf850daa897bf78a9d10d40f0f23783e4d6cc381d7dd"
+  },
+  "files": [
+    {
+      "digest": "sha256:a84119a1d4fbd16ef0b384d30e85ade4c350eff74202ada3e6e2269d1921a11b",
+      "size": 3671,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:5d1785e2bddeca9169adbf850daa897bf78a9d10d40f0f23783e4d6cc381d7dd",
+      "size": 8835,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/SKILL.md"
+    },
+    {
+      "digest": "sha256:b2053bf3fa897a23f005fb1eee509b1907be11ce6a2ca563308b8a4b9d727759",
+      "size": 14144,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/evals/evals.json"
+    },
+    {
+      "digest": "sha256:5c118e88167d47c910080e111b575d9cd82c05a83d15a8cf4e2e4b1164ce824a",
+      "size": 47,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/evals/files/apply-undefined-tag/code/note.txt"
+    },
+    {
+      "digest": "sha256:96e843b07afb497a979369a0a75da92c3fbbc4861b159fc5d7fb4414ae5a6fb4",
+      "size": 61,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/evals/files/batch-scalar-tag-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:1228c42f9b4e4abc119a723b41897f81546bf073c10eb7fbc99b894d9a53dff0",
+      "size": 65,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/evals/files/batch-tag-roundtrip/code/note.txt"
+    },
+    {
+      "digest": "sha256:cf69d4e2ae2d02cb4847d042c4210ef6d6144f64d2bf66b67ba52fe76e431ee4",
+      "size": 49,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/evals/files/define-apply-readback/code/note.txt"
+    },
+    {
+      "digest": "sha256:0532598cfe5f4f56c503c9840914051d8fa799b1c2caa59bc78ea04cc9dd4e28",
+      "size": 24,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/evals/files/name-search-not-tag-search/code/note.txt"
+    },
+    {
+      "digest": "sha256:ec0bcda2e045f0911dcc55cbfbb67b82435ef2ac1bea1af7e9b26a36310e4c58",
+      "size": 64,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/evals/files/roster-comment-remove/code/note.txt"
+    },
+    {
+      "digest": "sha256:5e3cc72c7e3eafbe920ec24ca4951ae9491933d8e3f46987c34f4b3bb357375b",
+      "size": 67,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/evals/files/search-case-sensitivity/code/note.txt"
+    },
+    {
+      "digest": "sha256:2b2f33b8b991d55f9a26fe61a04d980c2e54a317151f09bf374b95a67f10ec55",
+      "size": 1349,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:b5f806beae74d07a4e55c6f74d4f60aeb7ffad7313ee63251cd1fd3c6f56d956",
+      "size": 6705,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:175bbb502a0b4a18a3179867c25dd0f90bdc9c63094e761f4d2050bc808ea240",
+      "size": 27612,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/references/tool-catalogue.md"
+    },
+    {
+      "digest": "sha256:5aa8c501be164af7da6377e761871c62bb0888eeee3ab27861067eb56f88bfa4",
+      "size": 1103,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:0109f89f7dc3cc3311a935f7d3de7b4d13b034173256549b53978336a98deeb3",
+      "size": 5111,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work Ghidra function tags through fathom: define tags, apply and remove them per function or in batch, comment tag definitions, and query both directions \u2014 a function's tags, and the functions carrying a tag. Covers 9 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `add_function_tag`, `batch_add_function_tags`, `batch_remove_function_tags`, `create_function_tag`, `get_function_tags`, `list_function_tags`, `remove_function_tag`, `search_functions_by_tag`, `set_function_tag_comment`. Use when functions in a Ghidra program need tagging or untagging, a tag must be defined or commented, the tags on a function must be read, or the functions carrying a tag must be found through fathom. Trigger keywords: create_function_tag, add_function_tag, batch_add_function_tags, search_functions_by_tag, get_function_tags, list_function_tags, ghidra function tags.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-tag-fathom-ghidra-functions/SKILL.md"
+}

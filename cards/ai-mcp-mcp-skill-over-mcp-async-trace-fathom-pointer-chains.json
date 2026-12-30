@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4a21cd8abf77ed003f7c32af58c742ebc8b3bfd53e411f7a4985c344ee5ce118"
+  },
+  "files": [
+    {
+      "digest": "sha256:4a21cd8abf77ed003f7c32af58c742ebc8b3bfd53e411f7a4985c344ee5ce118",
+      "size": 6652,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-pointer-chains/SKILL.md"
+    },
+    {
+      "digest": "sha256:47c459121c0d974e65de38cec8735d8c40777b661bb3aadf2c704975c3ac6053",
+      "size": 13758,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-pointer-chains/evals/evals.json"
+    },
+    {
+      "digest": "sha256:06909ef154414ecb6ba9fb88b1a9dd28646629ecd807ae12b99c1424b3c93b86",
+      "size": 72,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-pointer-chains/evals/files/carry-session-table/NOTICE.md"
+    },
+    {
+      "digest": "sha256:c9acf3e0038ec7fabd3690a54f9448c7357e73761779a403ce698b927d11a2d4",
+      "size": 166,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-pointer-chains/evals/files/carry-session-table/session-notes.md"
+    },
+    {
+      "digest": "sha256:8fced23201a41d4c933e33ba2407dd138350db673002f00c6417417894279fa0",
+      "size": 73,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-pointer-chains/evals/files/rescan-after-restart/NOTICE.md"
+    },
+    {
+      "digest": "sha256:f2a10eb005b69a15305e8cd00ea2098b4880f438ce307d06d6a84c34d64ad74a",
+      "size": 167,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-pointer-chains/evals/files/rescan-after-restart/chains.md"
+    },
+    {
+      "digest": "sha256:ac055a5c55a11687631c03b146a6a19dc1fd51e9239cbe7a7bfe31f4907c1d98",
+      "size": 62,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-pointer-chains/evals/files/snapshot-and-scan-chain/NOTICE.md"
+    },
+    {
+      "digest": "sha256:d87212aee9ada9e99c6728f1763bf27500bcc125d0a3340d9c10ce1368eb9b5d",
+      "size": 138,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-pointer-chains/evals/files/snapshot-and-scan-chain/target-notes.md"
+    },
+    {
+      "digest": "sha256:6243103a7345f3fd02d9247755fad16d1e1281d9067598ceba5eda19120ca952",
+      "size": 912,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-pointer-chains/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Find and maintain pointer chains into a running target with fathom's pointer family (pointermap_snapshot / pointer_scan / pointer_rescan) over seat-session handles, and carry chains between sessions in the fathom-session-table/1 artefact (session_table tool): the snapshot \u2192 scan \u2192 rescan workflow that survives a target restart, module-relative chain forms, and the determinism discipline of pointermap artefacts. Use when a lane needs a stable route to a value whose address moves every run \u2014 a field that must be re-found after relaunch, or a chain to hand to the dissect (L3) or patch (L6) lanes. Trigger keywords: pointermap_snapshot, pointer_scan, pointer_rescan, session_table, pointer chain, pointermap, rescan, fathom_pointers.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-trace-fathom-pointer-chains"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-pointer-chains/SKILL.md"
+}

@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "fd8f8daa47ceb8e45d76f3c5343825662caf35a1396e16a2e31a00299777d0a5"
+  },
+  "files": [
+    {
+      "digest": "sha256:11f1fde0aef4295a89fb4749c57591a0554ef0408c423f31deba8670fed63b88",
+      "size": 3667,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-ghidra-xrefs/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:fd8f8daa47ceb8e45d76f3c5343825662caf35a1396e16a2e31a00299777d0a5",
+      "size": 24077,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-ghidra-xrefs/SKILL.md"
+    },
+    {
+      "digest": "sha256:44ad24d81d7a65ed8de58cada24280c99f0bd5def2edd93e04184b5b2ca62026",
+      "size": 12273,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-ghidra-xrefs/evals/evals.json"
+    },
+    {
+      "digest": "sha256:9d8cd6e0e09fc9878394d919995f031c026de9a0ebdb2b2d4c5a75e839d46882",
+      "size": 76,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-ghidra-xrefs/evals/files/assert-and-retract-reference/code/note.txt"
+    },
+    {
+      "digest": "sha256:b60aca82853c6a0ad0756d31e606e6f9077900164bb338389201c9bc6045048e",
+      "size": 21,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-ghidra-xrefs/evals/files/call-graph-not-xrefs/code/note.txt"
+    },
+    {
+      "digest": "sha256:02bdef13d52df5198dff677c881b5a8f1e04c5e0aebe26d532fe43d98efecb7e",
+      "size": 65,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-ghidra-xrefs/evals/files/direction-census/code/note.txt"
+    },
+    {
+      "digest": "sha256:666a68c45444f56af91390f6a2b4dda8a6feb5b41a31022303a1978b6a440014",
+      "size": 58,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-ghidra-xrefs/evals/files/page-as-total/code/note.txt"
+    },
+    {
+      "digest": "sha256:5b3ac95bb1ccf94bcdc2a42e4e2aa792aa9595f9a4f5c00e1af4b208d50dd859",
+      "size": 67,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-ghidra-xrefs/evals/files/ranked-data-items/code/note.txt"
+    },
+    {
+      "digest": "sha256:9370b806fa4eac5b7badb0b3aefec8b97eec260ce38dff97ce061e02947c5e4e",
+      "size": 81,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-ghidra-xrefs/evals/files/remove-derived-reference-blind/code/note.txt"
+    },
+    {
+      "digest": "sha256:7da0ce23fcf62b554d1ce37f72b59348010332ed9517fccaa72242301b223fcb",
+      "size": 1364,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-ghidra-xrefs/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:8ed4fbb10efc73b4ce16b70e171abdfff07f8538a4c324068f8cbe2d7d69af72",
+      "size": 4819,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-ghidra-xrefs/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:478cf9484e238b22c5115b2c2a9275656eb3e68868719671465e098d314101e4",
+      "size": 1002,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-ghidra-xrefs/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8d2a9c00adde4951f67347928f20104e5e40a88a668817f7d6f9f45219ed8e78",
+      "size": 4863,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-ghidra-xrefs/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Trace cross-references in a Ghidra program through fathom: read references into and out of an address, census defined data items (plain and ranked by referencedness), and assert or retract memory references by exact from/to pair. Covers 6 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `add_memory_reference`, `get_xrefs_from`, `get_xrefs_to`, `list_data_items`, `list_data_items_by_xrefs`, `remove_reference`. Use when references into or out of an address must be read, defined data items must be censused or ranked by how referenced they are, or a memory reference must be added or removed in a Ghidra program through fathom. Trigger keywords: get_xrefs_to, get_xrefs_from, list_data_items, list_data_items_by_xrefs, add_memory_reference, remove_reference, ghidra xrefs, cross-references.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-trace-fathom-ghidra-xrefs"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-trace-fathom-ghidra-xrefs/SKILL.md"
+}

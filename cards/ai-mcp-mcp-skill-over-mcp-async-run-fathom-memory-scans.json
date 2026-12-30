@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "2330b328394896883e44ec5c60fd17806d81a97979a5b6b8d9e9a152246dd385"
+  },
+  "files": [
+    {
+      "digest": "sha256:928bcc0108e95e22b276271de4f8651355b1775a3a1f659d41a34e6875e8d89e",
+      "size": 3665,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:2330b328394896883e44ec5c60fd17806d81a97979a5b6b8d9e9a152246dd385",
+      "size": 26445,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/SKILL.md"
+    },
+    {
+      "digest": "sha256:8427edf23786abe26b1553516be30075ffb28749be9ee848c049c3e21fb1aa83",
+      "size": 17834,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8597499d0d21e62dc63568560d97813229d2ebd03f18e8a8daea88b1bd6dc6c7",
+      "size": 36,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/evals/files/aob-bad-pattern/code/note.txt"
+    },
+    {
+      "digest": "sha256:3419ed13a227a0a97e91919f7e1d8716bdc392107ac1798c6f5b45e988370456",
+      "size": 80,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/evals/files/aob-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:9c03d93b56788e2a95ff3c497810cf56f90710dd920b895785c68552f4be14d1",
+      "size": 45,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/evals/files/scan-bare-pid/code/note.txt"
+    },
+    {
+      "digest": "sha256:241fb871de8f7d21ac68e44002acb9a91820c942962763e43e7889d5dabe4278",
+      "size": 40,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/evals/files/scan-next-bogus-id/code/note.txt"
+    },
+    {
+      "digest": "sha256:03099f199f7fc7f7ca9e60d6e98953ef7d3184961cb12205595eb443fe5117c7",
+      "size": 68,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/evals/files/scan-next-no-artefact/code/note.txt"
+    },
+    {
+      "digest": "sha256:a6b9a4d16bb512f90b9892f88d66262ae08d5d5380dafb8a4b26d7cfa4001e47",
+      "size": 77,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/evals/files/scan-open-session/code/note.txt"
+    },
+    {
+      "digest": "sha256:875888283c8aa117f23ac25dcb84aa54e125cb13f3e738f2d01bd3867243b743",
+      "size": 75,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/evals/files/scan-results-paging/code/note.txt"
+    },
+    {
+      "digest": "sha256:193f7eab9a2bdd743f9dccd2a9780813f6c04b738f4cfb5b9d9ae865877a72e5",
+      "size": 92,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/evals/files/table-malformed-read/code/manifest.jsonl"
+    },
+    {
+      "digest": "sha256:f98cd61832349969e5d35a3ef25cf75faf5a5577d096e253753cb435e3d9bf64",
+      "size": 61,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/evals/files/table-read-missing/code/note.txt"
+    },
+    {
+      "digest": "sha256:a57bebe1f1c6e8603228ced95a43802015bacf3cbd569dafc6c05ae0e9f1fd5f",
+      "size": 70,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/evals/files/table-write-no-seat/code/note.txt"
+    },
+    {
+      "digest": "sha256:ab4e5aaecc7e52ae3087be635a63ed460ab359003195c7978fca495647b6a1aa",
+      "size": 1260,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:ec898cba076b98cfc0056598a19f9fa1f1bba79476d924ebd83a942ac0aea53d",
+      "size": 7938,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:1e48a514fb3221bf30eb799d7a04f6b022e58b2a8d57798d9ca3aa1041391bc2",
+      "size": 975,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:38ef6803a38b7be2472bfa5c01678a1ee3cb5813fdb9ab7b8585164f4a3267fb",
+      "size": 5162,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run fathom's live-process memory scans over a seat target: wildcard AOB pattern search, typed value scan sessions (open, narrow, page), and the estate session-table artefact that binds a target's scans, chains, structures, watchpoints, and patch records into one deterministic file. Covers 5 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `scan_aob`, `scan_new`, `scan_next`, `scan_results`, `session_table`. Use when a live seat target's memory must be searched by byte pattern or by typed value, a scan session must be narrowed or paged, or a session table must be written, read, or diffed as the record of a seat session's work. Trigger keywords: scan_aob, scan_new, scan_next, scan_results, session_table, AOB pattern, memory scan session, scan-<16 hex>, session table, value scan.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-memory-scans/SKILL.md"
+}

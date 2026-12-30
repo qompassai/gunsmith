@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-30",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "3f55bc5bab905dbcdc3f710f0fb9c13ceee76d0d984d2bcbef3e9e624cab89c0"
+  },
+  "files": [
+    {
+      "digest": "sha256:6e0f043b0d8ecf2319519918c925420bcc6a6e02722d0643121e3dd8951a6432",
+      "size": 3667,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:3f55bc5bab905dbcdc3f710f0fb9c13ceee76d0d984d2bcbef3e9e624cab89c0",
+      "size": 26597,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/SKILL.md"
+    },
+    {
+      "digest": "sha256:7347dd0e12cd64fe8cad87e6aaf5a3d1c343184c47c7a2151e42860dec54aef9",
+      "size": 17615,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/evals/evals.json"
+    },
+    {
+      "digest": "sha256:16c415779a424d7757e57f20ca06276b254b56cba189dc04a8bb7a9702c2281c",
+      "size": 79,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/evals/files/chains-to-patch/code/note.txt"
+    },
+    {
+      "digest": "sha256:d92f535f6b5f2ee68a30dfb57b03d5e2dc461d0a6e7f8212b5bff908c07f4e19",
+      "size": 41,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/evals/files/rescan-malformed-chain/code/note.txt"
+    },
+    {
+      "digest": "sha256:67c811dda72332ef61c88215ac278e21376f57a66bd569b066f4207314f7ebf6",
+      "size": 86,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/evals/files/rescan-no-artefact/code/note.txt"
+    },
+    {
+      "digest": "sha256:239efafe74e9c65f1aa6c5fa8e96c88d2bd3d153fec690c8cfb4066d5fa9fc69",
+      "size": 73,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/evals/files/scan-no-artefact/code/note.txt"
+    },
+    {
+      "digest": "sha256:d3f59addefb35a13f6110bb17d1d2201d8c2e55a40ff904b848b914f90cec1d4",
+      "size": 59,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/evals/files/scan-pmap-prefix/code/note.txt"
+    },
+    {
+      "digest": "sha256:90307b0782f988b01a059f715d3511383efcb84979fb5394d1287a6b319b8243",
+      "size": 68,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/evals/files/snapshot-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:8106120a4bda33356d10e70d5dcbb81d3258274f33f7860a68d1531371278741",
+      "size": 67,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/evals/files/watch-clear-no-artefact/code/note.txt"
+    },
+    {
+      "digest": "sha256:8106120a4bda33356d10e70d5dcbb81d3258274f33f7860a68d1531371278741",
+      "size": 67,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/evals/files/watch-hits-no-artefact/code/note.txt"
+    },
+    {
+      "digest": "sha256:90307b0782f988b01a059f715d3511383efcb84979fb5394d1287a6b319b8243",
+      "size": 68,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/evals/files/watch-set-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:b3942aeed4f2851161b351d7554e8c2c79297386a39ecac4a230671fb7c77adf",
+      "size": 45,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/evals/files/watch-set-misaligned/code/note.txt"
+    },
+    {
+      "digest": "sha256:b6fbd0aa77bec20cc52e50e083ea688676c0c25cc5f19023caf682fb4bac6452",
+      "size": 1194,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:29abdf3e61f40056b24156be5ec0c64ee6ba4350970f92b22a6d070690dc0b63",
+      "size": 6249,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:9143053a26efe58a30ec46a01e6b96f4b60fd626e0284e9d2ed5d97f0d29bb74",
+      "size": 1015,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:66b109926b4e86cf42391195b6874175adfbd70c83867f7d33654f22348ed912",
+      "size": 5284,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work fathom's pointer and watchpoint family over a seat target: snapshot the pointer graph as a deterministic pointermap, scan it backwards for restart-surviving pointer chains, re-resolve chains against a live target or a second map, and arm, read, and clear hardware data watchpoints. Covers 6 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `pointer_rescan`, `pointer_scan`, `pointermap_snapshot`, `watch_clear`, `watch_hits`, `watch_set`. Use when an address found in a live target must be turned into a restart-surviving pointer chain, chains must be re-validated after a restart or against a second snapshot, or a memory address must be watched for writes/accesses with an exact hit census. Trigger keywords: pointer_rescan, pointer_scan, pointermap_snapshot, watch_clear, watch_hits, watch_set, pointermap, ptrmap-, pointer chain, watchpoint, watch-<16 hex>, hardware watch.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-run-fathom-pointer-scans/SKILL.md"
+}

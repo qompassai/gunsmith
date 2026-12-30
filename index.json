@@ -3469,7 +3469,7 @@
     },
     {
       "benchmark_state": "none",
-      "card": "cards/local-lumen-sfw-pipes.json",
+      "card": "cards/local-lumen-pipes.json",
       "class": "skill",
       "content_label": "sfw",
       "eval": {
@@ -3484,9 +3484,9 @@
         "sufficiency_structure_met": false
       },
       "lifecycle": "validated",
-      "name": "local-lumen-sfw-pipes",
+      "name": "local-lumen-pipes",
       "signature": "absent",
-      "skill_md_sha256": "6514ffe365d5d48c9f8176722bf5ff12eacba1b06090b2bf543acea9ac38ad0f"
+      "skill_md_sha256": "4bccf074ee77269adf4576281336b387a9e1d7a6e1d81bdab766ab3266dee9b3"
     },
     {
       "benchmark_state": "none",

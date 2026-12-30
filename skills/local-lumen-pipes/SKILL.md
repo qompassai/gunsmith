@@ -1,11 +1,11 @@
 ---
-name: local-lumen-sfw-pipes
-description: Drive the Qompass lane's SFW content pipelines homed in lumen — genesis, canon census, content graphs, keeper chains, determinism+ship — on the Describe→Propose→Freeze→Emit→Prove spine, with lane stamping and typed refusals; plus the engine-era lumen — engine-session/1 freeze/replay, generation-record/1 provenance, CLI/MCP parity faces, and lumen as torogao's SFW sibling under the independence ruling. Use when producing or gating SFW game content (Niflheim, Versemend, future Qompass titles) through the lumen pipes, running a pipe gate, checking a run's conformance, freezing or replaying an engine session, or checking a generation record's provenance.
+name: local-lumen-pipes
+description: Drive the Qompass lane's content pipelines homed in lumen — genesis, canon census, content graphs, keeper chains, determinism+ship — on the Describe→Propose→Freeze→Emit→Prove spine, with lane stamping and typed refusals; plus the engine-era lumen — engine-session/1 freeze/replay, generation-record/1 provenance, CLI/MCP parity faces, and lumen as torogao's sibling under the independence ruling. Use when producing or gating game content (Niflheim, Versemend, future Qompass titles) through the lumen pipes, running a pipe gate, checking a run's conformance, freezing or replaying an engine session, or checking a generation record's provenance.
 metadata:
   content_label: sfw
 ---
 
-# Lumen SFW Pipes
+# Lumen Pipes
 
 The Qompass lane's content pipelines, homed in lumen as tooling
 (definitions + gate scripts), driven by this skill. Definitions
@@ -124,18 +124,18 @@ All scripts are Python 3, stdlib only, run from the lumen tree.
   written, so a refused run leaves no artifact a downstream
   step could consume by mistake.
 
-## Tutorial-derived SFW technique transfer (2026-11-30)
+## Tutorial-derived technique transfer (2026-11-30)
 
 Adapted by tutorial-adaptation lane D from the estate's YouTube
-Blender-tutorial extraction corpus (public tutorials; SFW
+Blender-tutorial extraction corpus (public tutorials;
 technique). Sources of record:
 `~/workspace/tutorial-extraction-20261125/youtube/DISTILLED.md`
 and the build-out map in
 `~/workspace/tutorial-value-buildout-20261125/PLAN.md` (whose
-items target torogao-side hosts; this section is the SFW/lumen
+items target torogao-side hosts; this section is the lumen
 transfer of the same techniques — grammar transfers, assets
 never do). These are codified design/spec guidance for lumen
-and SFW game work, **not implemented code**; implementation
+and game work, **not implemented code**; implementation
 status is stated per item and owed as named follow-on work.
 
 - **Cadence transform (adopts-as-data).** Held keys with
@@ -152,16 +152,16 @@ status is stated per item and owed as named follow-on work.
   exists in the lumen tree yet — this section is the standing
   pointer so the contract is not re-derived when the export
   work is scoped.
-- **Toon/render grammar for SFW titles.** Parameterised
+- **Toon/render grammar for titles.** Parameterised
   inverted-hull outlines (thickness, noise scale/strength) with
   the outline as a separate pass so lines are independently
   tintable downstream; channel-keyed multi-ramp lighting (each
   light routed to its own ramp in one material); Bayer-matrix
   dither as the standing cure for banding in quantised light;
   two-Kuwahara mix (~50/50 anisotropic + broad) as the
-  painterly-post candidate. Design guidance for lumen/SFW
-  rendering decisions; no shader code is claimed landed.
-- **Garment convention (adopt now, no build).** SFW garments
+  painterly-post candidate. Design guidance for lumen
+rendering decisions; no shader code is claimed landed.
+- **Garment convention (adopt now, no build).** Garments
   are authored as named pieces with piece-shaped UVs from the
   start — this keeps both the pattern route and the extrusion
   route open for later garment work.
@@ -196,13 +196,13 @@ engine, and the engine era is now the larger surface. **Lumen's
 version of record is 0.2.0** (dev register; the surface may move
 within 0.x — no register crossing without an Owner act).
 
-### Lumen is torogao's SFW sibling — and independent of it
+### Lumen is torogao's sibling — and independent of it
 
-- **SFW sibling (Owner ruling, 2026-11-29):** lumen is the
-  estate's SFW game engine, torogao's SFW sibling — the shared
+- **Sibling (Owner ruling, 2026-11-29):** lumen is the
+  estate's game engine, torogao's sibling — the shared
   animation core (deterministic evaluator semantics,
   motion-clip/2 freeze format, rig/constraint model, facestate)
-  is carried into lumen as SFW mechanism under Bloch law;
+  is carried into lumen as mechanism under Bloch law;
   torogao's NSFW-pure content, assets, and worked examples
   never cross. The lane wall in "Lane law" above is this
   ruling's intake face and is unchanged.

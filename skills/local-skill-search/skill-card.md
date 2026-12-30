@@ -726,7 +726,7 @@ Search the derived skill catalog and NOMINATE candidate skills for a task: the c
     {
       "digest": "sha256:6940eedcfb85566d3ed8bf97aee2ce78f28c6e73fc60d9fd359585bfff419c31",
       "size": 1704,
-      "uri": "skill://local-skill-search/catalog/sfw/heads/local-lumen-sfw-pipes.md"
+      "uri": "skill://local-skill-search/catalog/sfw/heads/local-lumen-pipes.md"
     },
     {
       "digest": "sha256:b846e99327356cee5d232f1ab06a3da439eda784e3e50a273f7fe8c4a5f8149e",

@@ -828,8 +828,8 @@
       "content_digest": "sha256:103fcd3bd7b3b3e23bd48c0e89b4fccef861fe79ba9df1358c883363f78f6d6a"
     },
     {
-      "name": "local-lumen-sfw-pipes",
-      "path": "skills/local-lumen-sfw-pipes",
+      "name": "local-lumen-pipes",
+      "path": "skills/local-lumen-pipes",
       "content_digest": "sha256:cb9846fccc43c0c6b757a6ffe2c29cee6c2b8e74d2ce4ad590b82a586785488f"
     },
     {

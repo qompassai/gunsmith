@@ -9591,7 +9591,7 @@
         }
       ],
       "frontmatter": {
-        "description": "Drive lumen, the estate's SFW game engine and torogao's SFW sibling, from its /opt install: the lumen MCP face, lumen-factory, the GeoFunc geometry host (geofunc_probe, registry at /opt/lumen/specs/geofunc), and the host-state caveat that blocks serve smoke on primo. Use when a lane needs lumen's installed surface, its version of record, or the GeoFunc durable home. Trigger keywords: lumen, lumen-factory, geofunc_probe, lumen-policy, /opt/lumen.",
+        "description": "Drive lumen, the estate's SFW game engine and torogao's sibling, from its /opt install: the lumen MCP face, lumen-factory, the GeoFunc geometry host (geofunc_probe, registry at /opt/lumen/specs/geofunc), and the host-state caveat that blocks serve smoke on primo. Use when a lane needs lumen's installed surface, its version of record, or the GeoFunc durable home. Trigger keywords: lumen, lumen-factory, geofunc_probe, lumen-policy, /opt/lumen.",
         "name": "local-lumen"
       },
       "uri": "skill://local-lumen/SKILL.md"
@@ -9617,30 +9617,30 @@
         "signature": {
           "oms": "absent"
         },
-        "skill_md_sha256": "6514ffe365d5d48c9f8176722bf5ff12eacba1b06090b2bf543acea9ac38ad0f"
+        "skill_md_sha256": "4bccf074ee77269adf4576281336b387a9e1d7a6e1d81bdab766ab3266dee9b3"
       },
       "files": [
         {
-          "digest": "sha256:6514ffe365d5d48c9f8176722bf5ff12eacba1b06090b2bf543acea9ac38ad0f",
+          "digest": "sha256:4bccf074ee77269adf4576281336b387a9e1d7a6e1d81bdab766ab3266dee9b3",
           "size": 22665,
-          "uri": "skill://local-lumen-sfw-pipes/SKILL.md"
+          "uri": "skill://local-lumen-pipes/SKILL.md"
         },
         {
           "digest": "sha256:835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
           "size": 593,
-          "uri": "skill://local-lumen-sfw-pipes/flake.lock"
+          "uri": "skill://local-lumen-pipes/flake.lock"
         },
         {
-          "digest": "sha256:2239a094a687c659ced9e6f3e2ee7248c0f4424a69c2122f5bbd2d3e3bc24e2b",
+          "digest": "sha256:d23974e4d892751d3752a1731102d08c1277cc7d3c01610c617f3a2c2d1664bb",
           "size": 1200,
-          "uri": "skill://local-lumen-sfw-pipes/flake.nix"
+          "uri": "skill://local-lumen-pipes/flake.nix"
         }
       ],
       "frontmatter": {
-        "description": "Drive the Qompass lane's SFW content pipelines homed in lumen — genesis, canon census, content graphs, keeper chains, determinism+ship — on the Describe→Propose→Freeze→Emit→Prove spine, with lane stamping and typed refusals; plus the engine-era lumen — engine-session/1 freeze/replay, generation-record/1 provenance, CLI/MCP parity faces, and lumen as torogao's SFW sibling under the independence ruling. Use when producing or gating SFW game content (Niflheim, Versemend, future Qompass titles) through the lumen pipes, running a pipe gate, checking a run's conformance, freezing or replaying an engine session, or checking a generation record's provenance.",
-        "name": "local-lumen-sfw-pipes"
+        "description": "Drive the Qompass lane's content pipelines homed in lumen — genesis, canon census, content graphs, keeper chains, determinism+ship — on the Describe→Propose→Freeze→Emit→Prove spine, with lane stamping and typed refusals; plus the engine-era lumen — engine-session/1 freeze/replay, generation-record/1 provenance, CLI/MCP parity faces, and lumen as torogao's sibling under the independence ruling. Use when producing or gating game content (Niflheim, Versemend, future Qompass titles) through the lumen pipes, running a pipe gate, checking a run's conformance, freezing or replaying an engine session, or checking a generation record's provenance.",
+        "name": "local-lumen-pipes"
       },
-      "uri": "skill://local-lumen-sfw-pipes/SKILL.md"
+      "uri": "skill://local-lumen-pipes/SKILL.md"
     },
     {
       "estate": {
@@ -17063,7 +17063,7 @@
         {
           "digest": "sha256:6940eedcfb85566d3ed8bf97aee2ce78f28c6e73fc60d9fd359585bfff419c31",
           "size": 1704,
-          "uri": "skill://local-skill-search/catalog/sfw/heads/local-lumen-sfw-pipes.md"
+          "uri": "skill://local-skill-search/catalog/sfw/heads/local-lumen-pipes.md"
         },
         {
           "digest": "sha256:b846e99327356cee5d232f1ab06a3da439eda784e3e50a273f7fe8c4a5f8149e",

@@ -457,13 +457,13 @@
    "head_path": "heads/local-lumen.md"
   },
   {
-   "name": "local-lumen-sfw-pipes",
+   "name": "local-lumen-pipes",
    "unit": "fleet-members-1",
-   "description": "Drive the Qompass lane's SFW content pipelines homed in lumen — genesis, canon census, content graphs, keeper chains, determinism+ship — on the Describe→Propose→Freeze→Emit→Prove spine, with lane stamping and typed refusals; plus the engine-era lumen — engine-session/1 freeze/replay, generation-record/1 provenance, CLI/MCP parity faces, and lumen as torogao's SFW sibling under the independence ruling. Use when producing or gating SFW game content (Niflheim, Versemend, future Qompass titles) through the lumen pipes, running a pipe gate, checking a run's conformance, freezing or replaying an engine session, or checking a generation record's provenance.",
+   "description": "Drive the Qompass lane's content pipelines homed in lumen — genesis, canon census, content graphs, keeper chains, determinism+ship — on the Describe→Propose→Freeze→Emit→Prove spine, with lane stamping and typed refusals; plus the engine-era lumen — engine-session/1 freeze/replay, generation-record/1 provenance, CLI/MCP parity faces, and lumen as torogao's sibling under the independence ruling. Use when producing or gating game content (Niflheim, Versemend, future Qompass titles) through the lumen pipes, running a pipe gate, checking a run's conformance, freezing or replaying an engine session, or checking a generation record's provenance.",
    "member": "lumen",
    "side": "qompassai",
    "content_label": null,
-   "canonical_path": "~/workspace/custom-skills/local-lumen-sfw-pipes/SKILL.md",
+   "canonical_path": "~/workspace/custom-skills/local-lumen-pipes/SKILL.md",
    "sha256": "67ff345f8f83a183595bf32831135cdba47c45223fdfd23495f744cfe2274c44",
    "desc_hash": "8fc5f76644e7",
    "desc_source": "frontmatter",
@@ -486,7 +486,7 @@
     "replaying engine session",
     "checking generation record provenance"
    ],
-   "head_path": "heads/local-lumen-sfw-pipes.md"
+   "head_path": "heads/local-lumen-pipes.md"
   },
   {
    "name": "local-lumen-sprite-to-3d",

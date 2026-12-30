@@ -68,7 +68,7 @@ on 2026-12-16 the /opt binary answered a modern-era
 
 ## Adjacent skills
 
-`local-lumen-sfw-pipes` (the SFW pipeline procedures) and
+`local-lumen-pipes` (the pipeline procedures) and
 `local-lumen-sprite-to-3d` (the parametric factory route)
 run on top of this surface; this skill is the install
 record they share. Lumen and torogao are independent:

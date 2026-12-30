@@ -63,8 +63,8 @@ Run gguf-radar, the estate's GGUF intake scanner, from its /opt install: scan/co
 Drive lumen, the estate's SFW game engine and torogao's SFW sibling, from its /opt install: the lumen MCP face, lumen-factory, the GeoFunc…
 — member: lumen · side: qompassai · keys: geofunc, opt, lumen-factory, probe, sfw, lumen-policy, host-state
 
-## local-lumen-sfw-pipes
-Drive the Qompass lane's SFW content pipelines homed in lumen — genesis, canon census, content graphs, keeper chains, determinism+ship — on…
+## local-lumen-pipes
+Drive the Qompass lane's content pipelines homed in lumen — genesis, canon census, content graphs, keeper chains, determinism+ship — on…
 — member: lumen · side: qompassai · keys: content, freeze, qompass, checking, replay, stamping, generation-record
 
 ## local-lumen-sprite-to-3d

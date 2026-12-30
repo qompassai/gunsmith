@@ -397,7 +397,7 @@
     "nsfw-lane"
    ]
   },
-  "local-lumen-sfw-pipes": {
+  "local-lumen-pipes": {
    "primary": "game-engines-makers",
    "secondary": []
   },

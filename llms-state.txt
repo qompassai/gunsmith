@@ -163,7 +163,7 @@ local-live-page-checks: audit=unaudited eval=absent benchmark=none signature=abs
 local-living-plates: audit=unaudited eval=absent benchmark=none signature=absent
 local-loco: audit=unaudited eval=absent benchmark=none signature=absent
 local-lumen: audit=unaudited eval=absent benchmark=none signature=absent
-local-lumen-sfw-pipes: audit=unaudited eval=absent benchmark=none signature=absent
+local-lumen-pipes: audit=unaudited eval=absent benchmark=none signature=absent
 local-lumen-sprite-to-3d: audit=unaudited eval=absent benchmark=none signature=absent
 local-lupin-phaedrus: audit=unaudited eval=absent benchmark=none signature=absent
 local-macroquad: audit=unaudited eval=absent benchmark=none signature=absent

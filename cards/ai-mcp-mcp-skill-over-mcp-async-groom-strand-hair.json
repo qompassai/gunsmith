@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "3f78d3d49d2a6c8f64ec4928dea257ed770d7b416eda5b521bf27dbf2642b833"
+  },
+  "files": [
+    {
+      "digest": "sha256:3f78d3d49d2a6c8f64ec4928dea257ed770d7b416eda5b521bf27dbf2642b833",
+      "size": 4909,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-groom-strand-hair/SKILL.md"
+    },
+    {
+      "digest": "sha256:7b4986374a7c3856932a2c404fc7b16e67347d6630e263fe7532d257c5768562",
+      "size": 11402,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-groom-strand-hair/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b650b896243e3edb34e44f018e0428db96b9fed0eb1214cc5f48697c13e20069",
+      "size": 479,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-groom-strand-hair/references/provenance.md"
+    },
+    {
+      "digest": "sha256:0b74e7465adefc8b2f9cff3216a9eb473af46d162828bb2f7a03ab82017086b5",
+      "size": 573,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-groom-strand-hair/references/tools-and-gates.md"
+    },
+    {
+      "digest": "sha256:7d0461f7f08dc2b127ffa1a1c37a28ba3e48af102c259a96cb1ab126834e1856",
+      "size": 279,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-groom-strand-hair/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:9577b846fb5af1caeb4f9fd82a8cff5c7d7b830c6f87d180d64d10aa469f83ad",
+      "size": 1708,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-groom-strand-hair/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Author strand hair for lumen factory characters as frozen groom spec data: per-lock guide polylines, strand counts, curl turns and helix radius, and tint as a style id, expanded deterministically by build_groom and identified by groom_digest, anchored on the factory head and checked against the construction envelope. Use when hair must be specified and reproduced exactly, derived from a factory head, or refused as out of envelope. Trigger keywords: lumen-factory groom, GroomSpec, LockSpec, build_groom, groom_digest, envelope_check.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-groom-strand-hair"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-groom-strand-hair/SKILL.md"
+}

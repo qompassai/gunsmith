@@ -1,0 +1,101 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "270fd7ea2262b7830dbfc7f69bf6387275001960230cfec488a0ef13825bfe12"
+  },
+  "files": [
+    {
+      "digest": "sha256:35c126bee21474a5e3a22ac2212ef8cec5eec34042189dc0815bb2fa5d0948a5",
+      "size": 7055,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:270fd7ea2262b7830dbfc7f69bf6387275001960230cfec488a0ef13825bfe12",
+      "size": 10057,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker/SKILL.md"
+    },
+    {
+      "digest": "sha256:c982ca816165bc27140279a50f42dffdaeaa95c5ea4dfb5b53c21db19190448c",
+      "size": 13490,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d8049bfb1a78aefe4cdb73543a9c76456267657e88eb8c5822b20e6a1dec979c",
+      "size": 106,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker/evals/files/audio-size-span/code/note.txt"
+    },
+    {
+      "digest": "sha256:98383d371b20458510770ad10c992a06b5fa9bfc265b0082ddd8510eaef91069",
+      "size": 98,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker/evals/files/datawin-form-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:bcda2b620286d73ba8568f384b6f436262cc03477f35842d2056fb7905541bf9",
+      "size": 107,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker/evals/files/datawin-walk-tiling/code/note.txt"
+    },
+    {
+      "digest": "sha256:79efc4c3bbc5b26c1a61fa79e0a4f9ac4f57225341bfb26085f3f805462b6c08",
+      "size": 112,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker/evals/files/extract-gamemaker-audio/code/note.txt"
+    },
+    {
+      "digest": "sha256:4316cf8d2c6e0b18b341b9b1cdb474f86fd907f47fbf24f4a19bd6c24d60ea6e",
+      "size": 83,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker/evals/files/gamemaker-fsb5-no-trigger/code/note.txt"
+    },
+    {
+      "digest": "sha256:879596ecf8a4ff76e9eec0687d2e10d2f606505759a6154b9612de21ab9c9ade",
+      "size": 126,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker/evals/files/gamemaker-inspect-then-extract/code/note.txt"
+    },
+    {
+      "digest": "sha256:dc81c0ecf64c7425384a4c3bd415975c6c24af6e2b8b9ae31e3e22f50c16d6d7",
+      "size": 114,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker/evals/files/inspect-gamemaker-datawin/code/note.txt"
+    },
+    {
+      "digest": "sha256:fe17b4e19d9a745f24fc81d72bba41e0a16602839faa469a202d0741bcb189aa",
+      "size": 664,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:e3fac2618b363adc43de2957bb7dfcc10e99943b84268eb06e4afb41941416a8",
+      "size": 1913,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:31e2ed115d9d327dd5f10b71feb12e51144799fca818266a95c6a13d2e2f7581",
+      "size": 945,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d8de0f5e4a4643d8deb68af34cfc624d23d907be1fc5336199752caa65cabb19",
+      "size": 3919,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work GameMaker data.win files with fathom: the FORM chunk census (GEN8, STRG, chunk counts) and extraction of the AUDO chunk's embedded audio under a declared-size/span check, with a manifest. Covers 2 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `inspect_gamemaker_datawin`, `extract_gamemaker_audio`. Use when a GameMaker data.win must be censused (chunks, GEN8 names, STRG table, counts) or its embedded AUDO audio extracted with a manifest. Trigger keywords: inspect_gamemaker_datawin, extract_gamemaker_audio, GameMaker, data.win, FORM chunk, AUDO, GEN8, STRG.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-gamemaker/SKILL.md"
+}

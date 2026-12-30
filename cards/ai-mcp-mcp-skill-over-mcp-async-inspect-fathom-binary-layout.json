@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6e9dfb8657cfae82aa96ad0de131eea58a66dfc61913fb0707d4c5c6a7d9d073"
+  },
+  "files": [
+    {
+      "digest": "sha256:a91bc20cd21c30a1712a4f34fd0e3a38d76dc42d8fe65a598ceb5b408e36db2b",
+      "size": 5990,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:6e9dfb8657cfae82aa96ad0de131eea58a66dfc61913fb0707d4c5c6a7d9d073",
+      "size": 20137,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/SKILL.md"
+    },
+    {
+      "digest": "sha256:619eab3bff2f90af39bba9eac787d5e1b4aa8fb043863bf77cab6e6fd35f863e",
+      "size": 20064,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/evals/evals.json"
+    },
+    {
+      "digest": "sha256:26e92ee83d443eadda6c8483098cfac38ea141cdabc1e9cbb735c90a03e186f8",
+      "size": 85,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/evals/files/binary-gate-no-trigger/code/note.txt"
+    },
+    {
+      "digest": "sha256:ea18812e80da61876d3c05c5574d03203b800b497b59890f3a55dd4dbc462e9e",
+      "size": 118,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/evals/files/census-pe-exception-directory/code/note.txt"
+    },
+    {
+      "digest": "sha256:2ae59992836695f727bf44cc95e8f6d46f22c30a46b9df85052229860a7f4bea",
+      "size": 103,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/evals/files/convert-number/code/note.txt"
+    },
+    {
+      "digest": "sha256:2ec655c2d9cb4ed2ec93f76d757aa44d2cd55afde50509009edb59dc108f9863",
+      "size": 110,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/evals/files/inspect-binary-layout/code/note.txt"
+    },
+    {
+      "digest": "sha256:0f87e4bd4abc34362eb34b0e37e874497d6a562e303a80be654bab36588ef428",
+      "size": 109,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/evals/files/inspect-pe-resources/code/note.txt"
+    },
+    {
+      "digest": "sha256:a470d167525f5c6a29704ba50d5bc97c3b5d3df131179d25d6b0840ecfcf4e39",
+      "size": 108,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/evals/files/match-ambiguous/code/note.txt"
+    },
+    {
+      "digest": "sha256:44d7f8201aae15e40dad72d2b02d7bbe04bcccfe6194a82caceab9b2a32e2236",
+      "size": 118,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/evals/files/match-functions-across-builds/code/note.txt"
+    },
+    {
+      "digest": "sha256:9d73bcda3ebecb405ceee5c63a044ddeb316f8e20d5a9ae18002dfbac35a03d1",
+      "size": 114,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/evals/files/match-guess-certainty/code/note.txt"
+    },
+    {
+      "digest": "sha256:6bb901ff797d5e1560a5fd5465275e5e208ecc4b1bc46394a3fd01ac1aae2db3",
+      "size": 113,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/evals/files/pe-exception-mz-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:2ef50c97d3e4a7c8f5025fe38897531c126b2a5c60d04c223405f160c6d4ed50",
+      "size": 103,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/evals/files/pe-resources-mz-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:20b9800218131ca403f0db6a4a85a0069d4aec4411e96add77751e8ddc4cccc2",
+      "size": 841,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:cb881de8595cf866e3b103d55c71d543054ca27282c056c7a6c1cd2564dc7a07",
+      "size": 5291,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:4952cabf8c4c0febcc1fb2e6e5bcc4830642ef9b40aacedfaec0c3a56202908c",
+      "size": 1029,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:e5f801d031697e2d3992b5c5a71c649dc6666b65d142f591598b45862d930234",
+      "size": 4301,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Inspect native binaries with fathom's layout family: the PE exception-directory census with its divergence verdict, the PE resource census, direct container layout inspection, function matching across two builds, and the no-target number converter. Covers 5 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `census_pe_exception_directory`, `convert_number`, `inspect_binary_layout`, `inspect_pe_resources`, `match_functions_across_builds`. Use when a PE file's exception directory or resources must be censused, a binary's layout and mitigation candidates read, two builds' functions lined up, or an integer converted across bases and widths. Trigger keywords: census_pe_exception_directory, convert_number, inspect_binary_layout, inspect_pe_resources, match_functions_across_builds, PE resources, RUNTIME_FUNCTION, .pdata, cross-build matching.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-binary-layout/SKILL.md"
+}

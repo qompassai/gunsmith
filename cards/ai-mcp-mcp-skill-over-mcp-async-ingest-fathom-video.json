@@ -1,0 +1,121 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "ad4ccdd6643a4802bbe6460ba2627c83c75a1853d54545b1201faca06a8b98cf"
+  },
+  "files": [
+    {
+      "digest": "sha256:62b9416afd136a68fdddcd66ae5cc63f2ea744dce18bc844d3315819fe4c419b",
+      "size": 6799,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:ad4ccdd6643a4802bbe6460ba2627c83c75a1853d54545b1201faca06a8b98cf",
+      "size": 26366,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/SKILL.md"
+    },
+    {
+      "digest": "sha256:1b19f3debba42056bb5bb29931a2d205454dd72f190a66c5182bc70bfd810d50",
+      "size": 19115,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4804b28a834e2dfefce683a1e6d5fb0a9fd672e26af8537be32ea310cc412687",
+      "size": 99,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/evals/files/capture-cleared/code/note.txt"
+    },
+    {
+      "digest": "sha256:07fa1c1e1cf9869cead29b22afc83fb1c01ab66965e8bff03d06c62034e5140e",
+      "size": 47,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/evals/files/capture-excluded-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:8a8a07f94e924fbd71f6cff716a5adfc6e4b199750fd1217a78918727e9a65fc",
+      "size": 87,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/evals/files/delete-ambiguous-selector/code/note.txt"
+    },
+    {
+      "digest": "sha256:d0d6d30b1e26be9dbc7cc3d2edaab7ebac54c0d8bd2b09ea4f1c1bc4e1dc2881",
+      "size": 79,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/evals/files/delete-by-id-confirm/code/note.txt"
+    },
+    {
+      "digest": "sha256:0426bd2f234c0f0ff0f8ea79a35daa689dd5849eed8ae8c71adfed26e8e1195d",
+      "size": 62,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/evals/files/guide-not-ingest-read/code/note.txt"
+    },
+    {
+      "digest": "sha256:ef1730174883c18ebb1cbe3b3a0ff23b75c8baf4e0e26aae3c118265af7167e3",
+      "size": 134,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/evals/files/observe-seeded-capture/code/note.txt"
+    },
+    {
+      "digest": "sha256:d30e1cd1fd3aa0e1039ed6076115145c6e0a3a5a8da595e68bcab8362fc3b663",
+      "size": 101,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/evals/files/observe-tampered-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:a9a121b6b2c4de9f9a17ddde5f5d7964eed6c222b69514cdbf75a32b84d01596",
+      "size": 98,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/evals/files/read-summary-then-page/code/note.txt"
+    },
+    {
+      "digest": "sha256:bb7c5a7c075ef6a8f3410e6353de202ab6727f523198ce32cb0b9654a352ed9f",
+      "size": 110,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/evals/files/read-tampered-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:4cc2154e8a184a11ae0bdefe6613cc053104e51e48b0775f966fe98e79379786",
+      "size": 93,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/evals/files/youtube-contract-honesty/code/note.txt"
+    },
+    {
+      "digest": "sha256:bb6cde62455fda687d102addbac578f2b4b6cb9b4a6500487dd6590151902b3a",
+      "size": 51,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/evals/files/youtube-userinfo-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:dbb7a6a19b15884c866798ecd0c302da9631c041dccb9b0f67986caaba1d0fc5",
+      "size": 1569,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:639f3ded686c9a362095cf3401e77d091248ba51fecc1d9f9e686013de67f023",
+      "size": 5007,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:b8516be9ad1253d7baa79b384c46a1d1c3ef1713787158b8a6579bb3b5754a1d",
+      "size": 989,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:c97e152d9f5eb6faf99cd5cbf706eeeca4e1b9e397182d303d3c86bdc5ea788b",
+      "size": 4358,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run fathom's media-ingest family: ingest one YouTube video into the digest-bound ingest store, read retained ingests by summary, paged inventory, or frame payload, delete ingests as an operator act, and work the Danbooru leg \u2014 screen-gated capture into the danbooru-re quarantine, then hash-re-verified observation of a retained capture. Covers 5 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `capture_danbooru_media`, `delete_video_ingest`, `ingest_youtube_video`, `observe_captured_media`, `read_video_ingest`. Use when a YouTube video must be ingested or a retained ingest read, paged, or deleted, or a Danbooru post must be captured behind its screen gate into quarantine or a retained capture observed. Trigger keywords: ingest_youtube_video, read_video_ingest, delete_video_ingest, capture_danbooru_media, observe_captured_media, video ingest, ingest store, danbooru capture, screen gate, danbooru-re quarantine, media observation.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-ingest-fathom-video/SKILL.md"
+}

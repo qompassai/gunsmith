@@ -1,0 +1,121 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c7efca0593b2c2cf25074fd057a103c9ecbbe863bf29cb2f22d9f53505720e63"
+  },
+  "files": [
+    {
+      "digest": "sha256:3509c3664d9379d2d83d06ec3b7c3801c420b18c3f6ba2bc975d370c74a93110",
+      "size": 6196,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:c7efca0593b2c2cf25074fd057a103c9ecbbe863bf29cb2f22d9f53505720e63",
+      "size": 18099,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:735d80113ee64a5efc2938359de4ea74097693fe5215bdfff37127f9758b8a60",
+      "size": 21663,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:78051ae2b203360b77fdb8eeef09e238274417f14085ac89ef7aaaa89a80d561",
+      "size": 130,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/evals/files/decode-corrupt-identity/code/note.txt"
+    },
+    {
+      "digest": "sha256:970c000739a5c42b3eeba40ce65acb285a247b7425a9d62650aacf3611e7697e",
+      "size": 147,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/evals/files/decode-format-refusals/code/note.txt"
+    },
+    {
+      "digest": "sha256:54bdbd6613175bb889ab4b341aa9cd1546efe48b0fc6b946df795ed0ec0e5c08",
+      "size": 149,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/evals/files/decode-synthetic/code/note.txt"
+    },
+    {
+      "digest": "sha256:9bb981bfbd1592dc18f8d9533987760acc7809d5cf443051435877011340dc8c",
+      "size": 122,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/evals/files/inspect-argument-refusals/code/note.txt"
+    },
+    {
+      "digest": "sha256:b603af30f3904786362f9bbff15bc5f5b7fe9550bd57c80eaccd7d93e2761ddb",
+      "size": 88,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/evals/files/inspect-mini-assembly/code/note.txt"
+    },
+    {
+      "digest": "sha256:823ccffab021595cdfd146e7f2642a48fc7e2a09991851908e092a4b08d4ac76",
+      "size": 87,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/evals/files/inspect-native-pe/code/note.txt"
+    },
+    {
+      "digest": "sha256:06aba008ad2062beb26b4a42da01ebaab414fe8f6ca653b0ec11075e0e035477",
+      "size": 139,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/evals/files/typedef-completeness-check/code/note.txt"
+    },
+    {
+      "digest": "sha256:2266e951e66435b2ff895aa7051b504cebb26b35acb90a56e624d73b30b5ac21",
+      "size": 103,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/evals/files/typedef-count-mismatch/code/note.txt"
+    },
+    {
+      "digest": "sha256:a6408a001ed7f5af8e03f674f53dddf09ba7fd1a1fc02fd83b12b8822cb4800c",
+      "size": 129,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/evals/files/value-digest-version-delta/code/note.txt"
+    },
+    {
+      "digest": "sha256:563f4d786d7778285c13bc2af04f1592244ff305aa4e88083ea8b15ab679cf56",
+      "size": 96,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/evals/files/version-delta-from-file-size/code/note.txt"
+    },
+    {
+      "digest": "sha256:bc2c29ebafac2d587fa6e358579484815a6f271e334c614d51302ec7ab47643f",
+      "size": 3730,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/references/decompiler-verification.md"
+    },
+    {
+      "digest": "sha256:056513462211f03525f20e72d7bcf83baad536fa2ae40267436684d4b803c401",
+      "size": 1300,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:bafcce638f016ad2fa94c1385ede3b77cef95b85b99318d8bb05958ca27ea4f0",
+      "size": 2913,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:bc48041196b9dd85b05a0d969b2fd7bf5cf07207708a7803277ebc128dda5f52",
+      "size": 995,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:916d112b4535d45b7c437e1e84be7113afd02d568de9accf99872b92339e9781",
+      "size": 6282,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Inspect managed binaries with fathom's managed pack: decode the packed (MHY) IL2CPP metadata class into decoded.json + manifest.json with every structural identity checked before any output, and inventory stock .NET assemblies (identity, types, methods, P/Invoke, signature digests, #US strings) \u2014 including the honest managed:false finding for a native PE. Covers 2 fathom tools, each with a full section (call shape, worked example, verification, near-miss neighbours, failure modes). Use when a .NET assembly must be inventoried (what types, methods, P/Invokes, and user strings it declares), a PE must be classified managed vs native (with the NativeAOT screen), or a packed IL2CPP title's global/startup metadata must be decoded into image/assembly/method tables. Trigger keywords: decode_packed_il2cpp_metadata, inspect_managed_assembly, packed IL2CPP, MHY metadata, GameAssembly, global-metadata.dat, ECMA-335, TypeDef, MethodDef, ImplMap, NativeAOT screen, managed assembly inventory.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-managed-code/SKILL.md"
+}

@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f1c29b0c8db5619c85d5fdd6d829b3b509aa6de78bff1cd1ebd3e854f7d3758d"
+  },
+  "files": [
+    {
+      "digest": "sha256:757b40d5380e15e208e2d8344ca71dbce4d4617769cec0740f814d1f168f03b6",
+      "size": 5738,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:f1c29b0c8db5619c85d5fdd6d829b3b509aa6de78bff1cd1ebd3e854f7d3758d",
+      "size": 30314,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/SKILL.md"
+    },
+    {
+      "digest": "sha256:37ddb8dca342c1782260b90fa9f01e3ae8f8dc90cb69615fe1cd211fdfa9fb0c",
+      "size": 19247,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/evals/evals.json"
+    },
+    {
+      "digest": "sha256:dce055bfdba851ae7627fd649f73940e6329e06c62744739488fdc2125cbdbba",
+      "size": 61,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/evals/files/census-no-trigger/code/note.txt"
+    },
+    {
+      "digest": "sha256:8783398f9630bac4d6a99c4417bbb2841ee4aca780c6f0374811a01873e36b6d",
+      "size": 72,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/evals/files/cooked-spec-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:dd672c037ef714a01d5f47e24b3d4329771e976033d9f78f3b0c0dddb7d2633b",
+      "size": 75,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/evals/files/cooked-values-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:5547d33b9570b19365220e1a638eb53e9a48d014cbceca883a253c51ae28f4a7",
+      "size": 87,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/evals/files/hash-gate-branch/code/note.txt"
+    },
+    {
+      "digest": "sha256:9decffbd2c5e98359e5c46b58e0f81a6492c046328c95180ef3fef62b4043330",
+      "size": 97,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/evals/files/iostore-chunks-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:3a39ef1872b03fd59d50bd3b20379ab7c07f42b41c18ed8a070e526368c2442a",
+      "size": 57,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/evals/files/key-bytes-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:b20e06fe3264dabe7bd34722422678cff4360634d907bba929342e7da2d5a28f",
+      "size": 110,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/evals/files/key-scan-primary/code/note.txt"
+    },
+    {
+      "digest": "sha256:8f5fba0a867119788817dbcc8821912ac55f158c00fadaa1df7983c374f987af",
+      "size": 74,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/evals/files/oodle-unavailable-branch/code/note.txt"
+    },
+    {
+      "digest": "sha256:e103516dfeea003abdf1aa52b715a337be810801101dd9ff2f010762eedd69d5",
+      "size": 83,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/evals/files/output-outside-roots/code/note.txt"
+    },
+    {
+      "digest": "sha256:2a44dbb9b79a83831fde09dc6d9b4af572b8301e1a620efafac97a2d338e5710",
+      "size": 60,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/evals/files/pak-extract-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:c5cef196746177ff7c35652629a2a74363521c5cf42cc526c093d23e77d04eeb",
+      "size": 1624,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:29ad0ef52b78091e0d21aa2b8437f751f49465efca9e3c12c6cdcdc151da58b5",
+      "size": 8902,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:a8295a47832e90a86783cb20da0f337e04a2c1034da683e55682298b8e5e2ec7",
+      "size": 1029,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:2054df2291f52857499f42a814686be0c7c6ab828e590f7f79bc28ee27706319",
+      "size": 4540,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Extract Unreal Engine assets with fathom's write-side Unreal tools: BLAKE3-verified IoStore chunk payloads, the deterministic cooked-values document, frozen torogao-motion-clip/2 spec conversions, SHA-1-verified pak payloads, and the AES-256 key-candidate hunt that reports fingerprints and only pak-verified keys. Covers 5 fathom tools, each with a full section (call shape, worked example, verification, near-miss neighbours, failure modes). Use when assets must come out of an Unreal title \u2014 chunk payloads from an IoStore container, cooked values as one JSON document, cooked assets converted to frozen spec documents, verified payloads from a pak \u2014 or AES-256 key candidates must be hunted in a binary and verified against a pak. Trigger keywords: convert_unreal_cooked_spec, extract_iostore_chunks, extract_unreal_cooked_values, extract_unreal_pak, scan_key_candidates, IoStore chunks, cooked values, cooked spec, pak extraction, AES key candidates, key hunt.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-unreal-assets/SKILL.md"
+}

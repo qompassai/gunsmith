@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b923527aefc3a0bd7080c22fb35ac8af4ab20724f7fb7207afdb566878002b9a"
+  },
+  "files": [
+    {
+      "digest": "sha256:645d7bd11b2c4875e2a8b884ca3ba58436e8494aae21b71f26403f6044e08f4a",
+      "size": 5357,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:b923527aefc3a0bd7080c22fb35ac8af4ab20724f7fb7207afdb566878002b9a",
+      "size": 18183,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/SKILL.md"
+    },
+    {
+      "digest": "sha256:dcb1aae6b12e3f3d9e0fda8093786d1b81d9152c49bbc074e889578e92bdbbe5",
+      "size": 17877,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8f202585d03308b59af2c6242252200defd25d02abb0ea5e74c543cf6fc114d2",
+      "size": 55,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/evals/files/evm-both-inputs/code/note.txt"
+    },
+    {
+      "digest": "sha256:ba0b71f7a9898c71479c8de06b60aef94732ccff45240c319e2c8a8d3e0109e7",
+      "size": 119,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/evals/files/evm-dispatcher/code/bytecode.txt"
+    },
+    {
+      "digest": "sha256:28bd911fe2e21c7d2b507fdc65d01ea51a28977e9c78b4016caf1bf1f028bf50",
+      "size": 78,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/evals/files/evm-no-selectors/code/note.txt"
+    },
+    {
+      "digest": "sha256:fbc243d22bcc23da1b1cb8d38afd27e21a0c548cea3f250c0d42ba942094c58b",
+      "size": 86,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/evals/files/extract-outside-roots/code/image.bin"
+    },
+    {
+      "digest": "sha256:885e99b3d886b3e3603e91ab5dc64a6ad1420da40bce2d8037023d84896f48f9",
+      "size": 95,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/evals/files/extract-zip-region/code/image.bin"
+    },
+    {
+      "digest": "sha256:4e0ef3da39e3c0be4a309c602f106fe7b4c47d5d1466590d91476d241a382716",
+      "size": 44,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/evals/files/gguf-no-trigger/code/note.txt"
+    },
+    {
+      "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/evals/files/inspect-empty-image/code/empty.bin"
+    },
+    {
+      "digest": "sha256:885e99b3d886b3e3603e91ab5dc64a6ad1420da40bce2d8037023d84896f48f9",
+      "size": 95,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/evals/files/inspect-zip-image/code/image.bin"
+    },
+    {
+      "digest": "sha256:7da96ad653d7ff241694a41afcdf74910665b59d35edc5772db4f834b1320b76",
+      "size": 43,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/evals/files/list-no-regions/code/notes.txt"
+    },
+    {
+      "digest": "sha256:885e99b3d886b3e3603e91ab5dc64a6ad1420da40bce2d8037023d84896f48f9",
+      "size": 95,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/evals/files/list-zip-region/code/image.bin"
+    },
+    {
+      "digest": "sha256:7914d4d3c846776bd69beeac845cd5188b6c279f2ada32a173d3c4f0e1f8dd3c",
+      "size": 1560,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:5b86f651c88b4f94c9d5489684da8941be7dc972ea5ea083c649e4c0bf279a67",
+      "size": 3228,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:71147a790a82bea4eb2cfdd8a371ca262eed8d74fe6bce45ea31ddda5ed4b6fc",
+      "size": 987,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:0cfe24714145e715cd4fa3ca16d50d6dd85c1137e66c454ed1418b45e216d845",
+      "size": 4108,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Inspect firmware images and EVM bytecode with fathom: whole-image format/signature/entropy inspection, the header-validated region map, extraction of validated regions with a sha256 manifest, and offline EVM dispatcher/selector inference. Covers 4 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `extract_firmware_regions`, `inspect_evm_bytecode`, `inspect_firmware`, `list_firmware_regions`. Use when a firmware image must be inspected or its regions mapped or extracted, or a blob of EVM bytecode (inline hex or a file) must be scanned for its dispatcher and inferred function selectors. Trigger keywords: extract_firmware_regions, inspect_evm_bytecode, inspect_firmware, list_firmware_regions, firmware regions, entropy profile, EVM bytecode, function selectors, PUSH4 dispatcher.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-firmware/SKILL.md"
+}

@@ -1,0 +1,106 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "04acd62c94955a0b078acf5d695061d99a558fcd5146419bca8c1b527c78f97d"
+  },
+  "files": [
+    {
+      "digest": "sha256:f221f078e2b32f8c9baf39a25ea506ab28fc0e80780033ab8535f9df82b2e6e9",
+      "size": 6572,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:04acd62c94955a0b078acf5d695061d99a558fcd5146419bca8c1b527c78f97d",
+      "size": 20983,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/SKILL.md"
+    },
+    {
+      "digest": "sha256:efd48bedb533bff5b6d2090576f1fe1c42cc419c666b59915a3c17d186004ed2",
+      "size": 15064,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/evals/evals.json"
+    },
+    {
+      "digest": "sha256:da9dd21e3bd086e5e3453f8c740ac0449f4fd1312be65f3a75a2e0d99bb9b725",
+      "size": 95,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/evals/files/archive-route-zip/code/note.txt"
+    },
+    {
+      "digest": "sha256:dbfdceb07c10a633dabbd20cfa19ae203916a6b16aef356764322cadfba04901",
+      "size": 62,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/evals/files/force-compressed-rar/code/note.txt"
+    },
+    {
+      "digest": "sha256:3631502aef4d309c5360b29c173427e7ff844b52c519ad94d474ce9349b95a62",
+      "size": 78,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/evals/files/rar-extract-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:3631502aef4d309c5360b29c173427e7ff844b52c519ad94d474ce9349b95a62",
+      "size": 78,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/evals/files/rar-inspect-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:8212def65f4277687f4f1c4cf4d77a9e3844ba3b3815acd25b6043e12652066f",
+      "size": 67,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/evals/files/rar-traversal-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:48d11323d4d8ef30bf7f35d21c46e150dcf24ab9b97de286c089280e01a467b2",
+      "size": 54,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/evals/files/sevenz-partial-refusal/code/note.txt"
+    },
+    {
+      "digest": "sha256:466c44395518b4a4ba2bb5cbfec93c0a645c3ab28afb55ba3ff4a5709a4a4091",
+      "size": 56,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/evals/files/zip-extract-no-trigger/code/note.txt"
+    },
+    {
+      "digest": "sha256:853487e4c20bc3a5d83fa1ba166e4d248952a4931df83d78af863fa6d4d89a59",
+      "size": 77,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/evals/files/zip-inspect/code/note.txt"
+    },
+    {
+      "digest": "sha256:689a4153942b01e878eb801e039cd484276596761fc4f8b11e541119baee2a3a",
+      "size": 1144,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:dd2bf2b8f604a14c4aad911da45641be0f28473ce6b394c41fc45815cad2ae73",
+      "size": 4457,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:1bc4073647a6728f72ac9f2da24e41cd1719cd1364a1aaa8b032082d559ede00",
+      "size": 1017,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:e66601e645ff1bb19ff75f4de9b45cac241b210d370f853312e126123554ee85",
+      "size": 4375,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Inspect and extract plain archives with fathom's archive family: the signature-routed container census (ZIP in full, RAR in full, 7z refused by name), the ZIP central-directory census, the RAR4/RAR5 header walk, and RAR stored-entry extraction with per-entry codec/encryption refusals. The inspect/RAR sibling of the extraction family's extract_zip_archive. Covers 4 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `extract_rar_archive`, `inspect_archive_container`, `inspect_rar_archive`, `inspect_zip_archive`. Use when an archive's format or contents must be established by signature before anything is extracted, a ZIP or RAR archive must be censused entry by entry, or a RAR archive's stored entries must be extracted with every other entry dispositioned by name. Trigger keywords: extract_rar_archive, inspect_archive_container, inspect_rar_archive, inspect_zip_archive, archive census, ZIP census, RAR census, rar_codec_unsupported, ZIP64, SFX.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-archives/SKILL.md"
+}

@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "607f0abacc59f5cecc4c63d54beaecd0a34b8eeec04995942cce1b31e607f229"
+  },
+  "files": [
+    {
+      "digest": "sha256:607f0abacc59f5cecc4c63d54beaecd0a34b8eeec04995942cce1b31e607f229",
+      "size": 8426,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-fit-character-reference/SKILL.md"
+    },
+    {
+      "digest": "sha256:89c50d48da4675b676cb4e1d60a28c13e0cbc4c238586f43d467bd12728ee9b7",
+      "size": 14349,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-fit-character-reference/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b650b896243e3edb34e44f018e0428db96b9fed0eb1214cc5f48697c13e20069",
+      "size": 479,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-fit-character-reference/references/provenance.md"
+    },
+    {
+      "digest": "sha256:7be59859a9f3dbe4304f1b56d6dc20b95b557a9e4e1d74ca5540738420efa120",
+      "size": 1500,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-fit-character-reference/references/tools-and-gates.md"
+    },
+    {
+      "digest": "sha256:987078da31f40f1ab483410ed560609e5268f7259efd9b9d6c9b9c39713779ad",
+      "size": 323,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-fit-character-reference/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:9b8a2ddfa2bb6c889c3fe3f589733b6a58ef9d9129636d64d97cad28ddfd7488",
+      "size": 1814,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-fit-character-reference/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Fit a character built by lumen's parametric factory to a reference mesh or drawing set with the lumen-fit reference-gap instrument: forward and reverse nearest-sample gap statistics (mean, RMS, p95, max, in millimetres), the density caveat carried in the result type, section readings, and held-out views the fitting was not tuned against. Use before claiming a factory character matches its reference, when a fit verdict needs numbers instead of an impression, or when a gap report must be reconciled against known census readings. Trigger keywords: lumen-fit refgap, reference fit, GapReport, density caveat, forward reverse gap, held-out view, fit measurement, angle weights, priority normalised, strictness instruction.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-fit-character-reference"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-fit-character-reference/SKILL.md"
+}

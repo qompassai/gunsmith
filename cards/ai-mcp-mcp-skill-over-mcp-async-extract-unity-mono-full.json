@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "77847fbb27db4b7d9b712eef36680d3b85e611860ca2c303713f78e938493139"
+  },
+  "files": [
+    {
+      "digest": "sha256:b29c8c3cb41d4178b10013cd654518f1b0adda1c6dcb5295e84415032dcd9680",
+      "size": 6460,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-unity-mono-full/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:77847fbb27db4b7d9b712eef36680d3b85e611860ca2c303713f78e938493139",
+      "size": 8725,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-unity-mono-full/SKILL.md"
+    },
+    {
+      "digest": "sha256:9d42e32deb5c9d12f01e407101633683783ddfb87b210e54844a14d2324508e2",
+      "size": 11690,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-unity-mono-full/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d582a09e61ac5ad7536ebb0a670b54e9b55a9d131d4e6990572cb4f34df86c0f",
+      "size": 2759,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-unity-mono-full/references/extract_monobehaviours_perfile.py"
+    },
+    {
+      "digest": "sha256:248b347746ac93fac4f92fa08470c178af8fd987a529f2d14668ff12c356e19e",
+      "size": 4457,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-unity-mono-full/references/extract_textures_anim_video.py"
+    },
+    {
+      "digest": "sha256:0984f3446c7c2af3a72e212d2469493e20997c0b1e28c744c68a032f22024698",
+      "size": 6027,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-unity-mono-full/references/gen_rust_tables.py"
+    },
+    {
+      "digest": "sha256:966101100ca5295044a7700fe81f89775bf7d15ac314d5bda55a9437e8c10189",
+      "size": 2351,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-unity-mono-full/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Full extraction of a Unity Mono (non-IL2CPP) title beyond the census \u2014 textures/sprites to PNG, AnimationClips to JSON, VideoClips to bytes, every MonoBehaviour typetree via assembly-fed TypeTreeGenerator, ILSpy full decompile, and measured JSON data tables generated into a Rust tables module for the clean-room build. Use when a Unity Mono game's census counts exist but payloads (textures, animation, story/ScriptableObject data) are census-only or NOT-EXTRACTED.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-extract-unity-mono-full"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-unity-mono-full/SKILL.md"
+}

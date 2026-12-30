@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-29",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "27d6e0ef565aa90be49e8e86c4e57b91c5e97f5f4f4c884b230a1fbbb50eac6b"
+  },
+  "files": [
+    {
+      "digest": "sha256:60e74861028bb833b37b74dea42805a440b7eb9538d7e3bfb1aa6eaec6971c9c",
+      "size": 6093,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:27d6e0ef565aa90be49e8e86c4e57b91c5e97f5f4f4c884b230a1fbbb50eac6b",
+      "size": 24567,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/SKILL.md"
+    },
+    {
+      "digest": "sha256:b7137b14421b94f856f0c130396c1e5016e6a39f983bfc43765acbe1d6e31dbc",
+      "size": 20492,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/evals/evals.json"
+    },
+    {
+      "digest": "sha256:19c52437b5278f7d632ba915284dff54822839c86f0b5424c931dca8220f2cd9",
+      "size": 107,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/evals/files/census-glb-rigpack/code/note.txt"
+    },
+    {
+      "digest": "sha256:cfe8d805c82241c17c32d3aac501fb8cd065b03deb8ba601518db5739fcd41df",
+      "size": 109,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/evals/files/census-gltf-geometry/code/note.txt"
+    },
+    {
+      "digest": "sha256:174e49f8e78fc62e0b2d040790cf9150f64c6b48ca8b399267e0bb7100147ed9",
+      "size": 99,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/evals/files/census-vrm/code/note.txt"
+    },
+    {
+      "digest": "sha256:6646b6cd34706721553b7c349548fdbb767171f05765633198c0490c197ea069",
+      "size": 94,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/evals/files/fbx-magic-contract/code/note.txt"
+    },
+    {
+      "digest": "sha256:1017b733324d9073b55c9d0817e4d565d70ec29fdf5e039fac0ff0c7c2ae0066",
+      "size": 103,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/evals/files/geometry-external-buffer/code/note.txt"
+    },
+    {
+      "digest": "sha256:d05985109268f032f79d21614fc31e9b730c7728ae3b14fff79a7982c262249f",
+      "size": 107,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/evals/files/inspect-fbx-binary/code/note.txt"
+    },
+    {
+      "digest": "sha256:b5a09ea2e5419d6b808f9eadcd95cbb5f3f515eb211da55c79dd125331e9a5cc",
+      "size": 107,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/evals/files/inspect-gltf-model/code/note.txt"
+    },
+    {
+      "digest": "sha256:9c8adfcb7085b70bb226a15631a5847b7a93626740243435d754b0619d9c8f97",
+      "size": 102,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/evals/files/rigpack-file-target/code/note.txt"
+    },
+    {
+      "digest": "sha256:0120a22f86c91115aa8b47e7938b484d0a9db0018ad7a4df4969b720171dc62a",
+      "size": 108,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/evals/files/verify-vrm-humanoid/code/note.txt"
+    },
+    {
+      "digest": "sha256:4c2f0cf98092069e7ac2b2cea7a367dc8e2fba06ab23380d68fc18d85f1af824",
+      "size": 106,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/evals/files/vrm-licence-default/code/note.txt"
+    },
+    {
+      "digest": "sha256:27d3a676dbdd7dcfc6a9aaf8add2ac1eebf9faef110f5f773831a797a4496b5f",
+      "size": 709,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:f9794efe93debe72e5fd4cdd2f8f92bacb1a2227e54cbc6c41f03ac6e4627b61",
+      "size": 7571,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/references/live-schema.md"
+    },
+    {
+      "digest": "sha256:e610a6fd0414535ab50fa544531fb4a88fdc45fd4456b5b515f2791270e75035",
+      "size": 1017,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8eec12e7fab6cd6b1a52f74e30a6f13f5c7f10280582841ea4acf982383cb3a8",
+      "size": 5520,
+      "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Inspect 3D models with fathom's mesh family: the pack-level GLB rig census, the measured glTF geometry census, the glTF model census, the VRM census and humanoid verification, and the native FBX binary census. Covers 6 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `census_glb_rigpack`, `census_gltf_geometry`, `census_vrm`, `inspect_fbx_binary`, `inspect_gltf_model`, `verify_vrm_humanoid`. Use when a glTF, GLB, VRM, or FBX binary model must be inspected \u2014 its structure, its measured geometry, a directory's rig population, a VRM's expressions/springs/meta, or a humanoid mapping's correctness. Trigger keywords: census_glb_rigpack, census_gltf_geometry, census_vrm, inspect_fbx_binary, inspect_gltf_model, verify_vrm_humanoid, glTF, GLB, VRM, humanoid, FBX binary, manifold.",
+    "name": "ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes"
+  },
+  "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-inspect-fathom-meshes/SKILL.md"
+}

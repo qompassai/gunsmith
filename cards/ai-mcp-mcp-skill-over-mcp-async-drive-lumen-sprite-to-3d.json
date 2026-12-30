@@ -1,0 +1,121 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "fe21b78032f53a8f2061073dcd9021e7f8a1bb5c3979f3f9337a76b02908c8b8"
+ },
+ "files": [
+  {
+   "digest": "sha256:c0948fcc997c50d71ebdd3f96baf39098b1bcd95852f2fe157701c48d866ed99",
+   "size": 5487,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:fe21b78032f53a8f2061073dcd9021e7f8a1bb5c3979f3f9337a76b02908c8b8",
+   "size": 26039,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/SKILL.md"
+  },
+  {
+   "digest": "sha256:2d238f80912d7368b2415176fb7682ce60ab0e9cda30abf27a90869bb304c7c1",
+   "size": 23432,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/evals/evals.json"
+  },
+  {
+   "digest": "sha256:171d8066da87432d78de7ce8cb3f5cc21475b4cb1888c7b83b35f04a63bd3b72",
+   "size": 172,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/evals/files/build-from-foundry-spec/NOTICE.md"
+  },
+  {
+   "digest": "sha256:73b960f552e59e5f3b2b0591a37658c6de7451f75e00977a694bfe80c7ad8650",
+   "size": 150,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/evals/files/build-from-foundry-spec/spec.json"
+  },
+  {
+   "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+   "size": 916,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/flake.lock"
+  },
+  {
+   "digest": "sha256:084c219c25a7d5299639608f6b21c591ffd07291382ba67ae37d050efb4491f4",
+   "size": 1071,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/flake.nix"
+  },
+  {
+   "digest": "sha256:f73b03a68996692ec797765eef1412f64d937598e4e4ab830c9f05629cfa98b0",
+   "size": 4354,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/references/ANATOMY-CONTRACT.md"
+  },
+  {
+   "digest": "sha256:126f87929537870d48b421ad3c79571df1aa54c77b5c8daace098242cbd7f94e",
+   "size": 4172,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/references/SHAPEKEY-REVIEW.md"
+  },
+  {
+   "digest": "sha256:e3670d632e418f6f69f54514a09f27204ae6ee32a2ff2a476dd5d52c3b11656d",
+   "size": 4237,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/references/anatomy-contract.json"
+  },
+  {
+   "digest": "sha256:035e881219d9501f0aa39cba95897431351703559cd848e8cfc9f46db164d760",
+   "size": 3003,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/references/anatomy-contract.schema.json"
+  },
+  {
+   "digest": "sha256:1176ca101cae01a121960f9c20762c34079f9b93e31fe7044554bdd39d6ea8ec",
+   "size": 909,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/references/backlog.md"
+  },
+  {
+   "digest": "sha256:520ccb00c1a61abf29891b72e6ecf4b55f99f9126960bdd6fedaaadf27186506",
+   "size": 3354,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/references/live-state-20261219.md"
+  },
+  {
+   "digest": "sha256:c31b2d46fcb312d890b2163a2dbe613d77bcf62bf21e3d09ea5d097beaf87c88",
+   "size": 2289,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:7ab06f242f59b0dde9be4b6eee9f6508947df2c373143f8e66122ac01579e31f",
+   "size": 18822,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/scripts/shapekey_review.py"
+  },
+  {
+   "digest": "sha256:80751082e99850c85fd6c4e86ab21b0b8b504407088cc33feeb3dd68fbf8d04a",
+   "size": 10850,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/scripts/validate_anatomy_contract.py"
+  },
+  {
+   "digest": "sha256:845ade76edad61f9efe1263ef0d20614119974f01acd5bc1b5574669c7bcd794",
+   "size": 3421,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/skill-card.md"
+  },
+  {
+   "digest": "sha256:173bf9c9d6b71002a8a6deca6194c5835f3f9592d18b0e04f235b769461c56ae",
+   "size": 799,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/skill.yaml"
+  }
+ ],
+ "frontmatter": {
+  "description": "Drive lumen's parametric 2D-sprite-to-3D character factory, the production route: identity lock against the keeper-governed foundry spec, build_character.py (D-654 builder) authoring skeleton, weights and the Fac_ panel from the spec, panel completion by panel algebra, R-6 springs derive+probe, and the A10.1/A10.2 gates, exporting glTF/GLB-first. Trigger when the Owner asks to build a character from a foundry spec, run the parametric factory or fleet rig builds, complete a Fac_ panel, derive springs, or export a built character to an engine.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-sprite-to-3d/SKILL.md"
+}

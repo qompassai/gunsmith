@@ -1,0 +1,91 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "17108c5a4895d962f43f91485e6d7bdc4d1b8b3dde9565d467fd9b4c58ad3208"
+ },
+ "files": [
+  {
+   "digest": "sha256:a59f9d0efdd1b6cd287d2b551849644fa0413e76dc1d30978d6ba83fe7824856",
+   "size": 9724,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-structures/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:17108c5a4895d962f43f91485e6d7bdc4d1b8b3dde9565d467fd9b4c58ad3208",
+   "size": 8294,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-structures/SKILL.md"
+  },
+  {
+   "digest": "sha256:08aa5cdf98fe45671fd135e2eca7ea571cd6918d5935d8acfd11602263beb400",
+   "size": 15882,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-structures/evals/evals.json"
+  },
+  {
+   "digest": "sha256:0951cc4edd2b58b78991be75dbded75b8d37653228459276dc691d61aea905a1",
+   "size": 104,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-structures/evals/files/caller-hint-outranks-heuristics/hints.json"
+  },
+  {
+   "digest": "sha256:d56b0569f41322a97ec4f6f0ea81671bf3bf3b295b78ed5d2c544461e77ae47d",
+   "size": 64,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-structures/evals/files/caller-hint-outranks-heuristics/instance.bin"
+  },
+  {
+   "digest": "sha256:d56b0569f41322a97ec4f6f0ea81671bf3bf3b295b78ed5d2c544461e77ae47d",
+   "size": 64,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-structures/evals/files/multi-instance-compare-isolates-state/instance-a.bin"
+  },
+  {
+   "digest": "sha256:4cf71151d576ca8ff3170fe1d11309762210673f500364ef9a7b452354cfe012",
+   "size": 64,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-structures/evals/files/multi-instance-compare-isolates-state/instance-b.bin"
+  },
+  {
+   "digest": "sha256:8d930731ec71a2fcc2ff77c7906d86d7ffff7f1bc647fd8778678accd1d5a997",
+   "size": 64,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-structures/evals/files/multi-instance-compare-isolates-state/instance-c.bin"
+  },
+  {
+   "digest": "sha256:048c545796e1a4b550ab1d87ddd0214bd4706fe9d2f96603a9fe412651a5563a",
+   "size": 190,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-structures/evals/files/single-instance-layout-recovery/NOTICE.md"
+  },
+  {
+   "digest": "sha256:d56b0569f41322a97ec4f6f0ea81671bf3bf3b295b78ed5d2c544461e77ae47d",
+   "size": 64,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-structures/evals/files/single-instance-layout-recovery/instance.bin"
+  },
+  {
+   "digest": "sha256:35cb17d20fb2bfc1c9f426ce816fa6a93d10b7b9b32cfdf70fd2d44c7212e46e",
+   "size": 861,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-structures/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:6b2a456e847a2728ce52da80a4754b02ddd805ed012d4068c7a315e8584687a5",
+   "size": 4721,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-structures/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Recover the field layout of a structure in a running target with fathom's dissect family (dissect_structure / dissect_compare) over seat-session handles, and carry named structure definitions in the typed structures section of the fathom-session-table/1 artefact (session_table tool): type probing over instance buffers, cross-instance comparison that isolates the fields that vary, caller hints that outrank the heuristics, and content-derived structure ids. Use when a lane knows where a structure lives but not what its fields are \u2014 the step between finding a value (memscan) and naming the whole record around it, or before the patch lane (L6) writes through a layout. Trigger keywords: dissect_structure, dissect_compare, dissect, structure layout, field recovery, fathom_dissect.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-structures"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-dissect-fathom-structures/SKILL.md"
+}

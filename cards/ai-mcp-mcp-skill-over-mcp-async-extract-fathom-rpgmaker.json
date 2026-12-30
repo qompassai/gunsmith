@@ -1,0 +1,116 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "8a59e1d0a2c6aaa7c4a8f4edf6f80f0c2c6d8a7ea438da45b3d8a9e8d3f164b4"
+ },
+ "files": [
+  {
+   "digest": "sha256:f03a96efdcee18f686968e1e3105827edb4de8fe53a8fb6b7857c42abd5c1f87",
+   "size": 7210,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:8a59e1d0a2c6aaa7c4a8f4edf6f80f0c2c6d8a7ea438da45b3d8a9e8d3f164b4",
+   "size": 27155,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/SKILL.md"
+  },
+  {
+   "digest": "sha256:35fe689688477b649d6af4f127c11bbb51fda664897607263cdc4aa2d976fbaf",
+   "size": 19162,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/evals/evals.json"
+  },
+  {
+   "digest": "sha256:0b2620808bb40b8f94403929c72adabfe8220bf76ef6eb59d08918afe4e2a9b8",
+   "size": 72,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/evals/files/compressed-to-graphs-routing/code/title/note.txt"
+  },
+  {
+   "digest": "sha256:cf67d49ac5d1b24b59b6654011fa53c248fac7c2ac26c164c2052595aa3e1ae7",
+   "size": 62,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/evals/files/dialogue-no-trigger/code/title/note.txt"
+  },
+  {
+   "digest": "sha256:a3c7b523fff07eadeaca12f245fa13a84956f7c21231fff67ffe4dac3580f7e3",
+   "size": 60,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/evals/files/extract-before-inspect/code/note.txt"
+  },
+  {
+   "digest": "sha256:2f2a0624143576eebd5dcbcc6dd3b27277bfce3f0692318000e2119b8a56b07d",
+   "size": 71,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/evals/files/key-and-failed-payload-refusal/code/title/note.txt"
+  },
+  {
+   "digest": "sha256:5569c7995982c374639ee06d8f2c20c01de6118980a9b1e255b7804cad193892",
+   "size": 96,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/evals/files/mv-audio-extract/code/title/note.txt"
+  },
+  {
+   "digest": "sha256:39377569af2389f32a3b2067eb497d4f6db301968e8b29f3d228b90c2bead751",
+   "size": 82,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/evals/files/mv-data-contract/code/title/note.txt"
+  },
+  {
+   "digest": "sha256:309ef16c9bb14032c057260e6e02203116de220ac7239e30f4b87c9d57769707",
+   "size": 92,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/evals/files/mv-event-graphs/code/title/note.txt"
+  },
+  {
+   "digest": "sha256:26a94adbaa9a00c55202948bbf031831ed77396482036e13f90729ac20566ca3",
+   "size": 96,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/evals/files/mv-images-extract/code/title/note.txt"
+  },
+  {
+   "digest": "sha256:7947fbb19e2a4ed7832e62c1ab95240ba89f8659d228b2eb55d343842550b06e",
+   "size": 75,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/evals/files/rgss-extract-contract/code/note.txt"
+  },
+  {
+   "digest": "sha256:7947fbb19e2a4ed7832e62c1ab95240ba89f8659d228b2eb55d343842550b06e",
+   "size": 75,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/evals/files/rgss-inspect-contract/code/note.txt"
+  },
+  {
+   "digest": "sha256:2f3d12f59ad2d36b4a8d3f3f56a9f6df5dd351cecfe627fc1dcf5a35a2506af1",
+   "size": 999,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/references/ground-truth.md"
+  },
+  {
+   "digest": "sha256:d749b28bb3a457cbc4d92b8a957b8ed7848a2313788a67b0dcc3134e9f86d7ab",
+   "size": 6187,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/references/live-schema.md"
+  },
+  {
+   "digest": "sha256:8bc62c9f22d0ac54fe0ec15e90fcdf51149d801d96e52a2561e4e3fe6c0403cf",
+   "size": 1063,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:ce2f7a171daa50da4e97aee3eb4bc2b871d909a6094f41e0a4eaab1da913889d",
+   "size": 4532,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Extract RPG Maker material with fathom's RPG Maker family: the RGSS archive census and extraction (RGSSAD v1/v3), MV/MZ encrypted audio and image decryption with per-file verification, the SRD compressed-data restoration to plain JSON, and the event-command parse into torogao-scene/1 event graphs. Covers 6 fathom tools, each with a full section (call shape, worked example, verification, near-miss neighbours, failure modes). Use when an RGSS archive must be censused or extracted, an MV/MZ title's encrypted audio or images decrypted, a compressed-only MV/MZ database restored to plain JSON, or MV/MZ event programs parsed into scene-spec event graphs. Trigger keywords: extract_rgss_archive, inspect_rgss_archive, extract_rpgmaker_mv_audio, extract_rpgmaker_mv_data, extract_rpgmaker_mv_event_graphs, extract_rpgmaker_mv_images, RGSSAD, rpgmvo, rpgmvp, SRD Data Compressor, event graphs, torogao-scene.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-rpgmaker/SKILL.md"
+}

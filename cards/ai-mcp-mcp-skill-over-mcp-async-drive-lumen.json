@@ -1,0 +1,76 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "54f8363ea0d8d79800e3a2a0b080b8ad3aec5e9fa6957d8cf8232e1a0d6bcf55"
+ },
+ "files": [
+  {
+   "digest": "sha256:67d16d04566366ed5826fb4175d8f1b3fd88c364f73b347fd6f7873cb4ee09cf",
+   "size": 5600,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:54f8363ea0d8d79800e3a2a0b080b8ad3aec5e9fa6957d8cf8232e1a0d6bcf55",
+   "size": 5448,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen/SKILL.md"
+  },
+  {
+   "digest": "sha256:47785c67ee29d0350466ec8bfdbf331a3fea65a074c473a1eea1a2abc639d0fb",
+   "size": 13236,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen/evals/evals.json"
+  },
+  {
+   "digest": "sha256:13a0d521c4e519afeb883f040d477b19e8d2d3afa4eaba483a7501abb558f3b7",
+   "size": 106,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen/evals/files/cite-live-version-of-record/NOTICE.md"
+  },
+  {
+   "digest": "sha256:4ea3ada07de9cf4b9880c923583bebac4fefcf83d082647b1176c8ab5d66883d",
+   "size": 135,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen/evals/files/cite-live-version-of-record/version-claims.md"
+  },
+  {
+   "digest": "sha256:d10a289de55747e3bc93a1c71f19beffaf6af3de03d73e56de6bf9d9d58c6806",
+   "size": 135,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen/evals/files/config-of-record/NOTICE.md"
+  },
+  {
+   "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+   "size": 593,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen/flake.lock"
+  },
+  {
+   "digest": "sha256:38f51eb9f8dba019a54a866e7de93cec3892ba84a535cc94c56ad077f0ef4cd1",
+   "size": 1369,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen/flake.nix"
+  },
+  {
+   "digest": "sha256:67a455cda003277d7c9bbdbecabccdd9890d2654dc846439c6840ddca11a29e2",
+   "size": 1969,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen/references/touch-map.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Drive lumen, the estate's game engine and torogao's sibling, from its /opt install: the lumen MCP face, lumen-factory, the GeoFunc geometry host (geofunc_probe, registry at /opt/lumen/specs/geofunc), and the host-state caveat that blocks serve smoke on primo. Use when a lane needs lumen's installed surface, its version of record, or the GeoFunc durable home. Trigger keywords: lumen, lumen-factory, geofunc_probe, lumen-policy, /opt/lumen.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-drive-lumen"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen/SKILL.md"
+}

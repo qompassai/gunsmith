@@ -1,0 +1,111 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "06d1880042a9c465493a9b08c30198fe32d899252709984f1733f4c621459d54"
+ },
+ "files": [
+  {
+   "digest": "sha256:50fcea9c006f8a29f31c5227ee495f1bfef9e66c2d91f3de3757cedef07ee2e8",
+   "size": 5522,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:06d1880042a9c465493a9b08c30198fe32d899252709984f1733f4c621459d54",
+   "size": 31807,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/SKILL.md"
+  },
+  {
+   "digest": "sha256:8880b186fcfe223c31c33ab809c906d659a4cc1c262fe7156186a40301c8f39d",
+   "size": 20044,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/evals/evals.json"
+  },
+  {
+   "digest": "sha256:c5768e0258dc03e66ba10983157484f557f8708b786e5d66ef536952d17bc6f9",
+   "size": 128,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/evals/files/census-a-game-tree/NOTICE.md"
+  },
+  {
+   "digest": "sha256:c6d96c1a7ba30cbd9ee881b033bf662bb6e338b0a4b7db3e5be8d5ddff2d286c",
+   "size": 127,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/evals/files/census-a-game-tree/tree-listing.txt"
+  },
+  {
+   "digest": "sha256:4ba159c865fbf601dff9b775e5ceb4c0561d395aa3dcc9e774da774d86aa71a3",
+   "size": 100,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/evals/files/deny-config-first-proof-pair/NOTICE.md"
+  },
+  {
+   "digest": "sha256:8ec623e1b763851043abf9164b573a310d82a2c3b0bd2c8abe940bd7da8d9455",
+   "size": 130,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/evals/files/deny-config-first-proof-pair/fathom.toml"
+  },
+  {
+   "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+   "size": 916,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/flake.lock"
+  },
+  {
+   "digest": "sha256:651905ee9176f627033718612df86248a1f55e8041a77f0bfda4916590fe9eaa",
+   "size": 1063,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/flake.nix"
+  },
+  {
+   "digest": "sha256:7a991e5553994f1559bb75796e06ab51008a686b44f39febea3521114bce3b89",
+   "size": 2537,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/references/cubism-model-recovery.md"
+  },
+  {
+   "digest": "sha256:adb91debac27b40b3094968380fd3376cfc25faf13a4d7beb27da0ef029432f0",
+   "size": 3597,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/references/format-and-route-notes.md"
+  },
+  {
+   "digest": "sha256:35b034aed8ab4ba3563e55e46adba65f00469834722b52c1ce7fc9a8699fb23f",
+   "size": 3325,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/references/hypnosis-master-blocks.md"
+  },
+  {
+   "digest": "sha256:db66f9a8d966f56f0f207bce8ac4862ee118aa97fabf6516d73ba09192f3d3ff",
+   "size": 2174,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/references/media-discernment-addendum.md"
+  },
+  {
+   "digest": "sha256:2a281f101f1c2ad3ed91ee3ba9643340dc205f75de77fb3d4554687c3a073dd7",
+   "size": 1259,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/references/proof-numbers.md"
+  },
+  {
+   "digest": "sha256:5fe9298a6930335ebfc9217460ecb61a7df1753bc6bb47ab89c2dc85f6206e5e",
+   "size": 1046,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/references/sprite-class.md"
+  },
+  {
+   "digest": "sha256:9ba0b0a790114d259736582c541b01b6b57aae41869f83c6427af68794870544",
+   "size": 3076,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/references/touch-map.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Call fathom's game-extract lane: the clean-room reverse-engineering MCP's census and extraction tools for shipped game trees \u2014 Unity bundles and SerializedFiles, Live2D Cubism moc3 models, Ren'Py RPA, RPG Maker RGSS and MV/MZ media, Unreal pak / uasset / IoStore, GameMaker data.win, KiriKiri XP3, cross-engine audio, meshes, rigs, dialogue, and UI structure \u2014 under default-deny allow_tools config, confined atomic outputs, and a manifest entry for every outcome. The tools exist server-side; this skill is the tool-calling reference: exact config, build and launch discipline, proof numbers, and the named gaps the reader declines to route around. Trigger keywords: fathom census, game tree census, extract unity bundle, census cubism model, moc3 census, engine fingerprint.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-games/SKILL.md"
+}

@@ -1,0 +1,56 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "ab19a53ff9e8852fa4ddaef52deb7b9bc70f57c363689b57f28780c3ff2d6959"
+ },
+ "files": [
+  {
+   "digest": "sha256:2b2cce6aa2445bf9c71ca4460f61072c04f0a870f3e5c9f62c6f4929224f0bcf",
+   "size": 605,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-expand-scoped-monobehaviours/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:ab19a53ff9e8852fa4ddaef52deb7b9bc70f57c363689b57f28780c3ff2d6959",
+   "size": 10975,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-expand-scoped-monobehaviours/SKILL.md"
+  },
+  {
+   "digest": "sha256:b95def1338dcb0b2659967ffa5351c3f796fa61caae4a66eb485cc0eaf27f741",
+   "size": 17036,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-expand-scoped-monobehaviours/evals/evals.json"
+  },
+  {
+   "digest": "sha256:3b3f8ad0682823e5e823e2e7df8f54cd5f7a0a93ccf89fb99438829e7ceb82c1",
+   "size": 2258,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-expand-scoped-monobehaviours/references/ground-truth.md"
+  },
+  {
+   "digest": "sha256:2e6156b10f3800544783d4611c4625a14c960a1f566bf9c42a3d93b8601a6840",
+   "size": 3278,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-expand-scoped-monobehaviours/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Recover MonoBehaviour payload values that a whole-holding fathom expansion loses to its per-run retention/sample cap, by expanding one SerializedFile at a time (largest asset file first), each in its own scope directory with the Managed tree in scope, then joining values to classes through the per-object (file, path_id) index. Use when a Unity Mono title's ScriptableObject settings (achievements, dialogue wiring, content-filter buckets, unlock tables) or PlayMaker FSM tuning values are decoded-and-digested but not value-retained, when a record names an expansion retention gap, or when a clean-room build needs the recovered value layer from proof-retained JSON. Covers fathom's `expand_unity_monobehaviours` used per-scope; the tool's own operation is the sibling census skill. Trigger keywords: scoped expansion, per-file expansion, retention cap, value samples, expand_unity_monobehaviours, ScriptableObject payload recovery, FSM tuning values, @r4 float.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-expand-scoped-monobehaviours"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-expand-scoped-monobehaviours/SKILL.md"
+}

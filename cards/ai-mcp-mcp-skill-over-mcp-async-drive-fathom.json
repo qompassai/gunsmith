@@ -1,0 +1,76 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "c2e3ad49bb3fe15163ab3deb4ee5c5f76bc0bd83e88a7fbbf87efbc45852580c"
+ },
+ "files": [
+  {
+   "digest": "sha256:e629cbca942b588710879445148611ea29db6bc3e1e7f797fdb9e9fb91ce579b",
+   "size": 6104,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-fathom/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:c2e3ad49bb3fe15163ab3deb4ee5c5f76bc0bd83e88a7fbbf87efbc45852580c",
+   "size": 23831,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-fathom/SKILL.md"
+  },
+  {
+   "digest": "sha256:6015063c70f2068a947c3e68b9adef14c11d9b24f409f90ac9116f194fe26703",
+   "size": 25171,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-fathom/evals/evals.json"
+  },
+  {
+   "digest": "sha256:452288b61982cb2d600365b8f704773a47987a10e2246b2827912d9f34069fed",
+   "size": 338,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-fathom/evals/files/handshake-session-transcript/session.md"
+  },
+  {
+   "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+   "size": 593,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-fathom/flake.lock"
+  },
+  {
+   "digest": "sha256:1e0ce20dca37c943591fd8bdb2ddf589e6228f3b5da7034764bae2e7f26cf2b9",
+   "size": 981,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-fathom/flake.nix"
+  },
+  {
+   "digest": "sha256:c6a17177cdea6a0af57709b16d5920fef0a212e4b5d56dfaf22b16f90e88c9e9",
+   "size": 15487,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-fathom/references/surface-history.md"
+  },
+  {
+   "digest": "sha256:49d490169e2d3dcf539ccf6ced5862685fc416827a097f0dd176a378c6124c2e",
+   "size": 2444,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-fathom/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:dcd4a7bc2df0a00245c56b41f0cc0c858aa2444f572d6ccaae8210e240e205a8",
+   "size": 4576,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-fathom/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Drive fathom, the estate's reverse-engineering MCP server, from its /opt install: profile-based tool surfaces (core 17 tools by default; apple/art/games/ghidra/js/managed/media/observe/web packs; full = 352 tools), the folded-in model-intake gates (scan_gguf_artifact, scan_model_artifact), and the handshake discipline for its modern-era-only rmcp face. Use when a lane needs fathom's census, extraction, disassembly, or intake-scan tools, or needs to know which profile a surface lives in. Trigger keywords: fathom, fathom serve, --profile, scan_gguf_artifact, scan_model_artifact, tools/list census.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-drive-fathom"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-fathom/SKILL.md"
+}

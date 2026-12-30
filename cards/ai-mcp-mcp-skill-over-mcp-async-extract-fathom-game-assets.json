@@ -1,0 +1,116 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "45f2b407b6ff2fcb5a4561e1d3ec9144235d573dc9694c1f213090f17669fc29"
+ },
+ "files": [
+  {
+   "digest": "sha256:b8146ef92430c49c4b722229abc2f5d6cdcef68eb892c8f2bad8ca1cb5a56bd9",
+   "size": 5754,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:45f2b407b6ff2fcb5a4561e1d3ec9144235d573dc9694c1f213090f17669fc29",
+   "size": 32979,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/SKILL.md"
+  },
+  {
+   "digest": "sha256:9554800136c0b768ac4fcdc7dd590cd3881dcb31d8dbe88e1d1f6e23ec7f8cf6",
+   "size": 19138,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/evals/evals.json"
+  },
+  {
+   "digest": "sha256:f5eafaa6b15ae29ab2d4ba46eb600bde00f9febac87c635151af54d1e8c7e615",
+   "size": 104,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/evals/files/bundle-payload-extract/code/note.txt"
+  },
+  {
+   "digest": "sha256:ff598a5bd78b7af5125c47e6fa3c5c28896f4fcecfd1fdfc6519f4cc95c1f1b5",
+   "size": 61,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/evals/files/census-not-extraction/code/note.txt"
+  },
+  {
+   "digest": "sha256:2877d54fe5cea55176f13968d813194e5e3e78df6ed5f56f8de240238854b2c8",
+   "size": 117,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/evals/files/normalize-strip-verify/code/assets/note.txt"
+  },
+  {
+   "digest": "sha256:30d34f11d85b32d0e0a1687851136010846778d85e4108da92325da2b5a3801e",
+   "size": 77,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/evals/files/output-inside-source/code/assets/note.txt"
+  },
+  {
+   "digest": "sha256:e103516dfeea003abdf1aa52b715a337be810801101dd9ff2f010762eedd69d5",
+   "size": 83,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/evals/files/output-outside-roots/code/note.txt"
+  },
+  {
+   "digest": "sha256:831924ee978168f3aa8e8d06befeb6bfa696db1e71df75602bb92a7f926b23f0",
+   "size": 95,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/evals/files/payloads-disposition-zero/code/note.txt"
+  },
+  {
+   "digest": "sha256:ab2eaa8ea2c3bfe4c1e19206a2910f75e1d706620a2bf537ccc492dfed754d1a",
+   "size": 100,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/evals/files/texture-stream-unavailable/code/Fixture_Data/note.txt"
+  },
+  {
+   "digest": "sha256:3b9fa17cf81f0540ad1c701e4f0d599c69b9ca66c3046bdf5a795acf4a199648",
+   "size": 77,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/evals/files/zero-clips-contract/code/Fixture_Data/note.txt"
+  },
+  {
+   "digest": "sha256:da9dd21e3bd086e5e3453f8c740ac0449f4fd1312be65f3a75a2e0d99bb9b725",
+   "size": 95,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/evals/files/zip-extract-verify/code/note.txt"
+  },
+  {
+   "digest": "sha256:8baa55ec175e022cd5f850ec707f63ca1c379e3e69663f754552b2bb175ec2f9",
+   "size": 127,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/evals/files/zip-per-entry-refusals/code/note.txt"
+  },
+  {
+   "digest": "sha256:bcca402e7c5bac824e7029d2f76bdce136f3cf2bb3d32c4d3c44ce112a01cf11",
+   "size": 1361,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/references/ground-truth.md"
+  },
+  {
+   "digest": "sha256:690d2cdece4f772732d617b95e180e300678bf5ea35e3e82080da9301a3de4be",
+   "size": 8822,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/references/live-schema.md"
+  },
+  {
+   "digest": "sha256:683a6004d61145067b1e28634fe93cf0f6693fa27b506c713f9d34c7b0266e70",
+   "size": 1343,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:2d134be343766080103b1713709ca10a91b8c3de965a90281fe8d3ec2b045d8b",
+   "size": 5693,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Extract assets from game bundles and archives with fathom's write-side games tools: bundle payload extraction, object-level payload documents, AudioClip extraction and decode, Texture2D decode, CRC-verified ZIP extraction, and the census-driven normalization pre-pass \u2014 every outcome a manifest entry, every write confined to the configured roots. Covers 6 fathom tools, each with a full section (call shape, worked example, verification, near-miss neighbours, failure modes). Use when assets must come out of a game title \u2014 payloads from a Unity bundle or SerializedFile, object-level documents, decoded audio clips or textures, the files of a ZIP archive, or a whole asset tree normalized so standard loaders can read it. Trigger keywords: extract_unity_bundle, extract_unity_payloads, extract_unity_audio_clips, decode_unity_textures, extract_zip_archive, normalize_asset_tree, bundle extraction, payload extraction, texture decode, zip extraction, asset normalization.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-game-assets/SKILL.md"
+}

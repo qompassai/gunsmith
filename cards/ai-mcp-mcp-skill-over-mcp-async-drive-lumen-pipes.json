@@ -1,0 +1,186 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "bde80c1980c7afc23dafce920c883a0bf6743839afa7380b501fbdd89ff698c4"
+ },
+ "files": [
+  {
+   "digest": "sha256:27e5dd4af7915246350b484d29cb13475ccbcb074cff940cd20246ae8bc1ab89",
+   "size": 5333,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:bde80c1980c7afc23dafce920c883a0bf6743839afa7380b501fbdd89ff698c4",
+   "size": 15732,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/SKILL.md"
+  },
+  {
+   "digest": "sha256:ddc609f617bc19959d9d2b024479fad2a1eafc3036fd11631733d7cb8f9114b3",
+   "size": 16720,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/evals/evals.json"
+  },
+  {
+   "digest": "sha256:628c3ec0d788b1f9b22d434b91ad06cbdf5c2d098bb0d3ebadd16241756090dc",
+   "size": 106,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/evals/files/asset-record-keeper-chain/NOTICE.md"
+  },
+  {
+   "digest": "sha256:f06c6608124574a023c0dc754fe0fcf8d46239fa51ebee418eb924c32b98ddca",
+   "size": 95,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/evals/files/asset-record-keeper-chain/sidecar.json"
+  },
+  {
+   "digest": "sha256:efa734647f76a040cba993487429239cde0ce704f02aff3cd33375df69a30bde",
+   "size": 118,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/evals/files/canon-census-and-conformance/NOTICE.md"
+  },
+  {
+   "digest": "sha256:95c1e87c2918e05762865ceac74a671874d4dd8ef0b8bbce03c6300543493a99",
+   "size": 85,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/evals/files/canon-census-and-conformance/manifest.json"
+  },
+  {
+   "digest": "sha256:9f724356dc64800abd1ddfffbbb97bb7b7a3d6d5066e6af62607e4a872a6aa76",
+   "size": 84,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/evals/files/lane-gate-sfw-file/NOTICE.md"
+  },
+  {
+   "digest": "sha256:e1f307ba1f8acb035a7f84ba64fcdfd46414ba8a2a3711897c55ce42b3618073",
+   "size": 133,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/evals/files/lane-gate-sfw-file/content.json"
+  },
+  {
+   "digest": "sha256:36b161b8e6a367ad5c6573ba4b6706ab411f8fb6c3e9e8b02f2d267b3be54de2",
+   "size": 2151,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/BUILD.md"
+  },
+  {
+   "digest": "sha256:dbebbc04f93a5c09cd0b432fcc127a1afea60aa497d0b6a1e2ecfe5c1a050843",
+   "size": 441,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/evidence/audit.json"
+  },
+  {
+   "digest": "sha256:b5174d8162fe0c9400866391d4f9e2aecead70c35425df3c6f7be9e102c50383",
+   "size": 1280,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/evidence/capture.json"
+  },
+  {
+   "digest": "sha256:276180ee3557c1dd5d888c02fe1602921265a3c96b730030cb7b2c2cd675e555",
+   "size": 192532,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/evidence/sk0026-btn0-1_Describe.png"
+  },
+  {
+   "digest": "sha256:231d858f941feff04245517c8eb73a5ec61c923550b70aa481eaf5f778302e85",
+   "size": 192864,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/evidence/sk0026-btn1-2_Propose.png"
+  },
+  {
+   "digest": "sha256:a133937196ce9672ba60cb1697603b5e338c7333091e96caa4d08eb87dda25ce",
+   "size": 192563,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/evidence/sk0026-btn2-3_Freeze.png"
+  },
+  {
+   "digest": "sha256:3e301ff246f06b826babf9175914549301220d11bdb9621e773353d3e47011f2",
+   "size": 192326,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/evidence/sk0026-btn3-4_Emit.png"
+  },
+  {
+   "digest": "sha256:668f9da84c644b14d17076eea7f15d8d03df487034fde2c879d5257097dee6c6",
+   "size": 192440,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/evidence/sk0026-btn4-5_Prove.png"
+  },
+  {
+   "digest": "sha256:276180ee3557c1dd5d888c02fe1602921265a3c96b730030cb7b2c2cd675e555",
+   "size": 192532,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/evidence/sk0026-btn5-content_label_sfw.png"
+  },
+  {
+   "digest": "sha256:af9e646c1ac18497c19e1d45a10756ae7d78cd80017bfbd98de8e123c5be87cb",
+   "size": 192549,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/evidence/sk0026-btn6-content_label_nsfw.png"
+  },
+  {
+   "digest": "sha256:af9e646c1ac18497c19e1d45a10756ae7d78cd80017bfbd98de8e123c5be87cb",
+   "size": 192549,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/evidence/sk0026-btn7-label_missing.png"
+  },
+  {
+   "digest": "sha256:4b0d9c0c58a20670879d60270ec6861fadd3205cd60313e5f3fefc9f2ac60aa8",
+   "size": 194236,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/evidence/sk0026-rest-dark.png"
+  },
+  {
+   "digest": "sha256:276180ee3557c1dd5d888c02fe1602921265a3c96b730030cb7b2c2cd675e555",
+   "size": 192532,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/evidence/sk0026-rest-light.png"
+  },
+  {
+   "digest": "sha256:d9544ea1da9f2ba000dc59ac93f8918d51b79daa3f4dfbc4a2d4242b6c33eb30",
+   "size": 143695,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/evidence/sk0026-zoom-left.png"
+  },
+  {
+   "digest": "sha256:ee4a7aeded1df25c20b4494d9bf8c25090c4fe732d64782d8bc0ab2f872aba83",
+   "size": 119744,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/evidence/sk0026-zoom-right.png"
+  },
+  {
+   "digest": "sha256:11ed9a81ac6f25872736ac10ed52a16569410084b533535d49fb823e2871f8d8",
+   "size": 49916,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/figure/explainer.html"
+  },
+  {
+   "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+   "size": 916,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/flake.lock"
+  },
+  {
+   "digest": "sha256:f1e6e352d4b59de041336aaed778e0b1927eed161ca03bc1f489c393f6a86525",
+   "size": 1080,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/flake.nix"
+  },
+  {
+   "digest": "sha256:2a4391c3d4904678ad6d451f81e76b19fadca4af3a581e746f45e83f3d62ccb5",
+   "size": 14488,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/references/engine-era-lumen.md"
+  },
+  {
+   "digest": "sha256:a02185723a4c4d1c6d26f2681093296dfc7edaaaeb292273f065592682c518d2",
+   "size": 3892,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/references/live-state-20261219.md"
+  },
+  {
+   "digest": "sha256:b5d4fa3bb10e9f9fb5137b1c8d29519e75804b4df4337960eff9b97deebf678d",
+   "size": 4858,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:d4e538ac27a1ee5015ece53f9f28db459e005833fd7a739bc914e1792ab50c43",
+   "size": 3468,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Drive the Qompass lane's content pipelines homed in lumen \u2014 genesis, canon census, content graphs, keeper chains, determinism+ship \u2014 on the Describe\u2192Propose\u2192Freeze\u2192Emit\u2192Prove spine, with lane stamping and typed refusals; plus the engine-era lumen \u2014 engine-session/1 freeze/replay, generation-record/1 provenance, CLI/MCP parity faces, and lumen as torogao's sibling under the independence ruling. Use when producing or gating Qompass game content (Niflheim, Versemend, future Qompass titles) through the lumen pipes, running a pipe gate, checking a run's conformance, freezing or replaying an engine session, or checking a generation record's provenance.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes/SKILL.md"
+}

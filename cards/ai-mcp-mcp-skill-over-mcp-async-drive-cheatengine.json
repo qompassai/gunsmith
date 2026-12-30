@@ -1,0 +1,71 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "8106ab8adcbdcab26bc9a6c765adbd7ae305e679c3c5a04a99698b69811fbb34"
+ },
+ "files": [
+  {
+   "digest": "sha256:ec5875f03b2cc7ca3039e5201f8b78fb319a2b28c4da23aead8282bf2dfb642d",
+   "size": 5425,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-cheatengine/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:8106ab8adcbdcab26bc9a6c765adbd7ae305e679c3c5a04a99698b69811fbb34",
+   "size": 7627,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-cheatengine/SKILL.md"
+  },
+  {
+   "digest": "sha256:5377e4a399d71bdc2102d00bdea7b3244344c97569a4768054d5a6e20cab96d7",
+   "size": 15351,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-cheatengine/evals/evals.json"
+  },
+  {
+   "digest": "sha256:6d0350119e4723a8c031ddc5c97fdc3213d730c86e18c8b4f0c7b6ce1bab5935",
+   "size": 166,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-cheatengine/evals/files/canonical-value-scan-workflow/NOTICE.md"
+  },
+  {
+   "digest": "sha256:0bcb3293051261a51015e5ac00120cc00d8cae00d043346a841f24449fe0d882",
+   "size": 277,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-cheatengine/evals/files/lua-chunk-local-limit/handlers.lua"
+  },
+  {
+   "digest": "sha256:3a566ef1e9a2e4323c2831fbeaafbbef20f48ef8126ec390c51d3c2878f93333",
+   "size": 135,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-cheatengine/evals/files/tcp-relay-remote-setup/mcp-client-config.json"
+  },
+  {
+   "digest": "sha256:63f4f3eb68e59e53f6578c3031413b533a2a748cb10d00314100c0c6c207a9d7",
+   "size": 1606,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-cheatengine/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:dc4b9e017881af9d150a17f31b5cf08874de1bbc967980fea0aa288f91d3083b",
+   "size": 463,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-cheatengine/skill.yaml"
+  }
+ ],
+ "frontmatter": {
+  "description": "Use the Cheat Engine MCP bridge (MIT) for memory analysis and reverse engineering: Python MCP server over a named pipe or TCP relay to a Lua bridge inside Cheat Engine, ~180 tools for scanning, pointer chains, disassembly, breakpoints, and structure dissection. Use for estate RE work on your own systems and binaries. Trigger keywords: Cheat Engine, MCP bridge, memory scan, pointer chain, AOB, dissect structure, DBVM.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-drive-cheatengine"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-drive-cheatengine/SKILL.md"
+}

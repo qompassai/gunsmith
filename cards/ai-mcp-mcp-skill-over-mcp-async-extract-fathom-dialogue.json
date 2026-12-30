@@ -1,0 +1,101 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-29",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "813c13dcd5a2335806e00b02f72f780bd8044579c64acdac194a6b640bfeeb95"
+ },
+ "files": [
+  {
+   "digest": "sha256:c3a3bf2dc5e717b9aac6313469dc0c5137474b04b219fde45ac2fdd63c27ee19",
+   "size": 6200,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:813c13dcd5a2335806e00b02f72f780bd8044579c64acdac194a6b640bfeeb95",
+   "size": 17508,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue/SKILL.md"
+  },
+  {
+   "digest": "sha256:1b4417c9eba525e6f5404ae1750db961eee06c6b5b03edc60f6ba26a8d6a13b9",
+   "size": 12975,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue/evals/evals.json"
+  },
+  {
+   "digest": "sha256:9b3b02ebf3e649720e16b0a83939a982d39a071420356e93738b4cd563531484",
+   "size": 70,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue/evals/files/dialogue-census/code/tree/note.txt"
+  },
+  {
+   "digest": "sha256:84abc9abbabb76c5aeba44d2163d72b986cde674c7e69869ff2bec5546819b1a",
+   "size": 70,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue/evals/files/dialogue-dump/code/title/note.txt"
+  },
+  {
+   "digest": "sha256:fc809cde230ef264e619bdb41eb88713f156e8740c1e40009a3f5dd9dc3e9fe5",
+   "size": 77,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue/evals/files/dump-as-graph/code/title/note.txt"
+  },
+  {
+   "digest": "sha256:0e211f9e24fae638ca6593520ea29d9b73cf71fcd81ff9259a5298db4dfa274e",
+   "size": 86,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue/evals/files/dump-outside-roots/code/title/note.txt"
+  },
+  {
+   "digest": "sha256:715cb325a86d97528422a87708b12dc89c2c6303b542326b01eea4b5d4946916",
+   "size": 70,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue/evals/files/event-graphs-no-trigger/code/title/note.txt"
+  },
+  {
+   "digest": "sha256:1b7c3e8dd7d8f2a49a1c681309c52f302b6b0786146179d336f3f627d186bb9c",
+   "size": 63,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue/evals/files/rpyc-decompile-claim/code/tree/note.txt"
+  },
+  {
+   "digest": "sha256:5518632c201f4902ef16a31d5e2cc26ea9560414178fc29d4830e5ba96a9f920",
+   "size": 92,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue/evals/files/story-graph-reconstruct/code/title/note.txt"
+  },
+  {
+   "digest": "sha256:b70a51c0d0cf1bac815ba61c170b06a0c1bb86c40ce248c776329c032b5ccf38",
+   "size": 818,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue/references/ground-truth.md"
+  },
+  {
+   "digest": "sha256:3b6779f906c8520ec2d6c8a417475cb209e3eb46aabf68c19d84982e80d99376",
+   "size": 3893,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue/references/live-schema.md"
+  },
+  {
+   "digest": "sha256:a9df4034a04d3e54e2fa9338eb715f704ad778db643ad51edc1e69703a5f9f93",
+   "size": 978,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:b598e1335a4852edddf4f2001d8c989a558ecf17ccfc3b10524fafadb7df4d62",
+   "size": 5505,
+   "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Work a game's dialogue and story layer with fathom's dialogue family: the read-only multi-engine dialogue census (Ren'Py, Tyrano, Naninovel, Yarn/Ink), the MV/MZ dialogue.jsonl extraction (Show Text + choices, speakers resolved), and the MV/MZ story-graph reconstruction (transfer, call, and branch edges with defects as diagnostics). Covers 3 fathom tools with a full section each (call shape, worked example, verification, near-miss neighbours, failure modes): `census_dialogue_tree`, `extract_rpgmaker_dialogue`, `reconstruct_rpgmaker_story_graph`. Use when a game tree's dialogue/story layer must be censused across engines, an MV/MZ title's dialogue must be dumped with speakers and counts for translation or review, or its story graph must be reconstructed from the event programs. Trigger keywords: census_dialogue_tree, extract_rpgmaker_dialogue, reconstruct_rpgmaker_story_graph, dialogue census, dialogue.jsonl, story graph, Ren'Py dialogue, Show Text, transfer edges.",
+  "name": "ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue"
+ },
+ "uri": "skill://ai-mcp-mcp-skill-over-mcp-async-extract-fathom-dialogue/SKILL.md"
+}

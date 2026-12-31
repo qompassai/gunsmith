@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6db2865d6c408758ec1cb165be6a4eb40f816bf056a6ac7af3abf91e1b32579e"
+  },
+  "files": [
+    {
+      "digest": "sha256:6db2865d6c408758ec1cb165be6a4eb40f816bf056a6ac7af3abf91e1b32579e",
+      "size": 5450,
+      "uri": "skill://domains-availability-check/SKILL.md"
+    },
+    {
+      "digest": "sha256:7906d59a617358c6c665ced6562ca46e1bdbe51d06765a5edc6bf90050a288ba",
+      "size": 11736,
+      "uri": "skill://domains-availability-check/evals/evals.json"
+    },
+    {
+      "digest": "sha256:9eab21e893ca9d3d81e7086b04ed971bd57dc854b87241146feed8074d302e04",
+      "size": 116,
+      "uri": "skill://domains-availability-check/evals/files/batch-candidate-expansion/candidates.txt"
+    },
+    {
+      "digest": "sha256:79af5ea1f76504ba2f4a53b6e5ad3d3ef35faac6743567ec06b60253536ac5ff",
+      "size": 5884,
+      "uri": "skill://domains-availability-check/evals/legacy/EVAL.md"
+    },
+    {
+      "digest": "sha256:d390e338786b4213a0afbabd6650def5cc2176670cbbb3b094dae1d94a9e8c87",
+      "size": 10566,
+      "uri": "skill://domains-availability-check/evals/legacy/dataset-snapshot.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://domains-availability-check/flake.lock"
+    },
+    {
+      "digest": "sha256:31dcfdbd54e8df1ded40f4894ebe7aadebf9824b40f3522de75f473332ada17e",
+      "size": 989,
+      "uri": "skill://domains-availability-check/flake.nix"
+    },
+    {
+      "digest": "sha256:c59e2f36b5b68667aea65f94950e7150319a86b0fcb186baf85ef4cc3ba0a0e6",
+      "size": 4470,
+      "uri": "skill://domains-availability-check/references/RDAP-NOTES.md"
+    },
+    {
+      "digest": "sha256:3784558d3f9c38d31c99ce415851b3d3ea8bab3483c2974385b7c900dcc70925",
+      "size": 1625,
+      "uri": "skill://domains-availability-check/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:7806041ee220f45651a85709ed189e6b508f2f1d97443f06d71ab049fd4a800f",
+      "size": 20718,
+      "uri": "skill://domains-availability-check/scripts/__pycache__/check_domains.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:6bfb170bed78c97ddf3319b250ca925179aeb4e535156110041597a5bc9ecb8b",
+      "size": 14956,
+      "uri": "skill://domains-availability-check/scripts/check_domains.py"
+    },
+    {
+      "digest": "sha256:75ca135ada0942cea639d1a74fdcf012225cd564fb68fd6ffb391490c9f41235",
+      "size": 574,
+      "uri": "skill://domains-availability-check/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Check whether domain names are registered, in batches, using keyless public RDAP registry lookups (stdlib-only Python, no accounts, no API keys). Use when the user asks if a domain is taken or available, wants candidate names checked for a project (for example an NTRanch domain for the Ghost mail lane), or needs a registration snapshot before going to a registrar. Verdicts keep no-record separate from available \u2014 a registry with no record is reported as available-per-registry, never as confirmed purchasable.",
+    "name": "domains-availability-check"
+  },
+  "uri": "skill://domains-availability-check/SKILL.md"
+}

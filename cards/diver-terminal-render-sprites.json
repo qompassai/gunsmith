@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "ca3735c9af2ec1ad33a56074621f30a7bf3d2db236f86fceeff819d69bbc7f28"
+  },
+  "files": [
+    {
+      "digest": "sha256:7eaad3b8869305acdf3530713655c6ecffe7798c83019e78d9632b5138393abf",
+      "size": 6160,
+      "uri": "skill://diver-terminal-render-sprites/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:ca3735c9af2ec1ad33a56074621f30a7bf3d2db236f86fceeff819d69bbc7f28",
+      "size": 20846,
+      "uri": "skill://diver-terminal-render-sprites/SKILL.md"
+    },
+    {
+      "digest": "sha256:19d80fef543dbce5be40339a8c1cbf9a0f25bf2bb1c66380404c4db6e8e85742",
+      "size": 15982,
+      "uri": "skill://diver-terminal-render-sprites/evals/evals.json"
+    },
+    {
+      "digest": "sha256:40faec17f3be68357eec342e8541b614ba3309143bead8f9bdba95393a144178",
+      "size": 253,
+      "uri": "skill://diver-terminal-render-sprites/evals/files/foot-sixel-budget/frames.md"
+    },
+    {
+      "digest": "sha256:1c76dcaaaa3e24a2b962046a90e63f9234b6386a3ee8a31fd982cb695daa84e5",
+      "size": 279,
+      "uri": "skill://diver-terminal-render-sprites/evals/files/kitty-filmstrip-surface/clip-spec.md"
+    },
+    {
+      "digest": "sha256:18d198ab65e5f371bc5e21c365b5fb5de51219060b0077afc2bc953d979baec1",
+      "size": 166,
+      "uri": "skill://diver-terminal-render-sprites/evals/files/sheet-forge-production/art-brief.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://diver-terminal-render-sprites/flake.lock"
+    },
+    {
+      "digest": "sha256:f3b89aaae0002abf986cff43a1b67f8afad8f4f9eca7582dcc3e7eff18e56468",
+      "size": 994,
+      "uri": "skill://diver-terminal-render-sprites/flake.nix"
+    },
+    {
+      "digest": "sha256:75e87430e7232e5c9bb8c26c6ce69eef1e775bf73385833140c739ea9888dcef",
+      "size": 2057,
+      "uri": "skill://diver-terminal-render-sprites/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Render and animate sprite art inside the estate's terminals and nvim: decide the graphics protocol per front-end (kitty / ghostty surface route, foot sixel class, Neovide abstain), anchor placements to a borderless float never to the cursor, transmit art once in filmstrip form and animate by placement only, abstain cleanly on bad geometry or non-terminal front-ends, and tear down with delete-all. Carries the measured numbers that bound each rule from the 2026-12-19 demo, diagnosis, and surface records. Use whenever a lane puts a sprite, image, or animation into a terminal or an nvim session. Trigger keywords: terminal sprite, kitty graphics, sixel, filmstrip, float anchor, sprite surface, terminal animation, diver-terminal-render-sprites.",
+    "name": "diver-terminal-render-sprites"
+  },
+  "uri": "skill://diver-terminal-render-sprites/SKILL.md"
+}

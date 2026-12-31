@@ -1,0 +1,41 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "aeb975816f68c36c8dea208d7815bee798333a413499b25cafd95597e3351b44"
+  },
+  "files": [
+    {
+      "digest": "sha256:aeb975816f68c36c8dea208d7815bee798333a413499b25cafd95597e3351b44",
+      "size": 6992,
+      "uri": "skill://extract-unity-rijndael-bundle-store/SKILL.md"
+    },
+    {
+      "digest": "sha256:3554926f493a8974c356b907dfab6c85073280d0e8267144066cc373f6ac1d06",
+      "size": 7568,
+      "uri": "skill://extract-unity-rijndael-bundle-store/evals/evals.json"
+    }
+  ],
+  "frontmatter": {
+    "description": "Recover a Unity IL2CPP title whose AssetBundle store is shipped as extensionless hash-named files encrypted with Rijndael-256-CBC-PKCS7 under a runtime-assembled key: census the IL2CPP crypto surface for the cipher class and its const fields, read the key-assembly method's ISIL to learn the concatenation, extract the serialized MonoBehaviour fields that complete the key/IV from resources.assets, decrypt every bundle, verify the UnityFS magic on every file, then census and extract all object classes (audio, textures, sprites, animation clips, MonoBehaviours, TextAssets) from the decrypted store. Use when a Unity game's StreamingAssets holds an opaque hash-named bundle store, when fathom's census_il2cpp_crypto names a RijndaelManaged cipher class, or when a protected-bundle title needs full extraction rather than a header census. Trigger keywords: Rijndael-256, encrypted bundle store, game_bin, runtime-assembled key, UnityFS verify, bundle decryption.",
+    "name": "extract-unity-rijndael-bundle-store"
+  },
+  "uri": "skill://extract-unity-rijndael-bundle-store/SKILL.md"
+}

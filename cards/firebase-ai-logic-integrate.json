@@ -1,0 +1,111 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7026ba924784e88bee54959198ecf4149b543e02bc021c85874d8696a5649067"
+  },
+  "files": [
+    {
+      "digest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358,
+      "uri": "skill://firebase-ai-logic-integrate/LICENSE"
+    },
+    {
+      "digest": "sha256:7026ba924784e88bee54959198ecf4149b543e02bc021c85874d8696a5649067",
+      "size": 16151,
+      "uri": "skill://firebase-ai-logic-integrate/SKILL.md"
+    },
+    {
+      "digest": "sha256:7037d350957bcf50fdacc550cebefe2699a706b9662039058be44b58ff3b0505",
+      "size": 12126,
+      "uri": "skill://firebase-ai-logic-integrate/evals/evals.json"
+    },
+    {
+      "digest": "sha256:93227b98b4a428e80a75a5020d147b912278d9331aeaa7b10ece8b49b9d4b5ca",
+      "size": 137,
+      "uri": "skill://firebase-ai-logic-integrate/evals/files/android-streaming-chat/app-note.md"
+    },
+    {
+      "digest": "sha256:7ebff165feacd41d53c3d7bc1764acda41a981adfc9ee23bc9a2b20b1c673af4",
+      "size": 154,
+      "uri": "skill://firebase-ai-logic-integrate/evals/files/app-check-debug-token-handling/token-note.md"
+    },
+    {
+      "digest": "sha256:ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "size": 3,
+      "uri": "skill://firebase-ai-logic-integrate/evals/files/provision-web-app/firebase.json"
+    },
+    {
+      "digest": "sha256:2c7fce36bd8fcf8f7e29b4b5ab69da24132230eee6dfed809ece71f086fd313d",
+      "size": 138,
+      "uri": "skill://firebase-ai-logic-integrate/evals/files/provision-web-app/project-note.md"
+    },
+    {
+      "digest": "sha256:dfe74c0c921cfd12d0e4ee5f4d434ad6c01c3c6f4a8a88011b8040d5008d88de",
+      "size": 140,
+      "uri": "skill://firebase-ai-logic-integrate/evals/files/tts-single-speaker/tts-brief.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://firebase-ai-logic-integrate/flake.lock"
+    },
+    {
+      "digest": "sha256:7f16882900585697e842606319f349f243813bcd51ca03905aea2ebc9c227b11",
+      "size": 994,
+      "uri": "skill://firebase-ai-logic-integrate/flake.nix"
+    },
+    {
+      "digest": "sha256:b5c42d58646626b60a97031951f4b913ca1af57315c2c2c810ed468804d0038b",
+      "size": 5169,
+      "uri": "skill://firebase-ai-logic-integrate/references/flutter_setup.md"
+    },
+    {
+      "digest": "sha256:b5b3ef44d171a85c5c5b5926c7236fe7fd5574770e9704cabecbf642f1fb57a5",
+      "size": 8275,
+      "uri": "skill://firebase-ai-logic-integrate/references/ios_setup.md"
+    },
+    {
+      "digest": "sha256:7cd72af96d35beb22bfb8a3dbf8d6dd15f892581b318fab334652d1a5eeef7be",
+      "size": 2543,
+      "uri": "skill://firebase-ai-logic-integrate/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:41ce05a3d2fa29ba12834d5483588157da37ccf3c9b965fc97f648969693e974",
+      "size": 22260,
+      "uri": "skill://firebase-ai-logic-integrate/references/tts_generation.md"
+    },
+    {
+      "digest": "sha256:8a9b231f0002a9b60b8d019adf19a59b8c0f393fbe5be2c5b91d887e5486f3b5",
+      "size": 7359,
+      "uri": "skill://firebase-ai-logic-integrate/references/usage_patterns_android.md"
+    },
+    {
+      "digest": "sha256:b4f179961291ab28e11cee26f57f8cdda6521cb5842034d3c26e9c3161e32115",
+      "size": 8804,
+      "uri": "skill://firebase-ai-logic-integrate/references/usage_patterns_web.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Integrates Firebase AI Logic (formerly Vertex AI for Firebase) into mobile and web apps (Android, iOS, Web, and Flutter) to call Gemini models from client code. Use when provisioning or initializing Firebase AI Logic, or adding Gemini features to an app: text generation, multimodal input, chat, streaming, structured output, hybrid on-device inference, App Check protection, or switching models with Remote Config.",
+    "name": "firebase-ai-logic-integrate"
+  },
+  "uri": "skill://firebase-ai-logic-integrate/SKILL.md"
+}

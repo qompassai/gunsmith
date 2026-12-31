@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "228d459ff910bb18a313bfc530197b10fe13b1e62afc3df940422321d7c041ee"
+  },
+  "files": [
+    {
+      "digest": "sha256:76f8be226ec34c6dbc298f6cdecade75f012b30001ff13cf0ca3a620761656b4",
+      "size": 2981,
+      "uri": "skill://domain-modeling/ADR-FORMAT.md"
+    },
+    {
+      "digest": "sha256:fe2ff064ff41d579ab7b8b13d91c9af07f3e67cca5e938bb53700730e557e829",
+      "size": 3583,
+      "uri": "skill://domain-modeling/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6",
+      "size": 2504,
+      "uri": "skill://domain-modeling/GLOSSARY-FORMAT.md"
+    },
+    {
+      "digest": "sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+      "size": 1068,
+      "uri": "skill://domain-modeling/LICENSE"
+    },
+    {
+      "digest": "sha256:228d459ff910bb18a313bfc530197b10fe13b1e62afc3df940422321d7c041ee",
+      "size": 5207,
+      "uri": "skill://domain-modeling/SKILL.md"
+    },
+    {
+      "digest": "sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b",
+      "size": 101,
+      "uri": "skill://domain-modeling/agents/openai.yaml"
+    },
+    {
+      "digest": "sha256:ec9e123d9b9cf0cd3e6a2389eab294f50be48b39c6c5d71fd5ba6c8811da5b15",
+      "size": 11996,
+      "uri": "skill://domain-modeling/evals/evals.json"
+    },
+    {
+      "digest": "sha256:5654184e82414838dd61e7a839e984aee2a5faeef591dbe49da7d91163ce9001",
+      "size": 3321,
+      "uri": "skill://domain-modeling/references/estate-intake-notes.md"
+    },
+    {
+      "digest": "sha256:4f5ce801bcb557dde4d441d2201c973e35856c59c2d17e0bf768ff9cd2a7861f",
+      "size": 1392,
+      "uri": "skill://domain-modeling/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:49b4ab0c2ec6850519820907f2a53bbf14ee55c343751a78f5279430c50d0344",
+      "size": 4992,
+      "uri": "skill://domain-modeling/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+    "name": "domain-modeling"
+  },
+  "uri": "skill://domain-modeling/SKILL.md"
+}

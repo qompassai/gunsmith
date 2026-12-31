@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "019b424a45f5092bd0cacfa6e0bf363d42899b0a098e99f4a26c2fea254e5178"
+  },
+  "files": [
+    {
+      "digest": "sha256:019b424a45f5092bd0cacfa6e0bf363d42899b0a098e99f4a26c2fea254e5178",
+      "size": 7064,
+      "uri": "skill://finance-mortgages-compare/SKILL.md"
+    },
+    {
+      "digest": "sha256:4a8de269ccb97c33b1d1b153161edbc40d7513fd938c17e66ee1928ac27cb2a8",
+      "size": 12814,
+      "uri": "skill://finance-mortgages-compare/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b8100980871ae19367112e6eb2533b913bcf419a4943072cd29f6cfcb25bf63c",
+      "size": 140,
+      "uri": "skill://finance-mortgages-compare/evals/files/arm-terms-gaps/arm-offer.txt"
+    },
+    {
+      "digest": "sha256:13e3200a293743841565fe55b798d1f766f8a10cba3d5862f722a4d689d057de",
+      "size": 173,
+      "uri": "skill://finance-mortgages-compare/evals/files/points-breakeven/quote-sheet.txt"
+    },
+    {
+      "digest": "sha256:459d71e3000f28ba44db2a432ae4bbd42d2e2e3b9bd7082105d865a61af41dfa",
+      "size": 177,
+      "uri": "skill://finance-mortgages-compare/evals/files/two-offer-comparison/lender-a-estimate.txt"
+    },
+    {
+      "digest": "sha256:9cf4acc28db63141fc8b10993fe705f12e982a31bfbf850455c51eb54967b3b5",
+      "size": 177,
+      "uri": "skill://finance-mortgages-compare/evals/files/two-offer-comparison/lender-b-estimate.txt"
+    },
+    {
+      "digest": "sha256:0a0b654f2c4a1d3a9c096bf3cbb3bc924fa92b57d359db88fb4dbf506f07648d",
+      "size": 1546,
+      "uri": "skill://finance-mortgages-compare/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Compare home-loan offers on the same assumptions, with rate, APR, fees and monthly cost side by side, then follow through on the user's chosen next step. Use when the user is comparing mortgages, lenders, refinance offers or loan estimates.",
+    "name": "finance-mortgages-compare"
+  },
+  "uri": "skill://finance-mortgages-compare/SKILL.md"
+}

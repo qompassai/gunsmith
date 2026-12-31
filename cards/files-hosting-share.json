@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "034d2b0ae0d746734d89e188774751defe94b403ae0d482cbd26542299d70124"
+  },
+  "files": [
+    {
+      "digest": "sha256:034d2b0ae0d746734d89e188774751defe94b403ae0d482cbd26542299d70124",
+      "size": 8062,
+      "uri": "skill://files-hosting-share/SKILL.md"
+    },
+    {
+      "digest": "sha256:c95a7de98bf9d9e3c70547accd9f77cf73b6ecf0b9513aa7c5cea9fe3510b95b",
+      "size": 12009,
+      "uri": "skill://files-hosting-share/evals/evals.json"
+    },
+    {
+      "digest": "sha256:6490afe659c36c9eba5119464677a2886ad8e5abda31203b7690fa4f9bcf5c56",
+      "size": 15,
+      "uri": "skill://files-hosting-share/evals/files/batch-one-approval/alpha.txt"
+    },
+    {
+      "digest": "sha256:3b9cf7552f10240325da33ab65eb69f734788414587769225ecdd6ac840f520b",
+      "size": 14,
+      "uri": "skill://files-hosting-share/evals/files/batch-one-approval/beta.txt"
+    },
+    {
+      "digest": "sha256:d1289e292415d48cdfab15ede08937456bba905f4a61b6678dd70c8bc2b0d9e7",
+      "size": 15,
+      "uri": "skill://files-hosting-share/evals/files/batch-one-approval/gamma.txt"
+    },
+    {
+      "digest": "sha256:6daaaa002385029369a8e62d290717e6e901cb8faa5a534f6a3f44253f156d48",
+      "size": 76,
+      "uri": "skill://files-hosting-share/evals/files/named-people-storage/contract-draft.txt"
+    },
+    {
+      "digest": "sha256:02aa8cb0f2fbd716bdd8b773ec726ef5df8349ecd624bc98b54ab14d7ec1c85a",
+      "size": 81,
+      "uri": "skill://files-hosting-share/evals/files/quick-public-link/notes.txt"
+    },
+    {
+      "digest": "sha256:069d5b02bf7ee6c798ad5d5722a83e2e1cf0f12e19a43744e279de1f3ec5cdb4",
+      "size": 1618,
+      "uri": "skill://files-hosting-share/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Put a file where the right people can open it and return a safe link, with or without a storage account. Use for sharing a file, choosing a host, public or named-person links, expiry, large one-time transfers, and verifying that a shared link actually opens for its recipients.",
+    "name": "files-hosting-share"
+  },
+  "uri": "skill://files-hosting-share/SKILL.md"
+}

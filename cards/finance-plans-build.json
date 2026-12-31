@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "fc491d7488cf248c23e83b0ce36ce5f814319cab01d880c339e4d449ed0d07e6"
+  },
+  "files": [
+    {
+      "digest": "sha256:fc491d7488cf248c23e83b0ce36ce5f814319cab01d880c339e4d449ed0d07e6",
+      "size": 7471,
+      "uri": "skill://finance-plans-build/SKILL.md"
+    },
+    {
+      "digest": "sha256:75b05f54941cc7104b8ce0b6e52bfa2c690e20a3dcbc6cec617f03a9dfe7161b",
+      "size": 12544,
+      "uri": "skill://finance-plans-build/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4db98a2d6911f68f8de22bbb172f066f2bf3452c34d6ad85e2651c680724daeb",
+      "size": 172,
+      "uri": "skill://finance-plans-build/evals/files/affordability-check-large-purchase/scenario.md"
+    },
+    {
+      "digest": "sha256:b7a8b506cec876c6238c43c9b195ad7f720225a2529a1696f6f63290e8207393",
+      "size": 181,
+      "uri": "skill://finance-plans-build/evals/files/budget-from-statements/worksheet.csv"
+    },
+    {
+      "digest": "sha256:f5e577be3ae5c361001352c479a27aaa0fc577ca5f2428b555207f6b0e2532b6",
+      "size": 110,
+      "uri": "skill://finance-plans-build/evals/files/debt-payoff-ordering/debts.csv"
+    },
+    {
+      "digest": "sha256:bedff1e06455bf3d14a6ee50e143ea81e85178a7fac9125a53c6ed3411bd8250",
+      "size": 167,
+      "uri": "skill://finance-plans-build/evals/files/monthly-average-due-date-trap/draft-plan.md"
+    },
+    {
+      "digest": "sha256:7a36f2cc34654b12f71464710588f37d914856713fa20b29d7e28fb152dc1943",
+      "size": 235,
+      "uri": "skill://finance-plans-build/evals/files/reconcile-transfers-double-count/transactions.csv"
+    },
+    {
+      "digest": "sha256:f6b9fa87eabf9d492204a1ea025db4d5bc3e02e2609244ddd8f42d488c994cca",
+      "size": 1490,
+      "uri": "skill://finance-plans-build/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a budget, test whether a purchase is affordable, or plan debt repayment from reconciled spending, balances, and due dates. Use for budgeting, cash flow by date, affordability checks, debt payoff ordering, and comparing financial scenarios without giving regulated investment or tax advice.",
+    "name": "finance-plans-build"
+  },
+  "uri": "skill://finance-plans-build/SKILL.md"
+}

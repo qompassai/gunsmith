@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "dcb08c3a58ff9f855215d5a8293e20f73dd0c449e122ee94717a877a1fbe9b19"
+  },
+  "files": [
+    {
+      "digest": "sha256:dcb08c3a58ff9f855215d5a8293e20f73dd0c449e122ee94717a877a1fbe9b19",
+      "size": 7445,
+      "uri": "skill://diver-lsp-regenerate-configs/SKILL.md"
+    },
+    {
+      "digest": "sha256:03319d4cdbf266503249a87447cb16fd3fba565113282988323b2706399287cf",
+      "size": 13307,
+      "uri": "skill://diver-lsp-regenerate-configs/evals/evals.json"
+    },
+    {
+      "digest": "sha256:5522db165291baea39dd7b4f053685bd8b15f4d9488c9e19c946af27d07b3fc5",
+      "size": 166,
+      "uri": "skill://diver-lsp-regenerate-configs/evals/files/biome-save-hook/biome_ls.lua"
+    },
+    {
+      "digest": "sha256:15ea7184fc8018466089a7a381c5ab63af39fada1bffb5f842e6277184b6831e",
+      "size": 116,
+      "uri": "skill://diver-lsp-regenerate-configs/evals/files/ruff-autofix-generic/ruff_ls.lua"
+    },
+    {
+      "digest": "sha256:1f7370575229dcda03f19ed6e877781158bdd45033091ad17fbb79594dd2e037",
+      "size": 78,
+      "uri": "skill://diver-lsp-regenerate-configs/evals/files/statix-non-lsp-cmd/statix_ls.lua"
+    },
+    {
+      "digest": "sha256:3f96dd293799e74da12e295421b93b52b6c631e4fc8ee3ca7d370afdc3f61ca7",
+      "size": 179,
+      "uri": "skill://diver-lsp-regenerate-configs/evals/files/ts-source-action-command/ts_ls.lua"
+    },
+    {
+      "digest": "sha256:d8e1c3ba50a9873bc7200976b323159a0faa225d66c843a830611cc1f1d43c41",
+      "size": 119,
+      "uri": "skill://diver-lsp-regenerate-configs/evals/files/unverified-server-guarded/newtool_ls.lua"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://diver-lsp-regenerate-configs/flake.lock"
+    },
+    {
+      "digest": "sha256:4f0d743184f5edaf04125e7075402f55fcc5d21bec4ccddfc00cb09e3f0d0a75",
+      "size": 987,
+      "uri": "skill://diver-lsp-regenerate-configs/flake.nix"
+    },
+    {
+      "digest": "sha256:37e7eade8194d91ebe563ebbe090a5d8b5ef4d78f3d2b7a9da4bf67a7b658d36",
+      "size": 1394,
+      "uri": "skill://diver-lsp-regenerate-configs/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:b77bb5c835e609878ad36aef677d09b6dc547ddd152220d110251c2b29eef594",
+      "size": 417,
+      "uri": "skill://diver-lsp-regenerate-configs/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Regenerate Neovim LSP configs in qompassai/diver with code-action support. Use when adding code actions to a diver lsp/<server>_ls.lua config, or when the Owner asks to regenerate diver LSP configs.",
+    "name": "diver-lsp-regenerate-configs"
+  },
+  "uri": "skill://diver-lsp-regenerate-configs/SKILL.md"
+}

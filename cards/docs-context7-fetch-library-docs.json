@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f1089113c5a66f066f2279129d594b98c87dc31fda09dbd376a2d57be80e6b67"
+  },
+  "files": [
+    {
+      "digest": "sha256:755dc2a5a298121248d596af418f60a3f94a12642ae765c71b562690ae181a31",
+      "size": 1543,
+      "uri": "skill://docs-context7-fetch-library-docs/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:f1089113c5a66f066f2279129d594b98c87dc31fda09dbd376a2d57be80e6b67",
+      "size": 9136,
+      "uri": "skill://docs-context7-fetch-library-docs/SKILL.md"
+    },
+    {
+      "digest": "sha256:30fff86648551351769896e8989f13d4f03cb75d636ee7b5e016cdb69d265524",
+      "size": 16165,
+      "uri": "skill://docs-context7-fetch-library-docs/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4fa8edadba975f5c163729f450718a9d7dd685bb68acd4cd9ad3ac3dca9db6fd",
+      "size": 4106,
+      "uri": "skill://docs-context7-fetch-library-docs/references/commands.md"
+    },
+    {
+      "digest": "sha256:e05b2edbe7310d631a434f0758caaabfec03890b7da0f19ac042606c99445d24",
+      "size": 2624,
+      "uri": "skill://docs-context7-fetch-library-docs/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:494eeff4ac9b221dac6c292122d87af3c9086a887122e7b0a55cf90be08f4234",
+      "size": 6592,
+      "uri": "skill://docs-context7-fetch-library-docs/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Fetch current, version-pinned library documentation through the ctx7 CLI (the Context7 hosted docs index): resolve a library name to its /org/project ID, then query docs or search across libraries, with estate cures on the upstream skill \u2014 no @latest installs, no ctx7 setup, no vendor skill enrolment, Owner-held credentials, and public-only queries. Use when the user mentions \"ctx7\" or \"context7\", or needs current docs for a named library or framework \u2014 verifying an API signature, checking version-specific behaviour, or answering where training data may be stale. Adapted from upstash/context7's context7-cli skill (MIT) under the intake at hatch ~/workspace/context7-intake-20261220/RECORD.md.",
+    "name": "docs-context7-fetch-library-docs"
+  },
+  "uri": "skill://docs-context7-fetch-library-docs/SKILL.md"
+}

@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0d5c62303bd625cc562ea64c33a5ef3758da8bd7a61167bdc7c826000ed8c561"
+  },
+  "files": [
+    {
+      "digest": "sha256:44649bb030974161709fd13b70889b90adb1db5047ab1c32b9cf9437e33dada5",
+      "size": 3575,
+      "uri": "skill://find-skills/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:661142e53c313d2bb5e1b055f5c0a39001450ff1b5e27b89dc4bc7de9a6352ca",
+      "size": 1069,
+      "uri": "skill://find-skills/LICENSE"
+    },
+    {
+      "digest": "sha256:0d5c62303bd625cc562ea64c33a5ef3758da8bd7a61167bdc7c826000ed8c561",
+      "size": 7127,
+      "uri": "skill://find-skills/SKILL.md"
+    },
+    {
+      "digest": "sha256:652ba8f13bba7a25ab28aa71380ecf5e4a204d15401c607e307069d481cbf858",
+      "size": 10186,
+      "uri": "skill://find-skills/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://find-skills/flake.lock"
+    },
+    {
+      "digest": "sha256:02306620b19016b847441ee2b84b190d91ee5707154a470abf8abe488b9d6b9b",
+      "size": 939,
+      "uri": "skill://find-skills/flake.nix"
+    },
+    {
+      "digest": "sha256:df14990278c76e3699918553531153c26399d1f4b133d1ebe65347e307b08611",
+      "size": 1868,
+      "uri": "skill://find-skills/references/estate-intake-notes.md"
+    },
+    {
+      "digest": "sha256:e9452043850a11e084fbfa9292e60344bb6a5c3e51733b1f76cb7514da5a8307",
+      "size": 2015,
+      "uri": "skill://find-skills/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:588e312e5c8f3c75ce5eb82c8eb2c92533fde283b8d520816e551768264c11a8",
+      "size": 5324,
+      "uri": "skill://find-skills/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability.",
+    "name": "find-skills"
+  },
+  "uri": "skill://find-skills/SKILL.md"
+}

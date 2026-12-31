@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "94ba32e9026af5d7e97d0024d0baf49c40a96278212414266cac639fc1c8f600"
+  },
+  "files": [
+    {
+      "digest": "sha256:94ba32e9026af5d7e97d0024d0baf49c40a96278212414266cac639fc1c8f600",
+      "size": 7441,
+      "uri": "skill://design-forms-design/SKILL.md"
+    },
+    {
+      "digest": "sha256:0bc86c43cb173798b3f98b2712265cf0ba0c5a24a599da9e4cda7d73df255dfa",
+      "size": 15388,
+      "uri": "skill://design-forms-design/evals/evals.json"
+    },
+    {
+      "digest": "sha256:43927e6dea7f22f773e87543daed68d9063b40679b5f77e454c1ab3a6ddbbefe",
+      "size": 142,
+      "uri": "skill://design-forms-design/evals/files/design-feedback-survey/NOTICE.md"
+    },
+    {
+      "digest": "sha256:12df35032d41f338ea6fbbc6c25ea135d10a07779a0e2df4341586df9d340e62",
+      "size": 281,
+      "uri": "skill://design-forms-design/evals/files/design-feedback-survey/brief.md"
+    },
+    {
+      "digest": "sha256:b228fe810bf4f7d57a5867911035063538ac0bdd5d327eb25eecc5ae98e5cf28",
+      "size": 219,
+      "uri": "skill://design-forms-design/evals/files/read-results-honestly/NOTICE.md"
+    },
+    {
+      "digest": "sha256:4daa52ab091be66c42709ef930a0e3ddb156259483f20a5e7004eb88d9acfad4",
+      "size": 156,
+      "uri": "skill://design-forms-design/evals/files/read-results-honestly/responses.csv"
+    },
+    {
+      "digest": "sha256:b1d8bb20b178df4c849dac1a21c4a3fb55b657c9a6fb047158546ed57bf56c17",
+      "size": 147,
+      "uri": "skill://design-forms-design/evals/files/test-respondent-path/NOTICE.md"
+    },
+    {
+      "digest": "sha256:f836617cb5b2b1bc907f55717452f0a3b67782cdb2e7d50d1598e6c3be5e0ed1",
+      "size": 375,
+      "uri": "skill://design-forms-design/evals/files/test-respondent-path/draft-form.md"
+    },
+    {
+      "digest": "sha256:cbb4b9f74f5fefa39f6c788a18792ece9fc395bc6a4d5a486b8a4f35ca846da0",
+      "size": 1199,
+      "uri": "skill://design-forms-design/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Design or revise a form or survey: decide what to ask, word the questions well, test the respondent path, share the form, and read the responses correctly, whichever tool builds it. Use for forms, surveys, questionnaires, sign-up sheets, feedback collection, and polls that need structure.",
+    "name": "design-forms-design"
+  },
+  "uri": "skill://design-forms-design/SKILL.md"
+}

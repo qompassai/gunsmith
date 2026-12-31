@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "75658a7b05786ec9fdb35a9201a9407eb1ccd31deee625484d14d21e5fdcab2d"
+  },
+  "files": [
+    {
+      "digest": "sha256:49905d59eb9dd00dc9c8a5ae4e64aba8e4f069183ec91d463c968127b01ba520",
+      "size": 3589,
+      "uri": "skill://design-dna-capture/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:75658a7b05786ec9fdb35a9201a9407eb1ccd31deee625484d14d21e5fdcab2d",
+      "size": 12588,
+      "uri": "skill://design-dna-capture/SKILL.md"
+    },
+    {
+      "digest": "sha256:53b567e0587b2e8315f7fd8b66e31f8a16ac25860a4dd38c00d7447c098191af",
+      "size": 12593,
+      "uri": "skill://design-dna-capture/evals/evals.json"
+    },
+    {
+      "digest": "sha256:080dabc2ecfa06c358991e9a815405cb4f682ee61ce062759bac78031a209dc5",
+      "size": 259,
+      "uri": "skill://design-dna-capture/evals/files/capture-profile-from-reference/reference-notes.md"
+    },
+    {
+      "digest": "sha256:0800322379f0c116b1be51dc995adbe71d6bb06334280d04b1b093ede8f80a94",
+      "size": 207,
+      "uri": "skill://design-dna-capture/evals/files/measure-palette-not-estimate/NOTICE.md"
+    },
+    {
+      "digest": "sha256:b79189645c3c0b3dfa43195f63010844e197e779c1e0938a022f3dcd7e4e6c13",
+      "size": 178,
+      "uri": "skill://design-dna-capture/evals/files/measure-palette-not-estimate/reference.png"
+    },
+    {
+      "digest": "sha256:88a2a2dc07b6b2a7c7678e367acd583419ac4bfaf9a3bf27ad950fbc59030079",
+      "size": 224,
+      "uri": "skill://design-dna-capture/evals/files/verify-gate-against-profile/NOTICE.md"
+    },
+    {
+      "digest": "sha256:d95b29e596584b97cda8a189a0c63fd76c1ea88727b528aa3e9e2b55a59c7bba",
+      "size": 517,
+      "uri": "skill://design-dna-capture/evals/files/verify-gate-against-profile/profile.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://design-dna-capture/flake.lock"
+    },
+    {
+      "digest": "sha256:3d65722e3ff1aa7da619742f1157f49d4d3deff5947be0b8eb69a680d77670f8",
+      "size": 801,
+      "uri": "skill://design-dna-capture/flake.nix"
+    },
+    {
+      "digest": "sha256:1eeee2b97ce46d30e3778988860dae671dc57971e79d75350f49b9a291c497a5",
+      "size": 2082,
+      "uri": "skill://design-dna-capture/references/REFERENCES.md"
+    },
+    {
+      "digest": "sha256:ba30796f13d672bfca4b982c3fb527040efca038e0910877b0b12e34a7a86524",
+      "size": 1373,
+      "uri": "skill://design-dna-capture/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:0b9274e5ecc7a4822c0775111b9823fb22157b80205674f4fad818a6267c3b7a",
+      "size": 5978,
+      "uri": "skill://design-dna-capture/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Quantified design identity for estate surfaces: capture a reference design as a three-layer JSON profile (measurable tokens, qualitative style, special-rendering effects), measure its colours deterministically instead of estimating them by eye, generate against the profile, and close the loop with a numeric verify gate (per-colour delta E, coverage-weighted mean, coverage drift) that passes or fails the build before any human eye is asked to judge fidelity. Use when a bespoke or lumen surface must match a reference design, when a style must be carried across surfaces as data, or when \"does it look right\" needs a number. Trigger keywords: design DNA, design profile JSON, measured palette, delta E verify, colour fidelity gate, tokens from reference.",
+    "name": "design-dna-capture"
+  },
+  "uri": "skill://design-dna-capture/SKILL.md"
+}

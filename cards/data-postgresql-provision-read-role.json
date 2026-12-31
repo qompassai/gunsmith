@@ -1,0 +1,87 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "012fcea745b31fcc7e78ab6acd600fabf50a0a90150c03652c88d3cf86b519b3"
+  },
+  "files": [
+    {
+      "digest": "sha256:012fcea745b31fcc7e78ab6acd600fabf50a0a90150c03652c88d3cf86b519b3",
+      "size": 9165,
+      "uri": "skill://data-postgresql-provision-read-role/SKILL.md"
+    },
+    {
+      "digest": "sha256:62b44b07d7326c137b2c8135acffb4c436d6f48c153ec92990b7fa7c1d482788",
+      "size": 15969,
+      "uri": "skill://data-postgresql-provision-read-role/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e915fcf3b8335cbca6e9c7cca3d0425eccd52955879ff63452cb434b8d04f0a5",
+      "size": 357,
+      "uri": "skill://data-postgresql-provision-read-role/evals/files/provision-new-reader/project-brief.md"
+    },
+    {
+      "digest": "sha256:bc89f09933e3fe777a512ff700b79648a144e93b3dec012e375cf0a3adab73ae",
+      "size": 375,
+      "uri": "skill://data-postgresql-provision-read-role/evals/files/write-probe-succeeds/probe-log.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://data-postgresql-provision-read-role/flake.lock"
+    },
+    {
+      "digest": "sha256:6a67044817e5b32191c8babb2dea59e6b932dde845249fbe5ed3df8e02c132c9",
+      "size": 1028,
+      "uri": "skill://data-postgresql-provision-read-role/flake.nix"
+    },
+    {
+      "digest": "sha256:9c2d883c096b570b6db9c7d9dfc47844f23ef56bde642a0454b21172a2ec6cd8",
+      "size": 8489,
+      "uri": "skill://data-postgresql-provision-read-role/references/create_role.sql"
+    },
+    {
+      "digest": "sha256:782387a58544bf40dbade1562dbc87686f7ef79f55c790c9a11b473c0a198d95",
+      "size": 1572,
+      "uri": "skill://data-postgresql-provision-read-role/references/emergency_revoke.sql"
+    },
+    {
+      "digest": "sha256:5a43eff7915d6d4355ced1f8fd7b9cbb7f1337aa2f05c1fc172f4ef9181cfe5d",
+      "size": 2458,
+      "uri": "skill://data-postgresql-provision-read-role/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:6366370eb59c303308eab9873f200f51377bfea4043213a7a7844debca949116",
+      "size": 7105,
+      "uri": "skill://data-postgresql-provision-read-role/references/verify_live.sh"
+    },
+    {
+      "digest": "sha256:09bbb138bcb36eb1e71e4253e323c7a5f2ebb28626271c02c54db3d2cff9055c",
+      "size": 9007,
+      "uri": "skill://data-postgresql-provision-read-role/references/verify_metadata.sql"
+    }
+  ],
+  "frontmatter": {
+    "description": "Provision and verify a SELECT-only PostgreSQL role for agent read access: SELECT grants with default privileges covering future tables, denylist revokes for sensitive schemas and tables, read-only transaction default with a bounded statement timeout, credential hand-off through primo pass, idempotent reconcile with drift reporting, and two-layer verification (catalog metadata checks plus live-fire probes run as the role). Use when giving an agent standing read access to a project database, when auditing whether an existing reader role is still exactly SELECT-only, when a new sensitive table must be denylisted, or when rotating the reader credential. Trigger keywords: read-only role, agent_reader, SELECT-only, default privileges, denylist revoke, statement_timeout, default_transaction_read_only, pg_roles, has_table_privilege.",
+    "license": "Apache-2.0",
+    "name": "data-postgresql-provision-read-role"
+  },
+  "uri": "skill://data-postgresql-provision-read-role/SKILL.md"
+}

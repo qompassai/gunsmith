@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "450c696356fd9d812d8847ec5866e4490b52ac03c3da228678e97a29e855753b"
+  },
+  "files": [
+    {
+      "digest": "sha256:450c696356fd9d812d8847ec5866e4490b52ac03c3da228678e97a29e855753b",
+      "size": 6985,
+      "uri": "skill://design-lock-write/SKILL.md"
+    },
+    {
+      "digest": "sha256:c800df4093e9c44c7d0a060a1cc0f90080d8535bb0d56b5fa2cfbc753ed2d032",
+      "size": 14321,
+      "uri": "skill://design-lock-write/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a065d8c002df52f1719f99c507b78b6c01d3922d66be8564e02d54d8c7c19ba3",
+      "size": 130,
+      "uri": "skill://design-lock-write/evals/files/new-operate-tool-lock/NOTICE.md"
+    },
+    {
+      "digest": "sha256:f4035e9c903ec69c36d2e97f2f1ad2d3bed55a32d734a6025419fa238381edde",
+      "size": 197,
+      "uri": "skill://design-lock-write/evals/files/new-operate-tool-lock/brief.md"
+    },
+    {
+      "digest": "sha256:76011de1c37f3fb124125f46ffda2a222c5ebd34e0ac523dceb33c7911836a47",
+      "size": 142,
+      "uri": "skill://design-lock-write/evals/files/persuade-landing-lock/NOTICE.md"
+    },
+    {
+      "digest": "sha256:1089560071dab77ea751c92bc94a708cce88f9290c9262e4b96c52ba8e4baa6d",
+      "size": 130,
+      "uri": "skill://design-lock-write/evals/files/persuade-landing-lock/brief.md"
+    },
+    {
+      "digest": "sha256:804d67c9fae409c9ab3552191cdfc35cfc19bf709c71001ef074ed4148769faa",
+      "size": 275,
+      "uri": "skill://design-lock-write/evals/files/revise-existing-lock/DESIGN.md"
+    },
+    {
+      "digest": "sha256:1778e043ab8940640f6dc6ccad9f6c83604ed0122c25493a9d56e79ed947ca4d",
+      "size": 111,
+      "uri": "skill://design-lock-write/evals/files/revise-existing-lock/NOTICE.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://design-lock-write/flake.lock"
+    },
+    {
+      "digest": "sha256:e77aa8e704d597916f9d92eb3431f31a41df92c2861c08a39cb947b53c181196",
+      "size": 800,
+      "uri": "skill://design-lock-write/flake.nix"
+    },
+    {
+      "digest": "sha256:c68ce01386e62ccb7af399b866cb4a2aa795d551b893dd6422175e50ec438783",
+      "size": 1943,
+      "uri": "skill://design-lock-write/references/lock-format.md"
+    },
+    {
+      "digest": "sha256:ad26e0d47a411e8b778c458f05afe2d4db1a3da8498620519f41c636d5c7e5e2",
+      "size": 1343,
+      "uri": "skill://design-lock-write/references/parameters.md"
+    },
+    {
+      "digest": "sha256:bc2ecebaaf55e481f1d36c1272f608341f74198082c0cff6b8626aaecca81a4a",
+      "size": 1494,
+      "uri": "skill://design-lock-write/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Direction-before-code for estate UI surfaces (Slint apps, qompass.ai web, editor surfaces): classify the surface, set bounded design parameters, write the surface's DESIGN.md lock (token layers, motion allowances, Locked and Rejected sections) before implementation, and gate the build against the lock. Use when starting a new screen/surface, redesigning one, or when a UI task has no declared tokens or direction. Adapted clean-room from the ad-design-engine gate pipeline and MAX-DESIGN token-layer method (design-skills review, 2026-12-09).",
+    "name": "design-lock-write"
+  },
+  "uri": "skill://design-lock-write/SKILL.md"
+}

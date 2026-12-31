@@ -1,0 +1,52 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "47fa2e4606d5fbe21feec229bb61bf6f7fe630d03d5fcf0d4daab3f936857e52"
+  },
+  "files": [
+    {
+      "digest": "sha256:47fa2e4606d5fbe21feec229bb61bf6f7fe630d03d5fcf0d4daab3f936857e52",
+      "size": 6182,
+      "uri": "skill://decide-project-goals/SKILL.md"
+    },
+    {
+      "digest": "sha256:99456b3e5c18dba58e986c37734e32d1684546fd6ee010f820903e7c230e051e",
+      "size": 9687,
+      "uri": "skill://decide-project-goals/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4a55c373bb676523e68380ebe2be6d6c38442cefb94838011753ee4cd68b9202",
+      "size": 1194,
+      "uri": "skill://decide-project-goals/references/sources.md"
+    },
+    {
+      "digest": "sha256:b1990019467ed49f5f2bfe446ea34e2f12c4d07085e754b20a7109976805cd7a",
+      "size": 1335,
+      "uri": "skill://decide-project-goals/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "The estate's priorities and how each one is measured, in one page. Check this skill when a lane must decide what matters most, what \"done\" means, or whether a result is good enough \u2014 before asking the Owner. Covers the quality bar (1000x: named baseline, measured ratio, falsifier run), proof standards (gate numbers with run artefacts, planted controls, two-arm uplift bands for skills), completion definitions (ADOPT or NOT ADAPTED; RE closure census), resource discipline (broker single slot, disk floors), and the Owner-attention budget (decisions batched, itemized, reversible-first). Volatile facts (the current authorization window, tonight's priority programme) are pointed at the live record, never frozen here. Use when scoping a programme, setting a gate, or judging whether a result clears the bar. Trigger keywords: priorities, goals, measure, good enough, done, quality bar, success criteria.",
+    "license": "MIT",
+    "name": "decide-project-goals"
+  },
+  "uri": "skill://decide-project-goals/SKILL.md"
+}

@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "daf69ebf78b583ca75726091a4b77a765ecde11c90fcb564a8d0262adc7ff05f"
+  },
+  "files": [
+    {
+      "digest": "sha256:daf69ebf78b583ca75726091a4b77a765ecde11c90fcb564a8d0262adc7ff05f",
+      "size": 10142,
+      "uri": "skill://design-gestures-apply-physics/SKILL.md"
+    },
+    {
+      "digest": "sha256:505f840e79d84859de642b4663449075d0c7c7393caab118aa2d927f0add3df2",
+      "size": 14018,
+      "uri": "skill://design-gestures-apply-physics/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b430fb5ff66bccc96c2a017a933ecbc7dc2fb3de61f4c30436ee10cfe50be4c5",
+      "size": 266,
+      "uri": "skill://design-gestures-apply-physics/evals/files/sheet-trails-finger/NOTICE.md"
+    },
+    {
+      "digest": "sha256:f6170cd4ab4ad21007689d524ea0100247e4c1411db003293a5e37cce15fe84a",
+      "size": 263,
+      "uri": "skill://design-gestures-apply-physics/evals/files/sheet-trails-finger/sheet.slint"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://design-gestures-apply-physics/flake.lock"
+    },
+    {
+      "digest": "sha256:4fd4f1581eb524afcfc47cd82db768e5fbd1ac53b28054be622c3b2105732222",
+      "size": 835,
+      "uri": "skill://design-gestures-apply-physics/flake.nix"
+    },
+    {
+      "digest": "sha256:eef17d0380ac3c3e68602a8466f3798cf330f4590c2aea9fb27b4937f9910972",
+      "size": 844,
+      "uri": "skill://design-gestures-apply-physics/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Spring and gesture physics for Slint UI surfaces: which primitive to use for drags, sheets, swipes, and dismissals \u2014 damping-ratio/response springs, velocity handoff, momentum projection to snap points, and rubber-banding \u2014 with the parameter values Apple ships and the failure modes that make gestures feel wrong. Use when building or fixing anything a user drags, flings, or dismisses in torogao-mobile, MoonDeep mobile, the rig editor, or any Slint surface, or when a gesture trails the finger, jumps on release, or can't be caught mid-animation.",
+    "name": "design-gestures-apply-physics"
+  },
+  "uri": "skill://design-gestures-apply-physics/SKILL.md"
+}

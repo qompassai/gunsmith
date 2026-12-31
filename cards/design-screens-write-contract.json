@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a3d5dbf2e200c33a7a921292808e09a35760adb2f51b3818c3c85f50bd7d837a"
+  },
+  "files": [
+    {
+      "digest": "sha256:a3d5dbf2e200c33a7a921292808e09a35760adb2f51b3818c3c85f50bd7d837a",
+      "size": 6407,
+      "uri": "skill://design-screens-write-contract/SKILL.md"
+    },
+    {
+      "digest": "sha256:ce8e4e1160e641cb8aa56e5cdcb1110c6deaaf2274949357f59fc1d57795e811",
+      "size": 14008,
+      "uri": "skill://design-screens-write-contract/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ab9c8d93d8fb09018b68ad28723272bab2b7d38f30399b481db6e601fe8481a3",
+      "size": 148,
+      "uri": "skill://design-screens-write-contract/evals/files/contract-from-brief/DESIGN.md"
+    },
+    {
+      "digest": "sha256:3ce5c42c4271da14f793a5ee80bd1d7ddc8e5d1f75d768b2de2c9694c987f6fa",
+      "size": 144,
+      "uri": "skill://design-screens-write-contract/evals/files/contract-from-brief/NOTICE.md"
+    },
+    {
+      "digest": "sha256:292374833c4d62979aa42b70259bba5650b13cee40957751ac2e22a93428064f",
+      "size": 181,
+      "uri": "skill://design-screens-write-contract/evals/files/contract-from-brief/brief.md"
+    },
+    {
+      "digest": "sha256:ce4c4335ac2958c9b6ef65d5b5d6dd3ed41a070a7f163733d6ecbc239f4d8cd2",
+      "size": 117,
+      "uri": "skill://design-screens-write-contract/evals/files/port-with-visual-delta/NOTICE.md"
+    },
+    {
+      "digest": "sha256:e4dfc78f3471584f1010142182f2df3e1a407fc59a5fc9c9c533426145b8d260",
+      "size": 253,
+      "uri": "skill://design-screens-write-contract/evals/files/port-with-visual-delta/source-screen.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://design-screens-write-contract/flake.lock"
+    },
+    {
+      "digest": "sha256:bc56a5a8d07c2edcb0ae72d2f370de6e88fb09c187ab3627f829088d566b2f88",
+      "size": 828,
+      "uri": "skill://design-screens-write-contract/flake.nix"
+    },
+    {
+      "digest": "sha256:a98e28926ccef9b00bf39e382e3e85f21f78a34d5f73305e815ba79dc84c4f72",
+      "size": 1902,
+      "uri": "skill://design-screens-write-contract/references/contract-schema.md"
+    },
+    {
+      "digest": "sha256:1d095561b0dd4fb09f9269a301858c4e2244cebc63554783551dddda88b66c72",
+      "size": 1174,
+      "uri": "skill://design-screens-write-contract/references/state-matrix.md"
+    },
+    {
+      "digest": "sha256:5e8b73cc7262bd70c6804b3353306b36c6ae1b475d5a6f639a3d0dab1db1f9aa",
+      "size": 1353,
+      "uri": "skill://design-screens-write-contract/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Before implementing any estate screen from a brief, sketch, screenshot, or prior product, produce a structural screen contract \u2014 regions, component mapping, token bindings, and the full state matrix \u2014 and get it confirmed; generation proceeds only against the contract. Applies to Slint screens and web pages. Use when asked to build a screen from a design input, or when a UI lane keeps drifting from the intended structure. Adapted clean-room from cosmefae's screen-contract and chudarin's flow/state planning (design-skills review, 2026-12-09).",
+    "name": "design-screens-write-contract"
+  },
+  "uri": "skill://design-screens-write-contract/SKILL.md"
+}

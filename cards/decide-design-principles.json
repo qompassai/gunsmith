@@ -1,0 +1,52 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "5770149f7adcf479ccab7fc48b7d944d3f8ab655a1b47451096a7bc26ea647e4"
+  },
+  "files": [
+    {
+      "digest": "sha256:5770149f7adcf479ccab7fc48b7d944d3f8ab655a1b47451096a7bc26ea647e4",
+      "size": 6770,
+      "uri": "skill://decide-design-principles/SKILL.md"
+    },
+    {
+      "digest": "sha256:6bf3fc73391bef3d5df415f55db31250679125dd28a0eccded963801fd3885bc",
+      "size": 9940,
+      "uri": "skill://decide-design-principles/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0158120290e2a76897f9df3d23e0f14d37b53b9698e79990902dbe892dd4b0ab",
+      "size": 997,
+      "uri": "skill://decide-design-principles/references/sources.md"
+    },
+    {
+      "digest": "sha256:fa37da5d388c15e72690d24413fb8d37699cdf5786d6ae953dd07e647a1925ed",
+      "size": 1120,
+      "uri": "skill://decide-design-principles/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "The estate's decision defaults: how to choose between two good options without stopping to ask the Owner. Check this skill before escalating any tradeoff, default, or \"which way should I do this\" question in a lane. Covers the tradeoff table (estate option beats novel option, reversible beats irreversible, measured beats plausible, delete beats add), the working style (Tiger Style, ponytail minimal change, surgical edits), the separations that never bend (Bloch org separation, engine separation, native tooling only), and the never-happen list. Also carries the write-back rule: a decision the Owner makes once is written into this skill so it is never asked twice. Use when a lane is about to ask the Owner something a standing rule already answers, or when two defensible approaches compete. Trigger keywords: which should I use, tradeoff, default, ask the Owner, decision, design principles.",
+    "license": "MIT",
+    "name": "decide-design-principles"
+  },
+  "uri": "skill://decide-design-principles/SKILL.md"
+}

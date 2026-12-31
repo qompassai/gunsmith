@@ -1,0 +1,52 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e27563cd15722cc50d5682a78d021c0411959d9e50dae4c8856ab89bee104669"
+  },
+  "files": [
+    {
+      "digest": "sha256:e27563cd15722cc50d5682a78d021c0411959d9e50dae4c8856ab89bee104669",
+      "size": 5708,
+      "uri": "skill://decide-empirical-research/SKILL.md"
+    },
+    {
+      "digest": "sha256:e3c4af0a5eccf869326f8a332a7450ffd2c82c1f0b111d8b7ea0f3ece5b14d9e",
+      "size": 9871,
+      "uri": "skill://decide-empirical-research/evals/evals.json"
+    },
+    {
+      "digest": "sha256:5d5587d3a8905880886bc3832ebfe6f1e03ae850184322ae883029918cdc4240",
+      "size": 908,
+      "uri": "skill://decide-empirical-research/references/sources.md"
+    },
+    {
+      "digest": "sha256:02fc9408dd1fafeffca5dfac9b8c23563e554602d6b0886393c8ad240cd44366",
+      "size": 1457,
+      "uri": "skill://decide-empirical-research/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "How the estate tests an idea before building it: the evidence ladder a lane climbs before any claim, port, or fix is believed. Covers reproduce-first bug discipline, planted controls and sentinel pairs (a clean result without its control is UNVERIFIED), falsifier runs named in advance, the two-arm comparison for skills and rules, the grill eval for anything non-free (reverse-engineer the mechanism, rebuild natively, never dispose on price alone), decompile-before-ruling for compiled artefacts, MEASURE-FIRST for port and rewrite verdicts, twin-run byte-identity for determinism claims, and read-back verification for landings. Ends with the capability-gap rule: a missing tool is a commission, not a blocker. Use when evaluating an idea, a tool, a claim, or a bug report \u2014 before building. Trigger keywords: test the idea, evaluate, should we build, evidence, reproduce, trial, research.",
+    "license": "MIT",
+    "name": "decide-empirical-research"
+  },
+  "uri": "skill://decide-empirical-research/SKILL.md"
+}

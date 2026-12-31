@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "eb4fb6594e2cb3d6cbf43f9f74205dfb897a2cc6abe8cd1cb8a838b93adb9d1f"
+  },
+  "files": [
+    {
+      "digest": "sha256:eb4fb6594e2cb3d6cbf43f9f74205dfb897a2cc6abe8cd1cb8a838b93adb9d1f",
+      "size": 6251,
+      "uri": "skill://design-ai-surfaces-evaluate/SKILL.md"
+    },
+    {
+      "digest": "sha256:8cf072c6ca1c682fc67344017412257cddff7fb9679591ec9d571745f20f563e",
+      "size": 17190,
+      "uri": "skill://design-ai-surfaces-evaluate/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8bfb440009d57f84c3453bd9a5825b052fb19153a964803a33bea625b928c69c",
+      "size": 172,
+      "uri": "skill://design-ai-surfaces-evaluate/evals/files/portal-conformance-journeys/NOTICE.md"
+    },
+    {
+      "digest": "sha256:5ae491b772ec290706a4a183862a24fa3aeb98582ef2ff84fef8af9ae66f1105",
+      "size": 312,
+      "uri": "skill://design-ai-surfaces-evaluate/evals/files/portal-conformance-journeys/journey-list.md"
+    },
+    {
+      "digest": "sha256:e0e61c5d36147b4066f106a70edccabd70a30075cacc33cc591bad890cea0f5c",
+      "size": 153,
+      "uri": "skill://design-ai-surfaces-evaluate/evals/files/ship-gate-eval-run/NOTICE.md"
+    },
+    {
+      "digest": "sha256:d112d28285bc58da401fdccfad4f7c75d34c87bd7e2f57d230dafaf1713f03ca",
+      "size": 237,
+      "uri": "skill://design-ai-surfaces-evaluate/evals/files/ship-gate-eval-run/surface-brief.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://design-ai-surfaces-evaluate/flake.lock"
+    },
+    {
+      "digest": "sha256:6abfa6efb4685952b8e4fea4f1c1c561a2ce9d8031e58a412b830d4ae8737edc",
+      "size": 827,
+      "uri": "skill://design-ai-surfaces-evaluate/flake.nix"
+    },
+    {
+      "digest": "sha256:9732bf3eccb558c9c6610d3008e784e1acfe0fd4364d358df10ef2b2c3cfca9d",
+      "size": 1648,
+      "uri": "skill://design-ai-surfaces-evaluate/references/eval-set.md"
+    },
+    {
+      "digest": "sha256:8a619af7d9c1e83fc980f42a5b8238c83431f07d219d244819c7d94b4eeb9813",
+      "size": 1303,
+      "uri": "skill://design-ai-surfaces-evaluate/references/rubric.md"
+    },
+    {
+      "digest": "sha256:251d49f14565ff4797e5f9b2fab08b2ac6c70d46a2654eac2a6d08413020ed00",
+      "size": 1399,
+      "uri": "skill://design-ai-surfaces-evaluate/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Scored, repeatable UX evaluation for estate surfaces where an AI acts \u2014 rose/phlow agent faces, glass-face, qompass.ai AI features, in-game AI dialogue: an eval set of real journeys, unitised criteria, score bands tied to ship decisions, and rater calibration. Use when an AI surface is approaching release, when \"the AI feels off\" needs to become a number, or when comparing two versions of an AI experience. Adapted clean-room from the ai-ux-skill-library's RUBRIC eval method (design-skills review, 2026-12-09).",
+    "name": "design-ai-surfaces-evaluate"
+  },
+  "uri": "skill://design-ai-surfaces-evaluate/SKILL.md"
+}

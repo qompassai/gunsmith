@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "5323cf6a319f8759327fa6fe775f2eb7a09bf7dafa09e6659e2b099972a53530"
+  },
+  "files": [
+    {
+      "digest": "sha256:a150b82f1f531aefd71bbc18a8d0a154b9838c487b16b1626766eb5f6a3b871e",
+      "size": 3605,
+      "uri": "skill://decision-fresh-verdict-run/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:5323cf6a319f8759327fa6fe775f2eb7a09bf7dafa09e6659e2b099972a53530",
+      "size": 9312,
+      "uri": "skill://decision-fresh-verdict-run/SKILL.md"
+    },
+    {
+      "digest": "sha256:f3ed44e484f61573c9563a710b246305649b496470513472e2c40b4028fade35",
+      "size": 10997,
+      "uri": "skill://decision-fresh-verdict-run/evals/evals.json"
+    },
+    {
+      "digest": "sha256:58b135c9698211a6719edcfd5d4e103694b8814f2a05a94c08f02968c0b19596",
+      "size": 1384,
+      "uri": "skill://decision-fresh-verdict-run/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:22e50644ea753f209a6cfb83b549cd68418c6aa16905235a0f545a13228680a9",
+      "size": 4818,
+      "uri": "skill://decision-fresh-verdict-run/references/upstream-provenance.md"
+    },
+    {
+      "digest": "sha256:7fb7b698b388c5dfaaeff795dc0a058d08b66f6fb29cbd25d3689a6109a4b4cd",
+      "size": 2484,
+      "uri": "skill://decision-fresh-verdict-run/references/verdict-and-brief.md"
+    },
+    {
+      "digest": "sha256:684a355d9e0688dd64b9005fe96a2e961b85c634fe7663f7b05cbd3b5b1aceba",
+      "size": 3618,
+      "uri": "skill://decision-fresh-verdict-run/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Get one independent verdict on one decision from a fresh, isolated agent that receives only a neutral, evidence-only brief \u2014 never the current conversation, a prior verdict, or the hoped-for answer. Use when a decision needs an unsteered second opinion: a contested call, a consequential or hard-to-reverse choice, or any point where the conversation so far may have biased the answer. The verdict is returned unsteered, with its strongest opposing case, why that case loses, what would change it, and a residual line. Not the estate's clean-room build discipline (D-456/D-457), which this skill never invokes.",
+    "name": "decision-fresh-verdict-run"
+  },
+  "uri": "skill://decision-fresh-verdict-run/SKILL.md"
+}

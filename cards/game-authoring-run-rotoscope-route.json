@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "af0b94e3bf8cb9e255294e0f1bb017013462e6cf4e750920a3e3340e8b301571"
+  },
+  "files": [
+    {
+      "digest": "sha256:af0b94e3bf8cb9e255294e0f1bb017013462e6cf4e750920a3e3340e8b301571",
+      "size": 6860,
+      "uri": "skill://game-authoring-run-rotoscope-route/SKILL.md"
+    },
+    {
+      "digest": "sha256:18ab80f95feba6762374e897040f1063b2863afc12fe15af4186a06cab00253a",
+      "size": 16722,
+      "uri": "skill://game-authoring-run-rotoscope-route/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-run-rotoscope-route/evals/files/hold-exactness-gate/NOTICE.md"
+    },
+    {
+      "digest": "sha256:764eb3424e2e7fa12e5667e537d2d192b05d0ea41971c4ff0bbfe5a3c9d120e6",
+      "size": 240,
+      "uri": "skill://game-authoring-run-rotoscope-route/evals/files/hold-exactness-gate/frame-map.json"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-run-rotoscope-route/evals/files/overlay-and-composite/NOTICE.md"
+    },
+    {
+      "digest": "sha256:9680aebb6ae02ed356d3b690db2b9a4257685f073d38baa5cb5c29a786c808fc",
+      "size": 233,
+      "uri": "skill://game-authoring-run-rotoscope-route/evals/files/overlay-and-composite/overlay-spec.json"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-run-rotoscope-route/evals/files/stepped-retime-take/NOTICE.md"
+    },
+    {
+      "digest": "sha256:a2ba6abdb72bbf2977796e4cabd90961be9c1b3716dd1f11271fb336de41d87e",
+      "size": 205,
+      "uri": "skill://game-authoring-run-rotoscope-route/evals/files/stepped-retime-take/retime-spec.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://game-authoring-run-rotoscope-route/flake.lock"
+    },
+    {
+      "digest": "sha256:7d821a80d1e94f093e12b69a4409ba8778b79915f46700880e7643e5ad39a3be",
+      "size": 1021,
+      "uri": "skill://game-authoring-run-rotoscope-route/flake.nix"
+    },
+    {
+      "digest": "sha256:079a6c61eaf48d5c21ab782a872dcd5078c51130db875f5871087a37d36c2ef9",
+      "size": 2058,
+      "uri": "skill://game-authoring-run-rotoscope-route/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run the drawn-over-3D production route (the Guilty Gear / ZZZ method): a 3D performance blocked pose-to-pose, retimed stepped as data (ones/twos/threes, held extremes), hand-adjusted by cheat and smear delta layers, rendered through the torogao-render3d toon model, finished with a drawn overlay pass (hand-placed shadow shapes, line, FX) and composited. Artefacts of record are data at every stage \u2014 retime spec, take clip + frame_map, overlay spec \u2014 never a baked video. Use when a take must read as hand-drawn animation over a 3D armature. Trigger keywords: rotoscope route, drawn-over-3D, stepped retime, GG method, ZZZ method, smear frame, cheat layer, take clip.",
+    "name": "game-authoring-run-rotoscope-route"
+  },
+  "uri": "skill://game-authoring-run-rotoscope-route/SKILL.md"
+}

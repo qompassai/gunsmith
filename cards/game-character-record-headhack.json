@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "3a111558513c32087eb4da6f86a32433ba80f384d9a726ddac8f208a11eab6a3"
+  },
+  "files": [
+    {
+      "digest": "sha256:3a111558513c32087eb4da6f86a32433ba80f384d9a726ddac8f208a11eab6a3",
+      "size": 11601,
+      "uri": "skill://game-character-record-headhack/SKILL.md"
+    },
+    {
+      "digest": "sha256:8a3ab2c2e1798b797b3ef414da63144ea49ce43265383f84850899fc92c8a237",
+      "size": 15176,
+      "uri": "skill://game-character-record-headhack/evals/evals.json"
+    },
+    {
+      "digest": "sha256:1320c5b2036ea0c5735ede7c84f2ca9c445845de1c749060def4b5997025d616",
+      "size": 255,
+      "uri": "skill://game-character-record-headhack/evals/files/review-old-record/NOTICE.md"
+    },
+    {
+      "digest": "sha256:fe4575084d38781ac3b2e37bd0ce0c1eb58cf83d0c22d1548b9efaa4541f454b",
+      "size": 615,
+      "uri": "skill://game-character-record-headhack/evals/files/review-old-record/old-graft-record.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://game-character-record-headhack/flake.lock"
+    },
+    {
+      "digest": "sha256:675a13dedbde3e77e76350934e2ba780718e7e041485d04388bf04026707f3f6",
+      "size": 839,
+      "uri": "skill://game-character-record-headhack/flake.nix"
+    },
+    {
+      "digest": "sha256:16c5a8d6967e100b25f4e0ce5cb18bed3902fea5565e841989ddf34f728b1c65",
+      "size": 6570,
+      "uri": "skill://game-character-record-headhack/references/HEADHACK-METHOD.md"
+    },
+    {
+      "digest": "sha256:2903d76ec2d4d361350c53266fa1f86becfc933dfbcc963802f883af4e5259ac",
+      "size": 1388,
+      "uri": "skill://game-character-record-headhack/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "HISTORICAL record skill: the retired headhack route \u2014 grafting a modelled donor head onto a Daz Genesis 8 body in Blender, fusing armatures with Fuse-Skeletons, and fixing face, jaw, and eye bones. The route is RETIRED: the standing route is parametric, and donor/statue material is measurement evidence only, never a registration target. Load this only for the history of why donor grafting was abandoned and the grafting failure modes it taught (stray donor bones, UV-name join failure, the priced correspondence choice, the crease hunt) \u2014 not to build a head. Trigger keywords: headhack history, modelled head route retired, donor head grafting, armature fusion, Fuse-Skeletons, why not donor heads.",
+    "name": "game-character-record-headhack"
+  },
+  "uri": "skill://game-character-record-headhack/SKILL.md"
+}

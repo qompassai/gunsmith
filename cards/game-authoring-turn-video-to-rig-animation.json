@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b09a25ce43ca16c461aa4b1f7af8cb7eaad06234d97cb6c6ee6a23b7db0a2483"
+  },
+  "files": [
+    {
+      "digest": "sha256:b09a25ce43ca16c461aa4b1f7af8cb7eaad06234d97cb6c6ee6a23b7db0a2483",
+      "size": 10510,
+      "uri": "skill://game-authoring-turn-video-to-rig-animation/SKILL.md"
+    },
+    {
+      "digest": "sha256:c8b758145b6fccce50d258ef4ddfbcb584e42cd408c364128f324097555ff981",
+      "size": 14762,
+      "uri": "skill://game-authoring-turn-video-to-rig-animation/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-turn-video-to-rig-animation/evals/files/ik-reach-and-fk-verify/NOTICE.md"
+    },
+    {
+      "digest": "sha256:0f054402229244f79540bbec62a56ada6a745e9ffb8b53f3ef84d5d861b33105",
+      "size": 274,
+      "uri": "skill://game-authoring-turn-video-to-rig-animation/evals/files/ik-reach-and-fk-verify/motion-spec.json"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-turn-video-to-rig-animation/evals/files/measure-reference-prop/NOTICE.md"
+    },
+    {
+      "digest": "sha256:e3b4c94da7b3d04348c8562f268b5ffa3770cf32470738703445fc333bbbbf58",
+      "size": 267,
+      "uri": "skill://game-authoring-turn-video-to-rig-animation/evals/files/measure-reference-prop/reference-notes.md"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-turn-video-to-rig-animation/evals/files/validate-mediapipe-joints/NOTICE.md"
+    },
+    {
+      "digest": "sha256:ef24874b313e44c6e7f818da1753152de53cbad9fdbf1eee126d6c089cf0cd93",
+      "size": 211,
+      "uri": "skill://game-authoring-turn-video-to-rig-animation/evals/files/validate-mediapipe-joints/anchor-validation.csv"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://game-authoring-turn-video-to-rig-animation/flake.lock"
+    },
+    {
+      "digest": "sha256:315f979af75176c24268ec89e9c3de7a3e04c09c42058fa3b85b7e436d9c5db9",
+      "size": 1037,
+      "uri": "skill://game-authoring-turn-video-to-rig-animation/flake.nix"
+    },
+    {
+      "digest": "sha256:dd12d08ff001c4ea8451f046d1d06852e35b27c1232f51fd66e20b7913802b89",
+      "size": 1934,
+      "uri": "skill://game-authoring-turn-video-to-rig-animation/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Turn a reference video into a measured, code-authored animation on an estate Blender rig: measure the reference first (HSV/blob tracking for a distinctive prop, MediaPipe pose for body points, visual grounding for anchors \u2014 each validated or rejected with numbers), freeze a hashed motion spec, synthesize joint targets, drive the rig with analytic two-bone IK through a primo broker seat, verify driver FK against Blender's evaluated pose (0.0 m or the round does not count), calibrate composition from projection dumps (numbers govern, never camera intuition), and score the result with the fluidity instruments of record (seco_position position-form + velocity companion + HF share). Use when asked to match, replicate, or author an animation from a reference video or clip. Trigger keywords: match this video, reference video animation, video to rig, motion spec, pose estimation lane, two-bone IK driver, seco_position match.",
+    "name": "game-authoring-turn-video-to-rig-animation"
+  },
+  "uri": "skill://game-authoring-turn-video-to-rig-animation/SKILL.md"
+}

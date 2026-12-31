@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "2f076254855e55c888f0520b0f320caab221c1485933e6a6b5a9e3c29d106f17"
+  },
+  "files": [
+    {
+      "digest": "sha256:2f076254855e55c888f0520b0f320caab221c1485933e6a6b5a9e3c29d106f17",
+      "size": 30887,
+      "uri": "skill://game-design-construct-level/SKILL.md"
+    },
+    {
+      "digest": "sha256:78fb4ecf0f26fba76121c033dddfa55ffaf2173b2cb5155b5b891a92ef97c684",
+      "size": 19289,
+      "uri": "skill://game-design-construct-level/evals/evals.json"
+    },
+    {
+      "digest": "sha256:6d4be0fe1d0bf474813324eb6e1816c7048c1091277966b5e0304f55eb84f13b",
+      "size": 506,
+      "uri": "skill://game-design-construct-level/evals/files/blockout-new-level/level-brief.md"
+    },
+    {
+      "digest": "sha256:bd94313b62b78eec9fdc8be837dc08679e0103c1680c44c8dfacdb21a2dd98ee",
+      "size": 507,
+      "uri": "skill://game-design-construct-level/evals/files/tile-room-build/room-spec.md"
+    },
+    {
+      "digest": "sha256:03ebcb9caafff295fc844250aa6efc1fce6593d0b32bed7a1ba88a766c93fffb",
+      "size": 560,
+      "uri": "skill://game-design-construct-level/evals/files/traversal-record-gates/traversal-draft.md"
+    },
+    {
+      "digest": "sha256:89bc1927ecb7f19da62f1eb882795edc2b0b98a4ced4c128ef46d6372766a5c8",
+      "size": 1801,
+      "uri": "skill://game-design-construct-level/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Construct a playable level from pieces, across media: blockout/greybox first, then modular-kit assembly, tiles + tilemaps + collision, tile-room construction, 3D set dressing, and 2.5D layered construction (character parts \u00d7 depth layers \u00d7 stage pieces) \u2014 with the traversal half authored and gated as first-class artefacts (playable bounds, collision/blocking, entrances/spawns, camera bounds, interactive props), never implied by the picture. Route E plates (game-env-build-environments) are one route inside this skill, not the whole of it. Use when building, blocking out, tiling, dressing, or gating a level, room, arena, stage, or map for any estate game. Trigger keywords: level construction, blockout, greybox, modular kit, tileset, tilemap, tile room, collision authoring, spawn points, camera bounds, set dressing, 2.5D stage.",
+    "name": "game-design-construct-level"
+  },
+  "uri": "skill://game-design-construct-level/SKILL.md"
+}

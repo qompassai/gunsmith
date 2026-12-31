@@ -1,0 +1,156 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "ddd20d027426cb8777ee049f54a355e5929407d533e9a88d549f75629c9af46a"
+  },
+  "files": [
+    {
+      "digest": "sha256:ddd20d027426cb8777ee049f54a355e5929407d533e9a88d549f75629c9af46a",
+      "size": 14185,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/SKILL.md"
+    },
+    {
+      "digest": "sha256:66cb6fc6dce49d54781f841cd25a2911de3a1dd518b4fc6fe78029b970018e28",
+      "size": 20043,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/evals/files/donor-hands-face/NOTICE.md"
+    },
+    {
+      "digest": "sha256:7f8095cf9679b796cfb582b8d37e01e0a4061128fe0543218fc452f1f01e76d9",
+      "size": 317,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/evals/files/donor-hands-face/donor-notes.md"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/evals/files/face-binding-map/NOTICE.md"
+    },
+    {
+      "digest": "sha256:3e8b36f64910c2a66096301cabac89e74194b7884a4041a4388248426926f814",
+      "size": 257,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/evals/files/face-binding-map/face-params.json"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/evals/files/rig-extension-parity/NOTICE.md"
+    },
+    {
+      "digest": "sha256:4a242fd5f680a7d9fc542616717a86425fb6839a6d74c6045975db7d82ac59d7",
+      "size": 311,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/evals/files/rig-extension-parity/joint-census.md"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/evals/files/secondary-spring-bake/NOTICE.md"
+    },
+    {
+      "digest": "sha256:3fa0d2041627abcb43561d67fa4c24799b4c51966241c016e534fe8df7f5a48c",
+      "size": 358,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/evals/files/secondary-spring-bake/secondary-config.json"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/evals/files/transfer-new-character/NOTICE.md"
+    },
+    {
+      "digest": "sha256:f6104257a09fd343f58c248cc8c492794e194c554726cb8d0467e395167e3231",
+      "size": 325,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/evals/files/transfer-new-character/char_config.json"
+    },
+    {
+      "digest": "sha256:7bc4ac98007d27d6ee6fa51da6ab51405d81770f7ce9d27ec9d722cad9e90b72",
+      "size": 2197,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/examples/char_wrenna.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/flake.lock"
+    },
+    {
+      "digest": "sha256:7c59ef467a3c3f6b6768603e8aefbe23edfaff642f339a89d42f54d17133ec2f",
+      "size": 1064,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/flake.nix"
+    },
+    {
+      "digest": "sha256:e1c413b4cb855b49887dc6c0140207950ee00f0feaa048070af2dda9b6beecb0",
+      "size": 2132,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bf8863160bfba27ecc9a16b3a0311490baef063f801f6f8031787268521102b0",
+      "size": 10419,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/scripts/assemble_v2.py"
+    },
+    {
+      "digest": "sha256:d4635d33d9dcfef2c30624321e06c34dd714f84508833ae2af98ca08b467c675",
+      "size": 9925,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/scripts/bake_compute3.py"
+    },
+    {
+      "digest": "sha256:b27d4ed5005f567aa8eadcb98cd3eb5d9089ce4123304f71c181fbeb6d289287",
+      "size": 25425,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/scripts/bake_render2.py"
+    },
+    {
+      "digest": "sha256:474a33af45b17bb963904fd034117ee9f635ffc6a832557f9b09666dcedc4c7a",
+      "size": 3730,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/scripts/build_extended_rig.py"
+    },
+    {
+      "digest": "sha256:165ad4b81d6c847885a59a8df83f24d7960a4bdec427901c3a82d76c3a4b5f4e",
+      "size": 10926,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/scripts/donor_rtmw.py"
+    },
+    {
+      "digest": "sha256:4de7fd5f427fc546f733d4d90757d9361ac69ba5c938525af7352ab5f572e19e",
+      "size": 12450,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/scripts/extract_v2.py"
+    },
+    {
+      "digest": "sha256:1e535704a878542654cb3904ddceebe919c5dd699498f1804f48b3e4d331d9cb",
+      "size": 4597,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/scripts/facebind.py"
+    },
+    {
+      "digest": "sha256:a26c1b98472875e21928793f23a392ec265336a7a27af9a77d5062f265c1b751",
+      "size": 22862,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/scripts/finish_v3.py"
+    },
+    {
+      "digest": "sha256:06aa942fe1ba8bc4d0ee1562984e9c94a5a4f1434682570a85730bd907a2c1a3",
+      "size": 14605,
+      "uri": "skill://game-authoring-video-reference-performance-transfer/scripts/secondary.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Transfer a dance/performance from a reference video onto an estate character rig as a frozen torogao-motion-clip/2: BlazePose stage extraction + guarded leg patch, RTMW/DWPose donor for hands and face (MediaPipe is a measured zero on stylized footage), rig extension-to-parity with its census gates, cleanup/retarget, VRMC-discipline spring secondary motion for hair/cloth, the estate face-binding map (mocapface -> Fac_), epsilon-decimation for the 16 MiB envelope, twin-run freeze, the F_b-law Blender bake, a hoyo_toon presentation build, and the hand-finishing op set (torso/root instruments first). All scripts parameterized by a per-character config. Use when asked to mocap a video onto a character, close fidelity gaps in an existing transfer, hand-finish a frozen clip, or run this route for a new character. For code-authored (not extracted) animation see game-authoring-animate-a-character.",
+    "name": "game-authoring-video-reference-performance-transfer"
+  },
+  "uri": "skill://game-authoring-video-reference-performance-transfer/SKILL.md"
+}

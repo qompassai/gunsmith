@@ -1,0 +1,97 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "fd933e01ae7294cfe6d909cc48abced1f9ac0370725d9e45eb8bc531f81c2181"
+  },
+  "files": [
+    {
+      "digest": "sha256:fd933e01ae7294cfe6d909cc48abced1f9ac0370725d9e45eb8bc531f81c2181",
+      "size": 5321,
+      "uri": "skill://game-design-find-style-recipe/SKILL.md"
+    },
+    {
+      "digest": "sha256:06f5c5c9ab20f166df53c6014f76e0fe0b709f18e8ffd2584927fb953e9442b6",
+      "size": 16022,
+      "uri": "skill://game-design-find-style-recipe/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c26ed403db9db5c12139969d724328bb080de9e2a00f02f2e5de09c677185763",
+      "size": 406,
+      "uri": "skill://game-design-find-style-recipe/evals/files/adapt-wet-streets/scene-layout.md"
+    },
+    {
+      "digest": "sha256:500737c266b8c7e3f5efd6c48c46cea21aefe4eb505e6fa2010bce58709f12a8",
+      "size": 587,
+      "uri": "skill://game-design-find-style-recipe/evals/files/add-new-recipe/look-note.md"
+    },
+    {
+      "digest": "sha256:c579e7e7b6e49cb9bb3f28d6d3cd732a92ce7c13156e19ca0e965d156d3a24df",
+      "size": 318,
+      "uri": "skill://game-design-find-style-recipe/evals/files/find-wet-night-look/scene-brief.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://game-design-find-style-recipe/flake.lock"
+    },
+    {
+      "digest": "sha256:7dbf745000ae47c9e840775d249e483be54c987fb9a258c38b3b0adc2c0eec80",
+      "size": 998,
+      "uri": "skill://game-design-find-style-recipe/flake.nix"
+    },
+    {
+      "digest": "sha256:96f24095c3c3e6c957b3fade60e4bb32c7b1a2175092f9491e42da82513b9968",
+      "size": 2438,
+      "uri": "skill://game-design-find-style-recipe/recipes/flat-cel-noon.json"
+    },
+    {
+      "digest": "sha256:c8c029f6ddf32968dcc68696ddb4c2270260e5b9e5bed6eb8f5e951f894c74e4",
+      "size": 2740,
+      "uri": "skill://game-design-find-style-recipe/recipes/neon-signage-bounce.json"
+    },
+    {
+      "digest": "sha256:d6d9ba979b30f7451bef43715434c3c9e43e7aea946a48b209ec7504acb5843a",
+      "size": 2717,
+      "uri": "skill://game-design-find-style-recipe/recipes/wet-streets-at-night.json"
+    },
+    {
+      "digest": "sha256:7e36a7d815d476e3134968c05bb03a3bacf632eaf1e5aea482c1e3df57632745",
+      "size": 4263,
+      "uri": "skill://game-design-find-style-recipe/references/style-recipe-schema.md"
+    },
+    {
+      "digest": "sha256:2a5e3fa473542688ccdc87eef8b94a68e4f813fbb5e5acc96e6c8fc3bf46d824",
+      "size": 1608,
+      "uri": "skill://game-design-find-style-recipe/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8442f1881ef398dee7556489fc2b8c08b04beb9a9481ac9a6f488615867832d9",
+      "size": 8482,
+      "uri": "skill://game-design-find-style-recipe/scripts/style_recipes.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Finds, shows, and adapts a proven look from the estate style library when a user asks for a style recipe, a look recipe, or a style library entry, when a torogao-motion-clip or lumen style needs a proven starting look, or when a user says find a look for a scene, beat, or render.",
+    "license": "MIT",
+    "name": "game-design-find-style-recipe"
+  },
+  "uri": "skill://game-design-find-style-recipe/SKILL.md"
+}

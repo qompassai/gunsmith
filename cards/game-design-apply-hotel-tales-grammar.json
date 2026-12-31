@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "cc54837235dd95e83f7b895f208e134f5aee7c1f4fdb354f150ba8cd5e36318c"
+  },
+  "files": [
+    {
+      "digest": "sha256:cc54837235dd95e83f7b895f208e134f5aee7c1f4fdb354f150ba8cd5e36318c",
+      "size": 12429,
+      "uri": "skill://game-design-apply-hotel-tales-grammar/SKILL.md"
+    },
+    {
+      "digest": "sha256:b183c1cc33ebf72e2a687b96ce5dce838f1f462103e6b7c203a3c725548940ed",
+      "size": 16685,
+      "uri": "skill://game-design-apply-hotel-tales-grammar/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d687d035288cd14f9c128f8effe16d145b428db87ace3b9443a9346a07dc6be1",
+      "size": 398,
+      "uri": "skill://game-design-apply-hotel-tales-grammar/evals/files/flattened-painting-cure/delivery-note.md"
+    },
+    {
+      "digest": "sha256:3615093faa2e47a389056e1a6c4c89b02406bda1d84718e0b91615233f911d48",
+      "size": 366,
+      "uri": "skill://game-design-apply-hotel-tales-grammar/evals/files/teal-register-signing-closeup/scene-brief.md"
+    },
+    {
+      "digest": "sha256:2b344a288584f7b35a3a287911d5661933a231e0d971f1dcd0c36d0106aa1794",
+      "size": 352,
+      "uri": "skill://game-design-apply-hotel-tales-grammar/evals/files/warm-register-town-scene/scene-brief.md"
+    },
+    {
+      "digest": "sha256:669c0a87fc1fcc723861497807d81022df100dd80204045a3c0fb23a662cc925",
+      "size": 15556,
+      "uri": "skill://game-design-apply-hotel-tales-grammar/references/hotel-tales-grammar.md"
+    },
+    {
+      "digest": "sha256:3632aae0b644d9fb804af36f5d6829b2820b434f4c49b48d43420fa7d367fa6a",
+      "size": 2884,
+      "uri": "skill://game-design-apply-hotel-tales-grammar/references/naming-discrepancy.md"
+    },
+    {
+      "digest": "sha256:853d6801022b9ea8e883d78d8500bba846ec6bbb0e48023883cc6ad378ebe1df",
+      "size": 1700,
+      "uri": "skill://game-design-apply-hotel-tales-grammar/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:fe03e4a54cafc1719ca0857ce821e37579fece85d692b3baf5f2541b72e014bc",
+      "size": 768,
+      "uri": "skill://game-design-apply-hotel-tales-grammar/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Apply the Hotel Tales visual grammar as MoonDeep's whole-game art direction: painterly airbrushed anime rendering, glossy skin highlights, ornate costuming, blurred warm interiors, the dollhouse cross-section map, and the duality chromatic law (warm register = parchment dialogue UI; teal register = minimal-bar UI; flattened painting is a defect). Grammar-level reverse engineering only \u2014 the negative test guarantees no character, composition, or costume from the reference survives. Use when generating, editing, or art-directing MoonDeep art, ardor keeper chains in this grammar, or any surface that must read in the warm/teal duality. Trigger keywords: Hotel Tales grammar, duality chromatic law, parchment register, minimal bar register, dollhouse cross-section, MoonDeep art bible, warm amber burgundy teal-glow palette.",
+    "name": "game-design-apply-hotel-tales-grammar"
+  },
+  "uri": "skill://game-design-apply-hotel-tales-grammar/SKILL.md"
+}

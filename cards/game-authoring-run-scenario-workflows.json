@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b8a4230d6bfd44ede911bf89540677be46e34edbe13e1f32476827bd5eb9aa6e"
+  },
+  "files": [
+    {
+      "digest": "sha256:b8a4230d6bfd44ede911bf89540677be46e34edbe13e1f32476827bd5eb9aa6e",
+      "size": 20595,
+      "uri": "skill://game-authoring-run-scenario-workflows/SKILL.md"
+    },
+    {
+      "digest": "sha256:3a984aa54a2572c2c8284a8538d73f65a67877371ac49ade229d9d9458fef8d7",
+      "size": 15619,
+      "uri": "skill://game-authoring-run-scenario-workflows/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-run-scenario-workflows/evals/files/blocking-with-pillars/NOTICE.md"
+    },
+    {
+      "digest": "sha256:edee06b6b7a2fe3c6e162dda325c0bb16be3c1884a992cb5824324673d7adced",
+      "size": 253,
+      "uri": "skill://game-authoring-run-scenario-workflows/evals/files/blocking-with-pillars/shot-notes.md"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-run-scenario-workflows/evals/files/card-shot-parallax/NOTICE.md"
+    },
+    {
+      "digest": "sha256:98402217346301c5453a07364e73672df2669d858f4a12f0d517c306beb7d861",
+      "size": 294,
+      "uri": "skill://game-authoring-run-scenario-workflows/evals/files/card-shot-parallax/set-config.md"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-run-scenario-workflows/evals/files/sprite-loop-seam/NOTICE.md"
+    },
+    {
+      "digest": "sha256:a640d7b2998c27d1c6ee98040773241bc4a45d680674b70b0ecaf3343b790e33",
+      "size": 257,
+      "uri": "skill://game-authoring-run-scenario-workflows/evals/files/sprite-loop-seam/grid-spec.md"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-run-scenario-workflows/evals/files/video-motion-multi-performer/NOTICE.md"
+    },
+    {
+      "digest": "sha256:54a1f6efe0f5fabd7e06029c16e3cccf57af494d1fb6ebd9f44502a88716791b",
+      "size": 301,
+      "uri": "skill://game-authoring-run-scenario-workflows/evals/files/video-motion-multi-performer/capture-brief.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://game-authoring-run-scenario-workflows/flake.lock"
+    },
+    {
+      "digest": "sha256:dc63a7418e145e95ef27f70c82f0f3553b6169e63489b37576d3f3abaaa2f19d",
+      "size": 867,
+      "uri": "skill://game-authoring-run-scenario-workflows/flake.nix"
+    },
+    {
+      "digest": "sha256:9abb47231af1f33a36c947b818354a3bdf5e136d168af90b80a6ca46c3a02be2",
+      "size": 1575,
+      "uri": "skill://game-authoring-run-scenario-workflows/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Clean-room animation-workflow families adapted from an expert-tool collection: a lead-plus-specialists pattern for Blender animation work (stepped blocking with pillars, late/partial splining, handle types as timing decisions, lip sync as rhythm before shapes, measurement-based review gates), sprite animation production (grid-spec sheets, frame-order verification, measured seam closure, one shared palette, baseline alignment), a concept-frame-locked 2D shot built from image cards in Blender (parallax layers, measured ground line, loop from the clip's own frames), and video-to-motion capture as a rough motion source needing cleanup (output form first, footage that captures well, multi-performer limits). Use when planning or reviewing character animation in Blender, producing sprite cycles, building a 2D card shot, or sourcing motion from reference video. Trigger keywords: blocking splining pillars, sprite sheet grid spec, seam closure, video to motion, mocap cleanup, parallax card shot.",
+    "name": "game-authoring-run-scenario-workflows"
+  },
+  "uri": "skill://game-authoring-run-scenario-workflows/SKILL.md"
+}

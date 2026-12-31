@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "49eede5b6ed884359e5a68deb35761593cafeb5f17bfe9a1306618d55776b273"
+  },
+  "files": [
+    {
+      "digest": "sha256:49eede5b6ed884359e5a68deb35761593cafeb5f17bfe9a1306618d55776b273",
+      "size": 12139,
+      "uri": "skill://game-design-structure-threejs-game-pack/SKILL.md"
+    },
+    {
+      "digest": "sha256:05044361845711d37911694eb90330fa98bbab59706b0d0510ed1e0824649aef",
+      "size": 15779,
+      "uri": "skill://game-design-structure-threejs-game-pack/evals/evals.json"
+    },
+    {
+      "digest": "sha256:83f07f5cb04bb8556625a47f8258dd832e43187e46567371e6ac5f63711d3128",
+      "size": 184,
+      "uri": "skill://game-design-structure-threejs-game-pack/evals/files/choreograph-signature-effect/effect-brief.md"
+    },
+    {
+      "digest": "sha256:eca637e59f918ffde5c6dd69a69e5a97593a07355ac6daf536666067c645022d",
+      "size": 144,
+      "uri": "skill://game-design-structure-threejs-game-pack/evals/files/declare-evidence-manifest/change-note.md"
+    },
+    {
+      "digest": "sha256:93deeb3e5a35574ab5d88fafcf49885fcba852820be5cabbf46142076f5a1d5b",
+      "size": 151,
+      "uri": "skill://game-design-structure-threejs-game-pack/evals/files/declare-evidence-manifest/manifest-draft.md"
+    },
+    {
+      "digest": "sha256:54751206888a2f0125c586eb25deba7208b4748a638782943407179898c8b02a",
+      "size": 227,
+      "uri": "skill://game-design-structure-threejs-game-pack/evals/files/structure-new-pack/pack-brief.md"
+    },
+    {
+      "digest": "sha256:89d4e67c9eff9b05cbc8b0d16d1fd31cab0ecbde9766a33c6fb7146476ec7b90",
+      "size": 1483,
+      "uri": "skill://game-design-structure-threejs-game-pack/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "The organisation of a director-and-specialist game skill pack, re-expressed engine-neutrally for estate packs in ardor and Loaf: one director skill that owns scope, routing, and the consolidated verification pass; phase-named specialist skills loaded only when their phase begins; an evidence manifest that declares the captures a run must produce before any are taken; canvas-inspection QA that checks pixels, state hooks, and run identity rather than file existence; and a five-beat VFX choreography grammar with topology diversity and budget guardrails. Use when structuring a new estate skill pack for game production, or when a pack's QA needs declared, checkable evidence. Trigger keywords: skill pack structure, director skill, specialist routing, evidence manifest, canvas inspection, VFX choreography, five-beat effect.",
+    "name": "game-design-structure-threejs-game-pack"
+  },
+  "uri": "skill://game-design-structure-threejs-game-pack/SKILL.md"
+}

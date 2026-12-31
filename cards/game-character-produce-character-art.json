@@ -1,0 +1,111 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e3e7573511dbb43b3689c3e0d53877721ee539d8bfb5e0ebe6308e22f737cea7"
+  },
+  "files": [
+    {
+      "digest": "sha256:e3e7573511dbb43b3689c3e0d53877721ee539d8bfb5e0ebe6308e22f737cea7",
+      "size": 14019,
+      "uri": "skill://game-character-produce-character-art/SKILL.md"
+    },
+    {
+      "digest": "sha256:b2961ba451ab1a9c6f4208e7e3657bcc7db3ba091fbee2fc7b45f77c9b0cec85",
+      "size": 15450,
+      "uri": "skill://game-character-produce-character-art/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ca194993aadf2cdb3d33485901fce51e1863d1cccff2a253dec631241d100d6c",
+      "size": 224,
+      "uri": "skill://game-character-produce-character-art/evals/files/face-set-production/NOTICE.md"
+    },
+    {
+      "digest": "sha256:a128e387630769662f6d69ff020dbd12cc6d985c048616b2df7ac867ec5cb35e",
+      "size": 460,
+      "uri": "skill://game-character-produce-character-art/evals/files/face-set-production/face-spec.md"
+    },
+    {
+      "digest": "sha256:03102530319587290cdd6a1132c6e95ddabb574012a15a03ec9b2e7f4fbf78c7",
+      "size": 333,
+      "uri": "skill://game-character-produce-character-art/evals/files/governance-audit/NOTICE.md"
+    },
+    {
+      "digest": "sha256:f0a1b408da7fc68e685a466a93d94dcbe94c2a258071c0b85636ca4db9463ff8",
+      "size": 629,
+      "uri": "skill://game-character-produce-character-art/evals/files/governance-audit/carrier-inventory.md"
+    },
+    {
+      "digest": "sha256:5a4d8290745e46a71f5e986c44aa63c9895b1f7018741511e753d996f906a538",
+      "size": 5022,
+      "uri": "skill://game-character-produce-character-art/references/01-canonical-governance.md"
+    },
+    {
+      "digest": "sha256:a2dbe8b94ec905b7fa91c43a6edf05218dc7265e635169acb04f5e534bd2b7b2",
+      "size": 3907,
+      "uri": "skill://game-character-produce-character-art/references/02-anchors.md"
+    },
+    {
+      "digest": "sha256:620aa34ef2ebc02ccc24013943796fbd1249dba30c1b797c6a6abc1bf8d0b1f0",
+      "size": 7014,
+      "uri": "skill://game-character-produce-character-art/references/03-generation-tactics.md"
+    },
+    {
+      "digest": "sha256:3a2111a53f157511cc007f0eab225d6a49773698ae83a951e527c04a18303e2a",
+      "size": 6393,
+      "uri": "skill://game-character-produce-character-art/references/04-failure-taxonomy.md"
+    },
+    {
+      "digest": "sha256:5144b5274cc6983614e1dadcf313a5e8d28dafd84bf59bc357a192b713c456aa",
+      "size": 4210,
+      "uri": "skill://game-character-produce-character-art/references/05-measurement-gates.md"
+    },
+    {
+      "digest": "sha256:14391fc34eedf2a504ed2960de4cdfc8a01ccc68b199be12c0a26b1bc7f26ee9",
+      "size": 6321,
+      "uri": "skill://game-character-produce-character-art/references/06-deterministic-repairs.md"
+    },
+    {
+      "digest": "sha256:917ec8f3bc7daba3ff00303224032824ecd520a2b241b5a3573c1fb05d9c565b",
+      "size": 4871,
+      "uri": "skill://game-character-produce-character-art/references/07-process-discipline.md"
+    },
+    {
+      "digest": "sha256:f4e52e0319ce639cacc26af5b9acd5504c0fe01377b275693e90d96104c45058",
+      "size": 8110,
+      "uri": "skill://game-character-produce-character-art/references/08-consistency-escalation.md"
+    },
+    {
+      "digest": "sha256:df1fa10ec70795fcb9e47d2bf69d488fe7c5d58a714123e8c0bc916b6d1f832b",
+      "size": 2033,
+      "uri": "skill://game-character-produce-character-art/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:efeb03eaa913f0bf74379cfb6cadb330d5e56481f6b277e18b1f49a41d62d9a2",
+      "size": 818,
+      "uri": "skill://game-character-produce-character-art/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Produce a game's full character-art set to a verified keeper standard: canonical design governance (two-model rule, governing-reference rulings, quarantine), anchor construction, and gated generation of portraits, face sets, whole-body expression portraits, chibi sheets, and idle animation strips \u2014 with deterministic pixel repairs preferred over regeneration for measurable defects. Trigger when starting, auditing, regenerating, or extending character art for any game: new character art, design convergence, expression/face sets, idle strips, or 'make the art consistent'.",
+    "name": "game-character-produce-character-art"
+  },
+  "uri": "skill://game-character-produce-character-art/SKILL.md"
+}

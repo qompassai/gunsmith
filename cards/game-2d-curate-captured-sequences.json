@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "25ad2c984aa407e7fdcaf2fcbe117def8fa7bedb1cc5436f33564db8bcc3132a"
+  },
+  "files": [
+    {
+      "digest": "sha256:25ad2c984aa407e7fdcaf2fcbe117def8fa7bedb1cc5436f33564db8bcc3132a",
+      "size": 9653,
+      "uri": "skill://game-2d-curate-captured-sequences/SKILL.md"
+    },
+    {
+      "digest": "sha256:711642ae8726b464e92fae874f3a88a60353641888faa540bf7bae65eaa2254a",
+      "size": 10517,
+      "uri": "skill://game-2d-curate-captured-sequences/evals/evals.json"
+    },
+    {
+      "digest": "sha256:9f07d7befdcb30117b4d45b96eb435ca32784342ef9cfb98535a0a3a81432eb6",
+      "size": 3517,
+      "uri": "skill://game-2d-curate-captured-sequences/references/curation-manifest.md"
+    },
+    {
+      "digest": "sha256:0199b3cab5722913f2c63c4b0110bd8a0fd79c38016ea27b1dda698c83e10dd7",
+      "size": 1032,
+      "uri": "skill://game-2d-curate-captured-sequences/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8a799249afda45ad6a5ec8d2f85998c32499f1cd3356d05a6f3f7695b0475fc4",
+      "size": 12155,
+      "uri": "skill://game-2d-curate-captured-sequences/scripts/curate_sequence.py"
+    },
+    {
+      "digest": "sha256:4f197025bdf0e450203a7569f2c22d38782e35b50cce282efa38205ece517aaf",
+      "size": 5063,
+      "uri": "skill://game-2d-curate-captured-sequences/skill-card.md"
+    },
+    {
+      "digest": "sha256:0379d67d2542621c49389bbac2acbc3b716514b0d9878504535e53f6524ecb74",
+      "size": 9553,
+      "uri": "skill://game-2d-curate-captured-sequences/tests/test_curate_sequence.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Curate a captured frame sequence (frames extracted from a video or a rendered pass) into an animation set: thin a dense capture to a named frame count without dropping named keyframes, author an animation as a tileset playback list (tiles-as-frames, repeats allowed), and gate the result on the LOOP-CLOSURE check \u2014 the measured first-to-last frame continuity of an intended loop. Emits the selected frames at 1x plus a curation manifest that the sheet assembler consumes. Use when animation material starts as a capture rather than finished frames, when a loop's seam is disputed, or when a tileset's tiles already hold the motion. Trigger keywords: captured sequence, frame thinning, loop closure, loop seam, tiles as frames, playback list, curation manifest, curate-sequence.",
+    "name": "game-2d-curate-captured-sequences"
+  },
+  "uri": "skill://game-2d-curate-captured-sequences/SKILL.md"
+}

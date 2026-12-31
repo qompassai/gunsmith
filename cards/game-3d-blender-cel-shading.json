@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "5b83063886eae7b2048807fe519b7b93481ff9a4ad802d6f6414e9966e973ccb"
+  },
+  "files": [
+    {
+      "digest": "sha256:5b83063886eae7b2048807fe519b7b93481ff9a4ad802d6f6414e9966e973ccb",
+      "size": 19438,
+      "uri": "skill://game-3d-blender-cel-shading/SKILL.md"
+    },
+    {
+      "digest": "sha256:f84daf5d06fa5cd481b52c43a55278bef23dee606a4abd16003618a3d46dd684",
+      "size": 10060,
+      "uri": "skill://game-3d-blender-cel-shading/evals/evals.json"
+    },
+    {
+      "digest": "sha256:29355d50df0dca3c15f9d62a95074dd8a275e3d18af659ace10fec86892240df",
+      "size": 2795,
+      "uri": "skill://game-3d-blender-cel-shading/references/anime-proportions.md"
+    },
+    {
+      "digest": "sha256:76e3ee2f7f61171fc61b5ceedf523775e78e6821ca4688bd9e30ff1ca49445dc",
+      "size": 7097,
+      "uri": "skill://game-3d-blender-cel-shading/references/cel-shader-setup.md"
+    },
+    {
+      "digest": "sha256:e043eb1deeaf5e53f212cd8534637ce5d66e76d81ee8ce58cee4f7ad915ac2fb",
+      "size": 2494,
+      "uri": "skill://game-3d-blender-cel-shading/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:841dfaee9b1e4bf6cde30220532be5a132dd571be1badbceaffdd7457b6b0c08",
+      "size": 2549,
+      "uri": "skill://game-3d-blender-cel-shading/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Cel / anime art direction for Blender characters and props in the estate: flat tonal regions (2\u20134 value steps), hard shadow terminators, the Eevee Shader-to-RGB + constant-ColorRamp toon stack, specular and rim as graphic bands, inverted-hull outlines (Freestyle / Line Art as named alternatives), a single-key lighting rig, head-unit proportion tables by genre, and palette discipline \u2014 with the value-census gate that proves a render actually broke into hard bands. Use when lookdev-ing an anime or cel-shaded character or prop in Blender, when a toon render comes back soft, gradient-washed, or PBR-looking, or when choosing between the Eevee ramp stack and the Cycles Toon BSDF route. Trigger keywords: cel shading, toon shader, anime style blender, Shader to RGB, ColorRamp constant, inverted hull, hard shadow terminator, anime proportions head units.",
+    "name": "game-3d-blender-cel-shading"
+  },
+  "uri": "skill://game-3d-blender-cel-shading/SKILL.md"
+}

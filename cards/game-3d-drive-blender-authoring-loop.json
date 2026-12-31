@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7431af2ef4e5196a7867302c80348ede5cbc136226599406f8b03e61bc5c70c6"
+  },
+  "files": [
+    {
+      "digest": "sha256:7431af2ef4e5196a7867302c80348ede5cbc136226599406f8b03e61bc5c70c6",
+      "size": 13838,
+      "uri": "skill://game-3d-drive-blender-authoring-loop/SKILL.md"
+    },
+    {
+      "digest": "sha256:02453d238e146d995e6924d7684d7146123ff9f2cdceefafb1f03d9b189f0723",
+      "size": 17081,
+      "uri": "skill://game-3d-drive-blender-authoring-loop/evals/evals.json"
+    },
+    {
+      "digest": "sha256:30438315ae9c84d83204badd89a594c81a75bb519a4ae4bf5c25e1394e2c0bdb",
+      "size": 152,
+      "uri": "skill://game-3d-drive-blender-authoring-loop/evals/files/battery-reset-false-conviction/NOTICE.md"
+    },
+    {
+      "digest": "sha256:d064f8483b3d922fd59b782319c58655236b2f077b037cfcd2d4e8d63af2442b",
+      "size": 272,
+      "uri": "skill://game-3d-drive-blender-authoring-loop/evals/files/battery-reset-false-conviction/battery-notes.md"
+    },
+    {
+      "digest": "sha256:cddd442e317feb972e43b688ba7598deb2a84f7e040acb891b3bbfb3cbd84475",
+      "size": 158,
+      "uri": "skill://game-3d-drive-blender-authoring-loop/evals/files/drive-bust-to-candidate/NOTICE.md"
+    },
+    {
+      "digest": "sha256:f8c5a518870379f3d8f855c7eedf9b81c5b4f961d5c0490c773c961bfe812b6a",
+      "size": 314,
+      "uri": "skill://game-3d-drive-blender-authoring-loop/evals/files/drive-bust-to-candidate/artefact-notes.md"
+    },
+    {
+      "digest": "sha256:45e94a81c994215b1cd1bb8a702a6730fcac7147b509eb51f94e679efbd1cfa9",
+      "size": 146,
+      "uri": "skill://game-3d-drive-blender-authoring-loop/evals/files/retopo-plan-and-first-region/NOTICE.md"
+    },
+    {
+      "digest": "sha256:da331ae622da78ee28b14ce5ad63fbe4aedb78f9100ca2c2e3f4d70b5abb8d0f",
+      "size": 296,
+      "uri": "skill://game-3d-drive-blender-authoring-loop/evals/files/retopo-plan-and-first-region/retopo-notes.md"
+    },
+    {
+      "digest": "sha256:6f319b24b7b2ecd73f1a0970924eb29b8ba57b691475653423e6092d421aa0c5",
+      "size": 1314,
+      "uri": "skill://game-3d-drive-blender-authoring-loop/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive one character artefact through the estate's Blender pipeline end to end: intake census of the mesh, the producing lane's correction applied by hash, measured joints and deterministic capsule-field weights, a rotation-from-rest battery on a trustworthy harness, studio QA renders (Cycles CPU / F3D routes), export census, and a bounded iteration loop that STOPS at the identity/eye gate \u2014 the loop never self-approves. Use when taking a TRELLIS or sculpted character mesh to a gated, rigged candidate in Blender, or when running the Prima-proven authoring loop on a new character artefact.",
+    "name": "game-3d-drive-blender-authoring-loop"
+  },
+  "uri": "skill://game-3d-drive-blender-authoring-loop/SKILL.md"
+}

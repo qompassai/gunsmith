@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f06e2a7b2123736707d16080b34325382cd0122367452788ead50d268e7021a9"
+  },
+  "files": [
+    {
+      "digest": "sha256:2b5b7e58ec04b37a364cfed57fee5828129a3f4b495580e926a07a38edc65764",
+      "size": 5774,
+      "uri": "skill://game-2d-enforce-palette-budgets/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:f06e2a7b2123736707d16080b34325382cd0122367452788ead50d268e7021a9",
+      "size": 14034,
+      "uri": "skill://game-2d-enforce-palette-budgets/SKILL.md"
+    },
+    {
+      "digest": "sha256:8279c3c868f4a83bcaaee6c34d0649e3abaa837ff87a7a572a6aae15e11cf568",
+      "size": 13356,
+      "uri": "skill://game-2d-enforce-palette-budgets/evals/evals.json"
+    },
+    {
+      "digest": "sha256:54e1782443a1c713005adab657fa21245b6d153d20a1fd11224458d5e2f44235",
+      "size": 127,
+      "uri": "skill://game-2d-enforce-palette-budgets/evals/files/count-worker-palette/NOTICE.md"
+    },
+    {
+      "digest": "sha256:71896c9289009c05a86010dde999f933fe0ea089e81c44ca0586bf45a8c0900e",
+      "size": 214,
+      "uri": "skill://game-2d-enforce-palette-budgets/evals/files/count-worker-palette/colours.txt"
+    },
+    {
+      "digest": "sha256:55b7552fef074cb74528a5f48a0c34878eb73ac24503430e497787cf21606747",
+      "size": 109,
+      "uri": "skill://game-2d-enforce-palette-budgets/evals/files/sentinel-planted-gradient/NOTICE.md"
+    },
+    {
+      "digest": "sha256:ae3d389ad75b73eaebf8a9dac1535d9157f9afe4b117679d3bb22550da310ddd",
+      "size": 192,
+      "uri": "skill://game-2d-enforce-palette-budgets/evals/files/sentinel-planted-gradient/gradient.txt"
+    },
+    {
+      "digest": "sha256:22788b3976cbee1ba9745343b303181906efa0599eda4ecf2d50017dc4b514c0",
+      "size": 2430,
+      "uri": "skill://game-2d-enforce-palette-budgets/references/counting-and-remap.md"
+    },
+    {
+      "digest": "sha256:e45fb6777bc5dbd7d432616949738a2a3c8701a1aa566c28cb2a821abcec4c2e",
+      "size": 1327,
+      "uri": "skill://game-2d-enforce-palette-budgets/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:f852f1b734538810df3a1b653b16d432f5fced139410097e76e707e74dd7a175",
+      "size": 6295,
+      "uri": "skill://game-2d-enforce-palette-budgets/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Enforce a sprite set's palette budget from the actual pixels: count distinct tones per hue family (neutrals separated, alpha handled by rule), compare against the frozen spec's ceilings \u2014 class bands struck from shipped-work measurement (overworld at most 4 tones per hue, hero at most 8, Vesper Isles refinery workers at most 3) \u2014 refuse over-budget sprites by name, and remap only through the deterministic remap route with the output hash re-verified. Use when a sprite, sheet or set claims a palette discipline, when colours have crept during drawing or generation, or when a set is being prepared for assembly and its palette has never been counted. Trigger keywords: palette budget, tones per hue, palette enforcement, colour count, palette remap gate, over-budget sprite, hue family.",
+    "name": "game-2d-enforce-palette-budgets"
+  },
+  "uri": "skill://game-2d-enforce-palette-budgets/SKILL.md"
+}

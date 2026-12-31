@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e5e20edb6dd4a17d985123d939605cb6baba8c336cd48d44fab18e3599d33bed"
+  },
+  "files": [
+    {
+      "digest": "sha256:e5e20edb6dd4a17d985123d939605cb6baba8c336cd48d44fab18e3599d33bed",
+      "size": 7479,
+      "uri": "skill://game-2d-direct-sprite-acting/SKILL.md"
+    },
+    {
+      "digest": "sha256:bd6cca1201d7b730f1a391045e072c6cfd74c3a050d768bcedab39e430c15f04",
+      "size": 15081,
+      "uri": "skill://game-2d-direct-sprite-acting/evals/evals.json"
+    },
+    {
+      "digest": "sha256:edb0947e8bae0c4af07597ac5bd54df0166f41141b70f67133a8bd67d9924dce",
+      "size": 99,
+      "uri": "skill://game-2d-direct-sprite-acting/evals/files/idle-breathe-blink-tuning/NOTICE.md"
+    },
+    {
+      "digest": "sha256:93e935763ce264ba60d60ca805c272a5cf06ff557810052aa0c83cd7b088eb51",
+      "size": 219,
+      "uri": "skill://game-2d-direct-sprite-acting/evals/files/idle-breathe-blink-tuning/idle-notes.md"
+    },
+    {
+      "digest": "sha256:2fbdbdee20abbc68dcb6788c67f34be3ba349cd13a32b6e6932df78de83a91db",
+      "size": 141,
+      "uri": "skill://game-2d-direct-sprite-acting/evals/files/layer-a-run-cycle/NOTICE.md"
+    },
+    {
+      "digest": "sha256:5bd1dd6249e4b80298a141071402b615d4c4584602b633c6d75bf4fa256503b4",
+      "size": 260,
+      "uri": "skill://game-2d-direct-sprite-acting/evals/files/layer-a-run-cycle/moment.md"
+    },
+    {
+      "digest": "sha256:96fd7e3465ff1b3c094108efac57571c09f08487376ebcf508057bca34e4cb8d",
+      "size": 5474,
+      "uri": "skill://game-2d-direct-sprite-acting/references/bevy-notes.md"
+    },
+    {
+      "digest": "sha256:88611c9a2a21bad47767df35ed9ea109026d8fa97845ab4d987644fceedc1535",
+      "size": 4475,
+      "uri": "skill://game-2d-direct-sprite-acting/references/techniques.md"
+    },
+    {
+      "digest": "sha256:ddd620a6a09598a7638c0cecb5388648719446bff3fdb09c7cd01d1d6f31194a",
+      "size": 1213,
+      "uri": "skill://game-2d-direct-sprite-acting/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:13f620d05139605522bb1bcf6a8234e91e6c7786c9e9e2e0fc6018c65437657a",
+      "size": 535,
+      "uri": "skill://game-2d-direct-sprite-acting/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Direct 2D character performance so a sprite reads as a living actor instead of a sliding cutout: three motion layers running at once \u2014 primary (what the body is doing), secondary (what drags behind: antennae, hair, held items), and ambient (breathing, blinking, weight shifts) \u2014 from timing and layered transform math over existing sprites, with no new art.",
+    "name": "game-2d-direct-sprite-acting"
+  },
+  "uri": "skill://game-2d-direct-sprite-acting/SKILL.md"
+}

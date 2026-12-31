@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "36c8421f492de6dbfad5530fe13a34a2df891d346c9238220f9acfdb5d7e0a25"
+  },
+  "files": [
+    {
+      "digest": "sha256:7f1dc33c8816e9446caee5f48eb20c0bf39066a879b0451206a5f11e964d8109",
+      "size": 6802,
+      "uri": "skill://game-2d-time-terminal-loops/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:36c8421f492de6dbfad5530fe13a34a2df891d346c9238220f9acfdb5d7e0a25",
+      "size": 15035,
+      "uri": "skill://game-2d-time-terminal-loops/SKILL.md"
+    },
+    {
+      "digest": "sha256:2cd237dcaee44ee361f2c7bd85439f6814c4f24a7c49cb0d506ac4c4f50efade",
+      "size": 12809,
+      "uri": "skill://game-2d-time-terminal-loops/evals/evals.json"
+    },
+    {
+      "digest": "sha256:7ea2138b3cff389b5e8558ff10cc8cb6bb3a6a30e7b9470de3655ac2d6059d9c",
+      "size": 117,
+      "uri": "skill://game-2d-time-terminal-loops/evals/files/stutter-step-diagnosis/NOTICE.md"
+    },
+    {
+      "digest": "sha256:52f6d1268982f99403e34a785e031aaf4294d009964b4b0b43b35bfe553ed3de",
+      "size": 293,
+      "uri": "skill://game-2d-time-terminal-loops/evals/files/stutter-step-diagnosis/capture-notes.txt"
+    },
+    {
+      "digest": "sha256:09bddc70be05f464dea85f764808e29cded273dd488b31e0b741391dc0fd46a2",
+      "size": 1643,
+      "uri": "skill://game-2d-time-terminal-loops/references/hold-patterns-and-capture.md"
+    },
+    {
+      "digest": "sha256:4478a96fab93ae40ae194a9adb98a8c2f6767b9c1a5aafc8643680584376e8d7",
+      "size": 1323,
+      "uri": "skill://game-2d-time-terminal-loops/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:b8c6b72c691061d0213b2116c8b1e2631abee763bcdc8731c0b861c3771f5660",
+      "size": 5439,
+      "uri": "skill://game-2d-time-terminal-loops/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Set and verify animation loop timing as it is actually seen at terminal scale: loop period from frame count and held ticks, closure measured between the last and first frames, per-frame motion magnitude tabled so a bob-only loop cannot pass as acting, and pacing chosen for the terminal render arms (ghostty kitty protocol, foot sixel, ANSI cell fallback) that the estate's terminal sprite skill drives. Use when a sprite loop stutters, rocks in place, or has never had its timing checked at delivery size, or when a new loop's fps is being picked by habit. Trigger keywords: loop timing, terminal playback, stutter-step, loop closure, held frames, fps at terminal scale, frame pacing, bob-only loop.",
+    "name": "game-2d-time-terminal-loops"
+  },
+  "uri": "skill://game-2d-time-terminal-loops/SKILL.md"
+}

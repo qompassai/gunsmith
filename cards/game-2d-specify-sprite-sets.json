@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d659a5f5fe48e165a60a9a5889343f9767cdece0776366463f8e0d92af15b973"
+  },
+  "files": [
+    {
+      "digest": "sha256:6a9fae6ee1e05e0c6236b41a696fbea34075503fd14866c351183f592e43dc84",
+      "size": 7416,
+      "uri": "skill://game-2d-specify-sprite-sets/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:d659a5f5fe48e165a60a9a5889343f9767cdece0776366463f8e0d92af15b973",
+      "size": 17444,
+      "uri": "skill://game-2d-specify-sprite-sets/SKILL.md"
+    },
+    {
+      "digest": "sha256:0b8c535db122c0915ab4531cd0f185676bd5fd5f2e305bce04b797bb8e62048e",
+      "size": 17812,
+      "uri": "skill://game-2d-specify-sprite-sets/evals/evals.json"
+    },
+    {
+      "digest": "sha256:7a412ee71645c42223849b5f0c602cf632ef0752b7c9034ab55e669281c4f518",
+      "size": 110,
+      "uri": "skill://game-2d-specify-sprite-sets/evals/files/spec-refinery-worker-set/NOTICE.md"
+    },
+    {
+      "digest": "sha256:b7d2f502fcd5da706c5e5189558906f81485eebdaa18dc6016c948338b9e70f1",
+      "size": 272,
+      "uri": "skill://game-2d-specify-sprite-sets/evals/files/spec-refinery-worker-set/brief.txt"
+    },
+    {
+      "digest": "sha256:f495f92955fe14457d023fcf33c7139ca07ca8716a60dfcf7882c04bf783a190",
+      "size": 3505,
+      "uri": "skill://game-2d-specify-sprite-sets/references/spec-schema-and-worked-examples.md"
+    },
+    {
+      "digest": "sha256:91a56513790056db9143b87d6d8c4ee2d309aa658e500833f93793fe3e9594bb",
+      "size": 1323,
+      "uri": "skill://game-2d-specify-sprite-sets/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:e8c676b794ff8167e122771ff432a5255d84e3a62209e055474e4ff943bc09fd",
+      "size": 6226,
+      "uri": "skill://game-2d-specify-sprite-sets/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Freeze a role-indexed sprite-set specification before pixels are drawn: canvas size per role, state and loop inventory with frame counts, palette-budget pointer, tileset geometry and the pixel-font block, plus optional per-frame attach data (mount points, collision footprints \u2014 in spec or absent), canonicalised, hash-frozen, byte-identical on re-render. Calibrated on SoulQuest (2,218 sprites; canvas figure-class-dependent, figures ~31-47 px; loops class-dependent, idles 4-8 frames; shading class-banded per hue), Yusha Prototype (characters 64-150 px, tiles 32x32, filmstrip sheets, pixel fonts) and the Vesper Isles refinery form (chibi workers at station scale, at most 3 tones per hue family). Use when starting a sprite set, when set sizes or frame counts are being chosen in prose, or reviewing a set drawn before it was specified. Trigger keywords: sprite spec, role canvas, frame count, pixel-sprite-spec, freeze the spec, tileset geometry, pixel font block.",
+    "name": "game-2d-specify-sprite-sets"
+  },
+  "uri": "skill://game-2d-specify-sprite-sets/SKILL.md"
+}

@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "029bf8f39bc20c171fadcc311a9232c4b17c26b6f154497e66384b8fdb33d362"
+  },
+  "files": [
+    {
+      "digest": "sha256:6388074bdc459e8fd51a276a187c18349d06b75e051db3b334e071ca915c473e",
+      "size": 895,
+      "uri": "skill://game-2d-operate-sprite-motion/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:029bf8f39bc20c171fadcc311a9232c4b17c26b6f154497e66384b8fdb33d362",
+      "size": 21009,
+      "uri": "skill://game-2d-operate-sprite-motion/SKILL.md"
+    },
+    {
+      "digest": "sha256:14e84befd04fa76543b2411f27d6f2a9229ada74f40ff3d9fe752feec38f457d",
+      "size": 12369,
+      "uri": "skill://game-2d-operate-sprite-motion/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b3e12599c8377b35668e68977d34bc96960180c349f6156acefb12653359d5fa",
+      "size": 3380,
+      "uri": "skill://game-2d-operate-sprite-motion/references/differential-check.md"
+    },
+    {
+      "digest": "sha256:539fa50d8af929eac66c65f4863faa7e63d56d19e8e3af4d585e7c504a63ad08",
+      "size": 5010,
+      "uri": "skill://game-2d-operate-sprite-motion/references/freeze-thaw-register.md"
+    },
+    {
+      "digest": "sha256:871ecf2503b0323e1600e7a963f6b5b6d2e11c66a5481bc6dde3c6aeb46da7b7",
+      "size": 5507,
+      "uri": "skill://game-2d-operate-sprite-motion/references/intake-contract.md"
+    },
+    {
+      "digest": "sha256:72da6d6ad7cdfc89a713f479b6c05387bc7946747f91ffe627a840f8d1eb5773",
+      "size": 2915,
+      "uri": "skill://game-2d-operate-sprite-motion/references/motion-guide-validation.md"
+    },
+    {
+      "digest": "sha256:11b08a9831b9498f700226114d9fc978b4391ae4832c57ccfa6a0c0f2210c88b",
+      "size": 2963,
+      "uri": "skill://game-2d-operate-sprite-motion/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:986650615c38c63942db691ccf9c805b5265a66d42c1982a7e302618036cc324",
+      "size": 5501,
+      "uri": "skill://game-2d-operate-sprite-motion/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate the estate's sprite-motion family \u2014 the clean-room Rust build of the OpenSprite motion system: Human19 / Animal23 FK rigs posed as dense per-frame pose vectors, frozen losslessly into sprite-motion/1, in the sprite-motion core/intake/cli/mcp crates and host adapters. Covers the intake contract (live-capture discipline, file-video timing constants), motion-guide validation, the freeze/thaw/register workflow, the independent-reference differential check, and the meister registration spine. Use when tracking, freezing, sampling, guide-checking, exporting or registering clips, wiring sprite-motion into lumen or torogao, or when a task names OpenSprite, Human19, Animal23 or sprite-motion/1. Trigger keywords: sprite-motion, OpenSprite, sprite-motion/1, Human19, Animal23, freeze-spec, thaw-spec, dump-preset, register, optical flow intake. Not PartRig: named parts on a UV-cell sheet with sparse keys are game-2d-build-partrig (sprite-part/1); the clip families are not interchangeable.",
+    "name": "game-2d-operate-sprite-motion"
+  },
+  "uri": "skill://game-2d-operate-sprite-motion/SKILL.md"
+}

@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "605513bd5bf4b33e5f87a3744df9dd0d5190d62fe5d3769119258965e8ea33d9"
+  },
+  "files": [
+    {
+      "digest": "sha256:605513bd5bf4b33e5f87a3744df9dd0d5190d62fe5d3769119258965e8ea33d9",
+      "size": 30223,
+      "uri": "skill://game-3d-convert-img-video-mesh/SKILL.md"
+    },
+    {
+      "digest": "sha256:7f95d0422104bce935e6d18992ed6f4182366dbc1e987b6af12d45196d42586f",
+      "size": 16472,
+      "uri": "skill://game-3d-convert-img-video-mesh/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8b87f774b9b2537f444b4e549f7c42413b6d8e89a0b6f5c37c574382ddbe0d92",
+      "size": 166,
+      "uri": "skill://game-3d-convert-img-video-mesh/evals/files/convert-locked-view-donor/NOTICE.md"
+    },
+    {
+      "digest": "sha256:0147db266a3099f467ee3ba63db533b468cbf0b639dec86d821c8ff2c888b2eb",
+      "size": 304,
+      "uri": "skill://game-3d-convert-img-video-mesh/evals/files/convert-locked-view-donor/donor-notes.md"
+    },
+    {
+      "digest": "sha256:53c8a4523bafab89ea246d63c8953052a51054703e1d339962d6a4c5cb737028",
+      "size": 154,
+      "uri": "skill://game-3d-convert-img-video-mesh/evals/files/single-part-trellis-donor/NOTICE.md"
+    },
+    {
+      "digest": "sha256:e9e586dad36c07345fd1c989afca7841d374151eacd45e9ca041b266390cf12d",
+      "size": 294,
+      "uri": "skill://game-3d-convert-img-video-mesh/evals/files/single-part-trellis-donor/intake-notes.md"
+    },
+    {
+      "digest": "sha256:e4ad99e564a0e10168db3ea78e2efb17124dd5473c415049661f6edb1ad7b3d0",
+      "size": 2005,
+      "uri": "skill://game-3d-convert-img-video-mesh/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:18242f3642e9a77659b67ce4943663f535e354bd3d526bff07e5ef742e55e166",
+      "size": 1148,
+      "uri": "skill://game-3d-convert-img-video-mesh/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Convert a locked design view, a TRELLIS.2 blockout, or video frames into a gated, animatable canonical GLB through torogao-meshfit: S0 fail-closed intake/freeze, per-part topology disposition, skeleton fitting by hash-bound anchor sets, weight transfer, canonical morph carry-over, and the gate battery (identity, Chamfer, bend battery, export census, twin-run).",
+    "name": "game-3d-convert-img-video-mesh"
+  },
+  "uri": "skill://game-3d-convert-img-video-mesh/SKILL.md"
+}

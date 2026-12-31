@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "fdc0c17cb69d22177115d5814acb98c08c9c851196e4451a212ccac0f6d43ca1"
+  },
+  "files": [
+    {
+      "digest": "sha256:fdc0c17cb69d22177115d5814acb98c08c9c851196e4451a212ccac0f6d43ca1",
+      "size": 19804,
+      "uri": "skill://game-2d-build-partrig/SKILL.md"
+    },
+    {
+      "digest": "sha256:109d406670e42158fe7d94672fe6773362d6c92a1993f9aee01dcb06d5fda888",
+      "size": 16296,
+      "uri": "skill://game-2d-build-partrig/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b669986c87a65425dd5a1fb3dd73b8a3fe7d23213d9b4199ccf9b3e0cab1dec4",
+      "size": 75,
+      "uri": "skill://game-2d-build-partrig/evals/files/author-new-partclip/NOTICE.md"
+    },
+    {
+      "digest": "sha256:97b3911a52b99ee2c8192a458539ffcea2fc559772a62853ab4341448aa90c8a",
+      "size": 282,
+      "uri": "skill://game-2d-build-partrig/evals/files/author-new-partclip/sheet-notes.md"
+    },
+    {
+      "digest": "sha256:2973547bb58a89d4056ad772aa92b00cbd4d8b4e498c4439654d63b0c3800db1",
+      "size": 118,
+      "uri": "skill://game-2d-build-partrig/evals/files/decode-envelope-hex-census/NOTICE.md"
+    },
+    {
+      "digest": "sha256:b06867ed743b0fced9b72f720438b51fcfc513e9008184a5de22de81d292acac",
+      "size": 233,
+      "uri": "skill://game-2d-build-partrig/evals/files/decode-envelope-hex-census/census-claims.md"
+    },
+    {
+      "digest": "sha256:839c5ffc8f0380877ddfd09185d356a216d790f5622d203f757a3ace25309edc",
+      "size": 117,
+      "uri": "skill://game-2d-build-partrig/evals/files/freeze-sprite-part-document/NOTICE.md"
+    },
+    {
+      "digest": "sha256:c49ce4ec611be2df3466171afddc30a68d46b44f488114ace21e28535bacc552",
+      "size": 250,
+      "uri": "skill://game-2d-build-partrig/evals/files/freeze-sprite-part-document/clip-notes.md"
+    },
+    {
+      "digest": "sha256:90fe2dc75ab9685a1d9f2e3c7525cf7e799ef55a67b5569efc6cd14894cd98a8",
+      "size": 120,
+      "uri": "skill://game-2d-build-partrig/evals/files/import-control-set-first/NOTICE.md"
+    },
+    {
+      "digest": "sha256:af345e36f3948310f53f8ba2808a7cb5eabb8f30b37d9fc9363b31db8e096e3e",
+      "size": 323,
+      "uri": "skill://game-2d-build-partrig/evals/files/import-control-set-first/joined-values.json"
+    },
+    {
+      "digest": "sha256:856fe81b5ca99ae7218a24bfa8f6418e7a078d4b247a6476e4a6e6f7d4d76f64",
+      "size": 1309,
+      "uri": "skill://game-2d-build-partrig/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build sprite animation with PartRig, the estate's code-driven part-rig family: a character as ~56\u201360 named parts drawn from a uniform UV-cell sheet (PartSheet), posed by sparse phase keyframes carrying ease, local TRS and integer UV cells (PartClip, absolute and additive tracks), plus numbered still families on the same clock (StillTrack) \u2014 frozen losslessly into the sibling format sprite-part/1, imported from recovered pose data by import-partrig, and compiled to dense frames only at render time. Use when a title's sprite animation is a part system with no skeleton (per-part TRS and cell swaps an FK pose vector cannot express), when importing SexPoseData- shaped pose documents, or when authoring new part-rig clips. Trigger keywords: PartRig, PartSheet, PartClip, StillTrack, sprite-part/1, import-partrig, UV cell, part rig, sparse keyframes.",
+    "name": "game-2d-build-partrig"
+  },
+  "uri": "skill://game-2d-build-partrig/SKILL.md"
+}

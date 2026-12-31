@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "84a3b55c9292f783c84afc2d2c8bee71874b8984e78315e5962e5977b097bdce"
+  },
+  "files": [
+    {
+      "digest": "sha256:2b77dd90a034d3638c0f5fe4acdb88ae19ad6bfaf755eecf464099b6c91bcc4e",
+      "size": 7095,
+      "uri": "skill://game-2d-prepare-keeper-gates/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:84a3b55c9292f783c84afc2d2c8bee71874b8984e78315e5962e5977b097bdce",
+      "size": 17532,
+      "uri": "skill://game-2d-prepare-keeper-gates/SKILL.md"
+    },
+    {
+      "digest": "sha256:020edf7d1ec05a456b9e828e628592b4487cd1219f3a37438d60c2a8e6d41eb6",
+      "size": 13075,
+      "uri": "skill://game-2d-prepare-keeper-gates/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b075300a98c8cf2ba988e71bf9d88af0a5b4d1ba8447c94f59f642a7429a53f9",
+      "size": 108,
+      "uri": "skill://game-2d-prepare-keeper-gates/evals/files/pack-worker-set/NOTICE.md"
+    },
+    {
+      "digest": "sha256:5da069b81c09b07c78df4d7f1eff985e45f31fcce31333d9103310e820b7bb0b",
+      "size": 365,
+      "uri": "skill://game-2d-prepare-keeper-gates/evals/files/pack-worker-set/check-results.txt"
+    },
+    {
+      "digest": "sha256:47012e1fe6bb28a81b66bc354b8c921a8d2dc8537b54ac09ce6d8b64159bc6e7",
+      "size": 1720,
+      "uri": "skill://game-2d-prepare-keeper-gates/references/pack-checklist.md"
+    },
+    {
+      "digest": "sha256:e05082f0ef3bd2abbd2c39065e4e3b9096d3106eac5b29f12ac990ab7dfa8d8b",
+      "size": 1324,
+      "uri": "skill://game-2d-prepare-keeper-gates/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:385bc0af3a3a3627b67d9ba5ac0fdbdcfc62d51ebb7042a0da859b3089515384",
+      "size": 5691,
+      "uri": "skill://game-2d-prepare-keeper-gates/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Prepare the keeper gate for pixel-art work: the verdict pack the Owner's eye actually judges \u2014 judged-size stills at native 1x and nearest-neighbour enlargement, the sheet and its hashes, a side-by-side panel against the reference bar's numbers, the mechanism-check table (spec conformance, palette counts, loop closure, twin-render identity), every frame captioned with its class (fixture / construction / finished), and a residual line \u2014 with the verdict block left blank for the Owner. Use when a sprite set is ready to be shown for a keeper decision, when a candidate is being presented on the strength of its metrics, or when a visual claim needs its evidence pack assembled. Trigger keywords: keeper gate, verdict pack, judged-size stills, side-by-side reference, Owner eye, class caption, keeper verdict preparation.",
+    "name": "game-2d-prepare-keeper-gates"
+  },
+  "uri": "skill://game-2d-prepare-keeper-gates/SKILL.md"
+}

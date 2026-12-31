@@ -19,12 +19,12 @@
     "signature": {
       "oms": "absent"
     },
-    "skill_md_sha256": "eaab53aa3013d3e0c638391682421e7513c1f4b3a32f15e9c5d43086ba90f3a7"
+    "skill_md_sha256": "f95303c574c4bd36a57c95c92fa4efd0dc5bbcb952eefcf13943922691e926b7"
   },
   "files": [
     {
-      "digest": "sha256:eaab53aa3013d3e0c638391682421e7513c1f4b3a32f15e9c5d43086ba90f3a7",
-      "size": 9571,
+      "digest": "sha256:f95303c574c4bd36a57c95c92fa4efd0dc5bbcb952eefcf13943922691e926b7",
+      "size": 9574,
       "uri": "skill://game-title-author-versemend/SKILL.md"
     },
     {

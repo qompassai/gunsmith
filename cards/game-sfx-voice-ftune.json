@@ -19,12 +19,12 @@
     "signature": {
       "oms": "absent"
     },
-    "skill_md_sha256": "e262f1517b12f3e5d22f71b5c6d7dfdbf826c3b5ab0c6d2adcca67529795b9e0"
+    "skill_md_sha256": "8ffde061bb9f682828faa40e653c13630bc64f5691741984e041b6cb24f74f8c"
   },
   "files": [
     {
-      "digest": "sha256:e262f1517b12f3e5d22f71b5c6d7dfdbf826c3b5ab0c6d2adcca67529795b9e0",
-      "size": 8291,
+      "digest": "sha256:8ffde061bb9f682828faa40e653c13630bc64f5691741984e041b6cb24f74f8c",
+      "size": 8294,
       "uri": "skill://game-sfx-voice-ftune/SKILL.md"
     },
     {

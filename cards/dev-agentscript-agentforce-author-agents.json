@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b3e1a7aeda22924c4a1117e11f1107fd46186325805ae5572f45df040a22597d"
+  },
+  "files": [
+    {
+      "digest": "sha256:b3e1a7aeda22924c4a1117e11f1107fd46186325805ae5572f45df040a22597d",
+      "size": 8681,
+      "uri": "skill://dev-agentscript-agentforce-author-agents/SKILL.md"
+    },
+    {
+      "digest": "sha256:f8fea05239f3f39692e14b939fcf9bd47502610a7efd176983c6bccc0a1f112e",
+      "size": 13694,
+      "uri": "skill://dev-agentscript-agentforce-author-agents/evals/evals.json"
+    },
+    {
+      "digest": "sha256:18aa1696fa54300eccf2a53d3f01bb1d33156e7e60735ee96397e90336ba2235",
+      "size": 377,
+      "uri": "skill://dev-agentscript-agentforce-author-agents/evals/files/author-new-agent/OrderHelper.agent"
+    },
+    {
+      "digest": "sha256:30849669397cd6e5821c340803d6c30e70abca81f117ee68d27db88eef66142b",
+      "size": 162,
+      "uri": "skill://dev-agentscript-agentforce-author-agents/evals/files/author-new-agent/OrderHelper.agent-meta.xml"
+    },
+    {
+      "digest": "sha256:193b578c75da487f85335e4d3a589e9b5ef6217c923c5af8c4534c232527c3d5",
+      "size": 251,
+      "uri": "skill://dev-agentscript-agentforce-author-agents/evals/files/author-new-agent/brief.md"
+    },
+    {
+      "digest": "sha256:39e65fa10b3fb5b89ee09d3584103bc23124b52d1add16a75a0dc9ebe14e5985",
+      "size": 1264,
+      "uri": "skill://dev-agentscript-agentforce-author-agents/flake.lock"
+    },
+    {
+      "digest": "sha256:b9d76072dd4babe05d0cda0b4cec4a9eb0a9cf5481f87c6118772d7a01395326",
+      "size": 1193,
+      "uri": "skill://dev-agentscript-agentforce-author-agents/flake.nix"
+    },
+    {
+      "digest": "sha256:7509e38ffbf291d86007f2c5a4a50be62ee571a16dc9bed3e60f1a157c03bd31",
+      "size": 2588,
+      "uri": "skill://dev-agentscript-agentforce-author-agents/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:c9437a207762d6d7c2f310733695ab7da700d203d03c3f3450111bfc41eb053c",
+      "size": 905,
+      "uri": "skill://dev-agentscript-agentforce-author-agents/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Author and test Salesforce Agentforce agents written in AgentScript (.agent files) from the terminal and the Owner's Neovim: structure an agent as topics, actions, and variables; keep the script in an SFDX project's aiAuthoringBundles; preview conversations with `sf agent preview`; deploy and iterate against a Trailhead Playground or Agentforce dev org. Use when the user asks to \"write an agent\", \"edit this .agent file\", \"add a topic/action to the agent\", \"test the agent\", or is working Agentforce/Agentblazer modules that involve AgentScript. Companion to salesforce-org-run-workflows (org/deploy plumbing) and dev-apex-tiger-style-apply-tiger-style (Apex actions).",
+    "name": "dev-agentscript-agentforce-author-agents"
+  },
+  "uri": "skill://dev-agentscript-agentforce-author-agents/SKILL.md"
+}

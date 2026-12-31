@@ -1,0 +1,111 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "af3dbb713f9b814b37ff8bbf17b367666f36ad43fc6befd851c8127544d821d0"
+  },
+  "files": [
+    {
+      "digest": "sha256:af3dbb713f9b814b37ff8bbf17b367666f36ad43fc6befd851c8127544d821d0",
+      "size": 24011,
+      "uri": "skill://design-ui-motion-audit/SKILL.md"
+    },
+    {
+      "digest": "sha256:1759288cd5d3d89eb132b991b7973139f85f53ab1e08a4fca82502cac6e6de57",
+      "size": 15088,
+      "uri": "skill://design-ui-motion-audit/evals/evals.json"
+    },
+    {
+      "digest": "sha256:9793f287c8bd12b32a0d18309352fad1ffe181cf1e4566fe2c9f9dfa424eb86d",
+      "size": 168,
+      "uri": "skill://design-ui-motion-audit/evals/files/audit-whole-surface/NOTICE.md"
+    },
+    {
+      "digest": "sha256:d4b9b2d4eb9b2f362f492757ef232e83663d553c172ca3b567c35606646758d3",
+      "size": 163,
+      "uri": "skill://design-ui-motion-audit/evals/files/audit-whole-surface/main.slint"
+    },
+    {
+      "digest": "sha256:3d2d42143e3ec15f7c339587dc9c225f7ff3c25788edf99e980612359f2920d9",
+      "size": 141,
+      "uri": "skill://design-ui-motion-audit/evals/files/find-opportunities-gate/NOTICE.md"
+    },
+    {
+      "digest": "sha256:5838bfba3350e0e3081dba92eed1a2ba9fc4dc36503e82db209d02663f9d94a8",
+      "size": 159,
+      "uri": "skill://design-ui-motion-audit/evals/files/find-opportunities-gate/workbench.slint"
+    },
+    {
+      "digest": "sha256:dca5ef5f1b175a2c3d79f20e27506dcf0c0bfe286a9177125c059bfed5bddaa4",
+      "size": 143,
+      "uri": "skill://design-ui-motion-audit/evals/files/remove-overanimated/NOTICE.md"
+    },
+    {
+      "digest": "sha256:758d4f70a7da32607e041cbaaf986bb203e6d87f0f5e844334a02eab25519698",
+      "size": 178,
+      "uri": "skill://design-ui-motion-audit/evals/files/remove-overanimated/app.slint"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://design-ui-motion-audit/flake.lock"
+    },
+    {
+      "digest": "sha256:b830ed02cc35749e5c932fbc226ac32fd15ff70b5dac8967db81064d84ab4f3b",
+      "size": 982,
+      "uri": "skill://design-ui-motion-audit/flake.nix"
+    },
+    {
+      "digest": "sha256:2b404a97bc230111b620d10141c5a9345f73e9f067b7561db57f1158df87db1d",
+      "size": 12280,
+      "uri": "skill://design-ui-motion-audit/references/AUDIT-SLINT.md"
+    },
+    {
+      "digest": "sha256:520f81a0a3e333bd62885506bc82c27c4136f1ffdc27cbc6b5e5b49d7a730ac3",
+      "size": 5462,
+      "uri": "skill://design-ui-motion-audit/references/PLAN-TEMPLATE.md"
+    },
+    {
+      "digest": "sha256:1684cc2ea743d70ef08ed9755ff053daaecf27429f4061ec1037cd3b7c9231fd",
+      "size": 6101,
+      "uri": "skill://design-ui-motion-audit/references/REALISED-CAPTURE.md"
+    },
+    {
+      "digest": "sha256:13f553c7a64b61cf2740ce783ed3930dc0c82b597fb6f2d956bfe22dce633d49",
+      "size": 7288,
+      "uri": "skill://design-ui-motion-audit/references/RECORD-RECHECK.md"
+    },
+    {
+      "digest": "sha256:85b6a8b5383d627f50d077f8aaf1ece81e8b21e1993e647573b67278a0a94bab",
+      "size": 1892,
+      "uri": "skill://design-ui-motion-audit/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:669c064db6cc27f6f387ba0c85ebe9fa1be55ec06e80cf3ba48950ee50a535da",
+      "size": 1432,
+      "uri": "skill://design-ui-motion-audit/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Read-only audit of UI motion on Slint surfaces (torogao apps, MoonDeep mobile, rig editor, workbench) that emits brief-grade execution plans. Modes: audit (fix what is badly built), find (places that do not animate but should, via the frequency/purpose/speed/function gate; mandatory rejected-candidates section), remove (motion that should not exist \u2014 decorative, redundant, high-frequency, OE-1b-violating \u2014 never executed by the audit), measure (the record\u2192recheck loop: capture realised motion as frame bursts and contact sheets, rank defects by frame cost, tune constants, re-measure to closure). Trigger when the Owner asks to \"audit the UI motion\", \"improve the animations in this app\", \"what should animate here\", \"make this feel better\", \"this feels over-animated / tone down the motion\", \"measure the running app's motion\", \"how does this actually animate\", or wants a roadmap of motion fixes across a Slint surface rather than a single-diff review (that gate is design-ui-motion-review).",
+    "name": "design-ui-motion-audit"
+  },
+  "uri": "skill://design-ui-motion-audit/SKILL.md"
+}

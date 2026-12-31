@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "3c330e57755aaa0a00ed5f1b57112e11ed539eb86cd094a77c812b291a80b058"
+  },
+  "files": [
+    {
+      "digest": "sha256:3c330e57755aaa0a00ed5f1b57112e11ed539eb86cd094a77c812b291a80b058",
+      "size": 5521,
+      "uri": "skill://dev-anim-lumen-cine-vocab/SKILL.md"
+    },
+    {
+      "digest": "sha256:685678d0c59a54a49efd722d9c564e6b10526a5cbb1f7a68ea9f531b9da44379",
+      "size": 7675,
+      "uri": "skill://dev-anim-lumen-cine-vocab/evals/evals.json"
+    },
+    {
+      "digest": "sha256:82639d537b9fd076627b11d8ee8b39fcd69e9ad27c4e60a8f5c18e722d295f82",
+      "size": 4509,
+      "uri": "skill://dev-anim-lumen-cine-vocab/references/CINE_VOCAB_GUIDE.md"
+    },
+    {
+      "digest": "sha256:ee15fa718cc6311ed4923a04772f8992e00536270b51ee8e4752d07c9bb21433",
+      "size": 1814,
+      "uri": "skill://dev-anim-lumen-cine-vocab/references/estate-map.md"
+    },
+    {
+      "digest": "sha256:b59997196ad2779b2eab6e30c33d932f98f4d34e51662ac0a083a4897664b4c5",
+      "size": 2382,
+      "uri": "skill://dev-anim-lumen-cine-vocab/skill-card.md"
+    },
+    {
+      "digest": "sha256:16a4a5175095291e1a89c640f4e4dccd0643fbd8510ade87aa2a8b359b084482",
+      "size": 527,
+      "uri": "skill://dev-anim-lumen-cine-vocab/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Author cinematic vocabulary as data in lumen with lumen-cine: the six-kind track catalogue (AnimationOverride, LookAt, Dialogue, Audio, MaterialRecord, TextureSheet) with typed clip payloads, the camera-sequence model (Shot, CameraSequence, SequenceCollection, Composite) with its full state-event vocabulary, and time-effect tracks (Freeze, Slow) with hold-last scale_at and a fixed-substep advance integrator. Use when lumen work needs a cinematic track type, a camera sequence or composite, state events such as DisableHud or BlackCurtain, or keyable time freeze and slow-down. Trigger keywords: lumen-cine, TrackKind, ClipPayload, CameraSequence, StateEvent, TimeTrack, TimeEffect, MoleMole Timeline, PipelineCamera, time freeze.",
+    "license": "Apache-2.0",
+    "name": "dev-anim-lumen-cine-vocab"
+  },
+  "uri": "skill://dev-anim-lumen-cine-vocab/SKILL.md"
+}

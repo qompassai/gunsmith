@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b85b3c3ee2b02f3a8edfb90c6a18b99f4430232b08ef1900aa3277812a98e6a9"
+  },
+  "files": [
+    {
+      "digest": "sha256:b85b3c3ee2b02f3a8edfb90c6a18b99f4430232b08ef1900aa3277812a98e6a9",
+      "size": 5782,
+      "uri": "skill://dev-anim-lumen-batch-sampler/SKILL.md"
+    },
+    {
+      "digest": "sha256:708cdaf1895b3df5f68eb67f4e7efa382b4cdf4d8149fec2230d682c6545cddb",
+      "size": 7718,
+      "uri": "skill://dev-anim-lumen-batch-sampler/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4ceeeefadd8d3d7c45684e915e52131ad564137acf548c925353a2553dd419ad",
+      "size": 4838,
+      "uri": "skill://dev-anim-lumen-batch-sampler/references/BATCH_SAMPLER_GUIDE.md"
+    },
+    {
+      "digest": "sha256:062936f1d04b661d5477032cac90c1ccdaa353d844aa5273709c4dad7f290b24",
+      "size": 1850,
+      "uri": "skill://dev-anim-lumen-batch-sampler/references/estate-map.md"
+    },
+    {
+      "digest": "sha256:766d1703f6772a881ad85ef521fbb075421fe4b7422037ba4f95f51150682c9e",
+      "size": 2276,
+      "uri": "skill://dev-anim-lumen-batch-sampler/skill-card.md"
+    },
+    {
+      "digest": "sha256:794cf51c05d395988f014b101d969adb0f2202283b9848fce776ea22c4d2d10f",
+      "size": 533,
+      "uri": "skill://dev-anim-lumen-batch-sampler/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Sample animation in lumen with lumen-batch-sampler, the deterministic batch curve sampler: clips registered by name, bones as a flat parent array, curves addressed by generic CurveId bindings to (bone, channel), weighted multi-clip sampling, and the Animage-shaped component contract. Use when lumen work needs batch curve sampling, a clip Registry, a Skeleton over flat bone arrays, sample_batch over WeightedClip entries, pose_bytes or pose_hash determinism checks, or AnimageComponent evaluation with typed ControlParam values. Trigger keywords: lumen-batch-sampler, batch sampler, CurveId, sample_batch, WeightedClip, AnimageComponent, ControlParam, pose_hash, NapAnimator, Animage.",
+    "license": "Apache-2.0",
+    "name": "dev-anim-lumen-batch-sampler"
+  },
+  "uri": "skill://dev-anim-lumen-batch-sampler/SKILL.md"
+}

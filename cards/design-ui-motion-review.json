@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "58adcf4bda65a21dc866e4e335eb85908718bd6ab67df93f043ed2eb0b1b51e4"
+  },
+  "files": [
+    {
+      "digest": "sha256:58adcf4bda65a21dc866e4e335eb85908718bd6ab67df93f043ed2eb0b1b51e4",
+      "size": 26497,
+      "uri": "skill://design-ui-motion-review/SKILL.md"
+    },
+    {
+      "digest": "sha256:b432771f94756462bc30a405e6154d4df3a0bc1e41391c396c4963b74812f229",
+      "size": 26343,
+      "uri": "skill://design-ui-motion-review/evals/evals.json"
+    },
+    {
+      "digest": "sha256:1a528a35b5ec97eeaa2d38721a4370e69af968b3333cc11ce2dbcfbffca6c063",
+      "size": 150,
+      "uri": "skill://design-ui-motion-review/evals/files/review-clean-popover/NOTICE.md"
+    },
+    {
+      "digest": "sha256:c90f4afb5c3e1a3701595f93c5269257e38452f40c3fcc1ff87752c08c7a7cee",
+      "size": 255,
+      "uri": "skill://design-ui-motion-review/evals/files/review-clean-popover/popover.slint"
+    },
+    {
+      "digest": "sha256:116bdacf88c43e71969b73d2424c3cf05758c84a1539a419398ee174254bc12c",
+      "size": 138,
+      "uri": "skill://design-ui-motion-review/evals/files/review-keyboard-panel-block/NOTICE.md"
+    },
+    {
+      "digest": "sha256:754a6eb0303fe8d56b949eb7f2b25f860a5fcbbfd89f26944805c12b5ec19811",
+      "size": 160,
+      "uri": "skill://design-ui-motion-review/evals/files/review-keyboard-panel-block/palette.slint"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://design-ui-motion-review/flake.lock"
+    },
+    {
+      "digest": "sha256:21defe6e05a138be1aba080926536396fcaa275886a88c19dcf0cc1b3e25d9be",
+      "size": 980,
+      "uri": "skill://design-ui-motion-review/flake.nix"
+    },
+    {
+      "digest": "sha256:337df234810338c02cab88301dd26cfb73f69607ec032d117e5c3bca37a0de4d",
+      "size": 4018,
+      "uri": "skill://design-ui-motion-review/references/CONTROLS.md"
+    },
+    {
+      "digest": "sha256:fb0461fb1f494a6b5ee8487bcdbea96a58a7f8e4357cbe8ea0d1eb254359f4ee",
+      "size": 5315,
+      "uri": "skill://design-ui-motion-review/references/REALISED-EVIDENCE.md"
+    },
+    {
+      "digest": "sha256:6a846dcba0f5d90543912f9ac77b33b867071ef7b2befa88b02076f705ee35ce",
+      "size": 24843,
+      "uri": "skill://design-ui-motion-review/references/STANDARDS-SLINT.md"
+    },
+    {
+      "digest": "sha256:6577921a4902fc59b3196bbce2d8f48ccee40004a052f85ecace855c823decb7",
+      "size": 2127,
+      "uri": "skill://design-ui-motion-review/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:58c3eea0eee911d3b32c185eab77dee757770d6092577fad9079aa6e2ebf9906",
+      "size": 1287,
+      "uri": "skill://design-ui-motion-review/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Block/Approve gate for application-UI motion in Slint: review .slint diffs (menus, panels, sheets, toasts, drawers \u2014 torogao apps, MoonDeep mobile, the rig editor, the desktop workbench) against ten motion standards with exact Slint values \u2014 frequency gate (never animate keyboard-initiated actions), sub-300ms duration budgets, strong ease-out cubic-bezier tokens, no ease-in on UI, no transform-scale from 0%, trigger-anchored transform-origin, interruptible animate blocks over Timer loops, render-only properties, reduced-motion honoured, OE-1b flicker safety. Also judges supplied realised-motion evidence: frame-burst contact sheets against the declared motion (realised duration, dropped frames, drift tails, luminance swings). Trigger when the Owner asks to review UI animation, check a Slint transition or easing, or gate motion in an app screen. NOT character animation \u2014 that is game-authoring-animate-a-character; NOT animated text \u2014 that is game-motion-animate-kinetic-ui.",
+    "name": "design-ui-motion-review"
+  },
+  "uri": "skill://design-ui-motion-review/SKILL.md"
+}

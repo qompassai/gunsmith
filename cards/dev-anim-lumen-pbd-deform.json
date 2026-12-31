@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "298a9e21af82e27d852e3e27b102809927c2d5c2d6a39bd6e590de0b3cf5324e"
+  },
+  "files": [
+    {
+      "digest": "sha256:298a9e21af82e27d852e3e27b102809927c2d5c2d6a39bd6e590de0b3cf5324e",
+      "size": 5391,
+      "uri": "skill://dev-anim-lumen-pbd-deform/SKILL.md"
+    },
+    {
+      "digest": "sha256:cf301a58b054df2a77838a10236dcacc1e77f125350550db5253123ce9550567",
+      "size": 6926,
+      "uri": "skill://dev-anim-lumen-pbd-deform/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b851e0d0e7e389ff4aca475d6b743f8457f9cf1eea2b6b550a1e33bfde5f8198",
+      "size": 4470,
+      "uri": "skill://dev-anim-lumen-pbd-deform/references/PBD_DEFORM_GUIDE.md"
+    },
+    {
+      "digest": "sha256:9cd0c5877f1ac6a1d5cc6f560c075272f2f1d003159437ff1e0bb059f953ffb2",
+      "size": 1810,
+      "uri": "skill://dev-anim-lumen-pbd-deform/references/estate-map.md"
+    },
+    {
+      "digest": "sha256:e7cd8ee55984b95973261b69311d6a41b653bae36e160c744b3da692854db036",
+      "size": 2321,
+      "uri": "skill://dev-anim-lumen-pbd-deform/skill-card.md"
+    },
+    {
+      "digest": "sha256:351781de5d70de68f52a3b9dfe6e6e01603bda6580afad5622866a1b069c783c",
+      "size": 527,
+      "uri": "skill://dev-anim-lumen-pbd-deform/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Deform generated meshes in lumen with lumen-pbd, the deterministic fixed-step position-based-dynamics solver: ribbon and rectangle mesh generation, the six landed constraint classes (Distance, Fix, Volume, AngleLimit, AngleMotor, Joint), Sphere/Capsule/Box primitive colliders with push-out, generated-bone handoff, and frozen position bakes. Use when lumen work needs a PBD solver, ribbon or rectangle mesh generation, a named PBD constraint or primitive collider, particle-to-bone handoff, or a deterministic deform bake. Trigger keywords: lumen-pbd, PBD, position based dynamics, ribbon mesh, rectangle mesh, AngleMotor, capsule collider, bone handoff, PBDDeform.",
+    "license": "Apache-2.0",
+    "name": "dev-anim-lumen-pbd-deform"
+  },
+  "uri": "skill://dev-anim-lumen-pbd-deform/SKILL.md"
+}

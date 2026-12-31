@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "2a7d2bdcdcc20ae6f8f275924ee23c36630753eef5b6da58c20ef9b981dd5981"
+  },
+  "files": [
+    {
+      "digest": "sha256:2a7d2bdcdcc20ae6f8f275924ee23c36630753eef5b6da58c20ef9b981dd5981",
+      "size": 5495,
+      "uri": "skill://dev-anim-lumen-face-conductor/SKILL.md"
+    },
+    {
+      "digest": "sha256:d554634310d9c7f0e3b1ac653a42a51270bdd797855b535d84b2e03f5b5b1ef2",
+      "size": 7746,
+      "uri": "skill://dev-anim-lumen-face-conductor/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4cc72bff4b9ea32a92e82d64e4759f6e40d369079b9e799a347cb3d8d466535e",
+      "size": 4489,
+      "uri": "skill://dev-anim-lumen-face-conductor/references/FACE_CONDUCTOR_GUIDE.md"
+    },
+    {
+      "digest": "sha256:b4e6d49ed75fa1add9d556d5afc1c5bdc39983fe0704f651c87e823e410b6165",
+      "size": 1854,
+      "uri": "skill://dev-anim-lumen-face-conductor/references/estate-map.md"
+    },
+    {
+      "digest": "sha256:62218ddb296dc92d3c3acae4533aa7993f9ce3e95c92c4c09fba51d4bd8197a3",
+      "size": 2349,
+      "uri": "skill://dev-anim-lumen-face-conductor/skill-card.md"
+    },
+    {
+      "digest": "sha256:b7290e192ff621c71efde8393862729c42548aaa042c2207bce9ad511dfe4574",
+      "size": 535,
+      "uri": "skill://dev-anim-lumen-face-conductor/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive lumen faces with lumen-face-conductor, the dual-track facial conductor above lumen-viseme and lumen-facestate: independent phoneme and emotion tracks with caches and generation counters, atomic set_phoneme_and_emotion, clip-form and frame-form authoring, shape-manager combined channels, eye keys and gaze control, a deterministic blink track, phoneme markers on dialogue timing, and SHA-256-carrying baked sequences played back hold-last. Use when lumen work needs a facial conductor, emotion track, blink track, phoneme markers, or baked facial playback. Trigger keywords: lumen-face-conductor, Conductor, set_phoneme_and_emotion, BlinkTrack, PhonemeMarker, BakedPlayer, miHoYoEmotion, baked face sequence.",
+    "license": "Apache-2.0",
+    "name": "dev-anim-lumen-face-conductor"
+  },
+  "uri": "skill://dev-anim-lumen-face-conductor/SKILL.md"
+}

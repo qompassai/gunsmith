@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6b88833b6291e105fc482a5888d2aa30535cea881871b97f7d89f83422ea288a"
+  },
+  "files": [
+    {
+      "digest": "sha256:6b88833b6291e105fc482a5888d2aa30535cea881871b97f7d89f83422ea288a",
+      "size": 6868,
+      "uri": "skill://design-usability-audit/SKILL.md"
+    },
+    {
+      "digest": "sha256:5c54277cd06f60c549334a86c2b9ea797024bd00212c2f0e5011dbcdf310c049",
+      "size": 14298,
+      "uri": "skill://design-usability-audit/evals/evals.json"
+    },
+    {
+      "digest": "sha256:946ade7d22a14038a77b8ff61c29c6653b13fe46ee1c4c966c7a93cb761ce0aa",
+      "size": 160,
+      "uri": "skill://design-usability-audit/evals/files/accessibility-contrast-pass/NOTICE.md"
+    },
+    {
+      "digest": "sha256:0137cf8c71353a79af22f25c4226af6189975ff0a00702729d92d3ab56b4f75c",
+      "size": 231,
+      "uri": "skill://design-usability-audit/evals/files/accessibility-contrast-pass/tokens.md"
+    },
+    {
+      "digest": "sha256:ba322d377d15f835979b8fd2657cae24c96503f4d2ea7b2dc7413f2da80403f6",
+      "size": 207,
+      "uri": "skill://design-usability-audit/evals/files/heuristics-audit-screen/NOTICE.md"
+    },
+    {
+      "digest": "sha256:032f965bde5e34ff89a79b79655daef16ac010041ff3d46c990b4b6a801dabe5",
+      "size": 270,
+      "uri": "skill://design-usability-audit/evals/files/heuristics-audit-screen/screen.md"
+    },
+    {
+      "digest": "sha256:52810eae3eb4fb00394edf016f3ad017d861d1bd1a10f2d291610f9b0ab8677c",
+      "size": 139,
+      "uri": "skill://design-usability-audit/evals/files/portal-wayland-conformance/NOTICE.md"
+    },
+    {
+      "digest": "sha256:04199295dbf8801951f1b7594bc8c62709aa683ae8a7764d30ebc77b974b3fac",
+      "size": 205,
+      "uri": "skill://design-usability-audit/evals/files/portal-wayland-conformance/services.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://design-usability-audit/flake.lock"
+    },
+    {
+      "digest": "sha256:643515f85ee61ca733392c31408f145c684334984543213d2fa283b7fbc177b0",
+      "size": 814,
+      "uri": "skill://design-usability-audit/flake.nix"
+    },
+    {
+      "digest": "sha256:51b51df03a39bc1e084a8010494daf2990c0b670c66a982fd484d31d0118bbcc",
+      "size": 2423,
+      "uri": "skill://design-usability-audit/references/accessibility-pass.md"
+    },
+    {
+      "digest": "sha256:925106483260b47f38a6ffb22d0f42ad55ee43802897080c07248bf6b40caa27",
+      "size": 2239,
+      "uri": "skill://design-usability-audit/references/heuristics.md"
+    },
+    {
+      "digest": "sha256:48ae7c0dca9a37280bfaac0e4491ac0dd3296ca714d53ec93cd8dac83b25e923",
+      "size": 1436,
+      "uri": "skill://design-usability-audit/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Structured usability + accessibility audit for estate interfaces (Slint apps, qompass.ai web, editor surfaces): Nielsen's ten heuristics with severity ratings, plus a WCAG-anchored accessibility pass (semantics, keyboard, focus, contrast computed from tokens, zoom, reduced motion). Use when auditing a screen or flow for usability problems, before shipping UI, or as the validation step after generating UI. Adapted clean-room from Uxcel's heuristics audit and MAX-DESIGN's accessibility audit (design-skills review, 2026-12-09).",
+    "name": "design-usability-audit"
+  },
+  "uri": "skill://design-usability-audit/SKILL.md"
+}

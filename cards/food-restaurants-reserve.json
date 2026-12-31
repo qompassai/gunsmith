@@ -1,0 +1,87 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "8bb5e6463926ebe24ff4fd43a6c272bd0966ab14d2d48ce0457546b049db777d"
+    },
+    "files": [
+      {
+        "digest": "sha256:8bb5e6463926ebe24ff4fd43a6c272bd0966ab14d2d48ce0457546b049db777d",
+        "size": 9725,
+        "uri": "skill://food-restaurants-reserve/SKILL.md"
+      },
+      {
+        "digest": "sha256:5c31776241f65905b725dfaaf8ce56d8e4c6e67e6826fd6c47764f333abab6e7",
+        "size": 13378,
+        "uri": "skill://food-restaurants-reserve/evals/evals.json"
+      },
+      {
+        "digest": "sha256:eb95ed43e728520d9077ae553113409dc45261d9a2f3de380b9bac46912c757d",
+        "size": 222,
+        "uri": "skill://food-restaurants-reserve/evals/files/compare-tables-named-restaurant/occasion.md"
+      },
+      {
+        "digest": "sha256:e0286d04337725ff940e789022baac8e0fcba9f8df4519f648cb97fa8b75d43c",
+        "size": 1336,
+        "uri": "skill://food-restaurants-reserve/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Find a restaurant with a real available table, then book, change or cancel the reservation through its own booking route or a reservation platform. Use when the user wants a table booked, an existing reservation changed or cancelled, or options for a meal out.",
+      "name": "food-restaurants-reserve"
+    },
+    "uri": "skill://food-restaurants-reserve/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "food-restaurants-reserve",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/food-restaurants-reserve/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "food-restaurants-reserve",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

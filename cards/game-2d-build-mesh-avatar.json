@@ -1,0 +1,138 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "3e97dd75a2667c4c023ad130387ab6c742158874cb2a3c41421f55b091d6550f"
+    },
+    "files": [
+      {
+        "digest": "sha256:3e97dd75a2667c4c023ad130387ab6c742158874cb2a3c41421f55b091d6550f",
+        "size": 18196,
+        "uri": "skill://game-2d-build-mesh-avatar/SKILL.md"
+      },
+      {
+        "digest": "sha256:9ebdfbc587987b2fe633bb75a9e49ab4b1ada607fafcca581cb8b4c7f62d5ec0",
+        "size": 18566,
+        "uri": "skill://game-2d-build-mesh-avatar/evals/evals.json"
+      },
+      {
+        "digest": "sha256:413e13fa525e2c9560f8ab36d37794eae2f03c840f489658f80f52682f585fb9",
+        "size": 100,
+        "uri": "skill://game-2d-build-mesh-avatar/evals/files/calibration-and-survey/NOTICE.md"
+      },
+      {
+        "digest": "sha256:cfeacf4b03fbb0e5e7ede895701c52a106e958d21693e321505f9831956dac73",
+        "size": 252,
+        "uri": "skill://game-2d-build-mesh-avatar/evals/files/calibration-and-survey/intake.md"
+      },
+      {
+        "digest": "sha256:98c0d68590f5e87f561bfd19951eebdf83eaecd2a092f163c66c94d90a5173bc",
+        "size": 103,
+        "uri": "skill://game-2d-build-mesh-avatar/evals/files/fixed-pose-motion-review/NOTICE.md"
+      },
+      {
+        "digest": "sha256:0b9046b5ff6da064f08bee30bacc80913ae06050061de3c633323880a644f7dc",
+        "size": 254,
+        "uri": "skill://game-2d-build-mesh-avatar/evals/files/fixed-pose-motion-review/build-notes.md"
+      },
+      {
+        "digest": "sha256:b2e4674a271cd6d5907b5ad5ca84907ca5e31be92f4a50718813999fab561372",
+        "size": 105,
+        "uri": "skill://game-2d-build-mesh-avatar/evals/files/variant-mask-discipline/NOTICE.md"
+      },
+      {
+        "digest": "sha256:46461e02f48b36f6461d5bf0a78a183c4f79265d19352737db85d56b2098d4ee",
+        "size": 244,
+        "uri": "skill://game-2d-build-mesh-avatar/evals/files/variant-mask-discipline/variant-notes.md"
+      },
+      {
+        "digest": "sha256:ee5093089a13dbe205a08fa8ad4f7df85237366fb9f68a28165a79967f0aa2d7",
+        "size": 91,
+        "uri": "skill://game-2d-build-mesh-avatar/evals/files/zoomed-grid-rig-draft/NOTICE.md"
+      },
+      {
+        "digest": "sha256:db188c2a797604e9ae820d775339f14a3f9b2ce5169e779b2095282110d5f670",
+        "size": 212,
+        "uri": "skill://game-2d-build-mesh-avatar/evals/files/zoomed-grid-rig-draft/survey-notes.md"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://game-2d-build-mesh-avatar/flake.lock"
+      },
+      {
+        "digest": "sha256:2438657ac475961030c4e79b249fbe39bfb934fd6f8a274a11228504ae315bde",
+        "size": 816,
+        "uri": "skill://game-2d-build-mesh-avatar/flake.nix"
+      },
+      {
+        "digest": "sha256:5f94f9edf93b93715fe40260588347ee9998a18f7f1fc221b6cb77286103f578",
+        "size": 1376,
+        "uri": "skill://game-2d-build-mesh-avatar/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Turn one illustration into a live 2D mesh avatar the estate way: a coordinate-accuracy self-check before any rig placement, zoomed-grid rig drafting in source-image coordinates, layered mesh construction (inpainted base, per-part layers, hair mask, eye curves), drawn expression and vowel variants as sprite swaps layered over mesh deformation, a fixed-pose motion review as the authoring gate, deformation and temporal quality metrics (flipped triangles, area ratio, vertex jitter), and a validated single-file avatar bundle whose format separates the playable artefact from the editable one. Use when building a Live2D-class avatar from a single illustration for lumen or a Loaf surface, designing an avatar bundle format, or reviewing a mesh avatar's rig quality. Trigger keywords: mesh avatar, single illustration avatar, layered 2D rig, .mavatar, expression variants, lip sync avatar, live avatar.",
+      "name": "game-2d-build-mesh-avatar"
+    },
+    "uri": "skill://game-2d-build-mesh-avatar/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-2d-build-mesh-avatar",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-2d-build-mesh-avatar/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "game-2d-build-mesh-avatar",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

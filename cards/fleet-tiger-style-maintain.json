@@ -1,0 +1,136 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "38ba6036e3e25ac0ef43847f7b370c8df6e482790120a95dbe60376825f6d975"
+    },
+    "files": [
+      {
+        "digest": "sha256:38ba6036e3e25ac0ef43847f7b370c8df6e482790120a95dbe60376825f6d975",
+        "size": 6886,
+        "uri": "skill://fleet-tiger-style-maintain/SKILL.md"
+      },
+      {
+        "digest": "sha256:567a9846dceef5c414a8999b343fdca50ef194dff2c66850bb67821aa55985a2",
+        "size": 14998,
+        "uri": "skill://fleet-tiger-style-maintain/evals/evals.json"
+      },
+      {
+        "digest": "sha256:eb19487d8130140e1d3da7f74be8ff7f10a1b74889129939683dba12cd54579c",
+        "size": 216,
+        "uri": "skill://fleet-tiger-style-maintain/evals/files/audit-one-guide-pass/NOTICE.md"
+      },
+      {
+        "digest": "sha256:53b5c609dc1d55d43ea16faa44c0f735173ccf3ea717d3a112d3d4d9c2e2310b",
+        "size": 191,
+        "uri": "skill://fleet-tiger-style-maintain/evals/files/audit-one-guide-pass/guide-excerpt.md"
+      },
+      {
+        "digest": "sha256:86af4996ec52774b01e58f0bcdab278ab3cdd3a7f741584a8e08a70a902c1a77",
+        "size": 138,
+        "uri": "skill://fleet-tiger-style-maintain/evals/files/revalidate-carried-artefact/NOTICE.md"
+      },
+      {
+        "digest": "sha256:15fb6e8355cf73db76125c6af68250ad8ec228be1836c25e94a3469bc660ea2b",
+        "size": 160,
+        "uri": "skill://fleet-tiger-style-maintain/evals/files/revalidate-carried-artefact/validation-record.md"
+      },
+      {
+        "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+        "size": 916,
+        "uri": "skill://fleet-tiger-style-maintain/flake.lock"
+      },
+      {
+        "digest": "sha256:56c595b97c19c3f88093cfc1d607dd0f8c7abbe52a4b04d64030d113f04023df",
+        "size": 989,
+        "uri": "skill://fleet-tiger-style-maintain/flake.nix"
+      },
+      {
+        "digest": "sha256:cda675329831d3621fa107cbcb5df4799f6570c339a005611391064cd5cb65d4",
+        "size": 1270,
+        "uri": "skill://fleet-tiger-style-maintain/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Maintain the fleet's 73 dev-*_tiger-style_* guides with a recurring audit loop: a driver gathers each guide, live upstream/toolchain probes, and landed-practice evidence from AGENTS.md/MEMORY.md/TOOLS.md, then a capable LOCAL model served by rose on primo ONLY (rose-only serving rule — no cloud models, no llama-server, no external model APIs) reviews it. Mechanical drift (stale review dates, superseded validation evidence, dead tool names) is caught by the driver's checks and corrected with before/after listed; substantive doctrine changes are proposals for the Owner, never self-applied. Use when auditing, refreshing, or expanding a tiger-style guide, when a language/tool releases a new version, or when a tranche record must state whether the model step ran. The model step is a single named call site (rose_review) in the driver; if rose is unreachable the step is recorded NOT RUN with its cause — a model run is never fabricated.",
+      "name": "fleet-tiger-style-maintain"
+    },
+    "uri": "skill://fleet-tiger-style-maintain/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-tiger-style-maintain",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-tiger-style-maintain/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "completion"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "fleet-tiger-style-maintain",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

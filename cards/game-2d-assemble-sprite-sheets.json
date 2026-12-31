@@ -1,0 +1,135 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "84fc92ccd92928bb6fd397fc18b0f6873866faa7df6e6965619e3b109221142b"
+    },
+    "files": [
+      {
+        "digest": "sha256:128feef0bfac2b592f5cdac14e14b662b891bcb0135e3414d06dd966aa3ccf1d",
+        "size": 6784,
+        "uri": "skill://game-2d-assemble-sprite-sheets/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:84fc92ccd92928bb6fd397fc18b0f6873866faa7df6e6965619e3b109221142b",
+        "size": 21008,
+        "uri": "skill://game-2d-assemble-sprite-sheets/SKILL.md"
+      },
+      {
+        "digest": "sha256:2e0ee5722754138ddb85c21c3e91231878258876be2058503825fa2a8c868a5a",
+        "size": 22600,
+        "uri": "skill://game-2d-assemble-sprite-sheets/evals/evals.json"
+      },
+      {
+        "digest": "sha256:8a314e8571f7f162387463ed4b0f97e1d2a0cda9425f8afb1303ec96807cbe5f",
+        "size": 136,
+        "uri": "skill://game-2d-assemble-sprite-sheets/evals/files/assemble-worker-filmstrip/NOTICE.md"
+      },
+      {
+        "digest": "sha256:ebeb948abd65c4c021db39a404d72e0cb31ecb0e9054b69a4dbcd7594f085954",
+        "size": 194,
+        "uri": "skill://game-2d-assemble-sprite-sheets/evals/files/assemble-worker-filmstrip/inventory.txt"
+      },
+      {
+        "digest": "sha256:f2446280402f484a719a458d6e3e6ceacfa6a3c271b1bdc1494b44cab3ea7d96",
+        "size": 4039,
+        "uri": "skill://game-2d-assemble-sprite-sheets/references/manifest-and-proofs.md"
+      },
+      {
+        "digest": "sha256:7ccb3b2f5ca3e4102637bbac83394671969fa8a02e5ad1e3f8afe689de492c24",
+        "size": 1326,
+        "uri": "skill://game-2d-assemble-sprite-sheets/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:74470cb9b63afab3c265b920be975c4197149cc01f52c6f5e390905c2f1e235d",
+        "size": 7593,
+        "uri": "skill://game-2d-assemble-sprite-sheets/scripts/measure_alignment.py"
+      },
+      {
+        "digest": "sha256:e33cc1ca3e4869feac41b15b39eda146c68c58310fbb4d51c8c7f5bb2328285d",
+        "size": 6625,
+        "uri": "skill://game-2d-assemble-sprite-sheets/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Assemble frames into sprite sheets, filmstrips and tilesets at the frozen spec's geometry — fixed cell by default (optional trim-strip form: each frame trimmed to its bounding rect, offset in manifest), row-major role/state/frame order, no resampling ever — and emit the assembly manifest (frame cell or trim/sheet rects, role, state, index, mount points, collision footprints) with twin-assembly hash proof and slicing round-trip check. Pick a route by the control it needs (route table); measure body-box alignment with measure_alignment.py — per-frame baseline offset vs row and sheet reference, reported, never assumed. Calibrated on estate tileset (256x256) and Yusha filmstrip forms (32x32 tiles). Use when loose frames must become a sheet, a layout is disputed, or a consumer needs a sliceable manifest. Trigger keywords: sprite sheet assembly, filmstrip, tileset assembly, sheet manifest, cell grid, slice round-trip, sheet-forge, trim-strip, mount points, collision footprint.",
+      "name": "game-2d-assemble-sprite-sheets"
+    },
+    "uri": "skill://game-2d-assemble-sprite-sheets/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-2d-assemble-sprite-sheets",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-2d-assemble-sprite-sheets/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "export"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "tx"
+    }
+  ],
+  "skill": "game-2d-assemble-sprite-sheets",
+  "unresolved_candidates": [
+    "collision_footprint",
+    "mount_points",
+    "sheet_rect",
+    "trim_rect"
+  ],
+  "verdict": "well-formed"
+}

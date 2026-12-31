@@ -1,0 +1,158 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "1a91958c528a86e5419837eb9c314618c8c03d226825f16a1c1ec36b515358ff"
+    },
+    "files": [
+      {
+        "digest": "sha256:1a91958c528a86e5419837eb9c314618c8c03d226825f16a1c1ec36b515358ff",
+        "size": 9233,
+        "uri": "skill://fleet-verified-move-apply/SKILL.md"
+      },
+      {
+        "digest": "sha256:2bced0dd7afbb027fb1ae96bc3792d9f5a79bb4cb88b84bb4a8046bdd0aed957",
+        "size": 15797,
+        "uri": "skill://fleet-verified-move-apply/evals/evals.json"
+      },
+      {
+        "digest": "sha256:8e1ba598855ab80f97c181e79f964e35d769ed5f84a70e16a65f1246b11cdb8a",
+        "size": 164,
+        "uri": "skill://fleet-verified-move-apply/evals/files/bank-designated-tree/NOTICE.md"
+      },
+      {
+        "digest": "sha256:094cf23ab496ad65b315431b7446739786abc3e2e54123b07dc6bedaa6bd1f02",
+        "size": 177,
+        "uri": "skill://fleet-verified-move-apply/evals/files/bank-designated-tree/designation-record.md"
+      },
+      {
+        "digest": "sha256:e1beb1550ad01c0191b6ec0efb545108b321e2a8578e455c6bf85de8a34dc247",
+        "size": 203,
+        "uri": "skill://fleet-verified-move-apply/evals/files/foreign-destination-hard-stop/NOTICE.md"
+      },
+      {
+        "digest": "sha256:0c2d39e5993e374dc3e025a820d0bebc3860357b3b309c64dabf36aca4c6bb1a",
+        "size": 205,
+        "uri": "skill://fleet-verified-move-apply/evals/files/foreign-destination-hard-stop/destination-note.md"
+      },
+      {
+        "digest": "sha256:ac72ecfbaa9df4afb5769c93114a5f7d1191ffa302ca46597d879f0a043fd0a3",
+        "size": 170,
+        "uri": "skill://fleet-verified-move-apply/evals/files/move-landed-tree/NOTICE.md"
+      },
+      {
+        "digest": "sha256:423a4792a5514752fad1e5c2295bcaab51fe3ad9cde5df83f3b32fdbd0257b10",
+        "size": 98,
+        "uri": "skill://fleet-verified-move-apply/evals/files/move-landed-tree/tree/RECORD.md"
+      },
+      {
+        "digest": "sha256:ed3ddfc5c85a841c5364a9fd9fd7a360b0f02335391f327264863f0671e07991",
+        "size": 17,
+        "uri": "skill://fleet-verified-move-apply/evals/files/move-landed-tree/tree/src/main.txt"
+      },
+      {
+        "digest": "sha256:dee7732c5fd83781db213c47d4df8e51e0943071c9a663398c75d8105ec11aad",
+        "size": 17,
+        "uri": "skill://fleet-verified-move-apply/evals/files/move-landed-tree/tree/src/notes.txt"
+      },
+      {
+        "digest": "sha256:2ef1664de8e6f7400eab319634bfb74cd38f099c9a86059e5462a559ee53dbe4",
+        "size": 108,
+        "uri": "skill://fleet-verified-move-apply/evals/files/restore-from-bank/NOTICE.md"
+      },
+      {
+        "digest": "sha256:cae42853abcbbdfaeb40780ed0b91932ebc3726b5716708724789281309193ee",
+        "size": 173,
+        "uri": "skill://fleet-verified-move-apply/evals/files/restore-from-bank/restore-request.md"
+      },
+      {
+        "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+        "size": 916,
+        "uri": "skill://fleet-verified-move-apply/flake.lock"
+      },
+      {
+        "digest": "sha256:64a53923b10951460a965242337fc6cb4d3c69613ba10321eb6bc3eb73fcdbaf",
+        "size": 982,
+        "uri": "skill://fleet-verified-move-apply/flake.nix"
+      },
+      {
+        "digest": "sha256:7a329ef44d5f95c033549797ad1fe1321192a2a0d19c90ec5244a61e265266c4",
+        "size": 1921,
+        "uri": "skill://fleet-verified-move-apply/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "The estate's safe tree-move and governed-banking discipline: move or copy a tree only through verified-move (manifest written first, destination verified against it before the source is removed, foreign destination content is a hard stop, failed runs quarantine by rename and are never unlinked), and complete any act that designates content as governed — KEEP, evidence-of-record, reference-of-record, sole-copy, preservation store, never-touch — with a banked survival copy under E-22 bank-at-designation: dual-enumeration SHA-256 manifest, bank verified AGREE by whole-tree re-hash, bank set read-only, governed-registry entry filed. Use when moving a tree whose loss would matter, when a lane record designates content as governed, when writing a brief with a designation scope, or when restoring from a bank. Trigger keywords: verified-move, verified move, bank-at-designation, E-22, governed bank, preservation bank, governed registry, quarantine rename, manifest-first move.",
+      "name": "fleet-verified-move-apply"
+    },
+    "uri": "skill://fleet-verified-move-apply/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-verified-move-apply",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-verified-move-apply/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "fleet-verified-move-apply",
+  "unresolved_candidates": [
+    "brief_check"
+  ],
+  "verdict": "well-formed"
+}

@@ -1,0 +1,122 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "526e8e5ac9b658844a63241b6684af76c0766551bf52f835543cd6eb0c2a5e89"
+    },
+    "files": [
+      {
+        "digest": "sha256:526e8e5ac9b658844a63241b6684af76c0766551bf52f835543cd6eb0c2a5e89",
+        "size": 17679,
+        "uri": "skill://game-2d-author-pixelcore/SKILL.md"
+      },
+      {
+        "digest": "sha256:d5ba62f45c7258afae237a8d43851746fb44efe92866307a3980be685cf01028",
+        "size": 15671,
+        "uri": "skill://game-2d-author-pixelcore/evals/evals.json"
+      },
+      {
+        "digest": "sha256:6df9238e46205816f76692067ec96ddce5ba4b292dba6733fa3f9d78f91479e1",
+        "size": 98,
+        "uri": "skill://game-2d-author-pixelcore/evals/files/loop-record-closure-check/NOTICE.md"
+      },
+      {
+        "digest": "sha256:d433d61119691b5193c0dbc4a33afcb822fcf86a605a1295cb5a15c3e7f85b7e",
+        "size": 229,
+        "uri": "skill://game-2d-author-pixelcore/evals/files/loop-record-closure-check/loop-spec.md"
+      },
+      {
+        "digest": "sha256:fd546130258b37cd6fc905e6c30a0fa7960b47d119824e6a2f1a1e2fb59bc49f",
+        "size": 116,
+        "uri": "skill://game-2d-author-pixelcore/evals/files/spec-lighthouse-still/NOTICE.md"
+      },
+      {
+        "digest": "sha256:ea2f19c82401bcce2b2580e7ca4cc12b0f84b08f8eb7baf1618454962a4e2641",
+        "size": 178,
+        "uri": "skill://game-2d-author-pixelcore/evals/files/spec-lighthouse-still/brief.txt"
+      },
+      {
+        "digest": "sha256:843ba32b6b0e2944c169a017843474bb9d23643eed8107dec1cb5a51096d59d7",
+        "size": 134,
+        "uri": "skill://game-2d-author-pixelcore/evals/files/unbake-painted-reference/NOTICE.md"
+      },
+      {
+        "digest": "sha256:848c5542a109a7462da2c88962ef7e20a911bf7b5bba609617f7c10353dee05f",
+        "size": 213,
+        "uri": "skill://game-2d-author-pixelcore/evals/files/unbake-painted-reference/reference-notes.md"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://game-2d-author-pixelcore/flake.lock"
+      },
+      {
+        "digest": "sha256:38327cb5b03f4a93752dd0860c897a6e2063a588b668920df7515664ac7b6887",
+        "size": 822,
+        "uri": "skill://game-2d-author-pixelcore/flake.nix"
+      },
+      {
+        "digest": "sha256:5cc4c97963be9c5594bafc80b5d229780ca5c8596a1d0d7617629318b11911c8",
+        "size": 1346,
+        "uri": "skill://game-2d-author-pixelcore/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Pixel frames from primitives, not sprite sheets: frames are depth planes; surfaces: shape (which pixels), form (facing/depth), material (composition, light response), lit by computed deferred-2D operators (key, fill, lamps, cast/contact shadow, occlusion, haze, reflection, gloss, bloom, palette snap) moved by motion operators (rigid parts on pivots, warps from a held edge, shared fields, cycles/states), never painted shading/pasted bitmaps. frame spec; gated workflow (clock>blockout>test strip>light one-by-one>motion>look rounds>capture>handover); debug views; pixel laws (whole-pixel held steps, clusters not speckle, seeded determinism, byte-identical loop closure). Use making/reviewing pixel art, pixel loops/films/stills, parallax scenes, character sheets, or 2D computed lighting for lumen/torogao 2D emission. Trigger keywords: pixel animation, pixel art composition, depth planes, deferred 2D lighting, light operators, motion operators, no sprite sheets, look rounds, palette snap.",
+      "name": "game-2d-author-pixelcore"
+    },
+    "uri": "skill://game-2d-author-pixelcore/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-2d-author-pixelcore",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-2d-author-pixelcore/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    }
+  ],
+  "skill": "game-2d-author-pixelcore",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

@@ -1,0 +1,132 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "841afe87ee61e4af0436f8148ed3f538b31dfd8414d36e9c775cc6fd358ad60f"
+    },
+    "files": [
+      {
+        "digest": "sha256:841afe87ee61e4af0436f8148ed3f538b31dfd8414d36e9c775cc6fd358ad60f",
+        "size": 16202,
+        "uri": "skill://game-2d-author-pixelfx/SKILL.md"
+      },
+      {
+        "digest": "sha256:656cdea27b26f710834595c372e043098770d4a81417387d66cf0523ed03836b",
+        "size": 15717,
+        "uri": "skill://game-2d-author-pixelfx/evals/evals.json"
+      },
+      {
+        "digest": "sha256:ac3885ce4f99ccb220a463e14f2092d6a64b5c4466fcbe2c144afc97815324ab",
+        "size": 109,
+        "uri": "skill://game-2d-author-pixelfx/evals/files/act-for-heavy-sword-hit/NOTICE.md"
+      },
+      {
+        "digest": "sha256:26f8bf693ab6d2922550c4189ca2cabd7725f93c56cc19db090bbf71ef59eb10",
+        "size": 190,
+        "uri": "skill://game-2d-author-pixelfx/evals/files/act-for-heavy-sword-hit/move-notes.md"
+      },
+      {
+        "digest": "sha256:64054e1a8ddaebd3a0436ba18eef33b06c1593322eefcfd564cfca1ab44b20ec",
+        "size": 113,
+        "uri": "skill://game-2d-author-pixelfx/evals/files/author-frost-nova/NOTICE.md"
+      },
+      {
+        "digest": "sha256:6760352fdcda8daa3d53797d8a81022870884c1ee0bdd3cd5555abacb3ff7092",
+        "size": 197,
+        "uri": "skill://game-2d-author-pixelfx/evals/files/author-frost-nova/brief.md"
+      },
+      {
+        "digest": "sha256:9fcec59fa7f9b09684a20867ae175f090af03fa18d0d4a72bdec082c7d656e30",
+        "size": 109,
+        "uri": "skill://game-2d-author-pixelfx/evals/files/export-sheet-with-act/NOTICE.md"
+      },
+      {
+        "digest": "sha256:feac0e1b70e902340b527b5b95d7d849ff1e5e688933563503c1851205b4eec4",
+        "size": 177,
+        "uri": "skill://game-2d-author-pixelfx/evals/files/export-sheet-with-act/effect-notes.md"
+      },
+      {
+        "digest": "sha256:aebfac8934f6ea7c5ee991da08a744404be15f79a82ede873d366960f2ef22b3",
+        "size": 1353,
+        "uri": "skill://game-2d-author-pixelfx/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Deterministic code-authored pixel effects asset-free: pure/fixed-step functions of t into colour (hard ramp-stepped, dithered/truly translucent alpha) + additive light (glow, pools, impact), composited over scene: colour + light. `act` block (bodies): pose keys, wind-up pre-t=0, release pose, hits {t, stop, shake, amp, push} (hitstop freeze, target reaction), readable sans effect code. Loop (1-line direction, draft, contact sheet, look, fix worst, rerender; 3+ rounds); lint (spills, seams, unseeded randomness, slow frames, act order); quality (lines/light not fills, translucent volumes, phased choreography, reads at 1x); sprite-sheet export: transparent grid + Aseprite JSON (rects, durations, fps, loop, pivot, act). Use creating/reviewing pixel, impact/spell/weather/UI effects, chained moves, or game juice for torogao/lumen. Trigger keywords: pixel VFX, pixel effects, act model, hitstop, wind-up recovery, two-buffer compositing, light buffer, contact sheet, sprite sheet export.",
+      "name": "game-2d-author-pixelfx"
+    },
+    "uri": "skill://game-2d-author-pixelfx/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-2d-author-pixelfx",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-2d-author-pixelfx/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "export"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    },
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "game-2d-author-pixelfx",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

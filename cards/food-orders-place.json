@@ -1,0 +1,103 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "9a8393b4d81a57a04b603e636bb8b105a2cb2e8e9c8f261ae628cbc0ae85ed40"
+    },
+    "files": [
+      {
+        "digest": "sha256:9a8393b4d81a57a04b603e636bb8b105a2cb2e8e9c8f261ae628cbc0ae85ed40",
+        "size": 7300,
+        "uri": "skill://food-orders-place/SKILL.md"
+      },
+      {
+        "digest": "sha256:df981070a6a1cb1ddbb39c24574ceb94ba1b35716dffd64d37a7c5d433acddfe",
+        "size": 11621,
+        "uri": "skill://food-orders-place/evals/evals.json"
+      },
+      {
+        "digest": "sha256:871defe5f1a088772ec52be6d56a472b4d0480a89025927c894c579a2acf7992",
+        "size": 121,
+        "uri": "skill://food-orders-place/evals/files/delivery-order-build-cart/order-note.md"
+      },
+      {
+        "digest": "sha256:69b66221c04e482cf146c9fb80ad8f509b8cd4751b51f5c5c268e8ba7dbc5132",
+        "size": 167,
+        "uri": "skill://food-orders-place/evals/files/reorder-favourite-current-terms/previous-order.md"
+      },
+      {
+        "digest": "sha256:71c3e1daac352f614f445da6a7505e16ef5f0cfc0bdb9557f9c3425029bd5511",
+        "size": 163,
+        "uri": "skill://food-orders-place/evals/files/unconfirmed-allergen-ingredients/allergy-note.md"
+      },
+      {
+        "digest": "sha256:f6e6812e324dc359a3c6c28782f335676757a52b0c78e82f094e21f5fcdf2155",
+        "size": 1344,
+        "uri": "skill://food-orders-place/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Order a prepared meal for delivery or pickup: clarify the ask, choose a suitable ordering service and restaurant, build and verify the cart, and confirm the placed order. Use for meal delivery, takeaway, takeout, restaurant ordering, and reordering a favourite meal.",
+      "name": "food-orders-place"
+    },
+    "uri": "skill://food-orders-place/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "food-orders-place",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/food-orders-place/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "food-orders-place",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

@@ -1,0 +1,91 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "f6c439dfa6c6740c54f87a340a3076ad33def8b556035a3bd0f95059507adc88"
+    },
+    "files": [
+      {
+        "digest": "sha256:f6c439dfa6c6740c54f87a340a3076ad33def8b556035a3bd0f95059507adc88",
+        "size": 7894,
+        "uri": "skill://food-groceries-shop/SKILL.md"
+      },
+      {
+        "digest": "sha256:4fbcc7aec6f19be9baf36a06867d0a238d510512cfb2f4892073fe548b85eeb1",
+        "size": 11457,
+        "uri": "skill://food-groceries-shop/evals/evals.json"
+      },
+      {
+        "digest": "sha256:6a577742142a0a74762cc4e1901089602c789e8bad0a95ebf74c76d1e5500000",
+        "size": 154,
+        "uri": "skill://food-groceries-shop/evals/files/allergen-substitution-gate/list-note.md"
+      },
+      {
+        "digest": "sha256:1bcb6c0c6f5c20d9357ae3201bdfb104a291e968079e74f13bdd1c8dda74a980",
+        "size": 120,
+        "uri": "skill://food-groceries-shop/evals/files/recipe-ingredients-basket/recipe.md"
+      },
+      {
+        "digest": "sha256:0bf82a4108e2159c22426d00f0627ef61054e48bd61ddd5048028a436c1cfc14",
+        "size": 121,
+        "uri": "skill://food-groceries-shop/evals/files/weekly-restock-list-only/household-note.md"
+      },
+      {
+        "digest": "sha256:1f7905696fe5e74a9a9b1719a49c1f6913cf746a3d35e8049784a2fbd960fa02",
+        "size": 1346,
+        "uri": "skill://food-groceries-shop/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Make grocery lists and shop for groceries and household essentials from a store, for delivery or pickup, including weekly restocking and ingredients for a meal. Use for grocery lists, supermarket shopping, restocking, recipe ingredients, and household essentials. Load this method first for any grocery intent.",
+      "name": "food-groceries-shop"
+    },
+    "uri": "skill://food-groceries-shop/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "food-groceries-shop",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/food-groceries-shop/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "food-groceries-shop",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

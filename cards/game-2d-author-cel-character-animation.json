@@ -1,0 +1,98 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "d09dcb072eb1a1c12bed7748e46bb6b2b21e4dbb66632e48f743c3dd132d8e91"
+    },
+    "files": [
+      {
+        "digest": "sha256:d09dcb072eb1a1c12bed7748e46bb6b2b21e4dbb66632e48f743c3dd132d8e91",
+        "size": 14089,
+        "uri": "skill://game-2d-author-cel-character-animation/SKILL.md"
+      },
+      {
+        "digest": "sha256:350e305bcd68c8f1dc58ca9ba9e68cccb1f83345e2bc4973422cc67790b2cd7f",
+        "size": 9815,
+        "uri": "skill://game-2d-author-cel-character-animation/evals/evals.json"
+      },
+      {
+        "digest": "sha256:b612663c7a646736001e6963832818bdf479dcfcb8fa1c7aa3a56ee64b0d2d77",
+        "size": 1964,
+        "uri": "skill://game-2d-author-cel-character-animation/references/rig-and-staging.md"
+      },
+      {
+        "digest": "sha256:44b21dab6005046fc0508c393c7b8c731adc680ec457ab6985614bdb96be1460",
+        "size": 1432,
+        "uri": "skill://game-2d-author-cel-character-animation/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:440eb396ed615ad7f3fe505dc3793a4ff1b8c3a73472652c1e97f48030461a18",
+        "size": 1750,
+        "uri": "skill://game-2d-author-cel-character-animation/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Author TV-anime-style 2D animation with drawn, code-specified characters: a parametric rig (design spec of proportions, hair locks, clothes branches — never ad-hoc scene drawing), the cel model (tapered weighted line, flat base + one hard shadow by the light-shift rule, rim band), an expression system where faces are data (eye/brow/mouth components + marks) changed on a drawing, never crossfaded, poses as angle data on a skeleton, animation on twos with snap-and-hold timing, and anime staging (establish, react, impact, focus-line emotional beats). Every frame is a pure function of the shot spec — the estate's code-as-animation law. The shading law is shared with game-3d-blender-cel-shading. Use when building or animating a 2D cel character in an estate renderer, adding a character or expression to a rig, or staging a drawn-anime shot. Trigger keywords: 2D cel character, drawn anime rig, character design spec, expression system, on twos, cel shadow crescent, anime staging, code-drawn anime.",
+      "name": "game-2d-author-cel-character-animation"
+    },
+    "uri": "skill://game-2d-author-cel-character-animation/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-2d-author-cel-character-animation",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-2d-author-cel-character-animation/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "game-2d-author-cel-character-animation",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

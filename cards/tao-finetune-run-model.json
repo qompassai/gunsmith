@@ -1,0 +1,136 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "629e417c51428f0a9a8094f063ed9219ce531b8d0b2c1d740a5786dad4ff723e"
+    },
+    "files": [
+      {
+        "digest": "sha256:629e417c51428f0a9a8094f063ed9219ce531b8d0b2c1d740a5786dad4ff723e",
+        "size": 6843,
+        "uri": "skill://tao-finetune-run-model/SKILL.md"
+      },
+      {
+        "digest": "sha256:17abd2c1970dc5a3dbf91d12c2d088d001d91e4389bfcfcb48238223c79fc9e7",
+        "size": 14256,
+        "uri": "skill://tao-finetune-run-model/evals/evals.json"
+      },
+      {
+        "digest": "sha256:f4a72908d4beb984a567756619902ce4753c13108394d072fc342e2936cf121e",
+        "size": 240,
+        "uri": "skill://tao-finetune-run-model/evals/files/one-step-smoke-gate/training-config.yaml"
+      },
+      {
+        "digest": "sha256:3e2510cb383b519ec450932f06b976060d99a2bc959f38e909a99cea5488e5cd",
+        "size": 418,
+        "uri": "skill://tao-finetune-run-model/evals/files/plan-first-finetune/run-brief.md"
+      },
+      {
+        "digest": "sha256:aa26edae9ce38b2796174ba48860557a4d4629859184083a77a9a3a298be6367",
+        "size": 321,
+        "uri": "skill://tao-finetune-run-model/evals/files/recover-from-failed-run/failure-log.txt"
+      },
+      {
+        "digest": "sha256:8a4316a1db8b7e2f061e570ec4407379c3601e3cd4031ebefe8ab384f49f5a4c",
+        "size": 399,
+        "uri": "skill://tao-finetune-run-model/evals/files/recover-from-failed-run/run-record.md"
+      },
+      {
+        "digest": "sha256:3efc73497985e22896cc698c3ed002e8847ea8ec4b1850ed91442fe970bb4654",
+        "size": 1805,
+        "uri": "skill://tao-finetune-run-model/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Fine-tune a Hugging Face model with estate discipline — research the model's current recommended route before writing code, pass a 1-step smoke gate before any real run, recover from errors with minimal changes, and emit a rerun script that reproduces the run exactly. Use for estate fine-tuning work (LoRA/SFT) on primo.",
+      "name": "tao-finetune-run-model"
+    },
+    "uri": "skill://tao-finetune-run-model/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "tao-finetune-run-model",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/tao-finetune-run-model/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "netorare",
+        "twilight"
+      ],
+      "tool": "dataset_manifest_create"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "netorare",
+        "twilight"
+      ],
+      "tool": "finetune_run"
+    },
+    {
+      "owners": [
+        "twilight"
+      ],
+      "tool": "track_plan"
+    }
+  ],
+  "skill": "tao-finetune-run-model",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

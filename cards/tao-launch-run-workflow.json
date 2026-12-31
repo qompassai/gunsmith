@@ -1,0 +1,96 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "376c574043c3892afbc5e6aea9cf0e2c656f5bf47763ffb2f0b3785db37c2f60"
+    },
+    "files": [
+      {
+        "digest": "sha256:376c574043c3892afbc5e6aea9cf0e2c656f5bf47763ffb2f0b3785db37c2f60",
+        "size": 4547,
+        "uri": "skill://tao-launch-run-workflow/SKILL.md"
+      },
+      {
+        "digest": "sha256:7596e51156bc3543edf3695cc0059be4a0cd7f5a01bafc811d820e3e6dbbdac0",
+        "size": 10602,
+        "uri": "skill://tao-launch-run-workflow/evals/evals.json"
+      },
+      {
+        "digest": "sha256:110104ad1602708550b541b29874d9307e0b1653c77afa007a4a1fb2af0da372",
+        "size": 542,
+        "uri": "skill://tao-launch-run-workflow/evals/files/classify-failed-job/failure-record.md"
+      },
+      {
+        "digest": "sha256:b767381b7d9f372b9b82117e50f4795b162cdf7c59baaee1cd6d6195eebe4236",
+        "size": 519,
+        "uri": "skill://tao-launch-run-workflow/evals/files/resource-claim-and-env-traps/env-notes.md"
+      },
+      {
+        "digest": "sha256:e4c0a7313eb65d36df629ed2cc5d7cf14d71cc8db60324061fc241dc6b9cd666",
+        "size": 380,
+        "uri": "skill://tao-launch-run-workflow/evals/files/write-launch-record/job-brief.md"
+      },
+      {
+        "digest": "sha256:622ae4d856e5ac50cc25afacd5d6d57c460854bf32dd9104a136745aa0231bd7",
+        "size": 1607,
+        "uri": "skill://tao-launch-run-workflow/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Launch a long-running job (training, batch processing, benchmark campaign) only after a written pre-launch gate passes and the launch record exists — record first, launch second, and classify every failure as infrastructure or program before any retry. Use for any estate job expected to run longer than a few minutes or consume scarce GPU.",
+      "name": "tao-launch-run-workflow"
+    },
+    "uri": "skill://tao-launch-run-workflow/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 5,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "tao-launch-run-workflow",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/tao-launch-run-workflow/SKILL.md",
+  "referenced_tools": [],
+  "skill": "tao-launch-run-workflow",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

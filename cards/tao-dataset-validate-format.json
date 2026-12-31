@@ -1,0 +1,126 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "c1e5e964fb804435deac441d6d88b01cc38a106a80ec224c7f9d81a027ce3448"
+    },
+    "files": [
+      {
+        "digest": "sha256:c1e5e964fb804435deac441d6d88b01cc38a106a80ec224c7f9d81a027ce3448",
+        "size": 3962,
+        "uri": "skill://tao-dataset-validate-format/SKILL.md"
+      },
+      {
+        "digest": "sha256:7bd8a512b3012cd6d70bf2be91370461f4198bb87d35547399f135b416e5cc39",
+        "size": 11120,
+        "uri": "skill://tao-dataset-validate-format/evals/evals.json"
+      },
+      {
+        "digest": "sha256:d79ed7d89d15c861daaee15fd1a9216a46db835f08a3fa2167abff12e2d36229",
+        "size": 244,
+        "uri": "skill://tao-dataset-validate-format/evals/files/accept-dataset-into-pipeline/dataset-record.md"
+      },
+      {
+        "digest": "sha256:cc05fd9dd9ef328ad47c362aa7c0eac5a02833c7ca0cec2b66b8fde43d669da5",
+        "size": 288,
+        "uri": "skill://tao-dataset-validate-format/evals/files/accept-dataset-into-pipeline/validator-report.md"
+      },
+      {
+        "digest": "sha256:0adc2f98197e6826d0dc1c23c9b007c2c5965193b982c40e7f114d0db5d60d4b",
+        "size": 842,
+        "uri": "skill://tao-dataset-validate-format/evals/files/author-validator-for-new-format/format-notes.md"
+      },
+      {
+        "digest": "sha256:8c64bce4df9f616266bd469dda9beafaf8f555e3b90c01bf8d0245a06243ea57",
+        "size": 526,
+        "uri": "skill://tao-dataset-validate-format/evals/files/convert-format-with-loss-report/conversion-brief.md"
+      },
+      {
+        "digest": "sha256:5fb7e6f19bd8114b8730d143bd1393495e98e8a1b4e1351ea3be683f858ef167",
+        "size": 1542,
+        "uri": "skill://tao-dataset-validate-format/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Treat a dataset's validator as the specification of its format — write the validator first, version it with the dataset, and let no producer claim conformance it hasn't passed. Use when creating, converting, or accepting a dataset for estate training or evaluation.",
+      "name": "tao-dataset-validate-format"
+    },
+    "uri": "skill://tao-dataset-validate-format/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 5,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "tao-dataset-validate-format",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/tao-dataset-validate-format/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "tao-dataset-validate-format",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

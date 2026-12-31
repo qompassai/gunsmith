@@ -1,0 +1,114 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "9fd9dffcfc55bf365ef54eb8de69d22f34f5c77aaf8cda3581925bed30062bcb"
+    },
+    "files": [
+      {
+        "digest": "sha256:9fd9dffcfc55bf365ef54eb8de69d22f34f5c77aaf8cda3581925bed30062bcb",
+        "size": 4111,
+        "uri": "skill://tao-recipe-validate-transfer/SKILL.md"
+      },
+      {
+        "digest": "sha256:07f8a10e51de766096a689ddf761ac048e3459c67355bae2babd787a81ee380c",
+        "size": 10427,
+        "uri": "skill://tao-recipe-validate-transfer/evals/evals.json"
+      },
+      {
+        "digest": "sha256:23ef1de2c131082bc056bfc3efeba4d090433c3e26707c47a802bd5743209bc0",
+        "size": 495,
+        "uri": "skill://tao-recipe-validate-transfer/evals/files/domain-gap-report/recipe-fields.md"
+      },
+      {
+        "digest": "sha256:df296b433f35400a4a8b6d2f55e0927efbc3cdaf9e3e51c61b46c952228068a1",
+        "size": 357,
+        "uri": "skill://tao-recipe-validate-transfer/evals/files/perceptual-hash-leakage-check/split-manifest.md"
+      },
+      {
+        "digest": "sha256:a96188ce9502b91868ae3fd7c06e4836d3356504a0368c05485ee554ef0ae817",
+        "size": 246,
+        "uri": "skill://tao-recipe-validate-transfer/evals/files/phase-a-reproduction/source-outputs.md"
+      },
+      {
+        "digest": "sha256:2f639a0d4dcee9d2b53989a1df059d93997f3d267ea8d61c035aecc5ecb5ae69",
+        "size": 294,
+        "uri": "skill://tao-recipe-validate-transfer/evals/files/phase-a-reproduction/transfer-brief.md"
+      },
+      {
+        "digest": "sha256:98e97bc6d68efab90f3ec42df5d2154c8a57df8ba136bd2c3cba2f703df248e3",
+        "size": 1301,
+        "uri": "skill://tao-recipe-validate-transfer/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Validate that a training recipe, config, or tuned setup transferred from one model, dataset, or machine still means what it meant at the source — reproduce the source checkpoint's behaviour first, check split leakage by perceptual hash, and report the domain gap before training anything. Use whenever a recipe is ported across models, datasets, or hardware in estate training work.",
+      "name": "tao-recipe-validate-transfer"
+    },
+    "uri": "skill://tao-recipe-validate-transfer/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 5,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "tao-recipe-validate-transfer",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/tao-recipe-validate-transfer/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "tao-recipe-validate-transfer",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

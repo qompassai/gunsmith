@@ -1,0 +1,122 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "b893f25bc2e93aa8adefdd6727d69c5444fbe7d72ddfae81df76fcead163fd66"
+    },
+    "files": [
+      {
+        "digest": "sha256:b893f25bc2e93aa8adefdd6727d69c5444fbe7d72ddfae81df76fcead163fd66",
+        "size": 16950,
+        "uri": "skill://shopping-products-search/SKILL.md"
+      },
+      {
+        "digest": "sha256:10faf89e7f80ed73bd549ad9d96789b762c76a450f32d0aef7dce4d348448e91",
+        "size": 15245,
+        "uri": "skill://shopping-products-search/evals/evals.json"
+      },
+      {
+        "digest": "sha256:58a976000c151b0eb4be110f1b23a8167049c6e61720005b1412d44250dd9566",
+        "size": 353,
+        "uri": "skill://shopping-products-search/evals/files/deal-hunt-delivered-price/offers.md"
+      },
+      {
+        "digest": "sha256:4f30895baa65206f4504028fb6830a881a81774ecf8cd785c7727699f5925545",
+        "size": 1366,
+        "uri": "skill://shopping-products-search/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Find, compare, evaluate and buy real products with verified prices, images and product-page links. Use for product search, recommendations, deal hunting, shopping from a link or photo, gift planning and wishlists, marketplace listings, cashback comparison, virtual try-on, and checkout. Excludes groceries and prepared meals.",
+      "name": "shopping-products-search"
+    },
+    "uri": "skill://shopping-products-search/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 7,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "case at index 6 has no non-empty `prompt`",
+      "case at index 6 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "shopping-products-search",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/shopping-products-search/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "shopping-products-search",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

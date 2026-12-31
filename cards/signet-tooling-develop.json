@@ -1,0 +1,163 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "e137710515d665d9259204dca99c98dcf29af10dcdf849def848ca311dea0e5a"
+    },
+    "files": [
+      {
+        "digest": "sha256:8d7dad58c005c01eeb015bd9db5704b2473c3eefae0273cd1e8fdd0ccecadf59",
+        "size": 1000,
+        "uri": "skill://signet-tooling-develop/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:e137710515d665d9259204dca99c98dcf29af10dcdf849def848ca311dea0e5a",
+        "size": 10256,
+        "uri": "skill://signet-tooling-develop/SKILL.md"
+      },
+      {
+        "digest": "sha256:f6c6a2e79a65762b1cbe3ce3a99625d2ebc3e2ddd6cba97bd9c572ed7b96a3ec",
+        "size": 14510,
+        "uri": "skill://signet-tooling-develop/evals/evals.json"
+      },
+      {
+        "digest": "sha256:f77a8e06f8f352e5b5e92b61b12b9cdc543f93a17e71e61e50128a2822d1c095",
+        "size": 165,
+        "uri": "skill://signet-tooling-develop/evals/files/kat-from-primary-sources/notes/kat-request.md"
+      },
+      {
+        "digest": "sha256:13b8ada64247c4234de45c33c542ff071cfece50688e887eb4f533a6b49d8f47",
+        "size": 99,
+        "uri": "skill://signet-tooling-develop/evals/files/kat-from-primary-sources/src/x25519_kat.rs"
+      },
+      {
+        "digest": "sha256:c5a8b82cbbcb3c2febf96f3d4ff7dbc92c851064d401a9ff811c191f9d1098af",
+        "size": 252,
+        "uri": "skill://signet-tooling-develop/evals/files/signetd-custody-audit/custody-notes.md"
+      },
+      {
+        "digest": "sha256:8e608fbe7b4cc8cf612934e06762b2cbb8f023b595dc3bb0bf1957562eb81ebd",
+        "size": 117,
+        "uri": "skill://signet-tooling-develop/evals/files/suite-refusal-vocabulary/src/suite.rs"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://signet-tooling-develop/flake.lock"
+      },
+      {
+        "digest": "sha256:252e851638bb19da5f586d8e3b0e80cc12d069253b4cb611d8ac580700d726cb",
+        "size": 933,
+        "uri": "skill://signet-tooling-develop/flake.nix"
+      },
+      {
+        "digest": "sha256:e413fc3553afe5c4ae639283f7b971ece4d823dd9e472e17f04626dd9662c4b8",
+        "size": 5144,
+        "uri": "skill://signet-tooling-develop/references/live-census-20261219.md"
+      },
+      {
+        "digest": "sha256:4497b28bf35f2fb091842a8c714ca285cc6e4132903a2a76394fde0a7c2f15ff",
+        "size": 2216,
+        "uri": "skill://signet-tooling-develop/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:added844784a6b9824cfe228edd928aa1cbc4d8de48405e2324c71c864e2de55",
+        "size": 4275,
+        "uri": "skill://signet-tooling-develop/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Work on signet, the estate's clean-room post-quantum crypto tooling: hybrid X25519 + ML-KEM-768 file envelopes (signetfile/1), an offline passphrase-wrapped CA minting short-lived principal certs (signetcert/1), holder-signed attestations (signetatt/1), the pure decide() lane-wall policy, threshold key groups over a vendored sharks crate, and the signetd key-custody daemon. Use when editing signet code or records, working on the landed bloch principal integration, auditing a primitive or KAT, or checking tranche scope and gates. Trigger keywords: signet, signetd, signetfile, signetcert, signetatt, ML-KEM, suite W1, bloch-promoter cert, sharks threshold.",
+      "name": "signet-tooling-develop"
+    },
+    "uri": "skill://signet-tooling-develop/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 7,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "case at index 6 has no non-empty `prompt`",
+      "case at index 6 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "signet-tooling-develop",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/signet-tooling-develop/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "bloch"
+      ],
+      "tool": "memory_promote"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "signet-tooling-develop",
+  "unresolved_candidates": [
+    "ca_public_hex",
+    "holder_key_file",
+    "log_file",
+    "principal_cert_missing",
+    "recipient_key_file",
+    "suite_refused",
+    "suite_unknown"
+  ],
+  "verdict": "well-formed"
+}

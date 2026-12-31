@@ -1,0 +1,121 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "ed2769553db17e3da908c1a46dc345e4a0a38f64aba97882a20dc96620c85593"
+    },
+    "files": [
+      {
+        "digest": "sha256:ed2769553db17e3da908c1a46dc345e4a0a38f64aba97882a20dc96620c85593",
+        "size": 9453,
+        "uri": "skill://shopping-products-remember/SKILL.md"
+      },
+      {
+        "digest": "sha256:440c021a94952522b3ac7a92dc91f451680b79c2ecdb83ebef655a7aba481d3b",
+        "size": 15068,
+        "uri": "skill://shopping-products-remember/evals/evals.json"
+      },
+      {
+        "digest": "sha256:ddca3107d0e194b980614ad9d64c1b7616611561cefc0682ca0efe75ae3225a6",
+        "size": 241,
+        "uri": "skill://shopping-products-remember/evals/files/connected-retailer-link-exception/link.md"
+      },
+      {
+        "digest": "sha256:9a5de12e21b87c6879c2d45eae38cfa79358dbd3951e54a847bd98afcb4ea0b8",
+        "size": 226,
+        "uri": "skill://shopping-products-remember/evals/files/delete-mirrored-list-carefully/list-index.md"
+      },
+      {
+        "digest": "sha256:e5a038e605a23fe4c6c40e3fee1b4b30db3fc6edf541e415e8d8e3478452d748",
+        "size": 249,
+        "uri": "skill://shopping-products-remember/evals/files/move-products-between-lists/list-index.md"
+      },
+      {
+        "digest": "sha256:b33584bf73c60153bee6fe9875e078adcb415b3325bdcc31e9e27cb9f3f9c7ec",
+        "size": 351,
+        "uri": "skill://shopping-products-remember/evals/files/save-chosen-to-list/results-batch.md"
+      },
+      {
+        "digest": "sha256:9c2f530a4894c89eeb5101a35f94ed880542aebcae92edbf1d3372efefcce189",
+        "size": 355,
+        "uri": "skill://shopping-products-remember/evals/files/save-from-product-link/link.md"
+      },
+      {
+        "digest": "sha256:781b7099c586dc46eb97177e2c4e97ace452add9a6a0a2b45d5caf9645826f28",
+        "size": 293,
+        "uri": "skill://shopping-products-remember/evals/files/show-lists-with-refresh/list-index.md"
+      },
+      {
+        "digest": "sha256:bf89a71461dd62c8af8cf3690b10b71efbe8474f1c37a5a370fa7b77b6218857",
+        "size": 1214,
+        "uri": "skill://shopping-products-remember/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Keep named shopping lists of products the user chose: save a product to a list, and later show the list again as product cards with current images, names, and prices, without a new search. Use when the user asks to save a product for later, asks what products were saved, or asks to see, add to, remove from, move between or delete saved product lists. Every entry is a purchasable product with a merchant record, held in a product-list manager for commerce.",
+      "name": "shopping-products-remember"
+    },
+    "uri": "skill://shopping-products-remember/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 7,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "case at index 6 has no non-empty `prompt`",
+      "case at index 6 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "shopping-products-remember",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/shopping-products-remember/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "shopping-products-remember",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

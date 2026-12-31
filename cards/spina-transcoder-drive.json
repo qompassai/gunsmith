@@ -1,0 +1,210 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "a0c84e0358b9df13d16bcbd07fa325be8d35225f6e9e0608287c42a723d5354a"
+    },
+    "files": [
+      {
+        "digest": "sha256:ffee3272e2fd991b32eff55aa87f190c52bc5b69444afb8bf98fd76737b49932",
+        "size": 5258,
+        "uri": "skill://spina-transcoder-drive/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:a0c84e0358b9df13d16bcbd07fa325be8d35225f6e9e0608287c42a723d5354a",
+        "size": 12712,
+        "uri": "skill://spina-transcoder-drive/SKILL.md"
+      },
+      {
+        "digest": "sha256:16fad9ce9f463501cfb25cc803aae8a6acfad0becd4c197462345b3f8856cf88",
+        "size": 21511,
+        "uri": "skill://spina-transcoder-drive/evals/evals.json"
+      },
+      {
+        "digest": "sha256:3d55cd2ae5ed19df73d187c096830f4937a4c634356ca8448f2bc1fec515ca17",
+        "size": 106,
+        "uri": "skill://spina-transcoder-drive/evals/files/binary-43-refusal/specimen-43.md"
+      },
+      {
+        "digest": "sha256:1f7b605c07c3c1103cc0108dfb6ab4a784f9110c5ca8b2f74e09e280440ab63f",
+        "size": 191,
+        "uri": "skill://spina-transcoder-drive/evals/files/corpus-census-reconcile/census-task.md"
+      },
+      {
+        "digest": "sha256:5df9bfe7858f7185ad4ec31318b1b2a2b6fb47fd906899180f12537a0387b646",
+        "size": 78,
+        "uri": "skill://spina-transcoder-drive/evals/files/corpus-census-reconcile/filenames.txt"
+      },
+      {
+        "digest": "sha256:a5345c9107d6d9280d4d320eb90ec13e0729f5a59390a40edc75117aea639d27",
+        "size": 112,
+        "uri": "skill://spina-transcoder-drive/evals/files/transcode-42-binary/request.md"
+      },
+      {
+        "digest": "sha256:c9440e877da5af88f03811d82f960d41fc736d64a60f7ad526e02cc518d357ee",
+        "size": 146,
+        "uri": "skill://spina-transcoder-drive/evals/files/transcode-42-binary/skeleton-42.skel"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://spina-transcoder-drive/flake.lock"
+      },
+      {
+        "digest": "sha256:3750494708063d0c090fed0fecd3dc6a454f7870df40582f3ed0625b87043106",
+        "size": 920,
+        "uri": "skill://spina-transcoder-drive/flake.nix"
+      },
+      {
+        "digest": "sha256:a537e015d267ef55f300c4df7d0cb2e23ceb7c1c3d4a7122c4987330fad88d10",
+        "size": 2103,
+        "uri": "skill://spina-transcoder-drive/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:5b67ea5761dba968d19b3cb14fef5374857e8a2d8f8f38f3a919a55bee025b0b",
+        "size": 4062,
+        "uri": "skill://spina-transcoder-drive/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Drive spina, the estate's Spine-format transcoder (reader/writer crate of record, qompassai/spina), from its /opt install at 0.2.0: one binary, two faces over the same ops core — the census/transcode/verify/oracle/selftest CLI and the 7-tool MCP face (census, inspect, transcode, verify, oracle, compare, selftest) over stdio at protocol era 2026-07-28, with A2A and TUI faces beside them. Covers the version-gated reader surface (4.2 binary primary; 4.3 binary a narrowed refusal) and the corpus census of record. Use when transcoding or verifying Spine skeleton artefacts by CLI or MCP, censusing a Spine corpus, inspecting one skeleton at reading grain, scoring a transcode against oracle exports, or checking what spina will and will not read. Trigger keywords: spina, spine-transcode, spine skeleton, SPN-READ, selftest, census 249/253, spina mcp, tools-list, skeleton-tree.",
+      "name": "spina-transcoder-drive"
+    },
+    "uri": "skill://spina-transcoder-drive/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 10,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "case at index 6 has no non-empty `prompt`",
+      "case at index 6 has no non-empty `expected_output`",
+      "case at index 7 has no non-empty `prompt`",
+      "case at index 7 has no non-empty `expected_output`",
+      "case at index 8 has no non-empty `prompt`",
+      "case at index 8 has no non-empty `expected_output`",
+      "case at index 9 has no non-empty `prompt`",
+      "case at index 9 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "spina-transcoder-drive",
+    "sufficiency_structure_met": true,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/spina-transcoder-drive/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "export"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    },
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "oracle"
+    },
+    {
+      "owners": [
+        "qonfig",
+        "qxet",
+        "spina"
+      ],
+      "tool": "selftest"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "transcode"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "spina-transcoder-drive",
+  "unresolved_candidates": [
+    "phys_fields_match",
+    "phys_fields_mismatch",
+    "phys_fields_oracle",
+    "phys_not_baked",
+    "phys_tl_keys",
+    "seq_att_found",
+    "seq_att_match",
+    "seq_att_mismatch",
+    "seq_tl_keys"
+  ],
+  "verdict": "well-formed"
+}

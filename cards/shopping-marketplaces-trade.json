@@ -1,0 +1,119 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "c912b2646dfd61ebbf478ac4858e7573723a81133bc6387dda5b027ccc638f72"
+    },
+    "files": [
+      {
+        "digest": "sha256:c912b2646dfd61ebbf478ac4858e7573723a81133bc6387dda5b027ccc638f72",
+        "size": 8508,
+        "uri": "skill://shopping-marketplaces-trade/SKILL.md"
+      },
+      {
+        "digest": "sha256:5b412a922b10395a761fc5704f4795f06e8452aa5d3369dc5dbef9fe102b5eea",
+        "size": 17255,
+        "uri": "skill://shopping-marketplaces-trade/evals/evals.json"
+      },
+      {
+        "digest": "sha256:c66635cdfc012a9b3f6c6c1dc673403aea62ca0d36f13382d54bb964ddb9acf6",
+        "size": 290,
+        "uri": "skill://shopping-marketplaces-trade/evals/files/draft-safe-listing/item-notes.md"
+      },
+      {
+        "digest": "sha256:5c9debf8abb1f72a4ef2255507798e0cc3fa1017b1c12692cb2be32778a5729e",
+        "size": 290,
+        "uri": "skill://shopping-marketplaces-trade/evals/files/listing-consistency-check/listing.md"
+      },
+      {
+        "digest": "sha256:7ad0cdb75fbfc059a855df21c0092712374e64c89f1267cbbd3b455917722813",
+        "size": 226,
+        "uri": "skill://shopping-marketplaces-trade/evals/files/value-from-sold-listings/item.md"
+      },
+      {
+        "digest": "sha256:4f6600caef0863c70d2e046d04e3002c78a9092a0f79b3d1911b11487035f3fa",
+        "size": 216,
+        "uri": "skill://shopping-marketplaces-trade/evals/files/value-from-sold-listings/sold-listings.md"
+      },
+      {
+        "digest": "sha256:69b7b52cbda353807b9813063f863557b83a6bf921da74bad2d917b6ab9facf5",
+        "size": 1225,
+        "uri": "skill://shopping-marketplaces-trade/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Buy, sell, or value used items on resale marketplaces with fair prices from sold listings, safe meetups, and protected payments. Covers choosing a market, safe buying checks, safe selling practice, scam signals, and completing the handover. Use for used-item buying, selling, valuation, and marketplace listing requests.",
+      "name": "shopping-marketplaces-trade"
+    },
+    "uri": "skill://shopping-marketplaces-trade/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 8,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "case at index 6 has no non-empty `prompt`",
+      "case at index 6 has no non-empty `expected_output`",
+      "case at index 7 has no non-empty `prompt`",
+      "case at index 7 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "shopping-marketplaces-trade",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/shopping-marketplaces-trade/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "completion"
+    }
+  ],
+  "skill": "shopping-marketplaces-trade",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

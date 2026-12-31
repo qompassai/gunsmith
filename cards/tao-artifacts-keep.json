@@ -1,0 +1,98 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "a420b53751b69be4cfa03e9721f32787e0dba0ddaef07deafd5de269de2a29d6"
+    },
+    "files": [
+      {
+        "digest": "sha256:a420b53751b69be4cfa03e9721f32787e0dba0ddaef07deafd5de269de2a29d6",
+        "size": 3940,
+        "uri": "skill://tao-artifacts-keep/SKILL.md"
+      },
+      {
+        "digest": "sha256:1714fdbaca6b93aed86135a6c36b03ec24878ceeea39358fca1b8bf7ef958283",
+        "size": 13195,
+        "uri": "skill://tao-artifacts-keep/evals/evals.json"
+      },
+      {
+        "digest": "sha256:0ba2a383e96238ee51f5b9466a7eeda4407de199e5d9a8773f873fac596a1189",
+        "size": 436,
+        "uri": "skill://tao-artifacts-keep/evals/files/job-record-closed-vocabulary/run-log.md"
+      },
+      {
+        "digest": "sha256:faa1ba56e30aa86802728b4dd7b2cd162a5ef70a9344a06018610748c34c7f3c",
+        "size": 352,
+        "uri": "skill://tao-artifacts-keep/evals/files/schema-version-bump/current-record.md"
+      },
+      {
+        "digest": "sha256:d1d5428e08cb78c6d97f2b77d4b55a07a75f8ff3f99117bf59ab37b3b739782d",
+        "size": 456,
+        "uri": "skill://tao-artifacts-keep/evals/files/spec-bundle-for-training-job/job-brief.md"
+      },
+      {
+        "digest": "sha256:c32ef575512465967b040122fde3c8223d273b7a950b6718a47c688d8d4387c8",
+        "size": 1394,
+        "uri": "skill://tao-artifacts-keep/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Keep a job's spec and its run record as typed artifacts with fixed schemas — a spec bundle that fully describes the intended work, and a job record with a closed status vocabulary — so any later reader (human or agent) can reconstruct what was asked, what ran, and how it ended without reading chat. Use for training, batch, benchmark, and lane jobs.",
+      "name": "tao-artifacts-keep"
+    },
+    "uri": "skill://tao-artifacts-keep/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "tao-artifacts-keep",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/tao-artifacts-keep/SKILL.md",
+  "referenced_tools": [],
+  "skill": "tao-artifacts-keep",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

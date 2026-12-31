@@ -1,0 +1,102 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "87388e688f471b29a2eee13f683db23a1dc16e7d3321c34a20b05ebfcf2492bc"
+    },
+    "files": [
+      {
+        "digest": "sha256:87388e688f471b29a2eee13f683db23a1dc16e7d3321c34a20b05ebfcf2492bc",
+        "size": 7670,
+        "uri": "skill://shopping-live-pages-check/SKILL.md"
+      },
+      {
+        "digest": "sha256:edf27ad78fcbd32078e2bd6921fad43c61b718cd0f5658d57df9555095f0ac5e",
+        "size": 13402,
+        "uri": "skill://shopping-live-pages-check/evals/evals.json"
+      },
+      {
+        "digest": "sha256:b8200674bae1d0e67ffad714749c4ea045cbbc2c5dcb5acca8fcb0166f961de3",
+        "size": 153,
+        "uri": "skill://shopping-live-pages-check/evals/files/blocked-page-not-out-of-stock/page-copy.md"
+      },
+      {
+        "digest": "sha256:68ecf9b04ec11626dd9988accadf83737f24cda1cb42edab97196b35432c6c2c",
+        "size": 193,
+        "uri": "skill://shopping-live-pages-check/evals/files/cached-page-price-answer/page-copy.md"
+      },
+      {
+        "digest": "sha256:88187c8f09be57bf7630cfecc8c957635bdb01596a3af8ab2eecb2ce7c00a9e7",
+        "size": 102,
+        "uri": "skill://shopping-live-pages-check/evals/files/cached-page-price-answer/request.md"
+      },
+      {
+        "digest": "sha256:fabf3097d767042b1c3ff41dac32f35462bfac5ac55519934273b149e37a5ecf",
+        "size": 240,
+        "uri": "skill://shopping-live-pages-check/evals/files/offer-summary-vs-page-wording/page-copy.md"
+      },
+      {
+        "digest": "sha256:1f737228ae3ecd4a696940fb5d5c60df5cd40f51d407f16b168b04efec2a750c",
+        "size": 1373,
+        "uri": "skill://shopping-live-pages-check/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Check a product's current price, stock, or availability at a known store by reading a recent copy of its product page first, and escalating to a live interactive web session only when that read fails, is blocked, or does not settle the answer. Use for one-time price and stock checks and for setting up or running a restock or price watch.",
+      "name": "shopping-live-pages-check"
+    },
+    "uri": "skill://shopping-live-pages-check/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "shopping-live-pages-check",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/shopping-live-pages-check/SKILL.md",
+  "referenced_tools": [],
+  "skill": "shopping-live-pages-check",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

@@ -1,0 +1,91 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "b158c35588da2279fdb143b1715027cf91adad445fd6650eaa66e1b8696b053e"
+    },
+    "files": [
+      {
+        "digest": "sha256:b158c35588da2279fdb143b1715027cf91adad445fd6650eaa66e1b8696b053e",
+        "size": 4183,
+        "uri": "skill://tao-token-execution-run/SKILL.md"
+      },
+      {
+        "digest": "sha256:562f9d27d2b708efc2cd6ea447b0865b1e2a86700665b9b6b33e13f18eb1db35",
+        "size": 9962,
+        "uri": "skill://tao-token-execution-run/evals/evals.json"
+      },
+      {
+        "digest": "sha256:7c4eeb8f16e86b4a02dce690ecd9e7c4f2f99e3b206d1d345e09b0e345504932",
+        "size": 435,
+        "uri": "skill://tao-token-execution-run/evals/files/compile-stage-cards/task-brief.md"
+      },
+      {
+        "digest": "sha256:7d5057a20bfaf97ed1d0f8d019a44d33b8dcf8993c96669666989311530fcff7",
+        "size": 447,
+        "uri": "skill://tao-token-execution-run/evals/files/state-on-disk-handoff/stage-card.md"
+      },
+      {
+        "digest": "sha256:09af936582108025f4361bf857fe71e2b250271bdd5acddd09bfc4092e9ea66b",
+        "size": 1389,
+        "uri": "skill://tao-token-execution-run/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Run a long multi-stage agent task cheaply without losing the thread — compile the task into stage cards, run stages in fresh small sessions, keep all state on disk, drive stages with a deterministic script, and never auto-retry. Use for long lane work, batch processing, and any task whose context would otherwise grow unbounded.",
+      "name": "tao-token-execution-run"
+    },
+    "uri": "skill://tao-token-execution-run/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 5,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "tao-token-execution-run",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/tao-token-execution-run/SKILL.md",
+  "referenced_tools": [],
+  "skill": "tao-token-execution-run",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

@@ -1,0 +1,119 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "b358e671222448ee8092d17d997709367c6442275dc08b8bbbe82808f19193fa"
+    },
+    "files": [
+      {
+        "digest": "sha256:b358e671222448ee8092d17d997709367c6442275dc08b8bbbe82808f19193fa",
+        "size": 4374,
+        "uri": "skill://tao-virtualenv-run-job/SKILL.md"
+      },
+      {
+        "digest": "sha256:3810ef7c38e52522c5d55cfebbb512788d03e27d597be3305a712a5349aea553",
+        "size": 9783,
+        "uri": "skill://tao-virtualenv-run-job/evals/evals.json"
+      },
+      {
+        "digest": "sha256:4db07a3d7e55c380a110645eb6e3c9495315e8d1486c4f7672f26f78e59e71fb",
+        "size": 327,
+        "uri": "skill://tao-virtualenv-run-job/evals/files/gpu-job-spec-on-primo/gpu-job-notes.md"
+      },
+      {
+        "digest": "sha256:6d30e38b3fc64ff8f1a8c10d6969cda1651a2d1ca886163c6185a1e01a6b802a",
+        "size": 305,
+        "uri": "skill://tao-virtualenv-run-job/evals/files/launch-job-with-state-dir/job-request.md"
+      },
+      {
+        "digest": "sha256:35633889ee215514bd425181d4b149f331b69bfd5429335e32c2e3269fe43549",
+        "size": 368,
+        "uri": "skill://tao-virtualenv-run-job/evals/files/verify-launched-pid/job-state.md"
+      },
+      {
+        "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+        "size": 916,
+        "uri": "skill://tao-virtualenv-run-job/flake.lock"
+      },
+      {
+        "digest": "sha256:32b3cdb4894bcfa5e670b33f384f7a9da05d9d64d67d8581c8816f0794bfa392",
+        "size": 977,
+        "uri": "skill://tao-virtualenv-run-job/flake.nix"
+      },
+      {
+        "digest": "sha256:ea8d8e95c89104f878ae0e04b4c8657dbcae328283994cf72a9226c9229ac527",
+        "size": 1870,
+        "uri": "skill://tao-virtualenv-run-job/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Run a Python job locally in a plain virtualenv — no Docker — with durable on-disk job state and a cancellation that is guaranteed to kill the right process. Use for estate Python jobs (training scripts, batch transforms, eval runs) that need supervision, status, and a safe stop.",
+      "name": "tao-virtualenv-run-job"
+    },
+    "uri": "skill://tao-virtualenv-run-job/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 5,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "tao-virtualenv-run-job",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/tao-virtualenv-run-job/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "tao-virtualenv-run-job",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

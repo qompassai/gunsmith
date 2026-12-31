@@ -1,0 +1,136 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "fd63c54da54315c9c83b930f57597b7fc486a570b90787b5fa7ae0e61c1231f7"
+    },
+    "files": [
+      {
+        "digest": "sha256:347e5924d5a90b64237ed91e0b812241e4595383645ba87faf8c9b4957d1193f",
+        "size": 3599,
+        "uri": "skill://travel-experiences-book/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:fd63c54da54315c9c83b930f57597b7fc486a570b90787b5fa7ae0e61c1231f7",
+        "size": 7318,
+        "uri": "skill://travel-experiences-book/SKILL.md"
+      },
+      {
+        "digest": "sha256:71eadd318cae0d80ff17cdeccc47f4495b229cbf0ea77648feb9d8037fe4a27f",
+        "size": 12080,
+        "uri": "skill://travel-experiences-book/evals/evals.json"
+      },
+      {
+        "digest": "sha256:2c911bf90d55197e88afaf290a9dba6cf65d832f9e41954bb601b7bb3bc96515",
+        "size": 224,
+        "uri": "skill://travel-experiences-book/evals/files/book-pick-final-review/pick.md"
+      },
+      {
+        "digest": "sha256:cf90bba85b7aea6c03f5112c34ede7626731c24261313480a717a4f0a785c492",
+        "size": 143,
+        "uri": "skill://travel-experiences-book/evals/files/search-without-dates/request.md"
+      },
+      {
+        "digest": "sha256:282cffa6c2d525a39266ffccd6b6c4559ba2210331d1a9f812f4177223eb4a5a",
+        "size": 1006,
+        "uri": "skill://travel-experiences-book/evals/files/shortlist-presentation/search-results.json"
+      },
+      {
+        "digest": "sha256:7b41b44d7336a1dbacaa84b3f6c4552572ae900cdc9b0414119090ad49d4eceb",
+        "size": 1184,
+        "uri": "skill://travel-experiences-book/references/booking-routes-and-approval.md"
+      },
+      {
+        "digest": "sha256:a948ef1b4448f908ad458fac4094209ce28156733069e01b899b7a2387b53e3b",
+        "size": 919,
+        "uri": "skill://travel-experiences-book/references/provenance.md"
+      },
+      {
+        "digest": "sha256:29f981a690ca54c7e8a2c9679516b1151562b60cba49717c52f39ee97df4ea45",
+        "size": 1896,
+        "uri": "skill://travel-experiences-book/references/search-and-shortlist-rules.md"
+      },
+      {
+        "digest": "sha256:d146a9327ef30c780811d3bd083d38ef765228c153e7a365cf10fc61205c0b13",
+        "size": 1404,
+        "uri": "skill://travel-experiences-book/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:ed001889bc7fad7a88b70305013f1e4714b0c867cbb080ce3f1f97226b4ba424",
+        "size": 5236,
+        "uri": "skill://travel-experiences-book/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Find, compare, and book local experiences, tours, activities, and attractions that fit a place, dates, and party. Use for things to do in a destination, experience search across providers, shortlisting by rating, price, length, and cancellation terms, and booking a chosen experience.",
+      "name": "travel-experiences-book"
+    },
+    "uri": "skill://travel-experiences-book/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "travel-experiences-book",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/travel-experiences-book/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "travel-experiences-book",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

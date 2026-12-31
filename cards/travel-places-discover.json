@@ -1,0 +1,129 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "0bf125145da3d71fb0f661581ff214233e484e62279a4141819c799db63b6730"
+    },
+    "files": [
+      {
+        "digest": "sha256:856900a85129fc558bd0bd679d6636dc7fcf6f5d6d2f9fe30453f46556378648",
+        "size": 3597,
+        "uri": "skill://travel-places-discover/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:0bf125145da3d71fb0f661581ff214233e484e62279a4141819c799db63b6730",
+        "size": 8905,
+        "uri": "skill://travel-places-discover/SKILL.md"
+      },
+      {
+        "digest": "sha256:32b8ce5ed0791cd79276d25b91720e393ff156b0ae7f8923b1880c6ed266b21a",
+        "size": 13749,
+        "uri": "skill://travel-places-discover/evals/evals.json"
+      },
+      {
+        "digest": "sha256:17affc770986b177c2cc2e1ecaa56b496d925255bb3b8d44ac4a3229974ccd35",
+        "size": 240,
+        "uri": "skill://travel-places-discover/evals/files/hours-conflict-check/place-note.md"
+      },
+      {
+        "digest": "sha256:880e59c17f813bbf9bdf9945f5babfe9b1e74278bd474c23a4a3ce1dcf85067b",
+        "size": 227,
+        "uri": "skill://travel-places-discover/evals/files/official-listing-museums/question.md"
+      },
+      {
+        "digest": "sha256:4a057fec431b7d18b64ae1ac66ddd41f3774922f932a25836ca89b0f81bda99a",
+        "size": 180,
+        "uri": "skill://travel-places-discover/evals/files/restaurant-shortlist-map/constraints.md"
+      },
+      {
+        "digest": "sha256:31db88904dcc4e5df7b56f5c603c06c88c93eb381be50569026a0feae550daea",
+        "size": 2339,
+        "uri": "skill://travel-places-discover/references/presentation-and-map-rules.md"
+      },
+      {
+        "digest": "sha256:73136440822b2aaae03f87ecfcf0c0dd5aea1d855bf0fc3f0183d6f106bc219f",
+        "size": 943,
+        "uri": "skill://travel-places-discover/references/provenance.md"
+      },
+      {
+        "digest": "sha256:e40271534e990b57ae369c5f52b76961e15287421d0752988ad0149331614040",
+        "size": 1539,
+        "uri": "skill://travel-places-discover/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:513bada47a323caa5743f1a4b5928516d2312bb5c5efcffba89c94568516faeb",
+        "size": 1761,
+        "uri": "skill://travel-places-discover/references/verification-rules.md"
+      },
+      {
+        "digest": "sha256:78d12e6ce00476db86b751bd84dec33c6ed4a4a14dc4fef40822678b76f1b747",
+        "size": 5731,
+        "uri": "skill://travel-places-discover/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Find and compare places to go — restaurants, cafes, shops, parks and attractions — with verified locations, hours and a map view. Use when the user asks what is near somewhere, where to find something, or for a recommendation among places.",
+      "name": "travel-places-discover"
+    },
+    "uri": "skill://travel-places-discover/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "travel-places-discover",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/travel-places-discover/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    }
+  ],
+  "skill": "travel-places-discover",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

@@ -1,0 +1,160 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "9d0786206f555ce7c044a6d520f5ce052e88fc9987024906148f93efe9c9d1a5"
+    },
+    "files": [
+      {
+        "digest": "sha256:9d0786206f555ce7c044a6d520f5ce052e88fc9987024906148f93efe9c9d1a5",
+        "size": 17016,
+        "uri": "skill://verify-session-evidence/SKILL.md"
+      },
+      {
+        "digest": "sha256:82d6b2f5a168d79f5a29706658b949698acc5b0e5962f71101e08319471f2e72",
+        "size": 12418,
+        "uri": "skill://verify-session-evidence/evals/evals.json"
+      },
+      {
+        "digest": "sha256:3edd3f291d9eaeebaa3bef96eabee679def0edc9f00727b1f6c05f12eddf3173",
+        "size": 3226,
+        "uri": "skill://verify-session-evidence/references/__pycache__/typescript-text.cpython-312.pyc"
+      },
+      {
+        "digest": "sha256:2a1e6d0e14a593a450152e1c983aeb110e5c3528549f4e771b6dda38fc28e6fb",
+        "size": 3511,
+        "uri": "skill://verify-session-evidence/references/divergences.md"
+      },
+      {
+        "digest": "sha256:e7cff4788c5f61a0a39896e722a7d9ba15e3fa5e0298b8b5a68657846153820d",
+        "size": 8422,
+        "uri": "skill://verify-session-evidence/references/evidence-bundle.md"
+      },
+      {
+        "digest": "sha256:9127c0744960e8268a035d36376a2656088706a3ffeb0e7a80652be01f26e4c9",
+        "size": 3257,
+        "uri": "skill://verify-session-evidence/references/recording-routes.md"
+      },
+      {
+        "digest": "sha256:ab30608a61ff644711c6965e849c7bb8d052199d300a6641e09d12d60362d848",
+        "size": 5017,
+        "uri": "skill://verify-session-evidence/references/rollout-689.md"
+      },
+      {
+        "digest": "sha256:9eb13d7cc577befa9e737ff34a0080a9a3ce11285e6247b8e7106a40b9eb035e",
+        "size": 14407,
+        "uri": "skill://verify-session-evidence/references/the-standard.md"
+      },
+      {
+        "digest": "sha256:a488f1fe650665841ab1128676f5c404e6178ab2164ab2d6f0376d265eed620c",
+        "size": 4221,
+        "uri": "skill://verify-session-evidence/references/typescript-checks-lint.py"
+      },
+      {
+        "digest": "sha256:7c80e42f48f15ad0647357651e4e8924b7035bfc6611c1af0516340f549b81e0",
+        "size": 2375,
+        "uri": "skill://verify-session-evidence/references/typescript-text.py"
+      },
+      {
+        "digest": "sha256:122862ffcc271166ff75759426d740dff6021dcdc54a7a28725fd85694b95a70",
+        "size": 5615,
+        "uri": "skill://verify-session-evidence/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "The estate's verification and calibration standard, built on Lauren Tan's P-Stack verification discipline (pstack v0.15.51): a claim is verified when an agent runs the thing on the same surface where the outcome shows up and produces evidence — a recording of the session, screenshots, and artefacts — never an assertion. Covers authoring a per-target verification skill (six fixed sections: Launch, Doctor, Drive, Evidence, Cleanup, Helpers, plus a feature map), proving that skill by executing it end to end, running verification sessions and assembling evidence bundles, the maintain loop (clean / changed / blocked), reproduce-before / reproduce-after, and the reading protocol (mechanical base checks first, sampled visual verdict on top). Use when verifying any skill, MCP server, tool, or build claim; when calibrating skill quality; or when a lane is asked to \"prove it works\". Trigger keywords: verify, verification skill, evidence bundle, session recording, prove it works, P-Stack, poteto.",
+      "name": "verify-session-evidence"
+    },
+    "uri": "skill://verify-session-evidence/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 5,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "verify-session-evidence",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/verify-session-evidence/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "definition"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "verify-session-evidence",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

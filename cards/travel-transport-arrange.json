@@ -1,0 +1,130 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "c1209940ebda522b954fa88ee60fc590617e883c25de9bd921827e5c2d891870"
+    },
+    "files": [
+      {
+        "digest": "sha256:95f1bcaf571d3a0c6bf4f23beb3975bfb72fa23103df95dada83773beb68f1dc",
+        "size": 3601,
+        "uri": "skill://travel-transport-arrange/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:c1209940ebda522b954fa88ee60fc590617e883c25de9bd921827e5c2d891870",
+        "size": 10133,
+        "uri": "skill://travel-transport-arrange/SKILL.md"
+      },
+      {
+        "digest": "sha256:f555c3298d68837b0696c107631b6988ce892be71d753311faa5c2a8466914ef",
+        "size": 14250,
+        "uri": "skill://travel-transport-arrange/evals/evals.json"
+      },
+      {
+        "digest": "sha256:6d33c5b9dc1ba1dc2901d42b0bab6b4f66d63fe56400196522a1dc1f081ba5be",
+        "size": 288,
+        "uri": "skill://travel-transport-arrange/evals/files/ferry-vehicle-buffer/ferry-notes.md"
+      },
+      {
+        "digest": "sha256:7fd8721b51f18ebfbbcbc148bcbf39b541267306a05c244e022a26a87ba28ec9",
+        "size": 213,
+        "uri": "skill://travel-transport-arrange/evals/files/railpass-vs-tickets/journeys.md"
+      },
+      {
+        "digest": "sha256:b253e116a2f4b18f8974b8ab5b054ac43e784263b7fcb3ca421f1226f6eca880",
+        "size": 277,
+        "uri": "skill://travel-transport-arrange/evals/files/rental-car-full-cost/rental-brief.md"
+      },
+      {
+        "digest": "sha256:c8c6a8552b443492143906018af4dc78bd2db1b661aafb5bb1f3c42d14398fe6",
+        "size": 1437,
+        "uri": "skill://travel-transport-arrange/references/booking-and-watch-rules.md"
+      },
+      {
+        "digest": "sha256:0769f70d65dc57ab37f20b878b3914dc9324e41be5425d3845710ce235afe85f",
+        "size": 1914,
+        "uri": "skill://travel-transport-arrange/references/full-cost-and-availability-rules.md"
+      },
+      {
+        "digest": "sha256:4d6cdf5a86171dd5a80aba1e17f80b6ac13c6a07dc25a00e148688a6becfc178",
+        "size": 948,
+        "uri": "skill://travel-transport-arrange/references/provenance.md"
+      },
+      {
+        "digest": "sha256:85a39b32e05ca35b67bfdd65bde7deec4b973a7585dee84754109c133d058460",
+        "size": 1678,
+        "uri": "skill://travel-transport-arrange/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:3d69215b13cf4304966389df2ff65dd4a96f09ea98f6d394e1fed56076755d59",
+        "size": 6498,
+        "uri": "skill://travel-transport-arrange/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Get around on a trip: compare and book rental cars, trains, ferries, buses, bikes, rides, and airport transfers, with the local rules that decide whether a choice works. Use for trip transport and ground travel.",
+      "name": "travel-transport-arrange"
+    },
+    "uri": "skill://travel-transport-arrange/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "travel-transport-arrange",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/travel-transport-arrange/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    }
+  ],
+  "skill": "travel-transport-arrange",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

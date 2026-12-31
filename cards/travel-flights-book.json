@@ -1,0 +1,152 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "f34f14b5fefafc125896d50c2a3756a22c8a2087a69af360323862bedd99a213"
+    },
+    "files": [
+      {
+        "digest": "sha256:3ab897d4bb9edf93fa35ffb279d73b5d45195908efa3f4c33b77cf34b0fe4c20",
+        "size": 3591,
+        "uri": "skill://travel-flights-book/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:f34f14b5fefafc125896d50c2a3756a22c8a2087a69af360323862bedd99a213",
+        "size": 11406,
+        "uri": "skill://travel-flights-book/SKILL.md"
+      },
+      {
+        "digest": "sha256:4907b10cef9e2a3d39a0cb81657650952a5f2029052b3fb836baafbbef94e9d3",
+        "size": 12914,
+        "uri": "skill://travel-flights-book/evals/evals.json"
+      },
+      {
+        "digest": "sha256:af61296d4e45de6d1da570c8912c1635cea63aeabfb4dc4438007fa6d05edd9a",
+        "size": 249,
+        "uri": "skill://travel-flights-book/evals/files/combine-legs-across-offers/offers.md"
+      },
+      {
+        "digest": "sha256:9ab5721a70a46c2febaba2117c5f2a159e513c55492efd9b07d320a2bc134fac",
+        "size": 177,
+        "uri": "skill://travel-flights-book/evals/files/merge-all-sources/profile.md"
+      },
+      {
+        "digest": "sha256:3e24912dca46de87fd4827d69ab1bdd74e3c91fe1c063bcfa8782b8a28633d94",
+        "size": 143,
+        "uri": "skill://travel-flights-book/evals/files/merge-all-sources/request.md"
+      },
+      {
+        "digest": "sha256:9a2f7d13dfa73f6bd5e91edd83f44f10305a82a2e12575f62b157fd96bba8c22",
+        "size": 185,
+        "uri": "skill://travel-flights-book/evals/files/redress-number-plaintext/itinerary-draft.md"
+      },
+      {
+        "digest": "sha256:866016525d2ffbc64e300fa524ff1c3bb02dcf1897d781e3717c28b667657e4d",
+        "size": 218,
+        "uri": "skill://travel-flights-book/evals/files/secure-traveller-record/traveller-note.md"
+      },
+      {
+        "digest": "sha256:f47dae3a4e354144ae854918f513658f023cacaf4aea8ca063d17a38d7f5698a",
+        "size": 1842,
+        "uri": "skill://travel-flights-book/references/merge-and-rank-rules.md"
+      },
+      {
+        "digest": "sha256:1fcf3d6b615f8dc9c1671e9f3945562915b2b0016841336f24ac30323ba12e0d",
+        "size": 989,
+        "uri": "skill://travel-flights-book/references/provenance.md"
+      },
+      {
+        "digest": "sha256:085e629690f2ff20dd10d4c0ab323b35d11cfd3afc21fc74bfeccd3d92b7616f",
+        "size": 1664,
+        "uri": "skill://travel-flights-book/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:b2f73dd1e97bf12a3e17a4afef45401caf25aed28381ed5f45b80957817ea447",
+        "size": 2133,
+        "uri": "skill://travel-flights-book/references/traveller-data-and-booking-gates.md"
+      },
+      {
+        "digest": "sha256:c14273acc9fd9e00f1a393ef800749e2a62f191ccc6f91b27160ac57993b877e",
+        "size": 6340,
+        "uri": "skill://travel-flights-book/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Find and book the best complete flight for the requested cabin: search every available flight source together, merge and rank by verified total price and travel time, then book through the route each offer carries. Use for flight search, fare comparison, airline booking, loyalty and credits, and booking confirmation.",
+      "name": "travel-flights-book"
+    },
+    "uri": "skill://travel-flights-book/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "travel-flights-book",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/travel-flights-book/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "travel-flights-book",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

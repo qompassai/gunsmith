@@ -1,0 +1,141 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "420713d71adbf14e4b644885d884fa05590a415d3de4ac65ba7241f25ca36e99"
+    },
+    "files": [
+      {
+        "digest": "sha256:70ebbd30eaba99f14a41682109bc4c6dc0be399a131607bddbe8f1d7a9017a1e",
+        "size": 3587,
+        "uri": "skill://travel-trips-plan/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:420713d71adbf14e4b644885d884fa05590a415d3de4ac65ba7241f25ca36e99",
+        "size": 10493,
+        "uri": "skill://travel-trips-plan/SKILL.md"
+      },
+      {
+        "digest": "sha256:251dcfc35eb85761fa96f1b42fc567c0162aba2d82cd577403b4a08180c8ca7e",
+        "size": 13988,
+        "uri": "skill://travel-trips-plan/evals/evals.json"
+      },
+      {
+        "digest": "sha256:e080e4637d21a8468665ec81dc91e7b6c7ac243ec0364f6ed809460a4abf94ad",
+        "size": 229,
+        "uri": "skill://travel-trips-plan/evals/files/build-portugal-itinerary/trip-brief.md"
+      },
+      {
+        "digest": "sha256:ad5ed87a7b77eeb096d52686fba6a89e502dfcc9136d465a2429196f762d6acc",
+        "size": 249,
+        "uri": "skill://travel-trips-plan/evals/files/pass-package-arithmetic/journeys.md"
+      },
+      {
+        "digest": "sha256:fc656039ce9f5e43cc74441ee2aba776539bb71828257a1ccc9146bebb069492",
+        "size": 280,
+        "uri": "skill://travel-trips-plan/evals/files/revise-plan-preserve-days/itinerary.md"
+      },
+      {
+        "digest": "sha256:2f68bdff1b63c0218c0b7953338450319d4cd228253c0b73333e8ba4de92453a",
+        "size": 1544,
+        "uri": "skill://travel-trips-plan/references/plan-state-model.md"
+      },
+      {
+        "digest": "sha256:00489d5a7e32a7059f50975d1f6d0aed05e6f768a44dea3d50befc56d19d4194",
+        "size": 968,
+        "uri": "skill://travel-trips-plan/references/provenance.md"
+      },
+      {
+        "digest": "sha256:4c89acbc2d3bd1ac183caffd43af551f29aea60385d7d183a70ad0e835b5583b",
+        "size": 1649,
+        "uri": "skill://travel-trips-plan/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:959d7fa4f50bc500d2e8849a85bb77e413a4d759c98edbe7759e6c1feb85f95b",
+        "size": 2374,
+        "uri": "skill://travel-trips-plan/references/verification-and-handoff-rules.md"
+      },
+      {
+        "digest": "sha256:0a01ccb086260485bab40fd547ccbc849c4fb0634bda133b59a73fda4187d8f3",
+        "size": 6364,
+        "uri": "skill://travel-trips-plan/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Plan a feasible trip in one living itinerary, coordinating flights, stays, transport, dining, and activities while keeping ideas, choices, and bookings distinct. Use for trip planning, itinerary building and revision, route and date choices, and narrow transit or entry questions.",
+      "name": "travel-trips-plan"
+    },
+    "uri": "skill://travel-trips-plan/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "travel-trips-plan",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/travel-trips-plan/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "travel-trips-plan",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

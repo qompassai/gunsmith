@@ -1,0 +1,158 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "1baf24a61f3432402d96c32ef237d16d0f493200805db70063a05c3f39ab4d22"
+    },
+    "files": [
+      {
+        "digest": "sha256:162d0195c5d99625c75d326c70862d702639f04a69f48a4e3b76e88a59ab8794",
+        "size": 3589,
+        "uri": "skill://travel-events-book/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:1baf24a61f3432402d96c32ef237d16d0f493200805db70063a05c3f39ab4d22",
+        "size": 8106,
+        "uri": "skill://travel-events-book/SKILL.md"
+      },
+      {
+        "digest": "sha256:4aea949862eed0c05619633d38c96a86effae79b309d307722b8524c5e8b0744",
+        "size": 12558,
+        "uri": "skill://travel-events-book/evals/evals.json"
+      },
+      {
+        "digest": "sha256:01faf6bd21bebca99f8a59ad2dd3e6d85deb6f895b16a8a2504f1220c635ab05",
+        "size": 256,
+        "uri": "skill://travel-events-book/evals/files/buy-after-final-review/approved-offer.md"
+      },
+      {
+        "digest": "sha256:0a6b52bcc82bc3c4b82b62cbe8485e3c5a5360b6e07e8e77b8951ab78857d50d",
+        "size": 180,
+        "uri": "skill://travel-events-book/evals/files/compare-offers-delivered-total/brief.md"
+      },
+      {
+        "digest": "sha256:b380b78c0747fe013c684f59e9fc520da27b5af27fbc8dc4401a400dab27df41",
+        "size": 293,
+        "uri": "skill://travel-events-book/evals/files/compare-offers-delivered-total/offers.csv"
+      },
+      {
+        "digest": "sha256:b74971fe16e309ec0ea6e375c9f9da91c6341bcebb7bfd3735ecd6ce71ceb266",
+        "size": 179,
+        "uri": "skill://travel-events-book/evals/files/refreshed-terms-worse/checkout-note.md"
+      },
+      {
+        "digest": "sha256:db5c8ac25f13984e0d179812584f0cb7dbb071973f0d2af2d29574169fb9567d",
+        "size": 206,
+        "uri": "skill://travel-events-book/evals/files/resell-with-price-cap/tickets.md"
+      },
+      {
+        "digest": "sha256:16fb6601ff4427a3f2b6545f44cf19d75023d89f7245987ce56811820f099129",
+        "size": 1633,
+        "uri": "skill://travel-events-book/references/delivered-total-comparison.md"
+      },
+      {
+        "digest": "sha256:0c0cd8db9d018d0dea4fa694bd9348859bf8bfa761ca4fcbed8ed3860cbc78f5",
+        "size": 905,
+        "uri": "skill://travel-events-book/references/provenance.md"
+      },
+      {
+        "digest": "sha256:1cd830b360e6e9824a3ca33ad950d2d3a3b49498a42aa8ffaae5b2f588374ee7",
+        "size": 1753,
+        "uri": "skill://travel-events-book/references/purchase-and-resale-gates.md"
+      },
+      {
+        "digest": "sha256:cce8eb0be76e50f83defcc40f4245f8bd58a045b6e71f3ba8709f699d5685479",
+        "size": 1474,
+        "uri": "skill://travel-events-book/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:6e09d5dce617ca6ed082d9a3ed7c1bbaff0b69af9f5ae0a5d1fc4de08e3e03c9",
+        "size": 5517,
+        "uri": "skill://travel-events-book/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Find the right event and seats, compare primary and resale ticket offers by delivered total for the whole party, and buy, transfer, or resell tickets within the event's rules. Use for event tickets, seat selection, presales, official exchanges, resale listings, and ticket transfers.",
+      "name": "travel-events-book"
+    },
+    "uri": "skill://travel-events-book/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "travel-events-book",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/travel-events-book/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "completion"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "travel-events-book",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

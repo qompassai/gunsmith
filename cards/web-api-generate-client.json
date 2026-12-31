@@ -1,0 +1,178 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "06da0f7111f1e41d2242723c5f1c833e556c2da805ba90e5b44e0261b4707d27"
+    },
+    "files": [
+      {
+        "digest": "sha256:464d8ee5a882d0809869a59362752574042e340d7f48ecaa9c6758c5fb532911",
+        "size": 3599,
+        "uri": "skill://web-api-generate-client/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:05b4c6033716d2f2c5e427a9ecc7ccb78d6d041bc303473cb6cd48197e8c4112",
+        "size": 1066,
+        "uri": "skill://web-api-generate-client/LICENSE"
+      },
+      {
+        "digest": "sha256:06da0f7111f1e41d2242723c5f1c833e556c2da805ba90e5b44e0261b4707d27",
+        "size": 9211,
+        "uri": "skill://web-api-generate-client/SKILL.md"
+      },
+      {
+        "digest": "sha256:3d53b1178c5dc86a7d8acb02aedd16dd1e1197b5204eb657db9d5a11dad25c17",
+        "size": 9689,
+        "uri": "skill://web-api-generate-client/evals/evals.json"
+      },
+      {
+        "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+        "size": 916,
+        "uri": "skill://web-api-generate-client/flake.lock"
+      },
+      {
+        "digest": "sha256:f21000e7724061219d5cb39173458482b042ced816b50f73d1e3516476504072",
+        "size": 987,
+        "uri": "skill://web-api-generate-client/flake.nix"
+      },
+      {
+        "digest": "sha256:ffa91ce135c54c2afb16dde4ec26e2fd49b49b91a28fb18920a24089db4bf8a4",
+        "size": 3411,
+        "uri": "skill://web-api-generate-client/references/capture-discipline.md"
+      },
+      {
+        "digest": "sha256:93e645d29106589994a7d3032a1ed68e38c28460325c32307beecd93d69d1954",
+        "size": 2529,
+        "uri": "skill://web-api-generate-client/references/failure-taxonomy.md"
+      },
+      {
+        "digest": "sha256:9745e9ce17b7cab8511134cfc8aa3bc5f91ad9bf5f4c767e7e2d7e03b608823e",
+        "size": 1974,
+        "uri": "skill://web-api-generate-client/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:2c8a4a86b8d54313d4a574a93c717fcacad1969801e56d652c734fd7e6de847b",
+        "size": 4864,
+        "uri": "skill://web-api-generate-client/references/upstream-provenance.md"
+      },
+      {
+        "digest": "sha256:4d1fbf77da3d6e4f67ffe0d186c2b4d18875c7973b2976b995af91e910baef96",
+        "size": 10707,
+        "uri": "skill://web-api-generate-client/references/upstream-source-review.md"
+      },
+      {
+        "digest": "sha256:87933454499954ecb83a1012bcdcdd6781c55ad47789e1ec6a73a5e63511a282",
+        "size": 6320,
+        "uri": "skill://web-api-generate-client/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Turn a website's private HTTP API into a typed, runnable client from a captured HAR — capture under a named authorization, inventory and exposure-check the capture with fathom's web stand-in tools, generate the client with estate tooling, verify it before it runs. Use when the user wants to call a site programmatically and it has no public API, or the public one lacks what the browser can do. Skip it when an official API or SDK already covers the task. The upstream reverse-api-engineer CLI is not adopted; this skill is the estate route to the same capability.",
+      "license": "MIT",
+      "name": "web-api-generate-client"
+    },
+    "uri": "skill://web-api-generate-client/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 5,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "web-api-generate-client",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/web-api-generate-client/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "inspect_web_capture"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "web_standin_record"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "web_standin_start"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "web_standin_stop"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "web_standin_verify"
+    }
+  ],
+  "skill": "web-api-generate-client",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

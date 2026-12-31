@@ -1,0 +1,142 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "72f3777a24380d2d8d0bb2ec8bc6e2123f982db85e713d4d568b532720c52c73"
+    },
+    "files": [
+      {
+        "digest": "sha256:f45083e1190a24e5bf4cb7128c64f31e3e1afe47d170c383d270dd038d9fb17d",
+        "size": 3593,
+        "uri": "skill://travel-flights-track/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:72f3777a24380d2d8d0bb2ec8bc6e2123f982db85e713d4d568b532720c52c73",
+        "size": 18982,
+        "uri": "skill://travel-flights-track/SKILL.md"
+      },
+      {
+        "digest": "sha256:8ade74e716dc0d0886514149ff2f3a83262b1563e7743365b64a06eb3f33e337",
+        "size": 13137,
+        "uri": "skill://travel-flights-track/evals/evals.json"
+      },
+      {
+        "digest": "sha256:a06e7c4316634ca9ea5f98be0a6953932eafd915537cd245b0dd3db893a5b30c",
+        "size": 262,
+        "uri": "skill://travel-flights-track/evals/files/compensation-late-arrival/journey.md"
+      },
+      {
+        "digest": "sha256:1b5893eb80d56d360c093d2398300aa24b5fbc0d78ba181db02da0c95ef77cb1",
+        "size": 221,
+        "uri": "skill://travel-flights-track/evals/files/start-monitoring-owner/booking-summary.md"
+      },
+      {
+        "digest": "sha256:a1456731d3e26ffdd89e0576f147539e6d2d041730f587ad002b67176beeba23",
+        "size": 163,
+        "uri": "skill://travel-flights-track/evals/files/start-monitoring-owner/trip-state.json"
+      },
+      {
+        "digest": "sha256:ff8745556075203550711fafbd5553e0789c9db832a7f3abd09e03aa3573daff",
+        "size": 3152,
+        "uri": "skill://travel-flights-track/references/monitoring-and-compensation.md"
+      },
+      {
+        "digest": "sha256:55cacd05aa20328e37b0851a8461647095ba0066c1cc4ce1f9f94b8d8418049d",
+        "size": 959,
+        "uri": "skill://travel-flights-track/references/provenance.md"
+      },
+      {
+        "digest": "sha256:0b66fad6ffc2c9238635be8cd25f3196fe69792a111629aec06abd18f322d9bf",
+        "size": 1683,
+        "uri": "skill://travel-flights-track/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:95d61fa4a3ea071169359a66dba9189db80e867dc36eaaaeb8e1ce214a97f340",
+        "size": 2143,
+        "uri": "skill://travel-flights-track/references/trip-state-and-gate-rules.md"
+      },
+      {
+        "digest": "sha256:d065dcd5546ac0c19f61674b75b3e5f0524ad01906c33ee21dfa740569d42c7f",
+        "size": 6124,
+        "uri": "skill://travel-flights-track/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Check a flight's live status and monitor a booked trip for schedule, gate, cancellation, and fare changes worth acting on. Use for flight status, delay and connection risk, gate changes, pre-flight notices, online check-in, disruption compensation checks, and stopping a trip watch.",
+      "name": "travel-flights-track"
+    },
+    "uri": "skill://travel-flights-track/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "travel-flights-track",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/travel-flights-track/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "travel-flights-track",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

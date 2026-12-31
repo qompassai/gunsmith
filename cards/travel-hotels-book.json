@@ -1,0 +1,140 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "2138cf3cbad1e94d9299129d3cdaade3d499aa66c169c173d8c49233c25ac114"
+    },
+    "files": [
+      {
+        "digest": "sha256:c07a1721888683f35d94188aed6a7f27f6b4400ccb45b177cb4e269d0ca295c1",
+        "size": 4322,
+        "uri": "skill://travel-hotels-book/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:2138cf3cbad1e94d9299129d3cdaade3d499aa66c169c173d8c49233c25ac114",
+        "size": 11588,
+        "uri": "skill://travel-hotels-book/SKILL.md"
+      },
+      {
+        "digest": "sha256:e4a90f16e886d852b036af8b908a34ae6206299e4ef0129351b44483108186fe",
+        "size": 14992,
+        "uri": "skill://travel-hotels-book/evals/evals.json"
+      },
+      {
+        "digest": "sha256:72f9d058e4c9bb6271171bb58e568001dca2e0725e59e5e40bda668491a2c277",
+        "size": 300,
+        "uri": "skill://travel-hotels-book/evals/files/book-chosen-refundable-rate/shortlist.md"
+      },
+      {
+        "digest": "sha256:e3a18e1dd92bcda47eb3c6ef315fdd590fa848471be02cc5a070cffcc02298b1",
+        "size": 236,
+        "uri": "skill://travel-hotels-book/evals/files/change-existing-booking/confirmation.md"
+      },
+      {
+        "digest": "sha256:4e42ab5c6b7d56f7a9e626ed0fbabedd487a086f51285dd3db06aa7b1f84d2e3",
+        "size": 314,
+        "uri": "skill://travel-hotels-book/evals/files/compare-denver-stays/trip-brief.md"
+      },
+      {
+        "digest": "sha256:63e929789e7ab320333edc4334196bfab6e76780eab3303f2328c44da21883d0",
+        "size": 253,
+        "uri": "skill://travel-hotels-book/evals/files/rental-long-stay/stay-notes.md"
+      },
+      {
+        "digest": "sha256:abc098b7feead785e89cc6a5efde7f506db8e9261e001de2917cf0cc445684c9",
+        "size": 2288,
+        "uri": "skill://travel-hotels-book/references/booking-change-cancel-rules.md"
+      },
+      {
+        "digest": "sha256:b53d28224f1ceaaa2d81fc8986596ccffd0d58244fcc11abcfd3fd7fa3fdd3eb",
+        "size": 2550,
+        "uri": "skill://travel-hotels-book/references/full-stay-comparison.md"
+      },
+      {
+        "digest": "sha256:68a51b5948859a3545430a0f1c98fbef5ef2b965118a12b32767e6e56937bef4",
+        "size": 966,
+        "uri": "skill://travel-hotels-book/references/provenance.md"
+      },
+      {
+        "digest": "sha256:f6bcf7a4dea1aed6512d32eb6e02e6ba816ca885547d5cbd2c2ae6bdd9fa0019",
+        "size": 1541,
+        "uri": "skill://travel-hotels-book/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:6913cd071cfa5bd13617db6bb48554f3e3aaf6088011ebb60a7f79f96dff0e92",
+        "size": 6766,
+        "uri": "skill://travel-hotels-book/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Compare places to stay across hotel sites, booking platforms, and rentals by full-stay price, location, room, and terms, then book the chosen rate. Covers an area or a named property, member and points rates, packages, rentals, regional booking sites, and looking up, changing, or cancelling an existing booking. Use for hotel, lodging, stay, and rental booking.",
+      "name": "travel-hotels-book"
+    },
+    "uri": "skill://travel-hotels-book/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "travel-hotels-book",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/travel-hotels-book/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "travel-hotels-book",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

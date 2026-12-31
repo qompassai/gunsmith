@@ -1,0 +1,117 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "bc4c706724d3dece79ad04de862aae7a0cfc275ca723ed51c3e5bbf374799f64"
+    },
+    "files": [
+      {
+        "digest": "sha256:bc4c706724d3dece79ad04de862aae7a0cfc275ca723ed51c3e5bbf374799f64",
+        "size": 6167,
+        "uri": "skill://game-re-census-gumroad-containers/SKILL.md"
+      },
+      {
+        "digest": "sha256:8339ee9da8126e104e7544a757ec6fdb4b896db28fcd05b2ed0973184220a5fc",
+        "size": 12172,
+        "uri": "skill://game-re-census-gumroad-containers/evals/evals.json"
+      },
+      {
+        "digest": "sha256:fd73153218e4c1956633b48f627778dc5686bf4d010dbf9f6e5f1cf8017b5f8a",
+        "size": 218,
+        "uri": "skill://game-re-census-gumroad-containers/evals/files/census-blend-rig/NOTICE.md"
+      },
+      {
+        "digest": "sha256:cfb66d1ef6e7caf27ba8db365aeb63892be261c56f4c1100611661226a3460e1",
+        "size": 209,
+        "uri": "skill://game-re-census-gumroad-containers/evals/files/census-blend-rig/sample.blend"
+      },
+      {
+        "digest": "sha256:cc4b10a1c1520f24c65ac4a6d19a0db8f0e008fed63cdab28e8621a74c404ff8",
+        "size": 252,
+        "uri": "skill://game-re-census-gumroad-containers/evals/files/census-fbx-and-unitypackage/NOTICE.md"
+      },
+      {
+        "digest": "sha256:383e87c0d4d67ab72f2fd81dabc77489ae664fca3d88e0d3f7f83e6f5aa59002",
+        "size": 159,
+        "uri": "skill://game-re-census-gumroad-containers/evals/files/census-truncated-file/NOTICE.md"
+      },
+      {
+        "digest": "sha256:22de1b8635e1bb36c328f8d44d384febe14e24b0c3de1eb13486a84394d699ab",
+        "size": 102,
+        "uri": "skill://game-re-census-gumroad-containers/evals/files/census-truncated-file/truncated.blend"
+      },
+      {
+        "digest": "sha256:320284a76d9cf0678509d25cbbd8b85c4a649a9aed787f0e0975ee5c7dd76c4a",
+        "size": 130,
+        "uri": "skill://game-re-census-gumroad-containers/evals/files/census-unitypackage/NOTICE.md"
+      },
+      {
+        "digest": "sha256:77c71b7dbf7219d22e5d76936873dac8a9e0ed421dc15ab91636fd29c895f147",
+        "size": 1338,
+        "uri": "skill://game-re-census-gumroad-containers/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Pure-Rust structural censuses for the three container formats the extraction programme meets in third-party/asset-pack material: .blend (incl. gzip-compressed), binary FBX (all field-width generations), and .unitypackage. Use when triaging a .blend, .fbx, or .unitypackage before deciding which extraction rung opens it — counts and structure only, no Blender, no FBX SDK, no Unity, payloads never parsed.",
+      "name": "game-re-census-gumroad-containers"
+    },
+    "uri": "skill://game-re-census-gumroad-containers/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-census-gumroad-containers",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-census-gumroad-containers/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    }
+  ],
+  "skill": "game-re-census-gumroad-containers",
+  "unresolved_candidates": [
+    "dna_block_missing",
+    "entry_count_over_bound",
+    "not_a_binary_fbx",
+    "not_a_blend_file"
+  ],
+  "verdict": "well-formed"
+}

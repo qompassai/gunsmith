@@ -1,0 +1,201 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "4288d6babf82f678f66d1de34ce6b93a5ac958bd2f55bf993f147ec5601d5c6c"
+    },
+    "files": [
+      {
+        "digest": "sha256:4288d6babf82f678f66d1de34ce6b93a5ac958bd2f55bf993f147ec5601d5c6c",
+        "size": 14633,
+        "uri": "skill://game-re-intake/SKILL.md"
+      },
+      {
+        "digest": "sha256:179a9769e75a7258cc342eaaadaadfc55879d4d982c1d6f2e41aa551aec6ed4e",
+        "size": 15375,
+        "uri": "skill://game-re-intake/evals/evals.json"
+      },
+      {
+        "digest": "sha256:ef9a5e7c54cb82b5db1c3603742f034c088aaed7a0445f0170589ee6ad6581f1",
+        "size": 135,
+        "uri": "skill://game-re-intake/evals/files/dedupe-rehome-pair/NOTICE.md"
+      },
+      {
+        "digest": "sha256:fd6b65aba97276c24705a2666c1a70c3e140f11ac0dc0f533e8f4ea646be00d5",
+        "size": 222,
+        "uri": "skill://game-re-intake/evals/files/dedupe-rehome-pair/pair-summary.txt"
+      },
+      {
+        "digest": "sha256:d382f7951a8f54d74f780fb4de7727f1bf150fc56842e2067e34361390026817",
+        "size": 159,
+        "uri": "skill://game-re-intake/evals/files/intake-downloads-sweep/NOTICE.md"
+      },
+      {
+        "digest": "sha256:c76229ade5279916bb69529eb21e8147586ae58c55aadb083015b36f72bdd660",
+        "size": 246,
+        "uri": "skill://game-re-intake/evals/files/intake-downloads-sweep/downloads-listing.txt"
+      },
+      {
+        "digest": "sha256:cda369624888f0d499e0a80c3768e2fb06a999251481ce19453a142786adf11a",
+        "size": 91,
+        "uri": "skill://game-re-intake/evals/files/intake-unknown-bulk-dir/NOTICE.md"
+      },
+      {
+        "digest": "sha256:3d24530a7e534a564aa7743134f0529f45b0fa07192641a2120aebd251a9bf54",
+        "size": 250,
+        "uri": "skill://game-re-intake/evals/files/intake-unknown-bulk-dir/filename-census.txt"
+      },
+      {
+        "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+        "size": 916,
+        "uri": "skill://game-re-intake/flake.lock"
+      },
+      {
+        "digest": "sha256:088f621c8f9e9ba31cc5aefc8c24193dfabf4e67ccd86345725218f67e6f1fa4",
+        "size": 949,
+        "uri": "skill://game-re-intake/flake.nix"
+      },
+      {
+        "digest": "sha256:39e2faefcf9d55b362d99c891d1d500118d38fc0869a776327511ca8c36fbb55",
+        "size": 1480,
+        "uri": "skill://game-re-intake/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Intake studied games into the NTRanch RE tree on primo: hash-before-extract into one per-game directory per title, a manifest line per job, Downloads and bulk-directory sweeps classified fail-closed, hash-dedupe verdicts on re-homed pairs, a two-layer engine census, version pairs flagged for mechanics diffing, and a mechanical pick for the follow-on extraction pilot. Reference material only: knowledge transfers, assets never ship. Use when new game archives or loose builds land in Downloads or an unknown bulk directory, when re-homing a title already in the tree, when censusing the RE tree by engine, or when reporting an intake pass. Trigger keywords: game intake, RE tree intake, downloads sweep, archive extraction pipeline, hash dedupe, engine census.",
+      "name": "game-re-intake"
+    },
+    "uri": "skill://game-re-intake/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-intake",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-intake/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "declaration"
+    },
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "intake_declare"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "intake_preflight"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "intake_screen"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "intake_verify_declaration"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "game-re-intake",
+  "unresolved_candidates": [
+    "a_archives",
+    "a_bytes",
+    "a_files",
+    "a_only_paths",
+    "a_prefix_stripped",
+    "allow_tools",
+    "archive_bytes",
+    "b_archives",
+    "b_bytes",
+    "b_files",
+    "b_only_paths",
+    "b_prefix_stripped",
+    "common_paths",
+    "dll_in_managed",
+    "exe_names",
+    "extract_rc",
+    "extracted_bytes",
+    "extracted_files",
+    "game_dir",
+    "managed_dirs",
+    "renpy_dir",
+    "screen_run",
+    "screen_verdict",
+    "target_roots",
+    "unity_backend",
+    "unity_mono_complete_roots",
+    "unity_version",
+    "www_dir"
+  ],
+  "verdict": "well-formed"
+}

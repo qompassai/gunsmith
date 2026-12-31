@@ -1,0 +1,97 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "f7e17f5621d32491862d8d85ca3b00c8a0e4c651e016d1aa113cd4f105fa35ce"
+    },
+    "files": [
+      {
+        "digest": "sha256:f7e17f5621d32491862d8d85ca3b00c8a0e4c651e016d1aa113cd4f105fa35ce",
+        "size": 4971,
+        "uri": "skill://game-re-extract-rpgmaker-mz/SKILL.md"
+      },
+      {
+        "digest": "sha256:f8a9b50f4aa5cc856000675fc74a85d42dd440563d826f50b9bd082d4754f0c5",
+        "size": 7372,
+        "uri": "skill://game-re-extract-rpgmaker-mz/evals/evals.json"
+      }
+    ],
+    "frontmatter": {
+      "description": "Extract an RPG Maker MZ (NW.js) holding in full: plain-JSON data layer, event-command census, reconciled dialogue extraction, and RPGMV fake-header asset decryption — the MZ route that fathom's MV-data rung refuses (it serves only the MV compressed-data layout). Use when a holding shows Game.exe + nw.dll, data/System.json with hasEncryptedImages/hasEncryptedAudio, .png_/.ogg_ assets, and js/rmmz_*.js core scripts. Instrument: mz_extract.py (stdlib Python, census / dialogue / decrypt modes) authored in the Sakurako lane (hatch ~/workspace/pixel-art-re-20261220/sakurakos-cuckolding-tale/tools/).",
+      "name": "game-re-extract-rpgmaker-mz"
+    },
+    "uri": "skill://game-re-extract-rpgmaker-mz/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-extract-rpgmaker-mz",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-extract-rpgmaker-mz/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "extract_rpgmaker_mv_data"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "extract_rpgmaker_mz_data"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "game-re-extract-rpgmaker-mz",
+  "unresolved_candidates": [
+    "unsupported_target"
+  ],
+  "verdict": "well-formed"
+}

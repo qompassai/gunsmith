@@ -1,0 +1,95 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "e3db2ba4ac3d37833f49f5bd8ff6d6fd80cf20d470f4165ddedacb68de510fa6"
+    },
+    "files": [
+      {
+        "digest": "sha256:e3db2ba4ac3d37833f49f5bd8ff6d6fd80cf20d470f4165ddedacb68de510fa6",
+        "size": 5710,
+        "uri": "skill://game-re-extract-rpgmaker-mv/SKILL.md"
+      },
+      {
+        "digest": "sha256:39791e7b3f820d786b3c641137a65f24ee5ac9fd1ec2c23c7446b31e013c03a7",
+        "size": 7223,
+        "uri": "skill://game-re-extract-rpgmaker-mv/evals/evals.json"
+      }
+    ],
+    "frontmatter": {
+      "description": "Extract an RPG Maker MV (NW.js) holding in full: census of the www/ layout, database table census, reconciled {KEY}-indirection dialogue walk, retained RPGMV fake-header decryption of .rpgmvp/.rpgmvo with restored-signature validation (the route that closes fathom's census_audio_tree 0-file gap on encrypted MV audio), and structural analysis of opaque Stamp.json-class blobs. Use when a holding shows Game.exe + nw.dll, www/js/rpg_core.js with an MV version, www/data/ System.json with hasEncryptedImages/hasEncryptedAudio and an encryptionKey, and .rpgmvp/.rpgmvo assets. Instrument: mv_extract.py (stdlib Python, census / dialogue / decrypt / stamp modes) authored in the Cowgirl Maid Milk Cafe full-RE lane (hatch ~/workspace/pixel-art-re-20261220/cowgirl-maid-milk-cafe/tools/).",
+      "name": "game-re-extract-rpgmaker-mv"
+    },
+    "uri": "skill://game-re-extract-rpgmaker-mv/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-extract-rpgmaker-mv",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-extract-rpgmaker-mv/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "census_audio_tree"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "game-re-extract-rpgmaker-mv",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

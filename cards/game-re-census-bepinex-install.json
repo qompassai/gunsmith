@@ -1,0 +1,117 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "9c3c2b884db1a1c3ad3483e5198640bb73af000b8685e367d58f1a08148e5008"
+    },
+    "files": [
+      {
+        "digest": "sha256:117f04f9e7d4770fadbb1445730ef519a4a1e0444632ecaf5f34901efa7336dd",
+        "size": 878,
+        "uri": "skill://game-re-census-bepinex-install/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:9c3c2b884db1a1c3ad3483e5198640bb73af000b8685e367d58f1a08148e5008",
+        "size": 12556,
+        "uri": "skill://game-re-census-bepinex-install/SKILL.md"
+      },
+      {
+        "digest": "sha256:0ae60ce1732feec37c1140904d7aa3383e2b834f347e0376d53c98be91f8c184",
+        "size": 13848,
+        "uri": "skill://game-re-census-bepinex-install/evals/evals.json"
+      },
+      {
+        "digest": "sha256:e07031e4322f73a333ea961d6f9cafb063cc0c963b7991319391d5ff4997dab7",
+        "size": 4213,
+        "uri": "skill://game-re-census-bepinex-install/references/estate-census-dump.md"
+      },
+      {
+        "digest": "sha256:be6f2ced5455e8b2cf6f75b2d74b418aae2a8d0153c9a011ccd01ae228e64c61",
+        "size": 3862,
+        "uri": "skill://game-re-census-bepinex-install/references/static-census-route.md"
+      },
+      {
+        "digest": "sha256:81596ef0a095f55a39c71c9b1565ca1728ad82e65480b534aab00ab3672160c0",
+        "size": 2267,
+        "uri": "skill://game-re-census-bepinex-install/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:3eeb61847cb4712a885b125f5510129f6075c1749fd69ddc46b66ec0117d95ff",
+        "size": 2032,
+        "uri": "skill://game-re-census-bepinex-install/references/version-compatibility.md"
+      },
+      {
+        "digest": "sha256:d6ccdefb88ecc04cec9f59d6dfb6fd4799565811e9b737cc9c13c95926cf9111",
+        "size": 4783,
+        "uri": "skill://game-re-census-bepinex-install/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Census a surviving BepInEx install or package on its own — the static route (sha256 inventory, monodis --assembly versions, Doorstop artefacts, config/cache/plugins/logs census, ilspycmd decompile of core and plugins), the version-compatibility law for pairing a BepInEx/Doorstop build with a Unity version, and the EstateCensusDump method for a live census of an install in the isolated trial seat (read-only by construction, proven by a planted control before its output is believed). Use when a title or package carries BepInEx, when a BepInEx version pairing must be chosen or diagnosed, or when a live runtime census of a modded install is commissioned. Trigger keywords: bepinex, doorstop, winhttp.dll, doorstop_config.ini, chainloader, preloader, monodis, ilspycmd, EstateCensusDump, census dump, bepinex version crash, 5.4.23. Not the fathom mod-layer census of a game tree (that is the extract/pipeline skills' surface) and not chainloader planning (chainloader-core, a separate tool).",
+      "name": "game-re-census-bepinex-install"
+    },
+    "uri": "skill://game-re-census-bepinex-install/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-census-bepinex-install",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-census-bepinex-install/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "completion"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "game-re-census-bepinex-install",
+  "unresolved_candidates": [
+    "coreclr_path",
+    "corlib_dir",
+    "target_assembly"
+  ],
+  "verdict": "well-formed"
+}

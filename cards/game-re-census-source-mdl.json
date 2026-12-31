@@ -1,0 +1,135 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "567d98003b5f26e12ca730a6b0f28774397dd6261e9affc0cfeca42a8a1cfb29"
+    },
+    "files": [
+      {
+        "digest": "sha256:567d98003b5f26e12ca730a6b0f28774397dd6261e9affc0cfeca42a8a1cfb29",
+        "size": 13232,
+        "uri": "skill://game-re-census-source-mdl/SKILL.md"
+      },
+      {
+        "digest": "sha256:4df009b88bcac054f1f5fd3e5216d721a9ae0dbab51c7f03aae97d002c10e762",
+        "size": 14629,
+        "uri": "skill://game-re-census-source-mdl/evals/evals.json"
+      },
+      {
+        "digest": "sha256:656b8a6aa7e1f737dacf0da4870a5215abe7e2fa5eced740cede0c7d4219cbf1",
+        "size": 152,
+        "uri": "skill://game-re-census-source-mdl/evals/files/census-mdl-version/NOTICE.md"
+      },
+      {
+        "digest": "sha256:516ffff5caafd97c330b283f64474c5c09d4a23d1b2be17993b4c59278bfd840",
+        "size": 217,
+        "uri": "skill://game-re-census-source-mdl/evals/files/census-vpk-fixture/NOTICE.md"
+      },
+      {
+        "digest": "sha256:b5808c47488e761725c943fe7d0bc5f311da55eaa88f0fefb2fb5b2ee333f856",
+        "size": 268,
+        "uri": "skill://game-re-census-source-mdl/evals/files/census-vpk-fixture/fixture-manifest.txt"
+      },
+      {
+        "digest": "sha256:f549c38bff8570f51ce85ff7e929b36aa52223b9e603a8247e4ab0e53bef9b8a",
+        "size": 194,
+        "uri": "skill://game-re-census-source-mdl/evals/files/extract-vpk-crc/NOTICE.md"
+      },
+      {
+        "digest": "sha256:4206cf66069dd76da5615f48e3433e86fbc71a2d48a4b4a8871a5697573d0ef4",
+        "size": 5741,
+        "uri": "skill://game-re-census-source-mdl/references/materials-repair.md"
+      },
+      {
+        "digest": "sha256:721e3cd74853d5fe3054790b8e7427c270d704c2d89ba26aa7db832b7fcf6321",
+        "size": 1488,
+        "uri": "skill://game-re-census-source-mdl/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Run the estate's Source-engine rung (Crowbar programme Phase 1, Lane A — the split route): census and extract Source VPK archives and census Source MDL model headers through fathom's clean-room tools (inspect_vpk_archive, extract_vpk_archive, inspect_mdl_model) under a per-rung default-deny config, and decompile MDLs through the pinned Crowbar X wrap (Lane B's in-server `decompile_mdl_model`; the 2026-11-30 execution-risk flag was discharged by Decision-walk item 17 the same day — see the State correction at the head of the body) whose outputs are cross-examined by the fathom census and deposited as the clean-room build's validation reference set. The rung is the validation path for the clean-room fathom Source build, not the product. Trigger keywords: source mdl, vpk census, vpk extract, mdl census, crowbar, crowbar x, source engine rung, mdl decompile, sfm model census.",
+      "name": "game-re-census-source-mdl"
+    },
+    "uri": "skill://game-re-census-source-mdl/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-census-source-mdl",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-census-source-mdl/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    },
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "oracle"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "game-re-census-source-mdl",
+  "unresolved_candidates": [
+    "decompile_mdl_model",
+    "extract_mdl_model",
+    "extract_vpk_archive",
+    "inspect_mdl_model",
+    "inspect_vpk_archive",
+    "resolve_table",
+    "source_engine"
+  ],
+  "verdict": "well-formed"
+}

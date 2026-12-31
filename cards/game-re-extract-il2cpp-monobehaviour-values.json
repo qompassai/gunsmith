@@ -1,0 +1,77 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "5fd8f91659e3da57db8eb16c3b8d53dad746a5d70a050cfadb28743a57af4744"
+    },
+    "files": [
+      {
+        "digest": "sha256:5fd8f91659e3da57db8eb16c3b8d53dad746a5d70a050cfadb28743a57af4744",
+        "size": 3827,
+        "uri": "skill://game-re-extract-il2cpp-monobehaviour-values/SKILL.md"
+      },
+      {
+        "digest": "sha256:2a820bed6c8110abede8b0e073b42600e46f1183fd9079e19bf90c487df51971",
+        "size": 7426,
+        "uri": "skill://game-re-extract-il2cpp-monobehaviour-values/evals/evals.json"
+      }
+    ],
+    "frontmatter": {
+      "description": "Extract serialized MonoBehaviour field values from a Unity IL2CPP build, where the standard expand rung refuses because an IL2CPP build ships no Managed metadata to take layouts from. Route: take field order and types from the IL2CPP metadata slice (or Cpp2IL / Il2CppDumper DummyDll + script.json generated from that slice), map managed types to the Unity serialized layout (primitives little-endian, strings length-prefixed and 4-aligned, vectors as float runs, enums as Int32, arrays length-prefixed, nested serializable classes inline), and walk each instance's raw payload, emitting JSONL with every unmapped field explicitly marked __unmapped__ -- never dropped. Use when a census counts MonoBehaviour instances but every tuning value is an UNMEASURED placeholder. Proven instrument: yusha-prototype lane 2026-12-20, walker self-test PASS on a synthetic nested payload.",
+      "name": "game-re-extract-il2cpp-monobehaviour-values"
+    },
+    "uri": "skill://game-re-extract-il2cpp-monobehaviour-values/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-extract-il2cpp-monobehaviour-values",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-extract-il2cpp-monobehaviour-values/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "declaration"
+    }
+  ],
+  "skill": "game-re-extract-il2cpp-monobehaviour-values",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

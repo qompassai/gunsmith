@@ -1,0 +1,93 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "21315be87cd71d0fe1f260c063c96396dcec025176bcca6bf7b0e827b947f21f"
+    },
+    "files": [
+      {
+        "digest": "sha256:09de0a1b37bcb3538fc9e03f11e4f64f2019db7719b4a9a758b1bfacf77dc2ac",
+        "size": 5990,
+        "uri": "skill://game-re-census-cubism-moc3-legacy/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:21315be87cd71d0fe1f260c063c96396dcec025176bcca6bf7b0e827b947f21f",
+        "size": 5482,
+        "uri": "skill://game-re-census-cubism-moc3-legacy/SKILL.md"
+      },
+      {
+        "digest": "sha256:d4435504c3e0f0c31f5e80f39dac20d3755363146a3feb4aba23d8d22d7f14ef",
+        "size": 11076,
+        "uri": "skill://game-re-census-cubism-moc3-legacy/evals/evals.json"
+      },
+      {
+        "digest": "sha256:335d2d3b627af0bd935b9fa19a8d9f7d5b475b4d804ddf4105ea52cc92a89fec",
+        "size": 1677,
+        "uri": "skill://game-re-census-cubism-moc3-legacy/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Census Live2D Cubism .moc3 binaries of versions 2, 3 and 4 — the legacy moc3 versions fathom's census_cubism_model refused before the 2026-12-20 fill (\"moc3 version 3 is not implemented (supported: 5)\"). The core offset-table layout (count info at entry 0, canvas at entry 1, part IDs at entry 3, drawable IDs at entry 33, parameter IDs at entry 50, parameter ranges at entries 51-53) is shared with version 5 and is verified empirically, never assumed: derive it per corpus against the models' own .cdi3.json records before trusting a count. Use when a holding ships .moc3 files whose version byte is 2, 3 or 4, or when census_cubism_model refuses a model on its version.",
+      "name": "game-re-census-cubism-moc3-legacy"
+    },
+    "uri": "skill://game-re-census-cubism-moc3-legacy/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-census-cubism-moc3-legacy",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-census-cubism-moc3-legacy/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "census_cubism_model"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    }
+  ],
+  "skill": "game-re-census-cubism-moc3-legacy",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

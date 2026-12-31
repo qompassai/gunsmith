@@ -1,0 +1,118 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "d7a7243fc09ff646bb727ae3e253280ed529fb53d4fe3bc4ca1ad3e1772b1f4d"
+    },
+    "files": [
+      {
+        "digest": "sha256:d7a7243fc09ff646bb727ae3e253280ed529fb53d4fe3bc4ca1ad3e1772b1f4d",
+        "size": 6326,
+        "uri": "skill://game-re-label-evidence/SKILL.md"
+      },
+      {
+        "digest": "sha256:a74246b28a2aab1965e5b3ed71a850ad37a2a73f22c324ea9d3d8be51600824e",
+        "size": 17156,
+        "uri": "skill://game-re-label-evidence/evals/evals.json"
+      },
+      {
+        "digest": "sha256:cd1db27d5612b7f9975d046af52e6c0b46432d309fbe5ad8483ce8dd0e62d314",
+        "size": 86,
+        "uri": "skill://game-re-label-evidence/evals/files/decoder-population/NOTICE.md"
+      },
+      {
+        "digest": "sha256:6206ec8a424ea1672294c81957bf394d26e16ab61dac6bd22524a48c27296abe",
+        "size": 192,
+        "uri": "skill://game-re-label-evidence/evals/files/decoder-population/claim.md"
+      },
+      {
+        "digest": "sha256:bca12ed04ee2d051e92f3374f9dc0630c373817c5f7a55997e2cd644ff59a04d",
+        "size": 182,
+        "uri": "skill://game-re-label-evidence/evals/files/label-census-claims/NOTICE.md"
+      },
+      {
+        "digest": "sha256:df9cd5d5d78e60961a719b376f6e14eeeee4c7d853041e06004bbce99c974fba",
+        "size": 321,
+        "uri": "skill://game-re-label-evidence/evals/files/label-census-claims/claims.md"
+      },
+      {
+        "digest": "sha256:ebe78ab70014762503b19ac60c4516f849a1315116c34081762105ce944974c5",
+        "size": 98,
+        "uri": "skill://game-re-label-evidence/evals/files/runtime-from-static/NOTICE.md"
+      },
+      {
+        "digest": "sha256:5ef4de0ce3021bd173c65e939f7a70e9920fbc92169374a027a7b645e1459a98",
+        "size": 209,
+        "uri": "skill://game-re-label-evidence/evals/files/runtime-from-static/claim.md"
+      },
+      {
+        "digest": "sha256:ecf7fc454cf9e7451e0359f652dbff4924dd9d59dfb56316a7be0345bee060c9",
+        "size": 2371,
+        "uri": "skill://game-re-label-evidence/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Label every reverse-engineering claim with how it is known — observed, measured, inferred, or unknown — and the evidence behind it, so RE findings entering estate records, bloch, and clean-room contracts never carry more certainty than they earned. Use whenever a lane states what a studied program does, writes a census or extraction finding, drafts a behaviour contract, or reviews another lane's RE claims. Trigger keywords: evidence label, observed, measured, inferred, unknown, how do we know, claim provenance, static reading, ground truth.",
+      "name": "game-re-label-evidence"
+    },
+    "uri": "skill://game-re-label-evidence/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-label-evidence",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-label-evidence/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "game-re-label-evidence",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

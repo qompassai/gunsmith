@@ -1,0 +1,136 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "018d22288101e7094ecc3f937494b82426b021a989df9b3c840a6a8c7fac1f55"
+    },
+    "files": [
+      {
+        "digest": "sha256:018d22288101e7094ecc3f937494b82426b021a989df9b3c840a6a8c7fac1f55",
+        "size": 12781,
+        "uri": "skill://game-re-modder-recon/SKILL.md"
+      },
+      {
+        "digest": "sha256:220bb74558982a844b2ed3138fbda44b6926a5222e5b38121ded72f093fff877",
+        "size": 15508,
+        "uri": "skill://game-re-modder-recon/evals/evals.json"
+      },
+      {
+        "digest": "sha256:06c162d391a02a0fce1d145a97760367607882a0fa7a9970a613e39c9772f324",
+        "size": 131,
+        "uri": "skill://game-re-modder-recon/evals/files/file-field-note-from-journal/NOTICE.md"
+      },
+      {
+        "digest": "sha256:1dd02307532a4a2a2a927bbc6c17dd85eed2ce28aed0515b7a7d496c15f9c32c",
+        "size": 298,
+        "uri": "skill://game-re-modder-recon/evals/files/file-field-note-from-journal/journal.txt"
+      },
+      {
+        "digest": "sha256:030a99903d3dde18d90926bf51b7821b208b3e80fa22c85bcfd8c32a563307a9",
+        "size": 133,
+        "uri": "skill://game-re-modder-recon/evals/files/fingerprint-conflicting-signals/NOTICE.md"
+      },
+      {
+        "digest": "sha256:1a46a138851d35742ec2600f052a4f56cc10785bba4e1f5e2156e22bd3674d93",
+        "size": 233,
+        "uri": "skill://game-re-modder-recon/evals/files/fingerprint-conflicting-signals/signals.txt"
+      },
+      {
+        "digest": "sha256:c94d495f8a6931b986b6deaf57a7385975a3ad9f58b828ff14c786d0bd46cbc9",
+        "size": 134,
+        "uri": "skill://game-re-modder-recon/evals/files/recon-unfamiliar-title/NOTICE.md"
+      },
+      {
+        "digest": "sha256:c95cc1414f9556af4d413aa8ca165a64b2c13e7d6e0000e1015057cbed489080",
+        "size": 210,
+        "uri": "skill://game-re-modder-recon/evals/files/recon-unfamiliar-title/install-tree.txt"
+      },
+      {
+        "digest": "sha256:8feff90fb6be4f051e39fa9a57da06881a5775775659e229af539d2d2bf50d54",
+        "size": 2584,
+        "uri": "skill://game-re-modder-recon/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Reconnaissance before extraction: a short, written recon loop that fingerprints an unfamiliar game (install layout, engine and version, managed or native code, protection, loaders and community route, saves and config locations, host compatibility) and ends in a written plan naming the chosen route; a library of per-engine playbooks the recon points into; and an agent-written field-note knowledge base — templated notes with versioned frontmatter, gotchas in symptom-cause-fix form, an index, and a check — that mirrors bloch discipline so the next lane starts from recorded versions and dead ends instead of rediscovering them. Use at the start of work on an unfamiliar title, before choosing an extraction route. Trigger keywords: game recon, modding plan, engine fingerprint, field notes, per-engine playbook, has anyone studied this game.",
+      "name": "game-re-modder-recon"
+    },
+    "uri": "skill://game-re-modder-recon/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-modder-recon",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-modder-recon/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "oracle"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "game-re-modder-recon",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

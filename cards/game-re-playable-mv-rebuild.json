@@ -1,0 +1,81 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "bc720d56b081f97bb9efc240cd7b7f7deee8f7bbebe984f0b2b91190a1b72ece"
+    },
+    "files": [
+      {
+        "digest": "sha256:bc720d56b081f97bb9efc240cd7b7f7deee8f7bbebe984f0b2b91190a1b72ece",
+        "size": 7588,
+        "uri": "skill://game-re-playable-mv-rebuild/SKILL.md"
+      },
+      {
+        "digest": "sha256:ae423b623268f78c0777a33077e3f0f5e783026db7220eadbfb5591e67f77e2f",
+        "size": 9958,
+        "uri": "skill://game-re-playable-mv-rebuild/evals/evals.json"
+      },
+      {
+        "digest": "sha256:f2127a9a82d207a71f0425db3d8964bd90967f9b8daeba1a05a4db0ff670d0b7",
+        "size": 1968,
+        "uri": "skill://game-re-playable-mv-rebuild/references/mv-command-map.md"
+      },
+      {
+        "digest": "sha256:5158b10c31225842b95c31c95f573cdc7842a6834efec7ab283adcd4b86d0a74",
+        "size": 1008,
+        "uri": "skill://game-re-playable-mv-rebuild/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Rebuild an RPG Maker MV title as a playable clean-room native build from its extracted event corpus: convert the MV data layer (System, MapInfos, all MapNNN, CommonEvents) into a content pack, interpret the full event-command set (text 101/401, scrolling text 105/405, choices 102/402/403/404, conditionals 111/411/412, loops 112/113/413, switches/variables/self-switches 121/122/123, transfer 201, pictures 231/235, common events 117) in an estate-authored std-only Rust player, cross-build Linux/Windows/Android, and pass the native-Linux play gate (real launch path, pty-driven session, story dialogue and a transfer in the transcript). Use after game-re-extract-rpgmaker-mv (or a fathom MV extraction of record) has closed the extraction classes for an MV title and a mechanism-only build is not enough. Instrument of record: the exploited-innocence lane's converter + interpreter (primo seat ~/.local/share/pax/pixelart-exploited-innocence-20261220/{convert.py,build/}).",
+      "name": "game-re-playable-mv-rebuild"
+    },
+    "uri": "skill://game-re-playable-mv-rebuild/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-playable-mv-rebuild",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-playable-mv-rebuild/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    }
+  ],
+  "skill": "game-re-playable-mv-rebuild",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

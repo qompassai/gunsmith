@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "5f12ee15f1049623e10e175c2750dc2e3c077565b335005cb59c3debcbdda243"
+  },
+  "files": [
+    {
+      "digest": "sha256:5f12ee15f1049623e10e175c2750dc2e3c077565b335005cb59c3debcbdda243",
+      "size": 28337,
+      "uri": "skill://game-3d-rigify-blender/SKILL.md"
+    },
+    {
+      "digest": "sha256:d56455f5764f3d7b0439dc159d2bd804d342210746348d8bbf0b23d662dc6664",
+      "size": 18022,
+      "uri": "skill://game-3d-rigify-blender/evals/evals.json"
+    },
+    {
+      "digest": "sha256:3566bbcbd21b8b3b1407134871c46cc9e9535edc8c35100778abfba59a02520c",
+      "size": 130,
+      "uri": "skill://game-3d-rigify-blender/evals/files/rigify-special-case-metarig/NOTICE.md"
+    },
+    {
+      "digest": "sha256:82b6b2a5abe56320586534b2a7ef43fdd499ba5cc899dc17035b6c5742e40393",
+      "size": 266,
+      "uri": "skill://game-3d-rigify-blender/evals/files/rigify-special-case-metarig/character-notes.md"
+    },
+    {
+      "digest": "sha256:8de0b1aef21238f7c0dcdd1b7401fd1090b6aedfd320a6305d03e2489ff147de",
+      "size": 157,
+      "uri": "skill://game-3d-rigify-blender/evals/files/verify-parametric-fleet-rig/NOTICE.md"
+    },
+    {
+      "digest": "sha256:fa51ca2f078b7c9ca37e41a766f13a613042fae92d6f1ed95d85ab71fb23f9fc",
+      "size": 254,
+      "uri": "skill://game-3d-rigify-blender/evals/files/verify-parametric-fleet-rig/rig-notes.md"
+    },
+    {
+      "digest": "sha256:bed56cb971f391edae52f4b8ada9c19c0672829d76e5b8ff6e1e6c36ea4ff8e2",
+      "size": 13467,
+      "uri": "skill://game-3d-rigify-blender/references/rigify-legacy-workflow.md"
+    },
+    {
+      "digest": "sha256:6dcce7b7337c223a6f4952c95d47b94d36c0f8b5bad19ba38284d5c241c6924c",
+      "size": 1304,
+      "uri": "skill://game-3d-rigify-blender/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Rig Blender characters in the Owner's Tiger Style. The production route is parametric: the D-654 builder (build_character.py) authors skeleton and weights by construction from a foundry spec, verified by the A10.1 rotation-from-rest battery and the A10.2 export census. Rigify is a named legacy/special-case route in this skill \u2014 meta-rig placement, the bone-roll gate, weight painting, IK/FK conventions \u2014 for characters the parametric route does not cover. Use when building or verifying a parametric fleet rig, running the A10 gates, diagnosing a weight-transfer failure, or rigging a special case with Rigify in Blender. Distilled in part from Noggi's beginner Rigify tutorial (YouTube KgAdfoa32IA), with the Blender manual as primary source where the two differ.",
+    "name": "game-3d-rigify-blender"
+  },
+  "uri": "skill://game-3d-rigify-blender/SKILL.md"
+}

@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6d8d330145b2d544dc27cc3dffc33febcf07e2857528c06cbc123e0ab5878142"
+  },
+  "files": [
+    {
+      "digest": "sha256:233e9fffeedadc120f22d0e59de9fbb41308685f1e758119e2581e12f4f73e47",
+      "size": 3595,
+      "uri": "skill://game-ai-design-agents/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+      "size": 11395,
+      "uri": "skill://game-ai-design-agents/LICENSE"
+    },
+    {
+      "digest": "sha256:6d8d330145b2d544dc27cc3dffc33febcf07e2857528c06cbc123e0ab5878142",
+      "size": 9017,
+      "uri": "skill://game-ai-design-agents/SKILL.md"
+    },
+    {
+      "digest": "sha256:7ade92ae702dd582e1457bf0dcdefe15e52595ed51e1c97ec6ef0513ede6c3fc",
+      "size": 8388,
+      "uri": "skill://game-ai-design-agents/evals/evals.json"
+    },
+    {
+      "digest": "sha256:3277a524da78f4bd22aca449310161b1ab8d595aaa4b6a4e092b08b88a7394ee",
+      "size": 2973,
+      "uri": "skill://game-ai-design-agents/references/pathfinding-and-layers.md"
+    },
+    {
+      "digest": "sha256:3acd94f66d806db7c4915cb39abbfc8d1742d31bf238af86c1907786259087bf",
+      "size": 1401,
+      "uri": "skill://game-ai-design-agents/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:fcb08df1efdcd92ecf6050b76a43f8fb9233dc3f994d34808d6941a80d0b2600",
+      "size": 1814,
+      "uri": "skill://game-ai-design-agents/references/upstream-provenance.md"
+    },
+    {
+      "digest": "sha256:56c322f657fc1c662900cbfa1d6382c28dab7cd703792d2a96e21cd10b15fc9a",
+      "size": 4987,
+      "uri": "skill://game-ai-design-agents/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Design and build simulated enemy/NPC agents for estate titles \u2014 pick FSM, hierarchical FSM, behaviour tree, utility scoring or GOAP by fit; one perception pass writing blackboard facts; A* or flow fields on the coarsest graph that works; priority-truncated steering \u2014 all re-implemented in Rust on the estate seeded fixed-step core. Use when choosing a decision model, building or debugging agent perception, steering or pathfinding, or diagnosing agents that get stuck, oscillate, or see through walls. Simulated agents only \u2014 timeline actor direction under the frozen-spec discipline (D-1397) is a different system.",
+    "license": "Apache-2.0",
+    "name": "game-ai-design-agents"
+  },
+  "uri": "skill://game-ai-design-agents/SKILL.md"
+}

@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "94536061c7caf3273664cfc5ef9f7d887ee648fda8618557aea3bec1e7308ffa"
+  },
+  "files": [
+    {
+      "digest": "sha256:1f4be11f4c6f09f84f3e755f5c58ce2bb78ea44dd1a94f4f19459050e40a0d52",
+      "size": 1947,
+      "uri": "skill://game-3d-fit-character-anatomy/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:94536061c7caf3273664cfc5ef9f7d887ee648fda8618557aea3bec1e7308ffa",
+      "size": 13130,
+      "uri": "skill://game-3d-fit-character-anatomy/SKILL.md"
+    },
+    {
+      "digest": "sha256:4d861362eecdaa797841e76a3b0345d60a45954fb6e9e8fab30272a5289e5de3",
+      "size": 10042,
+      "uri": "skill://game-3d-fit-character-anatomy/evals/evals.json"
+    },
+    {
+      "digest": "sha256:2b6a82e9ceaf5ff5487bcfb1ddb0a81d9f6ea9072bc553233b701c5c11c8eddb",
+      "size": 1758,
+      "uri": "skill://game-3d-fit-character-anatomy/references/ground-truth.md"
+    },
+    {
+      "digest": "sha256:486fb4c5fbb9f014dcfcbd00907c75fa742e83ba85c469a07f676f7b956e2f74",
+      "size": 1319,
+      "uri": "skill://game-3d-fit-character-anatomy/references/provenance.md"
+    },
+    {
+      "digest": "sha256:a3d10e8c9a94671793e35f48209af6d6e886b0c3e7f16146f9cd797a94875aee",
+      "size": 4007,
+      "uri": "skill://game-3d-fit-character-anatomy/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Fit and verify a 3D character's anatomy against references (photos, drawings, scans, or a design spec) on the estate's Rust stack: establish the deliverable class and evidence set, lock identity in the lumen foundry spec, measure the built model with fathom's mesh censuses in BOTH directions, separate pose from identity, probe one spec parameter at a time from a restored checkpoint, and close with a named verdict (Pass / Rework / Unverified) per anatomy class. Use when a character build must match a reference, when a fit's quality is in question, when proportions, face panel, hands, feet, or contours are being corrected, or when a closure census needs the character classes reconciled. Trigger keywords: fit character anatomy, character likeness, foundry spec fit, two-direction fit, reverse gaps, section measurement, probe a proportion, face panel fit, A10 gates, character census.",
+    "name": "game-3d-fit-character-anatomy"
+  },
+  "uri": "skill://game-3d-fit-character-anatomy/SKILL.md"
+}

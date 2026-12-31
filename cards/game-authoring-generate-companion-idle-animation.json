@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "3ebfc9af35c55b325344fa440549c8e96f5ac23f5d54132d0c58dc831401c550"
+  },
+  "files": [
+    {
+      "digest": "sha256:3ebfc9af35c55b325344fa440549c8e96f5ac23f5d54132d0c58dc831401c550",
+      "size": 15252,
+      "uri": "skill://game-authoring-generate-companion-idle-animation/SKILL.md"
+    },
+    {
+      "digest": "sha256:058f6cabce6009c5847336fe433f7d05129321abcf07299a1fac3f9a6855ecd6",
+      "size": 18160,
+      "uri": "skill://game-authoring-generate-companion-idle-animation/evals/evals.json"
+    },
+    {
+      "digest": "sha256:dfcadb398003bb6599008141a189089ecf3bc5d4370ca9a1b18ae1139e961d0e",
+      "size": 130,
+      "uri": "skill://game-authoring-generate-companion-idle-animation/evals/files/generate-linka-idle/NOTICE.md"
+    },
+    {
+      "digest": "sha256:251e1c3609ae56cae2a986a24aa25722f1f2125417ae805f30ba55e3d5f2f334",
+      "size": 377,
+      "uri": "skill://game-authoring-generate-companion-idle-animation/evals/files/generate-linka-idle/character-brief.md"
+    },
+    {
+      "digest": "sha256:7500134bd79a21471d9d20b077a4031ea9c6b8c36019f61498e9c22290fb59d9",
+      "size": 128,
+      "uri": "skill://game-authoring-generate-companion-idle-animation/evals/files/linka-story-arc/NOTICE.md"
+    },
+    {
+      "digest": "sha256:0bce052483f26b6b8713ed6374a799feb1ca967c5a16ec4a304fbad6aec9fb5b",
+      "size": 407,
+      "uri": "skill://game-authoring-generate-companion-idle-animation/evals/files/linka-story-arc/arc-notes.md"
+    },
+    {
+      "digest": "sha256:ae5eb4a2b27961253a7534bfac6a6f6601b449b7a1ddae3096b9eef7d42c716c",
+      "size": 107,
+      "uri": "skill://game-authoring-generate-companion-idle-animation/evals/files/split-generated-strip/NOTICE.md"
+    },
+    {
+      "digest": "sha256:51f6c1a686d7e14f2459a73cf4dc1e35828f24cb300f713f14e01adc01c89cfb",
+      "size": 370,
+      "uri": "skill://game-authoring-generate-companion-idle-animation/evals/files/split-generated-strip/strip-notes.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://game-authoring-generate-companion-idle-animation/flake.lock"
+    },
+    {
+      "digest": "sha256:152f75396df083aa821b355d899e2da8561b2dc0128028b0ae18eeb4d1e121aa",
+      "size": 1110,
+      "uri": "skill://game-authoring-generate-companion-idle-animation/flake.nix"
+    },
+    {
+      "digest": "sha256:2fdd3f0621e48b8d68bd1630212a85e38cee3d11619b42352400170258860e1c",
+      "size": 2229,
+      "uri": "skill://game-authoring-generate-companion-idle-animation/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d8d02fe36b2924735b92ba52aaad23bd05cc4454dc71cc87bc8c0544d654afcc",
+      "size": 844,
+      "uri": "skill://game-authoring-generate-companion-idle-animation/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Generate and gate 12-frame idle animation strips for game companions: discipline-specific story arcs (fiber meter, tone test, Wi-Fi signal story, RJ45 crimp), the two-halves generation method, prop-persistence wording, strip splitting, GIF assembly, and README deployment. A strip passes only if posture AND expression visibly change (the S\u00e9raphine standard). Trigger when the Owner wants companion idle animations, new idle strips, or new GIFs for the README. For the full character-art pipeline (governance, portraits, face sets, expression portraits), see the character-art-production skill.",
+    "name": "game-authoring-generate-companion-idle-animation"
+  },
+  "uri": "skill://game-authoring-generate-companion-idle-animation/SKILL.md"
+}

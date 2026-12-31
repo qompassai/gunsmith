@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "2152c0bb6c7c0e6cff4d38fba5d16df3e6ecf5315281b170b9645c07768b5484"
+  },
+  "files": [
+    {
+      "digest": "sha256:2152c0bb6c7c0e6cff4d38fba5d16df3e6ecf5315281b170b9645c07768b5484",
+      "size": 7901,
+      "uri": "skill://game-3d-sculpt-first/SKILL.md"
+    },
+    {
+      "digest": "sha256:fdcadc336c48eb7a129fcf8663d699871f705708bb153da5e69dc742bf8f635d",
+      "size": 20325,
+      "uri": "skill://game-3d-sculpt-first/evals/evals.json"
+    },
+    {
+      "digest": "sha256:9358b1bc7bb3b0ddb38c546f3e3e89426edafdceb744ea5a7c0199d5fc008aef",
+      "size": 157,
+      "uri": "skill://game-3d-sculpt-first/evals/files/diagnose-grey-albedo-bake/NOTICE.md"
+    },
+    {
+      "digest": "sha256:5345833613db1730ed62bbb7a3ef0ba458699ff2ce4d5f27667d47868e6f9990",
+      "size": 295,
+      "uri": "skill://game-3d-sculpt-first/evals/files/diagnose-grey-albedo-bake/bake-notes.md"
+    },
+    {
+      "digest": "sha256:fbbee09f46c7b0300ea7d9d96c34996c8413b1c9535f0b990fd80ddcb9f99921",
+      "size": 152,
+      "uri": "skill://game-3d-sculpt-first/evals/files/sculpt-hero-end-to-end/NOTICE.md"
+    },
+    {
+      "digest": "sha256:2a42e8b495f28c4eff371cf1249ff08670452a32a9b745fdf15df0fadb2d13a8",
+      "size": 288,
+      "uri": "skill://game-3d-sculpt-first/evals/files/sculpt-hero-end-to-end/hero-brief.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://game-3d-sculpt-first/flake.lock"
+    },
+    {
+      "digest": "sha256:8cc7da70e97e10c587710118eaafbd26d24491248d5fb9301e5e21b748867781",
+      "size": 971,
+      "uri": "skill://game-3d-sculpt-first/flake.nix"
+    },
+    {
+      "digest": "sha256:327db0c92ff3eb0224e2393bdb3face606fe13f13eb15da2fca3df869d1d628e",
+      "size": 1930,
+      "uri": "skill://game-3d-sculpt-first/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d10ce6b21cea91a9accad8160b860e34902e6baad5ba6b965eb4ad2955f6d3d2",
+      "size": 783,
+      "uri": "skill://game-3d-sculpt-first/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Sculpt-first hero character pipeline in Blender (the estate's local route for the industry ZBrush-class workflow): blockout -> high-res sculpt (primary/secondary/tertiary) -> manual retopology with authored loop clusters -> authored UV seams -> high-to-low bake (normal/AO/albedo) -> texture -> rig/skin -> estate gates. Use when a hero character needs sculpted form the parametric factory cannot author, when distilling a sculpt's lessons into factory spec (generative-first), or when diagnosing sculpt/bake/retopo failures. Proven end-to-end on Wrenna (industry-methods programme Lane 3, 2026-12-04); every rule below names the build moment and gate that proved it.",
+    "name": "game-3d-sculpt-first"
+  },
+  "uri": "skill://game-3d-sculpt-first/SKILL.md"
+}

@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "8d27eb343c5c451eac5a5d9bce7d3fc32b67e921d839a3fa99392a65ce2995ea"
+  },
+  "files": [
+    {
+      "digest": "sha256:8d27eb343c5c451eac5a5d9bce7d3fc32b67e921d839a3fa99392a65ce2995ea",
+      "size": 10379,
+      "uri": "skill://game-authoring-run-opentoonz-host/SKILL.md"
+    },
+    {
+      "digest": "sha256:10a2ac0d26fd25a0e22b110677423667199e43afd193cd4bd07540174ea71d58",
+      "size": 13847,
+      "uri": "skill://game-authoring-run-opentoonz-host/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-run-opentoonz-host/evals/files/diagnose-offscreen-segfault/NOTICE.md"
+    },
+    {
+      "digest": "sha256:d756c2ac07751c8fa320512f70f7ddfa047b5385785eead22cc872a492b7d30c",
+      "size": 159,
+      "uri": "skill://game-authoring-run-opentoonz-host/evals/files/diagnose-offscreen-segfault/render-provenance.json"
+    },
+    {
+      "digest": "sha256:4fb8577767f8a7d77a0724eaeb87a1b589cfe62d60d5a103ee20dfe6e7bf211b",
+      "size": 204,
+      "uri": "skill://game-authoring-run-opentoonz-host/evals/files/render-scene-display-route/NOTICE.md"
+    },
+    {
+      "digest": "sha256:eaee00968f845ea74a64cb5527560a45a7df5241119e50603e45c8e710fbf3a1",
+      "size": 331,
+      "uri": "skill://game-authoring-run-opentoonz-host/evals/files/render-scene-display-route/scene-manifest.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://game-authoring-run-opentoonz-host/flake.lock"
+    },
+    {
+      "digest": "sha256:f6ecaf130a010181fa726ac8e07ae6690c16af2a78bc137110ab96a33be0ef37",
+      "size": 962,
+      "uri": "skill://game-authoring-run-opentoonz-host/flake.nix"
+    },
+    {
+      "digest": "sha256:01dcd4238c4f7f3dd868a5e73da9d7cca4a0792be668ed4a6727acddb09bef72",
+      "size": 1105,
+      "uri": "skill://game-authoring-run-opentoonz-host/references/SOURCES.md"
+    },
+    {
+      "digest": "sha256:65307a36deb22b500cd79cc826f3847fb43350f02d89aa205adb1a3437abaf8d",
+      "size": 1941,
+      "uri": "skill://game-authoring-run-opentoonz-host/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run OpenToonz as a hosted engine for the estate: the host driver of record renders on the DISPLAY route by default (driver-managed private Xvfb, QT_QPA_PLATFORM=xcb, flock-serialised), with the legacy offscreen route only behind an explicit flag. Use when rendering a .tnz scene through the hosted route, when a hosted OpenToonz render comes back empty or segfaults, when landing a driver change, or when scoping an OpenToonz adaptation item. Trigger keywords: OpenToonz host, toonz_driver, tcomposer hosted render, offscreen segfault, Xvfb xcb render route, opentoonz adaptation.",
+    "name": "game-authoring-run-opentoonz-host"
+  },
+  "uri": "skill://game-authoring-run-opentoonz-host/SKILL.md"
+}

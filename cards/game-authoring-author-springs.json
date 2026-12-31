@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a650c463cc818fd6d8a156751180d39efaded4ff69963e67ed080950a6cb668f"
+  },
+  "files": [
+    {
+      "digest": "sha256:a650c463cc818fd6d8a156751180d39efaded4ff69963e67ed080950a6cb668f",
+      "size": 7542,
+      "uri": "skill://game-authoring-author-springs/SKILL.md"
+    },
+    {
+      "digest": "sha256:96e06e62adb4ffe29fbadc96ced7ba3d068270d93e5292e116b65afc18253098",
+      "size": 14465,
+      "uri": "skill://game-authoring-author-springs/evals/evals.json"
+    },
+    {
+      "digest": "sha256:71bd63651e055a5f758bc74c1f233b1842b6cdd7a7024243de4fa9960ee3bb0f",
+      "size": 104,
+      "uri": "skill://game-authoring-author-springs/evals/files/author-hair-chain/NOTICE.md"
+    },
+    {
+      "digest": "sha256:87bb634749fefcb4fe1f04a220ba115a7346699cb54693ec3dea4f3b2cd88cfe",
+      "size": 320,
+      "uri": "skill://game-authoring-author-springs/evals/files/author-hair-chain/chain-request.md"
+    },
+    {
+      "digest": "sha256:c846254160610cc4034126b8aea2fa88f7aacbbbc9eaa969a25bfab709513de1",
+      "size": 118,
+      "uri": "skill://game-authoring-author-springs/evals/files/gate5b-probe/NOTICE.md"
+    },
+    {
+      "digest": "sha256:58a05d3bf2f7f05edb065d99aa1ecf0a6fa1247d7a1428bf7e0eda83d30be9a3",
+      "size": 352,
+      "uri": "skill://game-authoring-author-springs/evals/files/gate5b-probe/probe-request.md"
+    },
+    {
+      "digest": "sha256:8f8b24b605212e2a340ad4f49b41be78aa167f7170a120523cc96d4bf34c83fa",
+      "size": 119,
+      "uri": "skill://game-authoring-author-springs/evals/files/out-of-band-stiffness/NOTICE.md"
+    },
+    {
+      "digest": "sha256:6c8fb6c7e49de1eaa0cbd9d635f78a728ce02771ee3049eeb32387e32dc92be6",
+      "size": 197,
+      "uri": "skill://game-authoring-author-springs/evals/files/out-of-band-stiffness/payload-notes.md"
+    },
+    {
+      "digest": "sha256:40e427652a7d1cf449d1f1ee62f2761cb5facb64c2a90eb5a77dd0c71cde7673",
+      "size": 2913,
+      "uri": "skill://game-authoring-author-springs/references/probe-and-calibration.md"
+    },
+    {
+      "digest": "sha256:967631e8ef1059a76710f7b50896be0ac0da3bbc80c9797d9fd464fa3f54e849",
+      "size": 1831,
+      "uri": "skill://game-authoring-author-springs/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Author and evaluate aux chains (hair / skirt / breast) with the estate's deterministic springs runtime: the torogao-springs crate (branch pax/animation-g6-springs-20261211) evaluates ai.qompass.torogao.softbody v1 payloads as per-segment angular spring-dampers at fixed-step integer frames, proven deterministic by a SHA-256 state_hash twin-run; authoring is data \u2014 AuxChainSpec lists the parametric builder surface and a hand editor both consume. Use when adding secondary motion to a rig, deriving or probing a spring payload (gate-5b band discipline), or reviewing a springs claim. Trigger keywords: springs, torogao-springs, aux chain, AuxChainSpec, softbody payload, gate 5b, spring probe, TG-SPR, hair chain, skirt chain.",
+    "name": "game-authoring-author-springs"
+  },
+  "uri": "skill://game-authoring-author-springs/SKILL.md"
+}

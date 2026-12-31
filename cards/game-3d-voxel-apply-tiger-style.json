@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6dfaa864dd8dc0398f880f995ddceea24b11ff90e328ec775498456d4dd44260"
+  },
+  "files": [
+    {
+      "digest": "sha256:6dfaa864dd8dc0398f880f995ddceea24b11ff90e328ec775498456d4dd44260",
+      "size": 8248,
+      "uri": "skill://game-3d-voxel-apply-tiger-style/SKILL.md"
+    },
+    {
+      "digest": "sha256:c3a9307ce99181f5dc430f5066256a057aa221b36159ac5641268892a5b23b24",
+      "size": 13787,
+      "uri": "skill://game-3d-voxel-apply-tiger-style/evals/evals.json"
+    },
+    {
+      "digest": "sha256:2d23162edf695a40fa5853fd30e9f3fdba03a5bca48e0b2584a0cbaaebc7801a",
+      "size": 135,
+      "uri": "skill://game-3d-voxel-apply-tiger-style/evals/files/admit-voxel-asset/NOTICE.md"
+    },
+    {
+      "digest": "sha256:d816e9cfd40eddf7ef5334eb4c71ccd822ed1788f1713e5d5f3db76b4433c168",
+      "size": 249,
+      "uri": "skill://game-3d-voxel-apply-tiger-style/evals/files/admit-voxel-asset/asset-notes.md"
+    },
+    {
+      "digest": "sha256:9b3817dd813256f8bb95b08ef70f6fc60c968e1ba3156d7f08a2ed8a40991cb1",
+      "size": 123,
+      "uri": "skill://game-3d-voxel-apply-tiger-style/evals/files/mesh-chunk-deterministically/NOTICE.md"
+    },
+    {
+      "digest": "sha256:7df9556211a387ad17b691fd01adf8620b22814dda4b26e297feaf73770ac31e",
+      "size": 231,
+      "uri": "skill://game-3d-voxel-apply-tiger-style/evals/files/mesh-chunk-deterministically/chunk-spec.md"
+    },
+    {
+      "digest": "sha256:4a5845470b188e7ff3e594cfc4f12084a3c7a1d5334b15a39d3338f970fc30ea",
+      "size": 107,
+      "uri": "skill://game-3d-voxel-apply-tiger-style/evals/files/missing-pivot-contract/NOTICE.md"
+    },
+    {
+      "digest": "sha256:6551e1cbbfa245257e0c2a85cdc703904bbedb31d39a3971679d4c6f410b07e8",
+      "size": 212,
+      "uri": "skill://game-3d-voxel-apply-tiger-style/evals/files/missing-pivot-contract/asset-notes.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://game-3d-voxel-apply-tiger-style/flake.lock"
+    },
+    {
+      "digest": "sha256:8020bffdb20630b4e812d0f46dbb6537f4edc43699d10083151bea1b33e5e45d",
+      "size": 998,
+      "uri": "skill://game-3d-voxel-apply-tiger-style/flake.nix"
+    },
+    {
+      "digest": "sha256:fa63a75ae29affe91f3eb42a094b31d6a46bf8dd2aca8658ef9b296c05212540",
+      "size": 31004,
+      "uri": "skill://game-3d-voxel-apply-tiger-style/references/TIGER_STYLE_VOXEL.md"
+    },
+    {
+      "digest": "sha256:25bb184b092c6f1825a51f4cfd6acc1314b451eabfce0e4bd7b9dc6cb28a2bd6",
+      "size": 1666,
+      "uri": "skill://game-3d-voxel-apply-tiger-style/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:7a096e4ce6a030a9a865d2317bc066b7ca471002a1d53af53d3213a97a3b39a4",
+      "size": 1050,
+      "uri": "skill://game-3d-voxel-apply-tiger-style/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write or review voxel data and tooling in the Owner's Tiger Style: safety-first voxel standard with explicit asset contracts, palette discipline, deterministic meshing, and bounded chunk work. Use when writing, regenerating, refactoring, or reviewing voxel work \u2014 especially MagicaVoxel .vox interchange, Goxel authoring, chunk storage and meshing (naive, face-culled, greedy), SVO/octree structures, and Bevy voxel pipelines for games and lumen. Toolchain pairing: Goxel 0.15.1 (verified installed on primo) as the open authoring tool, MagicaVoxel as the format's reference editor (freeware, Windows/macOS; not installed on primo), meshing and runtime code in Rust per dev-rust-tiger-style-apply-tiger-style; no voxel LSP, formatter, or DAP is catalogued in diver. See references/TIGER_STYLE_VOXEL.md for the full guide.",
+    "name": "game-3d-voxel-apply-tiger-style"
+  },
+  "uri": "skill://game-3d-voxel-apply-tiger-style/SKILL.md"
+}

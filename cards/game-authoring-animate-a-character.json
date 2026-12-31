@@ -1,0 +1,121 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6846cbdf7e3c80f2bf74f902d557e374c487f95f403ab0cb59029c0be923dd1d"
+  },
+  "files": [
+    {
+      "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "uri": "skill://game-authoring-animate-a-character/.write-lock"
+    },
+    {
+      "digest": "sha256:6846cbdf7e3c80f2bf74f902d557e374c487f95f403ab0cb59029c0be923dd1d",
+      "size": 29722,
+      "uri": "skill://game-authoring-animate-a-character/SKILL.md"
+    },
+    {
+      "digest": "sha256:e5b187be62830a15a952ddfb3b31383f64968242c9cc0f1aab48b217731ca619",
+      "size": 21120,
+      "uri": "skill://game-authoring-animate-a-character/evals/evals.json"
+    },
+    {
+      "digest": "sha256:feae34857ba9f07363c971b26dfdf939b8b952aeaec30a5e162d996e03b26f4c",
+      "size": 126,
+      "uri": "skill://game-authoring-animate-a-character/evals/files/code-authored-idle-loop/NOTICE.md"
+    },
+    {
+      "digest": "sha256:731d576779b5f824c0824c21e0113958c8748b184392f2eb5b5595dd1cddd8bf",
+      "size": 296,
+      "uri": "skill://game-authoring-animate-a-character/evals/files/code-authored-idle-loop/character-brief.md"
+    },
+    {
+      "digest": "sha256:c2eae0133a6026c5d480414f2d7b5efacbcde94100165978afd00b814d9b75c4",
+      "size": 103,
+      "uri": "skill://game-authoring-animate-a-character/evals/files/intake-reference-frames/NOTICE.md"
+    },
+    {
+      "digest": "sha256:5934e62d5525c5a935ae46646e9c1a657b86d89f59b70a113391813b88881345",
+      "size": 277,
+      "uri": "skill://game-authoring-animate-a-character/evals/files/intake-reference-frames/intake-notes.md"
+    },
+    {
+      "digest": "sha256:a6dd7cdf081de104c04174ec407af11fdf074743a07b7278ac5c5a630f463b7b",
+      "size": 126,
+      "uri": "skill://game-authoring-animate-a-character/evals/files/model-workflow-bend-battery/NOTICE.md"
+    },
+    {
+      "digest": "sha256:ac229a9c95ab735d5bdb186386ac2495f833b658b287fb0eb4d82050debc4cd1",
+      "size": 301,
+      "uri": "skill://game-authoring-animate-a-character/evals/files/model-workflow-bend-battery/rig-brief.md"
+    },
+    {
+      "digest": "sha256:fb81cf3f3069d31c6ff3fe91c6dc990c5db30033462ff436322ed3bf02cb6a70",
+      "size": 4075,
+      "uri": "skill://game-authoring-animate-a-character/references/autorig.md"
+    },
+    {
+      "digest": "sha256:731423ecc25aaf6521b610f8b20f049db02933d25d12f83cc36c3cdd3961e7ab",
+      "size": 2443,
+      "uri": "skill://game-authoring-animate-a-character/references/combat-impact-gate.md"
+    },
+    {
+      "digest": "sha256:f747ff01f4ec57c6858f4a088740ffe15b34ff2871bf1f81d055158970588163",
+      "size": 13329,
+      "uri": "skill://game-authoring-animate-a-character/references/failure-modes.md"
+    },
+    {
+      "digest": "sha256:8ebcb42c52e1117951581b6a3700b80a3fcf158fbb97fe588f8c63d7a6086217",
+      "size": 2373,
+      "uri": "skill://game-authoring-animate-a-character/references/intake.md"
+    },
+    {
+      "digest": "sha256:2dec6c9557844ae6dfa3e63b2baa589c6a1999f4e7c8e3a15fc087e3448f456d",
+      "size": 34193,
+      "uri": "skill://game-authoring-animate-a-character/references/routes.md"
+    },
+    {
+      "digest": "sha256:856471faddf9ee00b1487364771797120161ae4bcf374e94aae7560f6ba7e178",
+      "size": 3887,
+      "uri": "skill://game-authoring-animate-a-character/references/sibling-skills.md"
+    },
+    {
+      "digest": "sha256:16c91d0483887c73b3ce6308dee02e8f56369c2f2b75da583d1ed65f542fc2fd",
+      "size": 3818,
+      "uri": "skill://game-authoring-animate-a-character/references/sub-routes.md"
+    },
+    {
+      "digest": "sha256:ab29934f03118aed7a9d0d5ff985b2635869e9e3de559071b5c33b14e1cc617e",
+      "size": 6100,
+      "uri": "skill://game-authoring-animate-a-character/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:51457ed31a78bfeea3c9ab9823b42e78ea5fd6e2ec996c13aced9040c83908da",
+      "size": 7706,
+      "uri": "skill://game-authoring-animate-a-character/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Take a character from \"animate this\" to a gated result: route selection \u2014 code-authored motion clips (torogao-motion-clip/2), the model workflow (canonical-base rig, Blender bench, A10.1 bend battery, A10.2 export census), the sprite/2D route, hybrids; the reference-frame intake pattern (provenance, never shipped pixels); per-route procedures and gates (identity lock Step 0, D-1397 determinism, Rule 10 expression proof, source- and reference-anchored form-realisation comparisons before any finished-class or keeper label, a missing governing portrait or admitted reference capping a candidate at construction-class, presenter viewing the final still at judging size, realised-playback proof, verdict-pack discipline); and the failure-mode catalogue. Trigger when the Owner asks to animate a character, build a clip, pose a rig, make an idle loop, add motion to any estate character in any medium, or present a character candidate (still or clip) for a keeper, admission, or finished-class verdict.",
+    "name": "game-authoring-animate-a-character"
+  },
+  "uri": "skill://game-authoring-animate-a-character/SKILL.md"
+}

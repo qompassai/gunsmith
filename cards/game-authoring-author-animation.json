@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "2dfecf618ad3c3185fb566dc40172a03f286ef0ad404512e30e69fd7d125b494"
+  },
+  "files": [
+    {
+      "digest": "sha256:2dfecf618ad3c3185fb566dc40172a03f286ef0ad404512e30e69fd7d125b494",
+      "size": 11312,
+      "uri": "skill://game-authoring-author-animation/SKILL.md"
+    },
+    {
+      "digest": "sha256:f64cf9de2350cc76d0c7b5ed263f9ef1ca14ad15f0f93eabda445cd83d2d7e70",
+      "size": 14273,
+      "uri": "skill://game-authoring-author-animation/evals/evals.json"
+    },
+    {
+      "digest": "sha256:6d9f9315aa4f6cb1752e0c3d74ca8c4ae12202a007da75a53f4cf066bc814537",
+      "size": 147,
+      "uri": "skill://game-authoring-author-animation/evals/files/census-extracted-title/NOTICE.md"
+    },
+    {
+      "digest": "sha256:5e03825ba29815ea67b26d2f0b899c76e410d53c824d3803fbc6e11bec7e6b32",
+      "size": 239,
+      "uri": "skill://game-authoring-author-animation/evals/files/census-extracted-title/census-notes.md"
+    },
+    {
+      "digest": "sha256:9d372260cb72c4e40984d3140539027de65ce67e7dd3011a66ac8f21b0772668",
+      "size": 134,
+      "uri": "skill://game-authoring-author-animation/evals/files/freeze-2d-rig-clip/NOTICE.md"
+    },
+    {
+      "digest": "sha256:19178f0ff8c18fb76eb194a9b804e32f7a67f4aa2fc473c88bdd88fc6a13cf20",
+      "size": 324,
+      "uri": "skill://game-authoring-author-animation/evals/files/freeze-2d-rig-clip/rig-notes.md"
+    },
+    {
+      "digest": "sha256:796aefa68904616d391950b5f194def8baddcd5cefa67dc58fc430005eb704f2",
+      "size": 116,
+      "uri": "skill://game-authoring-author-animation/evals/files/sprite-strip-check/NOTICE.md"
+    },
+    {
+      "digest": "sha256:816fc037d77c26d578c0104363280f0ba86a03b21af3191f8ae86889da3815ad",
+      "size": 215,
+      "uri": "skill://game-authoring-author-animation/evals/files/sprite-strip-check/strip-notes.md"
+    },
+    {
+      "digest": "sha256:0134be31578e410d0182d72ad6a46c262718abb44b893719316c29e12f98e996",
+      "size": 1243,
+      "uri": "skill://game-authoring-author-animation/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Author animation across the estate's media \u2014 2D rig, sprites/pixel, 3D skeletal, cel, GIF, and composite \u2014 under one discipline: shipped motion is a frozen deterministic spec (never a runtime generation), identity locks before motion, expression is whole-body, and no candidate is called finished until it has been compared against its source's actual motion. Per-medium routes name their format of record (torogao-motion-clip/2 for rig/skeletal clips, strip sheets for sprites, frame lists for cel/GIF) and their gates (sentinel pair, key-level diff, double-run determinism). Distilled from the estate's animation lanes including the 2026-12-17 Godot conversion census. Use when starting any animation work, converting animation out of an extracted title, or reviewing a motion candidate. Trigger keywords: animation authoring, motion clip, freeze, 2D rig, sprite strip, skeletal, cel animation, GIF loop, composite, storyboard, reads timing sheet, three-zoom review, contact sheet, keyed reseeding, boil.",
+    "name": "game-authoring-author-animation"
+  },
+  "uri": "skill://game-authoring-author-animation/SKILL.md"
+}

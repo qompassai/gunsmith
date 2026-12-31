@@ -1,0 +1,2436 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "5e3b84d2743e1c1fbe0cb70fe886376653bba6d8c9be6ac4587592853c4c4152"
+  },
+  "files": [
+    {
+      "digest": "sha256:753c2acf46d0b805210df25b68888d681128a068132c6df1d917d92653b8c8fe",
+      "size": 157,
+      "uri": "skill://fleet-skill-search-nominate/Cargo.lock"
+    },
+    {
+      "digest": "sha256:028c90667ca9dfcfdb9b39570736262521845b8a6486bb0d47162e261b1331bf",
+      "size": 312,
+      "uri": "skill://fleet-skill-search-nominate/Cargo.toml"
+    },
+    {
+      "digest": "sha256:5e3b84d2743e1c1fbe0cb70fe886376653bba6d8c9be6ac4587592853c4c4152",
+      "size": 10135,
+      "uri": "skill://fleet-skill-search-nominate/SKILL.md"
+    },
+    {
+      "digest": "sha256:456031432e0c8d222c8dd38aa13ab2b2e69727b49f509dec0dd5e2c751600599",
+      "size": 3377,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/_index.md"
+    },
+    {
+      "digest": "sha256:679dbeee7907e7ec7acd70717afc66dd8391b109c2d0424844aaf2d69cb9e819",
+      "size": 177988,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/catalog.json"
+    },
+    {
+      "digest": "sha256:d1b68ed0695958ca0b564d3e868aa36d661cb9f4ae1b435ec84141969f9dc0e6",
+      "size": 8723,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/character-animation-1.md"
+    },
+    {
+      "digest": "sha256:5bf281254d8ffe1b1013b7ecc983439454120f706f8d5540699e52e8e7b80adf",
+      "size": 6153,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/character-animation-2.md"
+    },
+    {
+      "digest": "sha256:08ba54da4256a0d88f5cf60a57cbf9979434910f42a0cc498e2018fb0e993a75",
+      "size": 513,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/code-craft.md"
+    },
+    {
+      "digest": "sha256:4a69e75cf53b6553a8dc31da810fbb38736d1b21ea09eb6b18163bf12783e767",
+      "size": 4894,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/extraction-corpus.md"
+    },
+    {
+      "digest": "sha256:f8bee4d6f0dacc422f36936b9f116e9079266f7b43a7c3a883624a14dd3db296",
+      "size": 2256,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/fleet-members.md"
+    },
+    {
+      "digest": "sha256:ce21834bd17b6be6214c567fef02aec1604f1e14d40ef8c06849aef4953a519c",
+      "size": 4661,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/game-building.md"
+    },
+    {
+      "digest": "sha256:ee3a7b4c52fe023711d26d6e85ba250c8a864197bcebf0fb2588d4c21faecbc4",
+      "size": 2590,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/ai-mcp_mcp-skill-over-mcp-async_drive-torogao.md"
+    },
+    {
+      "digest": "sha256:407fb34575a98286f5a0125a24e416c5e21cbb0f3dc9f6155e515db3ae3e65a0",
+      "size": 4583,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/ai-mcp_mcp-skill-over-mcp-async_enrol-boudoir-templates.md"
+    },
+    {
+      "digest": "sha256:e3e29ddbb2fefa16f341fec1f1b61fc076c8128e3a2691d647b3585b2845de7c",
+      "size": 7529,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/ai-mcp_mcp-skill-over-mcp-async_operate-ache.md"
+    },
+    {
+      "digest": "sha256:8dd56326ce589a9491cc3890bb528a6a3bba860d6b698bf2d1a79190b20f70af",
+      "size": 4920,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/ai-mcp_mcp-skill-over-mcp-async_operate-ardor.md"
+    },
+    {
+      "digest": "sha256:3bae393eedf7767870b39d067acb269905f2d3bfddb42e27cac54b4b9184e591",
+      "size": 7350,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/ai-mcp_mcp-skill-over-mcp-async_operate-mesmer.md"
+    },
+    {
+      "digest": "sha256:a27c5c6ac7fa621a72c557c00909189c5182c9b908721397328853202f38ff51",
+      "size": 4792,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/ai-mcp_mcp-skill-over-mcp-async_operate-netorare.md"
+    },
+    {
+      "digest": "sha256:00357009e004541e5397b85b5f0f55ad5462f8d80f9ce3069b13ff6a8b906fe2",
+      "size": 2041,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/daddy-style_discipline_apply.md"
+    },
+    {
+      "digest": "sha256:de681bbfde37862c43c24076db9be34a703c0d061347aa3ebc11062fc8d34b74",
+      "size": 3113,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/game_motion_extract-grammar-atlas.md"
+    },
+    {
+      "digest": "sha256:79fa8d683509eb86f3229eff6a6e764bb111aae4f0e618abed875bed90317e87",
+      "size": 2689,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/game_motion_use-pattern-cards.md"
+    },
+    {
+      "digest": "sha256:ac3dcb214c5663046b875be1ab3fcae73d72f2052dda784c05e2a7c38a2a0b71",
+      "size": 3330,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-3d-scene-authoring.md"
+    },
+    {
+      "digest": "sha256:d1278f11da02bc855a213a20296b76f142cae01dd8ee8d103e18298619efe341",
+      "size": 2838,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-audio-mechanisms.md"
+    },
+    {
+      "digest": "sha256:1f4f7ebf6429e44c3be9c942d7373dc5fb45a1f2d555223b0f91c47f13a0a8e3",
+      "size": 2500,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-cinematic-locked-3d.md"
+    },
+    {
+      "digest": "sha256:ba35887ca2fdafdbdc2a2b32a9e4131258c6378d6fcbcad740960d5ea29ff4c1",
+      "size": 5791,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-cups-measurement.md"
+    },
+    {
+      "digest": "sha256:f88773f974d53ac1e4d9e9bd59377c1b88bdc4a13f7c6e1ea61bcec0e80f24f5",
+      "size": 2459,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-demucs-oracle.md"
+    },
+    {
+      "digest": "sha256:b9676a08a5e7cab31327ae5571158bd544ca7d9c572f5bcf4d7cc63dbda10f2e",
+      "size": 2297,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-dialogue-ensemble-scenes.md"
+    },
+    {
+      "digest": "sha256:b5bf09a8acdda988ed8bc581f5357f0ff5ede6efacbaaa61e09c1c117f293716",
+      "size": 2204,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-doujin-corpus.md"
+    },
+    {
+      "digest": "sha256:4d21f3b81ed6b21398324259261b2f58acae326447521f9171b954ba1403ced7",
+      "size": 2197,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-drawn-pose-cadence.md"
+    },
+    {
+      "digest": "sha256:b3aaea3394acff72694b22c77c6deadae56e5976079654e9e2ed82cbc7a5e0eb",
+      "size": 2039,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-emissive-3d.md"
+    },
+    {
+      "digest": "sha256:e410c2d08a4e7457c8c008ac75a915f1bcc5cd939105484e4f75d9b5344c8baa",
+      "size": 4491,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-finish-tranches.md"
+    },
+    {
+      "digest": "sha256:91441e1182f449922f6c7474b29dbe185a81f96f059b31633497c06c8ea8388b",
+      "size": 2963,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-fleet-parametric-builds.md"
+    },
+    {
+      "digest": "sha256:9d96f2ee2445daf38526c59edc5b5f48d683198175cf0c0159c08871cf420dd1",
+      "size": 2562,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-frame-exact-long-loop.md"
+    },
+    {
+      "digest": "sha256:efe05ed09f5c97f37135235d6c42f6ff9592d72d1538cd388cca1630cbc798e2",
+      "size": 2026,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-full-cadence-scenes.md"
+    },
+    {
+      "digest": "sha256:a6e9eb6ae324758d19461497cff36673e1d9ca247040dba6e9fd49da4d57d249",
+      "size": 2740,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-game-localization.md"
+    },
+    {
+      "digest": "sha256:c03082b2ea43afb881e6e9e48d86e4249f87a6152f1f427ad8fd837d1b48a36c",
+      "size": 5656,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-gametoml-cure.md"
+    },
+    {
+      "digest": "sha256:bbabe0d29d33566319ef154d13c9450b467371fefd357ce83e5e908998a10e88",
+      "size": 1867,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-hands-on.md"
+    },
+    {
+      "digest": "sha256:651a81141fc7718f980340eaec5d7d20161062cc8a4b795ee45a6079f28857d5",
+      "size": 1801,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-held-cel-animation.md"
+    },
+    {
+      "digest": "sha256:0876db084ad1ce42394df237864c2e1150f02952b13341d7682d93d0ea91fa07",
+      "size": 2537,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-held-composition-2d.md"
+    },
+    {
+      "digest": "sha256:525de2f8d736943b0d5387efe9d3d22219e22dde05a8e9a70d391f372d6ac435",
+      "size": 2447,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-house-style-3d-ensemble.md"
+    },
+    {
+      "digest": "sha256:1cf099d05c3eccfb4d959626a2ace1043eba549c5da3399d1e49958dd6d1f2a1",
+      "size": 3426,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-hypno-technique.md"
+    },
+    {
+      "digest": "sha256:9257c716a97d151838e06ebd0c5f0245dbc8b531b202e1f1b3d9d6c0c5ad31da",
+      "size": 1907,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-image-chain-sequences.md"
+    },
+    {
+      "digest": "sha256:2acfab6231629edb79ffe0e815333ef93d0561c8b6744439be81f0ca31a13f3f",
+      "size": 4149,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-image-text-translation.md"
+    },
+    {
+      "digest": "sha256:c06c10bcd98121915cf6202c703ef66be31a6174f27c561d69565c8122cf0fbc",
+      "size": 3501,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-kotama-style.md"
+    },
+    {
+      "digest": "sha256:73ba2188a4f5b3951d488b64a1e6c892a1bb8878cac832c31de9db281e8ee5a0",
+      "size": 3356,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-long-cycle-full-cadence.md"
+    },
+    {
+      "digest": "sha256:dc19642a5e9919518e67fd094af92ec6e8e23e735188e301b24a255f5ad1e647",
+      "size": 3922,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-lovense-api.md"
+    },
+    {
+      "digest": "sha256:fd1010229373ba3f2da0c33db71e86c921b478089853494620398e6ba0f25182",
+      "size": 3176,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-matte-harness.md"
+    },
+    {
+      "digest": "sha256:5721b89e08e2713eeb8b94a79950ad440a9ac201939838fc3b7c91f38fffa18c",
+      "size": 4612,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-mature-avatar-pipeline.md"
+    },
+    {
+      "digest": "sha256:89f69a0f77fc815cdc69d650e151c0b7522765161f388fed0b4003fc831d206c",
+      "size": 4382,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-moondeep-animation.md"
+    },
+    {
+      "digest": "sha256:70d81e26dcb6759487686713b4b5ffd3571830c86bb428d69950ef7fca65f470",
+      "size": 2776,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-moondeep.md"
+    },
+    {
+      "digest": "sha256:813ad74f51ffc5400e366b391f782a99e638eb64ed9eb39667f5d1360478b431",
+      "size": 2457,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-multi-animator-3d-set.md"
+    },
+    {
+      "digest": "sha256:65d2cb57f7140d8783ccec24f13b0d3ad189f08b84dcb180c6c95bc8f2526bbb",
+      "size": 2119,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-night-school-study.md"
+    },
+    {
+      "digest": "sha256:f8336c56163d056717ce33beeb54c28c93dc4acab0490b8f21e4f8b89fbffad5",
+      "size": 1685,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-nsfw-ahegao-scenes.md"
+    },
+    {
+      "digest": "sha256:9000276aa69a0a6104b632712287b12dc7a05d7b737f472151053247a70c0dcc",
+      "size": 2231,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-nsfw-content-generation.md"
+    },
+    {
+      "digest": "sha256:eb656209393bea847fc25b2d80f227030667b119c0307b8f71bffba9c045e497",
+      "size": 1590,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-nsfw-dialogue.md"
+    },
+    {
+      "digest": "sha256:5901f372de015341041c8efb890b4b706ea0588c2ef75b86888b7194ba40ae47",
+      "size": 3419,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-nsfw-face-states.md"
+    },
+    {
+      "digest": "sha256:461224daed4eb334bb13a7b43a15bf0e24c0e6458103fb1b0dc90e967592db8e",
+      "size": 1493,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-nsfw-game-mechanics.md"
+    },
+    {
+      "digest": "sha256:80de1aa40cb971d2c827d9ca95702ec5b514bcf31ff034e90b7bf96652adbf21",
+      "size": 1803,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-nsfw-hypnosis-scenes.md"
+    },
+    {
+      "digest": "sha256:580336bb9a34af98dfad328d86c38884c773b8ca2d314ca198a6243ac088bc1c",
+      "size": 1653,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-nsfw-intimate-scenes.md"
+    },
+    {
+      "digest": "sha256:d3363d16cba56f61ceeae40c45e8ab0575ddc9d9c597e531cbbbba44c493e130",
+      "size": 1656,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-nsfw-kink-systems.md"
+    },
+    {
+      "digest": "sha256:b1c5ef7fa0dd3606cb417fdedf01387f490d0d98811dd95dfebad70b9b8c4e6a",
+      "size": 1825,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-nsfw-personality-extraction.md"
+    },
+    {
+      "digest": "sha256:d5998813b529d7acb1557d8e369e44a7dc2d9d1af1c016c040ebbd1cfd6077f8",
+      "size": 2122,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-nsfw-vocalization.md"
+    },
+    {
+      "digest": "sha256:084e27ac371c8e128c82d07644dbacfadf5b6efbe00be38e6a0f5c2825cbcce3",
+      "size": 2560,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-ntr-corpus.md"
+    },
+    {
+      "digest": "sha256:9c8d112b9e7dfd39d4d721922d04839c547a50b5cc415559c4e95964452b60be",
+      "size": 2760,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-opennsfw-library.md"
+    },
+    {
+      "digest": "sha256:979544b9c57b2d9701bb984e09e5b59b2a0914b6f04e473a5e5704630bebe48a",
+      "size": 3829,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-phorge-pipeline.md"
+    },
+    {
+      "digest": "sha256:0980432dfb79a40bf549e5fe810269734babb2232fd88efb6960715ac9f9ddd2",
+      "size": 2243,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-pixel-art-micro-loops.md"
+    },
+    {
+      "digest": "sha256:dd87cf337c53a0a7b4a5b48bbc4c8dc2f95a69de8cb6d892e76ce7952c318e82",
+      "size": 2016,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-pixel-staging.md"
+    },
+    {
+      "digest": "sha256:898279a828a7ef51ec74efb0b18a44ed6f3e897dbf5b6b4410e02d9124ebe7ad",
+      "size": 2767,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-plate-level-packages.md"
+    },
+    {
+      "digest": "sha256:b0c9c5c5904afcbbbffd39de3db9325ba2e273098761a5b8ecd9333ae6cd6f13",
+      "size": 4146,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-remake-a-game.md"
+    },
+    {
+      "digest": "sha256:e747115f7dc75b70f01d27b1b836af5f15396a888aa7bd407fe7da802acf48be",
+      "size": 1796,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-seamless-micro-loops.md"
+    },
+    {
+      "digest": "sha256:4505fb7ddcb4ec3c5a9d68c6490ae85658938600fc2d0ac7a45dcfaea9aff16a",
+      "size": 2162,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-short-cycle-vignettes.md"
+    },
+    {
+      "digest": "sha256:04502ba23ce55f8487a1c3a2f940e1205f2175d5d4c460e519a3611c0bdef21a",
+      "size": 2436,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-smooth-3d-interpolation.md"
+    },
+    {
+      "digest": "sha256:ce512ef825831b4f8332857af15e5f9e30161fa54069a3f906bcd251c6a9d101",
+      "size": 1833,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-smutbase-census.md"
+    },
+    {
+      "digest": "sha256:be1e57d96d28725056ec0d3f82a30294bba7c72c4dad4470be1c97f621893d66",
+      "size": 2415,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-strobe-asset-intake.md"
+    },
+    {
+      "digest": "sha256:a0fe25da52b8ae673678e0870e8c60b34372267037de02ed0119226879acf63e",
+      "size": 1960,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-strobe-game.md"
+    },
+    {
+      "digest": "sha256:97edbda679cc44699acdc91218c675898e5f4014d512cb4c7db3108edfcf0f5e",
+      "size": 2237,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-strobe-publish.md"
+    },
+    {
+      "digest": "sha256:42eebbe5422b40748c50ad76506ee3d4c89a4d33b7b8afe95b5bf7775838d698",
+      "size": 2363,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-torogao-editor.md"
+    },
+    {
+      "digest": "sha256:2c17b4281f3afc36b19ae486bb0dceda1945c6bd48326eabd33e83fb90a6e82a",
+      "size": 3650,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-torori-catalogue.md"
+    },
+    {
+      "digest": "sha256:af5b1a7a2c07f9323f819e15466049febe7f91f489c4e9471b48fe4d3bbfb08b",
+      "size": 2061,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-tweened-panel-motion.md"
+    },
+    {
+      "digest": "sha256:06bd193793aba81eb964c132bcfed61a2b64e4b8bdc9b7f4f7ba16057e133b61",
+      "size": 2248,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-tweened-puppet-loops.md"
+    },
+    {
+      "digest": "sha256:6aaaddf0f783a54f817d2cd00a61265dd829e7947f24c3d31391a6fa383d1cfd",
+      "size": 4706,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-two-body-verdict.md"
+    },
+    {
+      "digest": "sha256:d8bd4da5f9694cf022c4deda1bc3c38b80b5e725560e88242dfbc1629ab6eaf0",
+      "size": 2450,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-voice-pipeline.md"
+    },
+    {
+      "digest": "sha256:61f9e09aed8699f4dfd2e8751ceefac39293dd4b22b8ad74e0824c5ce9a21ea2",
+      "size": 2153,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-voiced-long-form-scenes.md"
+    },
+    {
+      "digest": "sha256:e5d211056bdc45d3e51296680b034aec2751aaf690f552a0f49253443eb298eb",
+      "size": 2017,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/local-wan-native-parity.md"
+    },
+    {
+      "digest": "sha256:3b7a4829799b4d01cfaec8cc718532dfdf2457e54f7eb942c2c8c54f431e01af",
+      "size": 3506,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/heads/models_lora_extract.md"
+    },
+    {
+      "digest": "sha256:63a4bbcf6389131a444a0ce7e02c42e58c3ea66a07fdc4cbb50b4d58659e60ce",
+      "size": 3060,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/media-production.md"
+    },
+    {
+      "digest": "sha256:3e491af28b0d430ef5a4cf4b040162b13a7c728d82085fae0192406659da1214",
+      "size": 1339,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/publishing-release.md"
+    },
+    {
+      "digest": "sha256:ddd8b50ada462f7b922a8079932db1204f26d2cdcfdd3c0b47b64f0f65eda5ac",
+      "size": 1972,
+      "uri": "skill://fleet-skill-search-nominate/catalog/nsfw/research-writing.md"
+    },
+    {
+      "digest": "sha256:710ba493b6b96cc3f3b4576e8db468f7b0a27fe6b73ad242f2061635c3f2321e",
+      "size": 7625,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/_index.md"
+    },
+    {
+      "digest": "sha256:02110d9df4a79d022701e401d5517296f51ab40b6baeb32d71604aa1f2620084",
+      "size": 696347,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/catalog.json"
+    },
+    {
+      "digest": "sha256:b00639d96806218963a23153a2675fc83dd33d51b8b85ff2030fe6280ee68e6f",
+      "size": 8332,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/character-animation-1.md"
+    },
+    {
+      "digest": "sha256:3b205141d50f665fa164d5ee43a4bba0686fc896436ad6527cbae1d1b5bdb731",
+      "size": 8724,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/character-animation-2.md"
+    },
+    {
+      "digest": "sha256:07d401ff9df4c53939bc8c794713c259438b8e409371073bafbdfe50dcfcc1b2",
+      "size": 8266,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/character-animation-3.md"
+    },
+    {
+      "digest": "sha256:6c6c04235f5ec611841b8aa5234640eab364a9e0cdf9ed2d01e3972b486b8185",
+      "size": 8766,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/character-animation-4.md"
+    },
+    {
+      "digest": "sha256:8333a1bafda1cde80a0a36b44b40dd69c5d90cb6efba5dda9baa021a3832567d",
+      "size": 2275,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/character-animation-5.md"
+    },
+    {
+      "digest": "sha256:0739ef4e9221108a3396a00ce408aa14ddfc032d98b5fe8e7398d21b5ee1b296",
+      "size": 8598,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/code-craft-1.md"
+    },
+    {
+      "digest": "sha256:e5dc3c6f9c514b5e3e2d328751018fc1d9608fc4797ee933976cd764b9ab9153",
+      "size": 8693,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/code-craft-2.md"
+    },
+    {
+      "digest": "sha256:002692d354296c8fd10b93a4d6f00e0ab2f91347798fcba1591e56299590018c",
+      "size": 2553,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/code-craft-3.md"
+    },
+    {
+      "digest": "sha256:270299e85ae79b66e740d7454cb59743516b730700ee98e33073d0b2d5636c80",
+      "size": 8449,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/extraction-corpus-1.md"
+    },
+    {
+      "digest": "sha256:cfb8db2dc428943ab33120f51daaa4c54b8389d90079bd40abf98226eb001e39",
+      "size": 3623,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/extraction-corpus-2.md"
+    },
+    {
+      "digest": "sha256:bdd0560e96af6b99eb1c5649f4c71dff800f8d9dfffe4abad2fc77bf478f0cf8",
+      "size": 8068,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/extraction-corpus.md"
+    },
+    {
+      "digest": "sha256:1134467995c07bc83fbf51e7b225bc1bd2fc9e130b07bec0465715e7f0e1935b",
+      "size": 9025,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/fleet-members-1.md"
+    },
+    {
+      "digest": "sha256:afe656df74f7c439acb1e8b73492fa418aa59de32cd60403b21e7c79daa48b05",
+      "size": 5359,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/fleet-members-2.md"
+    },
+    {
+      "digest": "sha256:0a29311a721b149a9f2f90776f7441181a583727ec3b443dcc18f05d10c0b1e5",
+      "size": 8900,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/game-building-1.md"
+    },
+    {
+      "digest": "sha256:d75d35c2a1f718dca2340337ab71be6e96e78b2f76dce66a975570f52f2ae76d",
+      "size": 6881,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/game-building-2.md"
+    },
+    {
+      "digest": "sha256:1abcf5cd7891b65bfce0d4202d6d0a017f38839553a4f5aa8329ac8ba7b4af34",
+      "size": 8563,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/game-building.md"
+    },
+    {
+      "digest": "sha256:690d4c0e04894dfec9a68d05eacb55791d85fb839883556edaf5d5e7d72bf940",
+      "size": 6728,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/a2a_agent-cards_author.md"
+    },
+    {
+      "digest": "sha256:fb0c1f14d54271dcba0fa7df5426f9760fc704adcdead45f14274d4bf0fb14df",
+      "size": 1764,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp-mcp-skill-over-mcp-async-drive-lumen-pipes.md"
+    },
+    {
+      "digest": "sha256:9b3057bd77278f509a19ba0808d08b2fb10382c04574ee1b43ac0b3c2f3a3f41",
+      "size": 4447,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-app-async_author-app-surfaces.md"
+    },
+    {
+      "digest": "sha256:119509c224f20ca35ff8088c9fdb91e859fa56f48874de765ee6518874fac4ab",
+      "size": 1433,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-client-async_maintain-sf-client.md"
+    },
+    {
+      "digest": "sha256:1eac3c1b2efd44bfcc7062042bac113a2998a40fc004d9542a5155b72d7a15b0",
+      "size": 3514,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-async_apply-tiger-style.md"
+    },
+    {
+      "digest": "sha256:ffc755dfea1196186d35e97cc96ae27230deeb5aaeee7a161b5cc7fd0cc131ba",
+      "size": 3155,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-async_author-server-instructions.md"
+    },
+    {
+      "digest": "sha256:cb9c48ef5fd0e44a4e3982b432fb0fbd5e68c6f912a181411459f3fb958c3d6a",
+      "size": 2292,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-async_develop-bacchetta.md"
+    },
+    {
+      "digest": "sha256:e4a677b9e74cfad08c666c3f6bbc63aad5058e3604a90cd2fa3f4f468d091fd1",
+      "size": 2742,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-async_develop-glass.md"
+    },
+    {
+      "digest": "sha256:e28c9a91e8e70f800a855edd0522655921c211d05d3e6674204e4f0dbe37b4f5",
+      "size": 2029,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-async_develop-meister.md"
+    },
+    {
+      "digest": "sha256:5d7cf83ed2b21ff3daf361843e3f90fdf02b491dc54efb735299e93a1f9ce42b",
+      "size": 1674,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-async_develop-periscope.md"
+    },
+    {
+      "digest": "sha256:e58774044e86dc542c3aecfc8283da2879548d81d1dcc13cf08b4889131462f6",
+      "size": 1022,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-async_develop-phlow.md"
+    },
+    {
+      "digest": "sha256:8d2fae16f095e48a918e451cc7e23a84ec010aa83bb22d4a02f3292964019052",
+      "size": 1466,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-async_develop-pratique.md"
+    },
+    {
+      "digest": "sha256:76dc6a1b23b71697c61d3350966a06bbe3a6fc5356e9f1cfdb8fe57f1b872c37",
+      "size": 1945,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-async_develop-twilight.md"
+    },
+    {
+      "digest": "sha256:6c5427421b454bc251f8dbbcc6ddedc1fc1dae65d7c82366accb180d843fe537",
+      "size": 5596,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-async_govern-extensions.md"
+    },
+    {
+      "digest": "sha256:07e76ad4e1233791436aa418370f04d3cbd2509e8be660d7c4aaef237f18f53c",
+      "size": 1575,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-async_run-lifecycle.md"
+    },
+    {
+      "digest": "sha256:a015a47b1c22ce51da834329699984ad20e04f61bb5f18068057d8d3d80d50d9",
+      "size": 3906,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-async_serve-skills.md"
+    },
+    {
+      "digest": "sha256:7ec040774cffe29ab6d716b1d70daf605ed8d94d7fe48754500007593d350acc",
+      "size": 1386,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-async_validate-server-contract.md"
+    },
+    {
+      "digest": "sha256:18226409dbd26351ca9225aceb063ae41b2512481ab331c2c45438ad24dbdc7a",
+      "size": 1527,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-async_verify-publish.md"
+    },
+    {
+      "digest": "sha256:96bcfe64ded1ddf8e06fcb55fdde86ca38f34ea6251a3be79f165218bed576ab",
+      "size": 1905,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-over-mcp-async_drive-fathom.md"
+    },
+    {
+      "digest": "sha256:5d4b937b308f547bbfcdef7beeb86da16cd3285eb008c41409e5044c4822b7d5",
+      "size": 2315,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-over-mcp-async_drive-lumen.md"
+    },
+    {
+      "digest": "sha256:8f2517ad466fac16c1f18d3f1d980e2f1646659fed862bb97a4aadb15d157867",
+      "size": 2799,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-over-mcp-async_extract-fathom-games.md"
+    },
+    {
+      "digest": "sha256:fb51aa2c5989d9d5e3e868e6f64343efb1327215c224650d945d27f6c4284630",
+      "size": 1977,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-over-mcp-async_operate-bloch.md"
+    },
+    {
+      "digest": "sha256:bbde203e426af5262295e054abe18b4baeced8b23ad2d0606af23b29fb2e1176",
+      "size": 2400,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-over-mcp-async_operate-eigenstyle.md"
+    },
+    {
+      "digest": "sha256:2f8fd8e07a412561a67b51500174e14d496607834de0afe845924becc2c53437",
+      "size": 1898,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-over-mcp-async_operate-qonfig.md"
+    },
+    {
+      "digest": "sha256:7169888526bb9fd59ae000028134be4238f7919031d0bf0367de49a76b2f8012",
+      "size": 2973,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-over-mcp-async_operate-qxet.md"
+    },
+    {
+      "digest": "sha256:db657aa427957ead8003c4b0588fa5fe39bcc2b969824a0a332d7e9b611fb0ae",
+      "size": 1738,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-over-mcp-async_operate-seahawk.md"
+    },
+    {
+      "digest": "sha256:ab82648d3c93da1b23bb920db50cabcd8d16404d4bfadbbe407d59dcc0ddbdea",
+      "size": 2348,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-over-mcp-async_operate-slipway.md"
+    },
+    {
+      "digest": "sha256:6b186bdeaf2aa25bacb5e4f01554374a2adb1cce3a97fc704b484a98c8d2f8cd",
+      "size": 2126,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-over-mcp-async_operate-tackle.md"
+    },
+    {
+      "digest": "sha256:bac39709a366e043188d20a3573f7d5d478561e65cbb56e4a57f0e71f5f594d3",
+      "size": 2174,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-over-mcp-async_operate-theodolite.md"
+    },
+    {
+      "digest": "sha256:24e122560ccfbae60e8b4a1d0d9a136d9e3208e68d10ac2cdf1ca26ff0c94a29",
+      "size": 1584,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-over-mcp-async_operate-vongola.md"
+    },
+    {
+      "digest": "sha256:01ad0da26834dfa9d046dc773ac2800d263c7540ec45dcc1553d54bae6234fa3",
+      "size": 2063,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-over-mcp-async_operate-wannier.md"
+    },
+    {
+      "digest": "sha256:c72a8c6acb0b6a1778417e28fb329b9b9135474503fbe2874936ab7bcfcd83ec",
+      "size": 2887,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-skill-over-mcp-async_run-fathom-dynamic-census.md"
+    },
+    {
+      "digest": "sha256:bec5806dcb79a6341ac958c15e8ddc1d10569792168077684035842a6f69eb9e",
+      "size": 4441,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-task-async_author-task-surfaces.md"
+    },
+    {
+      "digest": "sha256:d45965c4114204a5a8bedbdfef5baeef46402d2e57f26136db60f24d1813f034",
+      "size": 3099,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ai-mcp_mcp-tool-async_profile-annotations.md"
+    },
+    {
+      "digest": "sha256:a1444eb2ef9d1d053e742c1546f95d52cdfd4ed17f40349a4ca8140e95d52410",
+      "size": 845,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/api-and-interface-design.md"
+    },
+    {
+      "digest": "sha256:c97bb88ac8b2adb0f0fc62c3464c0004d58c282e433a2123ae8a4a94965cf00e",
+      "size": 2229,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/bunker_binary-cache_operate.md"
+    },
+    {
+      "digest": "sha256:1a6ea81737bb3903a8bcd65f11db69260bca1e74b0ac47b61a328f4245255882",
+      "size": 1143,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/compliance_azure_verify-baseline.md"
+    },
+    {
+      "digest": "sha256:a7ca6fcb5dca0aa19253c9f32883465327bc67b8c7afcf54c4b5d0f64fec6dc0",
+      "size": 1090,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/compliance_calendar_run.md"
+    },
+    {
+      "digest": "sha256:58d4c2cff33937317f037871b36d2b2c24f4b5ac0389e546e9152137165b489b",
+      "size": 1235,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/compliance_entra_build-baseline.md"
+    },
+    {
+      "digest": "sha256:eec1527879c0d0ce25b536226a2ea0faa69328bf47dc7f791424c76a6f667488",
+      "size": 1242,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/compliance_hipaa_run-risk-assessment.md"
+    },
+    {
+      "digest": "sha256:d92743467fd9ff27e043362cba4b41982f29c19804c08c462da262de892a3665",
+      "size": 1414,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/compliance_onboarding_verify-first-weeks.md"
+    },
+    {
+      "digest": "sha256:207e4b79134d4312d6f018b03e8ed9b2407882d931effbb5ebcc3bbdcab74d44",
+      "size": 1318,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/compliance_overlays_apply.md"
+    },
+    {
+      "digest": "sha256:7e7a21edd71c0fbb4ba933fa49f0fba2d04e45b0e4b6f08c7849876ad451465e",
+      "size": 1237,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/compliance_pentest_run-programme.md"
+    },
+    {
+      "digest": "sha256:74991c31a54d53e795849a83e9a0e678477be7e6b1dac136d030419d83561441",
+      "size": 2338,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/data_postgresql_provision-read-role.md"
+    },
+    {
+      "digest": "sha256:2f642497820ccac57469c5e1598110b4b441ac9e55c4da4b793f9e2a3a4a0650",
+      "size": 1257,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/design_ai-surfaces_evaluate.md"
+    },
+    {
+      "digest": "sha256:3eaffd5bd4319113eb07d7f5392b475fcc8afd673f98ec5116bc36ca537e4087",
+      "size": 6291,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/design_dna_capture.md"
+    },
+    {
+      "digest": "sha256:a1c63fd648b9efca081d54f64c3d6722717b61a1d5630e9342578f8eda9d01a6",
+      "size": 4722,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/design_drift_check.md"
+    },
+    {
+      "digest": "sha256:a6ed8d262857ae31d27761ad8d295953bb38409c1de86b7da8d53f7996d4b306",
+      "size": 2550,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/design_gestures_apply-physics.md"
+    },
+    {
+      "digest": "sha256:c4e54f6d68af5522f088e2f421db1198502a8c60cfa64e8877404522dc167dd9",
+      "size": 1305,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/design_lock_write.md"
+    },
+    {
+      "digest": "sha256:3e0123e4cd50daa76157fe7cbeed0400554100313a7a8bad1c6d8ad57e2099f9",
+      "size": 1296,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/design_screens_write-contract.md"
+    },
+    {
+      "digest": "sha256:9afb86cec7f0e3eb141107898c2ee50bf2658160cdfc1c263ebca511be44e2a9",
+      "size": 3979,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/design_ui-motion_audit.md"
+    },
+    {
+      "digest": "sha256:b97901ff081bfc8dc04f3b9e4210c88c5eaeb3dd984896a0e45cc16ceef94caa",
+      "size": 3284,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/design_ui-motion_review.md"
+    },
+    {
+      "digest": "sha256:6d715891c46e3818bf95c3d2b3d2dde7f8fdbdc76a0c306654569317d0fc36ce",
+      "size": 1309,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/design_usability_audit.md"
+    },
+    {
+      "digest": "sha256:fc95b76de1a0709697bf12b406bb112abb13130c673ebbf6d5b0ad7e896ffc95",
+      "size": 2988,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/dev-cpp_opengl_apply-tiger-style.md"
+    },
+    {
+      "digest": "sha256:0acab5cb9210af36b8b550b080d65dc7c00ed568dadefafff7244f877ca921b7",
+      "size": 1841,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/dev-cpp_vulkan_apply-tiger-style.md"
+    },
+    {
+      "digest": "sha256:2776c25f433aed919ddbe2cefbefb67fa6a67bf118289f998dbc175fb7938052",
+      "size": 3883,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/dev-csharp_unity_apply-tiger-style.md"
+    },
+    {
+      "digest": "sha256:a6d9444cf0a5f79c30234ccf4b0212c7ac2abe2c9a30b9e8287cb2c827c705e3",
+      "size": 2853,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/dev-hcl_terraform_apply-tiger-style.md"
+    },
+    {
+      "digest": "sha256:5e5f21b8e3eac7ce9770dc13559cc670148d9c41256cee68ba39c86f98d4852d",
+      "size": 990,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/dev-lua_moonwalk_debug.md"
+    },
+    {
+      "digest": "sha256:e24c67e3deabf0577a57800f8b74e9387967caecfc2ba0fe04abf2c4c7dfb958",
+      "size": 859,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/dev-lua_rose-nvim_develop.md"
+    },
+    {
+      "digest": "sha256:1c0f74679982603751810be908c92c6028176525a2c98175ee54811128c63cdd",
+      "size": 5621,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/dev-python_blender_apply-tiger-style.md"
+    },
+    {
+      "digest": "sha256:b3ab5efd9cf3d9716ba1cc1685ae00e8f143efa6834394c985f2f304d7a530be",
+      "size": 3571,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/dev-python_unreal_apply-tiger-style.md"
+    },
+    {
+      "digest": "sha256:3763a65d44283aaa212fd7f0c1f25ac02497c3fe01ddae02cdefe2b5b8618d16",
+      "size": 2028,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/dev-rust_frameworks_choose.md"
+    },
+    {
+      "digest": "sha256:eb20155ee995a6b795f09df362af5b16a6cebe67958d83fd1352faea63b71f90",
+      "size": 3915,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/dev-rust_javascript_port-code.md"
+    },
+    {
+      "digest": "sha256:ad163ba1f68ec23ef8a445ba6f088d2ba0cf3d92575616bf298a8805cbf82c4d",
+      "size": 3256,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/dev-rust_poem_work-on.md"
+    },
+    {
+      "digest": "sha256:58705eacd9d36342049e6fa2dd159fd690da506ef0f8ca1829e53afd91f4944b",
+      "size": 3578,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/dev-rust_python_port-code.md"
+    },
+    {
+      "digest": "sha256:941c60a80099dfa7f142ecc3a9f7a299c6325851ca6836f48a0777461948c6c1",
+      "size": 3079,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/dev-rust_ratatui_work-on.md"
+    },
+    {
+      "digest": "sha256:9eec9e296a07ed173c51f59f28dd8c8a31fdc8d782f1f4e5f37a8ce72a01e40a",
+      "size": 1510,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/diver_acp_maintain.md"
+    },
+    {
+      "digest": "sha256:5b13cb9a837f1762fd3bda6ad8b6ceb310d37ab71025b2cca025b9cddc1813e5",
+      "size": 652,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/diver_docs_query.md"
+    },
+    {
+      "digest": "sha256:5f291cf48efc5679b65e2f1358879070b428cf1709067563936d86c41c776c27",
+      "size": 797,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/diver_lsp_regenerate-configs.md"
+    },
+    {
+      "digest": "sha256:be456fcbb101338ad1ccb7cba4c2d9dda6f393521d2b74422b4bba95e9d7b480",
+      "size": 1736,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/domains_availability_check.md"
+    },
+    {
+      "digest": "sha256:bf7dfbfefb915b6717d14781d563d5ec5406162d479aee4cd0a2e9d2e56da139",
+      "size": 2741,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/firebase-ai-logic-basics.md"
+    },
+    {
+      "digest": "sha256:28412dd47b723e86f046035fa9fb5683eb7ad16db996d4bea5189289682c934b",
+      "size": 7817,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/firebase-basics.md"
+    },
+    {
+      "digest": "sha256:d36d7aea21fc382943780df102bede3339e42b772cdb17c91cb22e1cb4cb4279",
+      "size": 6202,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/firebase-firestore.md"
+    },
+    {
+      "digest": "sha256:16a936ff48db1b4adeb2f7eb6ea415223ecf085b9c456d85ed163b1f819657d6",
+      "size": 4949,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/firebase-security-rules-auditor.md"
+    },
+    {
+      "digest": "sha256:f39a912bc89a1c5fa6a13c45d8a4722082bcc9f686ae1f36a7901067507042fe",
+      "size": 2712,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/firebase_ai-logic_integrate.md"
+    },
+    {
+      "digest": "sha256:e795522a110ede8cf1d10eb66eafbacaa87f2740b639d09f9bb4a5c3ca9cdc38",
+      "size": 7776,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/firebase_cli_setup.md"
+    },
+    {
+      "digest": "sha256:ab55d5fe65f822749a08dc183076a89bfb33cb346e2813447fe54f9aa3e8366b",
+      "size": 6182,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/firebase_firestore_manage.md"
+    },
+    {
+      "digest": "sha256:ac76c01f4aba640910eea4413210239c5342dba7cdf057ba393d318d2194b270",
+      "size": 6907,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/firestore-rules-creation.md"
+    },
+    {
+      "digest": "sha256:8a242a2d913b7f1fe44ec1414864efdee0d6084979a79cb2afe37dd380beb48c",
+      "size": 3558,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_agent-profiles_write.md"
+    },
+    {
+      "digest": "sha256:4888a98499273e548b87d809e0d2fa3f67a4448de4ede67980db5647623e3e0e",
+      "size": 1856,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_brainstorm_elicit-design.md"
+    },
+    {
+      "digest": "sha256:e5e2953b0fb63cf5a414ec17862da551af29c0145dd74905ab9a083a84909c11",
+      "size": 2343,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_census_reconcile.md"
+    },
+    {
+      "digest": "sha256:43fe5d38b0c8a827d08d2467d37f57e8bf1054bc8e6de6117bbf44a471f089cc",
+      "size": 2270,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_connector-leads_query.md"
+    },
+    {
+      "digest": "sha256:ef5eb6a7748c9bb7151eddddef936557af04b339ddd316a5f8babd0cdfedb47d",
+      "size": 1551,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_gate-stack_audit.md"
+    },
+    {
+      "digest": "sha256:1e09b720ba228eb7e1639be458597fbf5b1fc7e5c2c48af2e47061c677c10f67",
+      "size": 2614,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_git-wip_guard.md"
+    },
+    {
+      "digest": "sha256:f4d192f78029916a314ddcfdd57091dca171e71da1274cd7943090dfdcffe042",
+      "size": 1215,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_hyperfine_benchmark.md"
+    },
+    {
+      "digest": "sha256:3c541e9ff1516ec3dad38940a9e3e31752a69c19025f38e045927d111b66ddc3",
+      "size": 1273,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_integrations_custody.md"
+    },
+    {
+      "digest": "sha256:465a3fbe8d69a4e6abd19ae35a215a4b1daebbb2d369c03d63884528be878022",
+      "size": 3115,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_job-guards_apply.md"
+    },
+    {
+      "digest": "sha256:acf9c76f1fc40286c158e041a28fe9832d139c91629f7367c5d21bede1f313c4",
+      "size": 2370,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_lane-audit_run.md"
+    },
+    {
+      "digest": "sha256:7fc06c04b28d6e6205b450e66c01e8f1d3d7005ac38d47c8491db851f0dcb469",
+      "size": 2234,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_live-measurement_gate.md"
+    },
+    {
+      "digest": "sha256:8362e1acd993c4dd0b2b372766351d35d7494e698c217397744d0d021ed4be22",
+      "size": 1861,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_mate-ladder_govern.md"
+    },
+    {
+      "digest": "sha256:97bd3da379f867b85915aff354889daf1e445d83932e2a5c1bd50d55a244b2ed",
+      "size": 1379,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_memory_curate.md"
+    },
+    {
+      "digest": "sha256:d7d7bf25028b78acca3b8bb119bbb6f2fe02dee2cc3825d5e5d6470e381df251",
+      "size": 2312,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_model-route_pin.md"
+    },
+    {
+      "digest": "sha256:bf96d16860693cf2adf26f36c6fd454ec34cde1970937b55b3fddc71a7bec412",
+      "size": 2413,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_p3_run-unit.md"
+    },
+    {
+      "digest": "sha256:9e55b0643d19aaee29a93b51b54d1487678a5bb2fd7e0ff10ef934b10a9b6155",
+      "size": 1945,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_plans_write.md"
+    },
+    {
+      "digest": "sha256:4f8f5d757e7dfa5bc9d94089d504495c7cee2f358d9b11c17af07e89e7cea650",
+      "size": 4150,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_primo_dispatch-worker.md"
+    },
+    {
+      "digest": "sha256:d4b6879a86324e511515359609dcd5da745608bead90b44c85b15e2dc8ccc54d",
+      "size": 2393,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_record-gate_check.md"
+    },
+    {
+      "digest": "sha256:d666a61010ffb7f1ce0db959434b3aef5df4b2f5b8ca40d4f4163cebbded2260",
+      "size": 1978,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_repo_apply-standard.md"
+    },
+    {
+      "digest": "sha256:97a6c672417e642b08dda60d53a5a0e49292e750e6def71b119944a30f0821db",
+      "size": 1481,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_review_receive.md"
+    },
+    {
+      "digest": "sha256:c494a0493180d1b82c9759ab65792c4a00663c49b075f77f4f74445ca0e551ec",
+      "size": 2064,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_sessions_diagnose.md"
+    },
+    {
+      "digest": "sha256:84bf8e7a8534da9341943f606fe972064604947b5908cd9bbea1feba1e005740",
+      "size": 2510,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_skill-router_scope.md"
+    },
+    {
+      "digest": "sha256:cdfd3b47d34271c451adcac71a13a89fed93dcfe58c8a49630f4a0b503efe0ea",
+      "size": 8584,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_skill-search_nominate.md"
+    },
+    {
+      "digest": "sha256:d2bad0661eb6e4fdbdf5d13e249bb072586105dc9559091dec4065ebe09bcb88",
+      "size": 4136,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_skill-trust_record.md"
+    },
+    {
+      "digest": "sha256:6b0879623cf38832723da043f02e8f189e4f202b3eb166a4bf94f77a5f34684b",
+      "size": 2568,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_skills_generate-formal-verification.md"
+    },
+    {
+      "digest": "sha256:4423d5ba34acd87438ed85a1897d00460a9b4cdb3f3441a6db9283442dbf2f01",
+      "size": 2009,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_skills_write.md"
+    },
+    {
+      "digest": "sha256:e75b30db7a225c6bcc1393578df62e687245dc8c62e70840cb0030fb5e84fdde",
+      "size": 1474,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_state_verify.md"
+    },
+    {
+      "digest": "sha256:265d48fb61504be72718ed5c2291cce412dc7012f7c6ad51670e0853f20c2bd8",
+      "size": 1752,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_tiger-style_maintain.md"
+    },
+    {
+      "digest": "sha256:94fc1f0c02b894d8faa96e4eac0903d640175a85b6b07368f0adc935343fd0ab",
+      "size": 4109,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/fleet_verified-move_apply.md"
+    },
+    {
+      "digest": "sha256:484ba722348f6db7fc0996f45def4d179b38ab32308033c7e761b6146e13ea7a",
+      "size": 4129,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/game_2d_author-pixelcore.md"
+    },
+    {
+      "digest": "sha256:c2fde96d6deb11e56dcd313c4146bf801fd2d09e3fe0c16f7e62bf9089f27c13",
+      "size": 4031,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/game_2d_build-mesh-avatar.md"
+    },
+    {
+      "digest": "sha256:4d6cdeb91c20bcbd1d6d1f5f133f54d045946d6a3578fd27f10eaad1c803bba3",
+      "size": 1819,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/game_3d_voxel_apply-tiger-style.md"
+    },
+    {
+      "digest": "sha256:6f2728f1a6ee62914260bb505f6e8f21c65b1eabb35a2c36815a8d3c979cf2bf",
+      "size": 2461,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/game_authoring_run-opentoonz-host.md"
+    },
+    {
+      "digest": "sha256:39c0c56c2bd3acbf1e95c2e873c90713d54bff09681b530f28c6f8e5b4102e9c",
+      "size": 4769,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/game_authoring_run-scenario-workflows.md"
+    },
+    {
+      "digest": "sha256:bcec9be1e9f9562f53d4a2bd3dcc182651a1c0c735f50b6bce2dd2eef10b3726",
+      "size": 3055,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/game_character_record-headhack.md"
+    },
+    {
+      "digest": "sha256:bbcb6f781ce3e88d9937b0ec90144d189282453d5e9e7a7d3cc027f07aee8aed",
+      "size": 1117,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/game_light-show_publish.md"
+    },
+    {
+      "digest": "sha256:6d92e48f083caecbe8a0fa704f9d55965e6c41146f99c63b2993cbe293dfcf79",
+      "size": 4365,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/game_motion_apply-design.md"
+    },
+    {
+      "digest": "sha256:e5bf603dd1e99dd69ed970aa390aa470ffbb39e3e4d62b62083ac0d746c946ed",
+      "size": 2827,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/game_motion_extract-grammar-atlas.md"
+    },
+    {
+      "digest": "sha256:3aad77028a1dbdc89702fc175dba66e1acac1fd21cdc84db97714fb290c1c229",
+      "size": 2677,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/game_motion_grow-library.md"
+    },
+    {
+      "digest": "sha256:e2c257857dd22ba593fbd7a8260d19e8d6e59afe152abf339fb14a01999d37bb",
+      "size": 450,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/github-personal.md"
+    },
+    {
+      "digest": "sha256:634beae04bbc6ee712c55be6e1eb2b32c3f20d2afd34b7bc2189ed5c6ccd44b9",
+      "size": 1805,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/knowledge_markdown_format-tables.md"
+    },
+    {
+      "digest": "sha256:0b6270c79d38c39dbef82378f3f108a748e7634a383447e6499ca5b42e65919a",
+      "size": 1875,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/knowledge_semantic-search_run.md"
+    },
+    {
+      "digest": "sha256:78b00f56ac7325d12e377da8c9154d6f64a72d795782560f991f487c2ef9c2c8",
+      "size": 3890,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/learning_linkedin_study.md"
+    },
+    {
+      "digest": "sha256:9e9e260c88889f6ac5f596dd4212b8dff21c88b12aa4ce8f3195e56bd435b3e6",
+      "size": 1931,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/learning_owner_teach.md"
+    },
+    {
+      "digest": "sha256:e59be8a08551f7fc629c1f1276a3cfb70d93c572813bd21ab54a020d661cdd5b",
+      "size": 3347,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-actix.md"
+    },
+    {
+      "digest": "sha256:c84677c0d597ccd5472c43e99fd1f4232a546984330e40ee07d9f6f4c4f70197",
+      "size": 2921,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-agentscript-dev.md"
+    },
+    {
+      "digest": "sha256:7e3d287036e6de3c96a84c25c61a39f835771b279743229211197539a68e6a10",
+      "size": 2410,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-ambient-life.md"
+    },
+    {
+      "digest": "sha256:378c402faaf2a8119d762ee5861c40c8c5b9baa599b433f8fd4884013e056ba7",
+      "size": 6236,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-animate-a-character.md"
+    },
+    {
+      "digest": "sha256:0b87d1f98d4d175baefbea6313f3b579d7cc33b7a0fdb733ef1ef39ff8d28060",
+      "size": 1957,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-assetripper-rung.md"
+    },
+    {
+      "digest": "sha256:3f5a7b394dea8bab7615053c0825602f7ae241ad0bbcee190a7804893985c6c3",
+      "size": 3109,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-axum.md"
+    },
+    {
+      "digest": "sha256:9803804dc658dca2ad3eee36811088713bd7c0673b7ff70c80673aaef105938d",
+      "size": 3227,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-bevy.md"
+    },
+    {
+      "digest": "sha256:a90c39e99095011e7a480f8153d9c6f7ca173d58afdccddfbb854d308ad402c2",
+      "size": 5112,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-blender-authoring-loop.md"
+    },
+    {
+      "digest": "sha256:a06782cbd2437ebbc8c23e87b9ae99a65d793d16cbc8248eb345a057191524e6",
+      "size": 2756,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-blender-rigify.md"
+    },
+    {
+      "digest": "sha256:e2df78357bec88b13c0c7af61a31f84229db352bb59d96e76195fed56e2bcfaf",
+      "size": 1583,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-boundary-card.md"
+    },
+    {
+      "digest": "sha256:25dd9f2fb69ce1738d70b12751f053a5b6bc4ab5f03386531ecc62bd056b7710",
+      "size": 1959,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-bundle-native-reader.md"
+    },
+    {
+      "digest": "sha256:ee94ba933890f35c61501535e0230172674826a828c9ac7678a30e8e08677476",
+      "size": 3216,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-character-art-production.md"
+    },
+    {
+      "digest": "sha256:c9283f6811b384b674fc317a1f93e394691ffd0aa8433dfa0144cb386f1356a1",
+      "size": 3105,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-clap.md"
+    },
+    {
+      "digest": "sha256:b5bc99d3f1ca4d5f1de96d3f7039da634de6942d8277ad00358d83c1e2a0ddac",
+      "size": 3305,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-clip-export.md"
+    },
+    {
+      "digest": "sha256:83d903295030a64838df45606fcce638a4b9fa76a701d7236f5845088d5f7970",
+      "size": 2797,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-companion-idle-animation.md"
+    },
+    {
+      "digest": "sha256:99a51082afa582e948b0c84bdf3a0f0622bfee12da8a0b4fc887fc9cc7f9f47e",
+      "size": 2367,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-crates-publish.md"
+    },
+    {
+      "digest": "sha256:fd65d882d25b7dbaf1d97c092beb940c17d374e1736565118da45a47aec23251",
+      "size": 5393,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-cubism-inochi2d-authoring.md"
+    },
+    {
+      "digest": "sha256:7d4d091a1e1d23e611edd4cc98e5761cb9c969bacdf73ea9f4369deaad078bea",
+      "size": 2232,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-desperado.md"
+    },
+    {
+      "digest": "sha256:9d6a6bb3de883025c0509a66f10e6966f0249b7ce3d26339bcc01ed5162946c9",
+      "size": 3026,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-dimensional-attribution.md"
+    },
+    {
+      "digest": "sha256:22066ff3e23caf0790ac4baa502f19d0e150dc9f45cf5aa9fa9c9247362a8f30",
+      "size": 3255,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-dioxus.md"
+    },
+    {
+      "digest": "sha256:a654bdde2ce316b20113cdba0253c0dd695344511c92e260d4fded74c3d17c9b",
+      "size": 2102,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-distance-trail-emitter.md"
+    },
+    {
+      "digest": "sha256:45f1d0b830d7d0f764fe878d989223bad5f7d7e601e1546bd0075b8222f89e0b",
+      "size": 2162,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-doujin-corpus.md"
+    },
+    {
+      "digest": "sha256:876a70d166ee24972c7e4bbe108ef23c7ae8709b9cc403ea86fcc06b0682b28f",
+      "size": 2274,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-dream-transitions.md"
+    },
+    {
+      "digest": "sha256:7e2be880a3e1db52347b8f251a14d03afba7b458b7fff3106ec4ae3245d61cbd",
+      "size": 3094,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-egui.md"
+    },
+    {
+      "digest": "sha256:d1c084c9cdb5cb56a762a47fd2f86a36446b95682e37c520d94ce12729ce8233",
+      "size": 3499,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-embassy.md"
+    },
+    {
+      "digest": "sha256:7dd39d48de6234529af414e291307b57ce9362b7cd1f8888179e5a7601ff39a7",
+      "size": 2269,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-engine-capture-traps.md"
+    },
+    {
+      "digest": "sha256:f3df82cbac24a5ac22ef38e4058fc6303ab5e2463d29b46fd1e1c6b123774d2f",
+      "size": 2775,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-environments.md"
+    },
+    {
+      "digest": "sha256:07f9d8c7642ff76ce9b1aa83bd424b7ab3f427688f22c849156d2bd303843359",
+      "size": 2987,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-face-plausibility-gate.md"
+    },
+    {
+      "digest": "sha256:db9c1fe808d4b1ec91e772c652f22207f42e5ceeec1ce75d98f37091cc65917a",
+      "size": 2962,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-face-state-measurement.md"
+    },
+    {
+      "digest": "sha256:2f38e43ea6433006df3f18429b18d8e4a699c62b30c181dc052ff978cb1b5d7c",
+      "size": 1997,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-falling-leaves.md"
+    },
+    {
+      "digest": "sha256:848d7bdc4f212a1fddb95d3a9fb1b3e1e4ee29925cadb95dd16ce6c5ac36405f",
+      "size": 4957,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-firebase-security-rules-auditor.md"
+    },
+    {
+      "digest": "sha256:61f4983cc40163d805b2b5620d0b2fb54a862f24380e28b3685ef79d0d73592f",
+      "size": 6922,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-firestore-rules-creation.md"
+    },
+    {
+      "digest": "sha256:7b9e7d439956b3d526af8e17b0f28ff36cdcd3b2049360829318b3746909b8d3",
+      "size": 3170,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-fyrox.md"
+    },
+    {
+      "digest": "sha256:45df5572377132c06f1864fc93205797b9d0994850e74f535497d93e519806ed",
+      "size": 2380,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-game-feel-juice.md"
+    },
+    {
+      "digest": "sha256:f8301286c9a50300ec89cd246d0b759cd313b7733e576fdf68c8db0788f58b37",
+      "size": 5291,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-game-intake.md"
+    },
+    {
+      "digest": "sha256:e74e13f05fcbee32cfa43c928458a641d1c3fa704810c2a649618c8faba03f96",
+      "size": 2165,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-game-lessons-harvest.md"
+    },
+    {
+      "digest": "sha256:e5a82a3b5f0b21d7e4b7431e9420f92aa81de16b51293161b45a8cbe4daf2fb1",
+      "size": 2715,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-glsl-studies.md"
+    },
+    {
+      "digest": "sha256:6f545b46d9f97df8721804fa8b2ca873d414eda6d1b4e2f323b4147c1e9420bd",
+      "size": 1653,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-godot-composition.md"
+    },
+    {
+      "digest": "sha256:0f114386974c9304b4607b2b3d2d3037f89d7d915579584e7f2355b2aafe6f59",
+      "size": 1663,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-godot-genre-party.md"
+    },
+    {
+      "digest": "sha256:aae8575b7f4295e766d78a28299aa819604bfe80fdb27c361996d5e93ef13b9b",
+      "size": 1694,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-godot-genre-survival.md"
+    },
+    {
+      "digest": "sha256:32844aa13c91c33418a0cc71be8bb08da0598e846cb3ccee6b2662c5eb6ed450",
+      "size": 1770,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-godot-genre-tower-defense.md"
+    },
+    {
+      "digest": "sha256:9c7af3ffce3c13245bcf4f135492f8590f4032c73b40564bc42a2eeaf4eeda02",
+      "size": 1729,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-godot-mcp-scene-builder.md"
+    },
+    {
+      "digest": "sha256:7231957c3f5973d14746e4d26384e96db27e8a3cd3ebdf0f25b0bafb6ef866ae",
+      "size": 1668,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-godot-performance-optimization.md"
+    },
+    {
+      "digest": "sha256:257a82986a4e240b912e4b21ebcd302b33edeb48ebc32d8bc3f759e123611e18",
+      "size": 1570,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-godot-resource-data-patterns.md"
+    },
+    {
+      "digest": "sha256:7376e088916bb97c9969a7e3ab664db179965f6b2f70668b096934082cc89fd3",
+      "size": 1628,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-godot-shaders-basics.md"
+    },
+    {
+      "digest": "sha256:681280a835dc797fce2ab66121b2247fe65fa8b7e489d65ec9816287accca21e",
+      "size": 1553,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-godot-signal-architecture.md"
+    },
+    {
+      "digest": "sha256:696983d0873eb58be6c8085abf7d7f1c05e3966b40594ba1b1da24c9117a3989",
+      "size": 3914,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-gpui.md"
+    },
+    {
+      "digest": "sha256:936839d96e37fb7b3ed64ce135fefbfe53d5fd13c2c4432fb96009756350b614",
+      "size": 1564,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-groom-cloth-first.md"
+    },
+    {
+      "digest": "sha256:d79757a2554f14976c7ab8c5ed165e3af26de13b5ab6ae3ba36421504141dc32",
+      "size": 2785,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-gumroad-census-tools.md"
+    },
+    {
+      "digest": "sha256:d401f4c8d05cda39a249ba4bb948fde33795822f64edec75cde7fc76db5f8c7f",
+      "size": 3604,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-hotel-tales-grammar.md"
+    },
+    {
+      "digest": "sha256:1a641059cc15a875b6052b730825af55562c715a98b7c63afc33853882eaea04",
+      "size": 3370,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-hypno-technique.md"
+    },
+    {
+      "digest": "sha256:f53a3ddc10967f18a01f10ae2afc4f8346a0606d7ccf766199a03d4d5d27ffe0",
+      "size": 3124,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-iced.md"
+    },
+    {
+      "digest": "sha256:5b4bbd662095fb32d537934fe59226b5944d0a5117f1e187e39827a44b657e77",
+      "size": 2037,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-il2cpp-native-rung.md"
+    },
+    {
+      "digest": "sha256:25ccdaf6d44e0d3ba15c7779158adfcf0e3d5b129beb3c0d585209c2dae386ed",
+      "size": 4882,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-img-video-mesh-pipeline.md"
+    },
+    {
+      "digest": "sha256:089f82cf5cc7e9ba25a819b47d31e40628bf027f0d12d4281f1266d486560286",
+      "size": 2159,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-iostore-rung.md"
+    },
+    {
+      "digest": "sha256:28c372aa3cfd3bd4f4998aa3c122e95a8a23de316b5c151be640c06b3dfd806f",
+      "size": 1842,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-kenney-sourcing.md"
+    },
+    {
+      "digest": "sha256:fec9c68fa2e91b5acefcb811b9b5efda54a8ad3e36d38e8ab834db2f89a1b80a",
+      "size": 2915,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-kinetic-ui.md"
+    },
+    {
+      "digest": "sha256:2f7ad51987e4bbb8460c7f2c7a09faf8b70f1d045053a7cc97315f6577896703",
+      "size": 3355,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-leptos.md"
+    },
+    {
+      "digest": "sha256:b465516c03e44bc0e78a7e9af7205b8613418682594603b1ef601376bfce813c",
+      "size": 7387,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-level-construction.md"
+    },
+    {
+      "digest": "sha256:b58937479a75e6c2cbdbea98064b61324310bc125a3a64638c0a6973f8e99b93",
+      "size": 2248,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-living-plates.md"
+    },
+    {
+      "digest": "sha256:b9566e26e619f928facfd7302f3c6f10ce9d0e43e7f40b1f7a5113d6300360b7",
+      "size": 3207,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-loco.md"
+    },
+    {
+      "digest": "sha256:4c6396267fad52d4105f21439359efdafa1e8e3390411359a190bf1841aafc92",
+      "size": 3860,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-lovense-api.md"
+    },
+    {
+      "digest": "sha256:2eb4ac920efdf4e9b7a3e20074a68580cf8ef5ef36905be512fdc1d6b23b8332",
+      "size": 4619,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-lumen-sprite-to-3d.md"
+    },
+    {
+      "digest": "sha256:33bdacab86c8c7cfacb3157aa251e7f778928e320ace9b5d66363840dcd1c35b",
+      "size": 3375,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-macroquad.md"
+    },
+    {
+      "digest": "sha256:84c9461d39e566532b60ec7fdb11f09868ac5e6e7eea0a9f1b4142f9a8d5fc0b",
+      "size": 4556,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-mature-avatar-pipeline.md"
+    },
+    {
+      "digest": "sha256:6e7b427a223515661d76168b482a0e321d73413470863ca6726b2859061b2978",
+      "size": 3070,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-mhy1-payload-rung.md"
+    },
+    {
+      "digest": "sha256:56c2d249748b6a32df71124814c8fb72fa151cbbf5969a666af6f1453bb98f59",
+      "size": 3102,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-midi-generation.md"
+    },
+    {
+      "digest": "sha256:bcecd3fbeaccfbd06bb741dfadff8a68ad8604b79b365c43e7d939508e563c42",
+      "size": 3550,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-mocap-pipeline.md"
+    },
+    {
+      "digest": "sha256:f522581c115f7dad790d1c1994b2a0c2af760cd96e1682bf6107c09bf3217243",
+      "size": 5697,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-modder-recon.md"
+    },
+    {
+      "digest": "sha256:574a1e532505a90a945a444ce9a366e241a65b16b6bd29393e172e08e7465247",
+      "size": 1868,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-mvmz-decrypt-rung.md"
+    },
+    {
+      "digest": "sha256:6bb4a2be58f82b2b4e783395c1f827ae104213445f4185a641804e4fa1133045",
+      "size": 3957,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-nsfw-face-states.md"
+    },
+    {
+      "digest": "sha256:dc9054834745a7f0cf30ee9db979b2c474c42623d4be9e25d6f21f25bb18975a",
+      "size": 1916,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-ocean-water.md"
+    },
+    {
+      "digest": "sha256:76c63cd448fe568e05c097d44bc1a7800d17831fb3d802f4b96ec78710f289e5",
+      "size": 2706,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-opennsfw-library.md"
+    },
+    {
+      "digest": "sha256:fc0fb44cdea5325e2c746dab478a13280e7a02311239f7d7650024ef43cf0d80",
+      "size": 2106,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-paper-cinder-transition.md"
+    },
+    {
+      "digest": "sha256:81c1987f49637ef04beb62cefd697d994c0c3e9f6ba85ad2df7bbd9db555fd30",
+      "size": 2690,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-pixel-post-chain.md"
+    },
+    {
+      "digest": "sha256:4afe1d54075a5db1b7f6d02588e419d5c8c4413961a2b2fad360474073a22fda",
+      "size": 4042,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-pixelfx.md"
+    },
+    {
+      "digest": "sha256:58a2fcdfbd61e857eb6ef9bb94b1901efc87d275ed2e9a6519d5e4270450a4e8",
+      "size": 2034,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-polar-landscape.md"
+    },
+    {
+      "digest": "sha256:609760685497cdafcfb82479e804aa1b7193f230ed850893d572d612bd2bf01b",
+      "size": 2491,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-re-cleanroom.md"
+    },
+    {
+      "digest": "sha256:d8a78af054fc3b0da1dc29f94f0d2a4eb85d817899952c925b6cc49729ffa8c4",
+      "size": 2444,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-re-evidence-labels.md"
+    },
+    {
+      "digest": "sha256:f9d30f6b7dce067f90b57a25bec628961c1b60376ad7b4da887905a31a38f97f",
+      "size": 1633,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-re-pipeline.md"
+    },
+    {
+      "digest": "sha256:fe3996b0688f0cc0cae816b88f31a0b0ea41d2ebc5b320b806d178149b068e4c",
+      "size": 2141,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-re-verify-tiers.md"
+    },
+    {
+      "digest": "sha256:bb4477d8bff742226a737e33e8c54eb64f61466d946057a46ec477b5cd32cb47",
+      "size": 3260,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-relm4.md"
+    },
+    {
+      "digest": "sha256:f54aa19d561c2ae0b8a1d5d0508a2587a91a56f590a5232c2167642c27ef851b",
+      "size": 4104,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-remake-a-game.md"
+    },
+    {
+      "digest": "sha256:d16b21df9b01b0c20416ec8356a6fb011aaacd4beef12f6e59dc8e17d912cf6a",
+      "size": 3100,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-rocket.md"
+    },
+    {
+      "digest": "sha256:ffeb68e261b89fb74825948d423583d3e189f5f8137a81f450a209ab5b7e3234",
+      "size": 2339,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-rotoscope-route.md"
+    },
+    {
+      "digest": "sha256:4b3770f09d041afe2193260ea2c18f52cc6bca94c80a2e6de06b9415cdcf7184",
+      "size": 3286,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-rtic.md"
+    },
+    {
+      "digest": "sha256:935c70cd85b7d87ef9509a319c90bc524abcd91a2c54eabad11e4e767338578e",
+      "size": 3006,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-salvo.md"
+    },
+    {
+      "digest": "sha256:64e6c6b165f93b65b0174938ceabc5a91087e30d3526f26ebee8e26cb08477aa",
+      "size": 2850,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-scan-wrap.md"
+    },
+    {
+      "digest": "sha256:bd15251667cfeb3d9de7967e880500f7b789294e1fcaa2728f015bcdc7076920",
+      "size": 3024,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-sculpt-first.md"
+    },
+    {
+      "digest": "sha256:182500afcffb0a2e529af486017c40490a1a9d3ca2aaf20d560f7f802a31032e",
+      "size": 3235,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-slint.md"
+    },
+    {
+      "digest": "sha256:ebe9f195deab2c4f836aee37a5e52e1e1173129c7825671e8a94bff01570a63b",
+      "size": 1773,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-smutbase-census.md"
+    },
+    {
+      "digest": "sha256:5c58f63d998d94aac736b79517c77f4618da273fcbfca28dbf24b71d4ff67982",
+      "size": 3448,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-source-mdl-rung.md"
+    },
+    {
+      "digest": "sha256:04e2f3782f496c10c26ce2b6e3d9aedd9b167314439704efc5e69b5f2e5b84a0",
+      "size": 3656,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-springs-authoring.md"
+    },
+    {
+      "digest": "sha256:74a8826f4145ca1c1e2a44f9480be08c200164d79a0bae624b74d17753c2cb3f",
+      "size": 2917,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-sprite-acting.md"
+    },
+    {
+      "digest": "sha256:fe157014bc1e301f154fff3b0c978205c7064a6987b50b1534aca558b449ff26",
+      "size": 2336,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-strict-clippy-burndown.md"
+    },
+    {
+      "digest": "sha256:3b77e928433c6a763bf3e3d07beb741fbd60012e74d38d83758b5c6d9662d66e",
+      "size": 2371,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-strobe-asset-intake.md"
+    },
+    {
+      "digest": "sha256:1a76c15e241463227431ac39df5c48b1338b3cb71560b29a5a067bc32ca009d2",
+      "size": 1303,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-studio-brainstorm.md"
+    },
+    {
+      "digest": "sha256:fdc27073e932429c13e39c1fd68713356c865b91a8af4e8a841d91386231c6c0",
+      "size": 1244,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-studio-create-epics.md"
+    },
+    {
+      "digest": "sha256:564f37db3159bdc527965849ff49738a55634b14dca18ea6cc7bbc6bea6dbeb1",
+      "size": 1120,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-studio-create-stories.md"
+    },
+    {
+      "digest": "sha256:f7ccde5b041aee1cb844eab351a66613b4d607e90cf5c8284a6e84b850913b43",
+      "size": 1170,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-studio-design-system.md"
+    },
+    {
+      "digest": "sha256:e446771fb6cf4f02d5cf8c933cdc8e38943f8a11f67baddd278465cb70400452",
+      "size": 1171,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-studio-dev-story.md"
+    },
+    {
+      "digest": "sha256:d29db1d10e07479e678edff027e3cb0d7eb2742461fe4998387acace0b14cb50",
+      "size": 1226,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-studio-gate-check.md"
+    },
+    {
+      "digest": "sha256:1decffa96fba06ff2cdce580c2a8847e28e36bb11c9606d18d737000537a1f0c",
+      "size": 1409,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-studio-playtest-report.md"
+    },
+    {
+      "digest": "sha256:5bf67ba77ab9935291dd8d525d5fcf910c0ec35e92b02884c1b685d44bad1927",
+      "size": 1253,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-studio-start.md"
+    },
+    {
+      "digest": "sha256:90960c776d7722fb165a8c360c65edd289fbc1fa30df082519577d4af27b011f",
+      "size": 1226,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-studio-story-done.md"
+    },
+    {
+      "digest": "sha256:f22501e8066d8b1cd3c42086fde6b336eb4f38565ac4a1d3ebad8351ab8c7af8",
+      "size": 1254,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-style-recipes.md"
+    },
+    {
+      "digest": "sha256:89735ff15b486952c7aaf2d359fd982d9df4477e51238408ca13dab9cc0612b3",
+      "size": 2928,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-sycamore.md"
+    },
+    {
+      "digest": "sha256:e1af54ca17fdf4d5cbc42557c3d0f88d44ab630f54e5b4e694f9531ae7f10b06",
+      "size": 3315,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tauri.md"
+    },
+    {
+      "digest": "sha256:63518f04333d5fdd5c2e68ce70c2e8c078607c7e5a6fa90d355edd291f5235e5",
+      "size": 4129,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-threejs-game-pack.md"
+    },
+    {
+      "digest": "sha256:8eaaf130abf25cb7b1543e26d2891d17370acc56d7f5f52c03fe1719c7ff4b1e",
+      "size": 2683,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-apex.md"
+    },
+    {
+      "digest": "sha256:0f74a4ba4762ba42aa325c32a6e7aef4e056804a27077ecf9300101166286012",
+      "size": 3441,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-aseprite.md"
+    },
+    {
+      "digest": "sha256:08ff5d97ce8b0f1e18bf2a8d8884cfbbf4cdfa464ed4d01a97d234b3c2f88799",
+      "size": 2257,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-astro.md"
+    },
+    {
+      "digest": "sha256:bae72a24c3a7a7e71b8900f3e18c7a7a5a32ce7c1acb0c54404316031254c696",
+      "size": 2015,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-awk.md"
+    },
+    {
+      "digest": "sha256:c9cea3f792822b129f98aa6862953325313fdb18554d343749d4b8822418287c",
+      "size": 2054,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-bash.md"
+    },
+    {
+      "digest": "sha256:3db34d87eb53e5da388a30de88caf6e71dd93d6c25c4fc98c5f02f9afb5cf955",
+      "size": 2101,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-c.md"
+    },
+    {
+      "digest": "sha256:467729952e56f270de0d73f75f45746069862928b207ab8be6f86496208af47b",
+      "size": 2399,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-cmake.md"
+    },
+    {
+      "digest": "sha256:eadcf4044ec487cd81021ae92c075d592d8b8c73022921063041acfbeb4a7caf",
+      "size": 2186,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-cpp.md"
+    },
+    {
+      "digest": "sha256:b09d0c96918f906e1f7ea691f316bb54c1600dd2428f9977fa6275b61e09bde8",
+      "size": 2387,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-csharp.md"
+    },
+    {
+      "digest": "sha256:9fdae5850d632437b0b0f861dcbfc78fa05692821b49551c36de3627029cdb64",
+      "size": 2751,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-css.md"
+    },
+    {
+      "digest": "sha256:92b8ad71558cbba69e362c087f8c3898767de9559506bf3f7e373fc0958b1419",
+      "size": 2607,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-cuda.md"
+    },
+    {
+      "digest": "sha256:ba0cdcd1848421de7b7d13afd9ba92369e30120760d81d4c245a96ceec693894",
+      "size": 1622,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-d.md"
+    },
+    {
+      "digest": "sha256:342a4e00343dc44a318db61ada4db7279e1e33055401dc00a68cef3418617152",
+      "size": 2587,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-dockerfile.md"
+    },
+    {
+      "digest": "sha256:b8b8b83abb125898a30eaba86ded2ec1b1c660c8b59debf5b39d748bf53a6b00",
+      "size": 2189,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-elixir.md"
+    },
+    {
+      "digest": "sha256:82c29dfe80a353b2d448afa82e7cd71a0cd48cd4e05a3898edb2c07b80df9fea",
+      "size": 2055,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-fish.md"
+    },
+    {
+      "digest": "sha256:e5532468575cd0cb9ac9aee7ece77c37143c7e2d346da439e4c6861355b60ad4",
+      "size": 2592,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-gdscript.md"
+    },
+    {
+      "digest": "sha256:b2cb746027ce48d7eea365f48bb63f56505a2251262171b84812b3e09db1302b",
+      "size": 2468,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-glsl.md"
+    },
+    {
+      "digest": "sha256:9adf6a26b80ae56b75609c503d7d25658f4ec33571c7a10dcfa5d82decad9026",
+      "size": 1891,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-go.md"
+    },
+    {
+      "digest": "sha256:f04d5e382c5dcd1691dbe005b03de09b9a48a329886d3976d1a4f8882ab4c9d6",
+      "size": 3593,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-godot.md"
+    },
+    {
+      "digest": "sha256:54f7fe5139b16880f40243bbe25bb1570c7b3c6722b42a24b1fd9d05b0fac97f",
+      "size": 2700,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-graphql.md"
+    },
+    {
+      "digest": "sha256:6e84e9e7e7509a35649a16b35e90f72b3b819212641fec5d41e9ae7fc22806a9",
+      "size": 2482,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-groovy.md"
+    },
+    {
+      "digest": "sha256:45f26f57b6ed015f608cbf1e10f34354a11cd74c0830f7f70e620e3d92a4c14f",
+      "size": 2671,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-hcl.md"
+    },
+    {
+      "digest": "sha256:d6cd349cbfe60d8a43515cd6a11c7a690314008ee4c6cd1a002880fcafe155bf",
+      "size": 3713,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-hlsl.md"
+    },
+    {
+      "digest": "sha256:233a0df518c08b82a3efc9782200a5f2f11ced4ac911ef9a943514ee10850302",
+      "size": 2874,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-html.md"
+    },
+    {
+      "digest": "sha256:e39291b9400737d0f069fb80e24e97435aacd5e54629eefaeb040af5d5059709",
+      "size": 2624,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-java.md"
+    },
+    {
+      "digest": "sha256:843189a3710062ad1d9847594ec8ef89f90b90888b29ac5c7d125aedc128a65e",
+      "size": 2692,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-json.md"
+    },
+    {
+      "digest": "sha256:2828cbde72df98e8a7eb91c59be1975844eea62fa1329ac059f8ca0f1027f105",
+      "size": 2540,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-julia.md"
+    },
+    {
+      "digest": "sha256:baf22ff0a86e8ee63588edf66edabc854c6b8c7ca6d9adee9db650d3d32df5a3",
+      "size": 2407,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-just.md"
+    },
+    {
+      "digest": "sha256:9424de2e36dc3ce0df99e02e80786178a2cffc55f65f86af5f0db0167309e5e3",
+      "size": 1513,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-kotlin.md"
+    },
+    {
+      "digest": "sha256:5deb0597cf77c69525ced9c785a79e5cb4aa8e8eb5a3190967a270a90017a851",
+      "size": 1142,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-lua.md"
+    },
+    {
+      "digest": "sha256:d097868c4ed0b96968464dc7ed5094550468ef593fcc37584f6427d61fbcfec3",
+      "size": 2834,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-mdx.md"
+    },
+    {
+      "digest": "sha256:fb1e58c69c0de1dee2abb2a894946ad1aa889b6511da7b4946d5c7ba0a2a55cd",
+      "size": 1235,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-mojo.md"
+    },
+    {
+      "digest": "sha256:ef2ede4b67527ef826acf2037afc023636a2b1a87f681bd764b8d077d912ff4a",
+      "size": 2671,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-nginx.md"
+    },
+    {
+      "digest": "sha256:bce81131dffcdde7249501f137b581b0e2711c3640ed31f82df412e2cd7b9abb",
+      "size": 2000,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-nix.md"
+    },
+    {
+      "digest": "sha256:d33e23b2275f1547393cab478d462767759a56fce80d39d33fb4677394ddb017",
+      "size": 1368,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-odin.md"
+    },
+    {
+      "digest": "sha256:cdd4f485844e40f50bc8a82d05ed5d52041861c1eab1a59954a3cc573b14f34a",
+      "size": 2113,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-php.md"
+    },
+    {
+      "digest": "sha256:2fc2201de5518b32ea76697d7cf22b68bc4a5a125188e03d9a0ef2c36229f3c3",
+      "size": 2859,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-powershell.md"
+    },
+    {
+      "digest": "sha256:0facb2d2431a846941f65e6937a5a21b3c318a461769959c83eaf9d3906c39c5",
+      "size": 2849,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-proto.md"
+    },
+    {
+      "digest": "sha256:70a1366ab46965f9f153a8fc35ef9e6f79a4d31adabc57db5a1ec58f12a63b0e",
+      "size": 1948,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-python.md"
+    },
+    {
+      "digest": "sha256:6d7b204aa77218ecfa60acd47962fd4ab0511686937e2e74b1e0e2738c15229a",
+      "size": 2653,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-r.md"
+    },
+    {
+      "digest": "sha256:0d053685a750bebe93bc1ec6503778493985c9b34bb481f1564f517dd3bcef27",
+      "size": 2654,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-rego.md"
+    },
+    {
+      "digest": "sha256:6a9353d46a0db3c0d6b3e635c728f03b1808fd0831e9c94f4321bda2878034fa",
+      "size": 2504,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-ron.md"
+    },
+    {
+      "digest": "sha256:584594da94bf676ead4cb961f01459f3f085398318cf1fbabf7880ba39d00b54",
+      "size": 2278,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-ruby.md"
+    },
+    {
+      "digest": "sha256:62b4317587bd6e0d267e7519c77f9106941f211badb31d2ed2b464d4c6e87f8f",
+      "size": 1108,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-rust.md"
+    },
+    {
+      "digest": "sha256:36c9aad01b5cca8d71b1d1199d9e7f2514ff5bcc229b561742ee2ad7462846d5",
+      "size": 1878,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-scala.md"
+    },
+    {
+      "digest": "sha256:0fa879cfb81b3824dca845f0be30564e9da8d0be0e70ed50659e2b57004ea530",
+      "size": 3071,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-slang.md"
+    },
+    {
+      "digest": "sha256:1c3a14a9462600627d550cb66bc2ae7fef3448c282ba9782886e1f913929b36e",
+      "size": 2473,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-slint.md"
+    },
+    {
+      "digest": "sha256:f765c95f11f20efe39644dcf399d7cabfc7a10aba8c0d8b07b4f1a37e54eb2dd",
+      "size": 2952,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-soql.md"
+    },
+    {
+      "digest": "sha256:b8caff80623394251884e8eda322031a869c5cc0b52b443d585387fa62f8bfe4",
+      "size": 3069,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-spirv.md"
+    },
+    {
+      "digest": "sha256:5ef3abbf6e302aaebb851108a33e76e8779b0548a9622e57b8be04c3badd579f",
+      "size": 2389,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-sql.md"
+    },
+    {
+      "digest": "sha256:f6c6b5df8de4e3cbe714d36ec6e6359e4772f4fd1f33517fd45a1d7d85555546",
+      "size": 2687,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-starlark.md"
+    },
+    {
+      "digest": "sha256:9f6ed34b1fe34c362ab2da6958eae00a8b0fa9916c9de9b0a62ef5f36d3df3bb",
+      "size": 2851,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-swift.md"
+    },
+    {
+      "digest": "sha256:2278edbfd88d8ddf434c04493c5289f34dcd17f0a554b216a93ac77ac58f9cbd",
+      "size": 2908,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-systemd.md"
+    },
+    {
+      "digest": "sha256:537f8cafd60dcad2dd9905f89ef5cdd4cfb1a3d42e2e4de9e7531e6cfc6c0df0",
+      "size": 2438,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-toml.md"
+    },
+    {
+      "digest": "sha256:0270d5338d430ab030b925924013a9a740b5a80a56cbf78fcb3a04bd15c57327",
+      "size": 2863,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-triton.md"
+    },
+    {
+      "digest": "sha256:7bc58a4e50e7f0da21005a4c5b67204ff1965c099247858dfc494fac5f79ce15",
+      "size": 2317,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-typescript.md"
+    },
+    {
+      "digest": "sha256:af218b47b14ebe7596ee4af86a54a3311620977912caae0f0b608359599b19fa",
+      "size": 2510,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-typst.md"
+    },
+    {
+      "digest": "sha256:bb7ea77005fc353537eb0fe71f79c43ce90e97ac9161ea7fb0baed3afd98ec23",
+      "size": 1645,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-verse.md"
+    },
+    {
+      "digest": "sha256:e2a6fb418d68238f5c0c5c10bece6c90952464d7ae6efa709ea5e9b8adab3893",
+      "size": 2586,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-vim.md"
+    },
+    {
+      "digest": "sha256:8fd18bf111559a580cf4b480eb150e7e3a6abfcefae9bdc2e86cd6658d001554",
+      "size": 2553,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-vimdoc.md"
+    },
+    {
+      "digest": "sha256:2354120e68a76f2c401d027c9774e4b010f486a6f3b03204c89264105764b55a",
+      "size": 2906,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-visualforce.md"
+    },
+    {
+      "digest": "sha256:4fcae21cdd7a281bc01eeaf4bf01c2d7f0272a2e007eadd1bee5fbe0fe183573",
+      "size": 1266,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-wgsl.md"
+    },
+    {
+      "digest": "sha256:ef2a72ede333a704a500a17b174b4100dca34046ec02b6941b0f6c2b848cc581",
+      "size": 2727,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-yaml.md"
+    },
+    {
+      "digest": "sha256:510f8c3830703b6bbbd3dfd8103166fec666d9c66dd00f547753a2fa74df19bc",
+      "size": 2764,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-tiger-style-zig.md"
+    },
+    {
+      "digest": "sha256:30e035ef44e4ab5e226c9191ec166f6268eec33bfb75f9a8d4c1ca16b9eee814",
+      "size": 3517,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-timeline-semantics.md"
+    },
+    {
+      "digest": "sha256:28257d2f1c83478ef614b46972a7a4f5e82ee76806e1ce29c4dee5e2332415e5",
+      "size": 1605,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-underwater-god-rays.md"
+    },
+    {
+      "digest": "sha256:12644e911fff7952ea66d474b2107db8c63e1c93b8d17a2fe68e68c434374f09",
+      "size": 3266,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-uniffi.md"
+    },
+    {
+      "digest": "sha256:a3fd976c63228c0190625ee014b82cc7ecafa78025fd84a81721cd82f4e5867b",
+      "size": 4573,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-versemend.md"
+    },
+    {
+      "digest": "sha256:b85dace6c033274c1b8fdbea1e3924ade3f409454af6c7f3b39cc8f3f393d81f",
+      "size": 4030,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-vfx-fire.md"
+    },
+    {
+      "digest": "sha256:73c1b8ad42ddd2cde7569fc632d6a44c8d1f5225026bee4432dcec56dc54c1bb",
+      "size": 3701,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-vfx-ice.md"
+    },
+    {
+      "digest": "sha256:5587160d8334a7998c42a318919bac7dcfe1217705463d894f9c9b4190652044",
+      "size": 3930,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-vfx-lightning.md"
+    },
+    {
+      "digest": "sha256:1457c8fada1ab426156f61cdeca289dc3a40b0734f71bd0c36a4a1c493ac5d85",
+      "size": 3112,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-vfx-water-crystal.md"
+    },
+    {
+      "digest": "sha256:189926d2a9e5dea03124410b87f3ef588ee3bbdae5d41008d972b865a7b673a9",
+      "size": 2314,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-video-reference-performance-transfer.md"
+    },
+    {
+      "digest": "sha256:39cb1d0b6f5fa079b44107c69e8a2935275f8df92e203f52d7115e4edc33f769",
+      "size": 5547,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-video-to-rig-animation.md"
+    },
+    {
+      "digest": "sha256:140a4b34ef2e292641fb0d3cad727e98e528894e43f5c3d881d578b859f40910",
+      "size": 3023,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-warp.md"
+    },
+    {
+      "digest": "sha256:f095282979484a99e0ed543c31301564927f6b19823775aa3791fe88c2779752",
+      "size": 1623,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-weather-system.md"
+    },
+    {
+      "digest": "sha256:8800e8eeee0b93d13d2b77c0e299699b3ff0c1504211ac856fbab90c241aeaab",
+      "size": 2169,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-weather-systems.md"
+    },
+    {
+      "digest": "sha256:79deea2577c0d7f322751081e40a9ded7d6a6955225996c1118279d268969d63",
+      "size": 3962,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-weighted-mesh-puppet.md"
+    },
+    {
+      "digest": "sha256:147a4aa176441c4b6d2d504db53c3c3099a1f35604fa302497ecf510d8c242d5",
+      "size": 644,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-wgsl-bevy-shader.md"
+    },
+    {
+      "digest": "sha256:07579e5b33d33a43dc1a3758dd870afcbf1786f7101731b611a7f9d61ced085f",
+      "size": 2607,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local-yew.md"
+    },
+    {
+      "digest": "sha256:c0042a0a1228fe967be0219d153f1c60adde63463dd6e1ca34dd76e27fd18de4",
+      "size": 1515,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/local_mcp_publish_verify.md"
+    },
+    {
+      "digest": "sha256:b462ae80ed8c3898b233680c9df8888db090bc2969182ee13c24bcb3956b5c34",
+      "size": 637,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/luarocks.md"
+    },
+    {
+      "digest": "sha256:7ffd8d72d88de193b7843615fe7346fa30939544a258823a38c7b202e45be631",
+      "size": 2125,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/lupin_revenue_run-pipeline.md"
+    },
+    {
+      "digest": "sha256:32b8d21f11cccc680a2fbaec0397704d65cf3ba43b8de68e421cc38dd9be6bc4",
+      "size": 2584,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_art-direction_run-loop.md"
+    },
+    {
+      "digest": "sha256:5f5b9d0ecfc6ed05dac231a6b144933ce08ef56533ec3a103b3a36cf5c992da2",
+      "size": 1414,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_capture_frame-exact.md"
+    },
+    {
+      "digest": "sha256:0303d5cb045c539eeb653990d1650ca67592465d180377665b86d58574327859",
+      "size": 1696,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_f3d_render-verdicts.md"
+    },
+    {
+      "digest": "sha256:5def36435c347666e9d5a3d58d79df38569746a9ecfa030c0f95c08fb5f3ce45",
+      "size": 3715,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_ffmpeg_apply-tiger-style.md"
+    },
+    {
+      "digest": "sha256:8d4e91d05c201103f97b1184fed477fd8642d07715b614dd74f3efdf17763dc5",
+      "size": 1637,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_img2video_produce.md"
+    },
+    {
+      "digest": "sha256:d652f08f60f50b8924fa8bd7ce10a8bcae7675e2fcb40de19fda37076a7961e7",
+      "size": 5444,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_manga_produce-pages.md"
+    },
+    {
+      "digest": "sha256:60161602408bdacaf3b287786ef7e3f94c9076b505898b85a9589f325dd0cd37",
+      "size": 3106,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_mesh_check-repairability.md"
+    },
+    {
+      "digest": "sha256:da27539efcc7538dc52d0f244566ae2bc8ac4d4cc3c76d84564711fc6e42eca2",
+      "size": 1814,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_openverse_source.md"
+    },
+    {
+      "digest": "sha256:42eb956ea2af09b6305fa8223a352c4e462ace561cd75d3f0a46c0f0425d65d1",
+      "size": 1740,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_particles_dissolve.md"
+    },
+    {
+      "digest": "sha256:74bd7db18a7fe5001a0e9af0f297ae044a1252974cab6f14ee5fb38e96714325",
+      "size": 1858,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_polyhaven_source.md"
+    },
+    {
+      "digest": "sha256:ed93ef2e8bcb31893003eb213e9fb662702579ea44ccd1d3480c59df169e2b0d",
+      "size": 1341,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_pose-grids_build.md"
+    },
+    {
+      "digest": "sha256:d7f22905d5846d2d990c61330d8994f80f1d2dc0d00fbac361562d52318c5d3c",
+      "size": 2390,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_qa_run-gate.md"
+    },
+    {
+      "digest": "sha256:a7c6c7df7ae96fd78e4685ff2b8b4ff1c820a818f08e1f0c80bd0dea1f2680ce",
+      "size": 1209,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_readme_refresh.md"
+    },
+    {
+      "digest": "sha256:e11e7438c5c55d783ae5c7972656869da1ee89ea44af32d8ce9553b7660f5505",
+      "size": 1566,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_scan_reveal-topology.md"
+    },
+    {
+      "digest": "sha256:6c86236086575faf215b9e1692adc4acd0b3ff86dac5455b93bdd6361691ceaa",
+      "size": 2263,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_scene_build-layers.md"
+    },
+    {
+      "digest": "sha256:d2f0ec9ccd9487856140e64ef5e31d9e450ba3948ae1fe6325fe3b83b6b4ea17",
+      "size": 4040,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_section-tours_build.md"
+    },
+    {
+      "digest": "sha256:af98eb85adb320e9c98c252f9f3bb5a9043ee9d237aeb7dbb1124f2775ed8927",
+      "size": 1620,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_topography_build.md"
+    },
+    {
+      "digest": "sha256:a45b2f874d0ede30b45bcb189a067396174d63fbab68b0d6a5a6ee3c37695e3c",
+      "size": 5067,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_transcription_transcribe.md"
+    },
+    {
+      "digest": "sha256:32a13f8b7819f25ac72279dfb2069fe87a463e328fc0ca464ae8963f27644fe3",
+      "size": 2567,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_video-corpus_acquire.md"
+    },
+    {
+      "digest": "sha256:416fefa7d33fb79db9cd25751ad0d8727becbff37132efa667c4afe262628a9c",
+      "size": 2150,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/media_video_census.md"
+    },
+    {
+      "digest": "sha256:28bfb24d5d6642c77cfed677a56627dbf7c5a7a85aefba3d1100f7043ab74fba",
+      "size": 3216,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/models_adapters_build.md"
+    },
+    {
+      "digest": "sha256:44a30b4803bc49ad6b950dbbb0712f394e304f0cebe86525be8418f351536377",
+      "size": 2624,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/models_gate_run.md"
+    },
+    {
+      "digest": "sha256:4da1c3938d5470a87c7f84e8c712ab011799ae02ff634a59cd70303a64e05356",
+      "size": 1453,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/models_gguf-radar_scan.md"
+    },
+    {
+      "digest": "sha256:3090ba660e9a7879952cdaf648dfe22d5792bf284c1ff5dc2e2c4d1017852e06",
+      "size": 3582,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/models_serving_preflight.md"
+    },
+    {
+      "digest": "sha256:fa7d5dbcc884b66198052767edfd3f7053ff523c4e259a80d82909b4767029f4",
+      "size": 2406,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/nanolize_freeze_run.md"
+    },
+    {
+      "digest": "sha256:c95f2fe1ab97febb84cd57bddc732b9058c52f171f66c0024ff9c185bb5cb761",
+      "size": 1150,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/network_unifi_design.md"
+    },
+    {
+      "digest": "sha256:c19a3248c01fec3d206b7fbdcb81bed0ab672ae43187c1015d97feaad5683c55",
+      "size": 908,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/ontrack_release_publish.md"
+    },
+    {
+      "digest": "sha256:809a6b427a109f54017bf01884244555b07d8c4d821fd19b41f050f75bb8ae7e",
+      "size": 3612,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/phlow_patterns_consult.md"
+    },
+    {
+      "digest": "sha256:e44f6870f405f980880a86a3e02c03e370a5b12dfce1365da78b748d4ecb3550",
+      "size": 1362,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/release_fdroid_publish.md"
+    },
+    {
+      "digest": "sha256:13cda26bf3fe05b5f31371e0a50e6e818dc18d771989759d6ae09959fce42800",
+      "size": 1933,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/research_signal_diff.md"
+    },
+    {
+      "digest": "sha256:b81215bf47395a314789e81c2e0813a701117389f0a09ed6ae8ea3e9a4521f8f",
+      "size": 1502,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/rose_runtime_operate.md"
+    },
+    {
+      "digest": "sha256:bda727b5fd4d55051af4f77ee3df44c7befec397bf15c79e7a4780074a68cbc5",
+      "size": 2600,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/salesforce_code-analyzer_scan.md"
+    },
+    {
+      "digest": "sha256:dff1dbdd64c7047f871efbc2757798863e6ecc6e65c6ccdb8845d0b3e69010e4",
+      "size": 2014,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/salesforce_org_run-workflows.md"
+    },
+    {
+      "digest": "sha256:d266767dae2c15189e481514c282a840cc9087dd4b65db3d053a7d721058dba7",
+      "size": 2032,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/sam3rs_segmentation_operate.md"
+    },
+    {
+      "digest": "sha256:6acc0191822485b0a2a67c42ebe5e19896e9924b7b09d6d839fe61b5fdadbe2e",
+      "size": 2360,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/security_agent_guard-commands.md"
+    },
+    {
+      "digest": "sha256:638563ea1982bcb7fb9b1a562be3a718cce6cee0c8e9ae77b181638f8f72547e",
+      "size": 1566,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/security_asvs_commission-review.md"
+    },
+    {
+      "digest": "sha256:4157cbe88a42c725702d0c5d845c58b9374b018753431a29e521edbd23871768",
+      "size": 3336,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/security_file-intake_screen.md"
+    },
+    {
+      "digest": "sha256:5c21ed75e0a591f3b43dba19cf78ec086f37fa7637d0695f2742c21092d449d1",
+      "size": 1859,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/security_wstg_run-checklist.md"
+    },
+    {
+      "digest": "sha256:f5446f760cedfbad505d1f17a37c351711e39845997b6a9ec8962ae8e9d02883",
+      "size": 2307,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/signet_tooling_develop.md"
+    },
+    {
+      "digest": "sha256:e758e17eadf97fa239bd4204704777a83d83c91b8d82af254c9424114e72568c",
+      "size": 1486,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/spina_transcoder_drive.md"
+    },
+    {
+      "digest": "sha256:f100101b1aba9ec561819ed56195c4e38c27701d9ba877fa1d0a2013126eb8fa",
+      "size": 1325,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/heads/writing_owner-voice_draft.md"
+    },
+    {
+      "digest": "sha256:ce35d5f7b6f67603198df16f0c6cc4cacd7b6b3fada1c556492960e6d0b4615e",
+      "size": 5329,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/knowledge-meta.md"
+    },
+    {
+      "digest": "sha256:1331cf9d5b8ccc9b50369b0df4b48aa00078a410821b0e75e9215651b179286f",
+      "size": 1937,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/life-and-learning.md"
+    },
+    {
+      "digest": "sha256:ac6cb331a4c19008fbf3d959b4e598040798baa0611efe0747b79016ca95c9dc",
+      "size": 6245,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/media-production.md"
+    },
+    {
+      "digest": "sha256:d0ae68c4238538a762b820972888cd4421cfbf3107cc0df7c4b24f31b68b0604",
+      "size": 4685,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/publishing-release.md"
+    },
+    {
+      "digest": "sha256:e1c1ab40eecd86b6614cece56ca98e85390474b0fbc3f5922148483026189b42",
+      "size": 7239,
+      "uri": "skill://fleet-skill-search-nominate/catalog/sfw/research-writing.md"
+    },
+    {
+      "digest": "sha256:9b49c4b8ec15d93e5714d20c52f28d8763020ce2471e2ab52a697ec25db11507",
+      "size": 15500,
+      "uri": "skill://fleet-skill-search-nominate/evals/evals.json"
+    },
+    {
+      "digest": "sha256:48a6b4b33a037b419d6d654ebbf666cb17660a3f77239665350805b509f4380d",
+      "size": 214,
+      "uri": "skill://fleet-skill-search-nominate/evals/files/regenerate-and-gate-catalog/NOTICE.md"
+    },
+    {
+      "digest": "sha256:a87fba6b322be0ba2a454e0b6291ab57b76119c8d98b900c541a2c846353e47f",
+      "size": 706,
+      "uri": "skill://fleet-skill-search-nominate/evals/files/regenerate-and-gate-catalog/SKILLS-MANIFEST.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://fleet-skill-search-nominate/flake.lock"
+    },
+    {
+      "digest": "sha256:f9a7c828f79540bce6bd674f044bc4ed28978fc37fcea365ad6c7f44f065837e",
+      "size": 1587,
+      "uri": "skill://fleet-skill-search-nominate/flake.nix"
+    },
+    {
+      "digest": "sha256:8a88021579ba793b7ff04dd9af8dc8abebb9108af99356a9179a520faad1a9ba",
+      "size": 1412,
+      "uri": "skill://fleet-skill-search-nominate/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:23dc20a175825683aad8545283d7add4e3c29b6e2a61f1184ef07e49331fb743",
+      "size": 98,
+      "uri": "skill://fleet-skill-search-nominate/rust-toolchain.toml"
+    },
+    {
+      "digest": "sha256:05ca79ab75469ab9fc2493f2140145b9e648ca29466905d1e57575e220753107",
+      "size": 555,
+      "uri": "skill://fleet-skill-search-nominate/skill.yaml"
+    },
+    {
+      "digest": "sha256:44769f4f28b6cdc535839b1ba2b68a2d517e1b772685c6ddd2c4468ef80d7c10",
+      "size": 14259,
+      "uri": "skill://fleet-skill-search-nominate/src/gates.rs"
+    },
+    {
+      "digest": "sha256:1ad4d939b9afae6785b33091bca1a36ba7bbe5290bcecbde75f241f4dda08e51",
+      "size": 45333,
+      "uri": "skill://fleet-skill-search-nominate/src/generate.rs"
+    },
+    {
+      "digest": "sha256:8e80086b81cb67c2f256315001e89c5a67c6c3c5d5527f32dd12e5dca273fd95",
+      "size": 9141,
+      "uri": "skill://fleet-skill-search-nominate/src/json.rs"
+    },
+    {
+      "digest": "sha256:bb476da66a1a654b997ffe87c29f22667d342ad87a0ee2a1f8ad4659de442aec",
+      "size": 5394,
+      "uri": "skill://fleet-skill-search-nominate/src/main.rs"
+    },
+    {
+      "digest": "sha256:d06dc7f3d49f7adca2ffc1c0d1c0f2c04e30c828fd53c99012e1f57ed4d0cc81",
+      "size": 24067,
+      "uri": "skill://fleet-skill-search-nominate/src/search.rs"
+    },
+    {
+      "digest": "sha256:516c12ee8b3e59323ed07f09159807df41c3b5a602d9a587f9d1869e16c4783e",
+      "size": 3632,
+      "uri": "skill://fleet-skill-search-nominate/src/sha256.rs"
+    },
+    {
+      "digest": "sha256:14bf9e74f35bff4244690427e0e955aad9fec2798bb7326745378c2055b8afe0",
+      "size": 7190,
+      "uri": "skill://fleet-skill-search-nominate/src/text.rs"
+    },
+    {
+      "digest": "sha256:0397b54e296601cd6c93f1c6d76f4be3fcc73006e73fd845d0df064893a477d1",
+      "size": 4607,
+      "uri": "skill://fleet-skill-search-nominate/tests/recall_battery.json"
+    }
+  ],
+  "frontmatter": {
+    "description": "Search the derived skill catalog and NOMINATE candidate skills for a task: the catalog is a sharded artefact generated from the fleet skill census (276 canonical skills), split into per-lane scopes that are never merged (Bloch law \u2014 a skill classified for one lane never appears in the other lane's shard). A search reads a small index plus one to three category shards and returns a ranked nomination list carrying the census's own metadata (name, description, member, side classification, path). This skill nominates only: it never executes, loads, or edits a skill. Zero-dependency Rust tool (skill-catalog). Use when starting a task and the right estate skill is not already known, when several skills are confusable, or when checking whether a capability exists in the fleet at all. Explicitly NOT an MCP tool: no state, no enforcement, no daemon.",
+    "name": "fleet-skill-search-nominate"
+  },
+  "uri": "skill://fleet-skill-search-nominate/SKILL.md"
+}

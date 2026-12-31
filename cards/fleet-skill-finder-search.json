@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0d981733cfb2acfa41898c5964abf4dd8d6b1178367151cd708cf3c8be263946"
+  },
+  "files": [
+    {
+      "digest": "sha256:0d981733cfb2acfa41898c5964abf4dd8d6b1178367151cd708cf3c8be263946",
+      "size": 5139,
+      "uri": "skill://fleet-skill-finder-search/SKILL.md"
+    },
+    {
+      "digest": "sha256:096234d0fd98bfc68629a86d27c96fe73adda6f0e83fc4a987b06e7fe9ad6aa8",
+      "size": 13648,
+      "uri": "skill://fleet-skill-finder-search/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://fleet-skill-finder-search/flake.lock"
+    },
+    {
+      "digest": "sha256:c8c7748cbd0c9fadd95cbc4eb8dd57fc944441f8e3018c56d53c975a3f3bf7a2",
+      "size": 981,
+      "uri": "skill://fleet-skill-finder-search/flake.nix"
+    },
+    {
+      "digest": "sha256:4688d5a549bc1c69e106af2f030426eb349e2fd4318eb7e54399f00f0b1f0162",
+      "size": 1408,
+      "uri": "skill://fleet-skill-finder-search/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Find the right skill for an NVIDIA-domain task (CUDA, GPU kernels, serving, training, Jetson, Omniverse, RAPIDS, cuOpt, TensorRT, DeepStream) \u2014 searches the estate's installed skills first, then the pinned NVIDIA reference library, and returns ranked recommendations with review verdicts and safety flags. Recommend-only: never installs, never fetches the live catalog, never adapts on its own. Use when a task touches an NVIDIA product area and a skill might already cover it, or when asked \"is there a skill for X\" in an NVIDIA domain.",
+    "name": "fleet-skill-finder-search"
+  },
+  "uri": "skill://fleet-skill-finder-search/SKILL.md"
+}

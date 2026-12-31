@@ -1,0 +1,102 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "da90a27427e40d509d4a6786d8e0218a7794f394c00156ace6a9a81482529f54"
+  },
+  "files": [
+    {
+      "digest": "sha256:da90a27427e40d509d4a6786d8e0218a7794f394c00156ace6a9a81482529f54",
+      "size": 26043,
+      "uri": "skill://fleet-skills-write/SKILL.md"
+    },
+    {
+      "digest": "sha256:4b93afb7125b5b9fcd9a04f622de2717c14cf77ea74f4c324a4c0d1da93d845d",
+      "size": 16800,
+      "uri": "skill://fleet-skills-write/evals/evals.json"
+    },
+    {
+      "digest": "sha256:31e0779c979aebb4390bdb368ea4e51c1a0ecae2fc25e63b3db544eb1914858a",
+      "size": 304,
+      "uri": "skill://fleet-skills-write/evals/files/description-triggering-conditions/NOTICE.md"
+    },
+    {
+      "digest": "sha256:e503ce0dfffafaa52951377c23bb8b0e38f23bebeebc84e1e9a4a35a0eb6d750",
+      "size": 701,
+      "uri": "skill://fleet-skills-write/evals/files/description-triggering-conditions/SKILL.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://fleet-skills-write/flake.lock"
+    },
+    {
+      "digest": "sha256:cfff115d9a6c923252393e257109d7b3f1b6ba20ab28ff2d4242a44183abbf8e",
+      "size": 932,
+      "uri": "skill://fleet-skills-write/flake.nix"
+    },
+    {
+      "digest": "sha256:1a4d48de8d4cbf80bf10e65724014491fcec9510604a0daeb853e71eca32f78f",
+      "size": 1229,
+      "uri": "skill://fleet-skills-write/references/UPSTREAM-LICENCE.md"
+    },
+    {
+      "digest": "sha256:556fcda6c9d7cef18f13298c154ec70f96958369237c62aaa4d3b9c0af5c76ac",
+      "size": 1504,
+      "uri": "skill://fleet-skills-write/references/intake-addenda-20261224.md"
+    },
+    {
+      "digest": "sha256:b7cdc4f7c2195828f7a2d52884293a087382bd57a118643f9480ed283eeeea4e",
+      "size": 18795,
+      "uri": "skill://fleet-skills-write/references/testing-skills-with-subagents.md"
+    },
+    {
+      "digest": "sha256:a69d10d087f5d0aceb6c5970529ed07982c5e8e79defa33fb2400aee10820cf6",
+      "size": 1234,
+      "uri": "skill://fleet-skills-write/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:da76dd49c747b60099e86e14963481b1bf542511dd5dfc651bec5bbd28e4b655",
+      "size": 13155,
+      "uri": "skill://fleet-skills-write/scripts/__pycache__/check_skill_spec.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:d36896639b00e1e10758f88e8565178ce06b23384ad96d9ae73733549d3370a7",
+      "size": 9670,
+      "uri": "skill://fleet-skills-write/scripts/check_skill_spec.py"
+    },
+    {
+      "digest": "sha256:83c77970a743bcfaa863e06a493ce596e2a61d8e1fc798c259682ab913cd9fdc",
+      "size": 5559,
+      "uri": "skill://fleet-skills-write/tests/__pycache__/test_check_skill_spec.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:6d6b2e132066cb52a7a38ebc0c3b168cdf7e90da9c3f0b7226d828acb511ca53",
+      "size": 2851,
+      "uri": "skill://fleet-skills-write/tests/test_check_skill_spec.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Writing, creating, or editing an estate skill \u2014 a new custom skill under ~/workspace/custom-skills/, a material revision to an existing one, or a wording change meant to change agent behaviour \u2014 or verifying that a skill works before it is deployed or relied on. Use when a skill is about to be authored, revised, or shipped on review alone, without observed agent behaviour with and without it.",
+    "license": "MIT",
+    "name": "fleet-skills-write"
+  },
+  "uri": "skill://fleet-skills-write/SKILL.md"
+}

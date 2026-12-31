@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f31e220a98f0c26735ce20bc8c3aec218dec146899b8e4bc958ecc82ff8c5082"
+  },
+  "files": [
+    {
+      "digest": "sha256:f31e220a98f0c26735ce20bc8c3aec218dec146899b8e4bc958ecc82ff8c5082",
+      "size": 5276,
+      "uri": "skill://fleet-skills-evaluate/SKILL.md"
+    },
+    {
+      "digest": "sha256:8c04a341d13f6b14037ca46bd19898e20bef589a351fde624f92e172a9fbdb23",
+      "size": 12985,
+      "uri": "skill://fleet-skills-evaluate/evals/evals.json"
+    },
+    {
+      "digest": "sha256:aa299c729e31b32a9ee5fc42560dd8c7b913c465be9747b6f457e5a1b2ccbeff",
+      "size": 281,
+      "uri": "skill://fleet-skills-evaluate/evals/files/tier1-structure-validation/NOTICE.md"
+    },
+    {
+      "digest": "sha256:431fdec9e3913b7e9f7e5da05ccb208442e0415069d0349807379426408f0b8f",
+      "size": 672,
+      "uri": "skill://fleet-skills-evaluate/evals/files/tier1-structure-validation/SKILL.md"
+    },
+    {
+      "digest": "sha256:dc9d9857b36ec7cfc0dcf2b692546be64cc468dba73770b0340a8c0c77ad3e2c",
+      "size": 1575,
+      "uri": "skill://fleet-skills-evaluate/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Evaluate an estate agent skill before it lands or after it changes \u2014 validate its structure, benchmark agent performance with and without it on the same tasks, and gate on the delta. Use for the estate's custom-skills tree (400+ skills) whenever a skill is proposed, materially revised, or suspected of hurting performance.",
+    "name": "fleet-skills-evaluate"
+  },
+  "uri": "skill://fleet-skills-evaluate/SKILL.md"
+}

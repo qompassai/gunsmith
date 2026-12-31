@@ -1,0 +1,131 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "10d0bfcefa8c269cb0a99d4758ad391461620cc7d5eb11ef8559aaf9d152c5af"
+  },
+  "files": [
+    {
+      "digest": "sha256:10d0bfcefa8c269cb0a99d4758ad391461620cc7d5eb11ef8559aaf9d152c5af",
+      "size": 9000,
+      "uri": "skill://fleet-skill-router-scope/SKILL.md"
+    },
+    {
+      "digest": "sha256:bbcba2d179499b5d605239f804ea89f5f996080f1819be745f822c3c16e44a1f",
+      "size": 15838,
+      "uri": "skill://fleet-skill-router-scope/evals/evals.json"
+    },
+    {
+      "digest": "sha256:04e60032dc7136e7bc8ffc16aa0d42eaee66c524ca47bcea620f538e9cb2cd69",
+      "size": 274,
+      "uri": "skill://fleet-skill-router-scope/evals/files/draft-fingerprint-from-markers/NOTICE.md"
+    },
+    {
+      "digest": "sha256:8fa066aead939a0b4dee813f2ae8cee88127be8874e2c5beae2852d11c1fd25a",
+      "size": 96,
+      "uri": "skill://fleet-skill-router-scope/evals/files/draft-fingerprint-from-markers/project/Cargo.toml"
+    },
+    {
+      "digest": "sha256:ed0e362480eabaf5f86b8f45792d9ca37e279b55d3f42aa19fc567fb4dec02a2",
+      "size": 201,
+      "uri": "skill://fleet-skill-router-scope/evals/files/route-scoped-query/NOTICE.md"
+    },
+    {
+      "digest": "sha256:9669175fc1a60737a229b53b55634d29801d0d86a5d0556334febd37d5d33fa4",
+      "size": 552,
+      "uri": "skill://fleet-skill-router-scope/evals/files/route-scoped-query/project-fingerprint.toml"
+    },
+    {
+      "digest": "sha256:8402ec23e3a1d37043079d62a875f263a3ddaa23e91a60050f673f465d564034",
+      "size": 213,
+      "uri": "skill://fleet-skill-router-scope/evals/files/stale-fingerprint-contradiction/NOTICE.md"
+    },
+    {
+      "digest": "sha256:a38720bffcf79eac68c487eb1b1be69368476b3f3d8b66daf19575d5a8098d62",
+      "size": 364,
+      "uri": "skill://fleet-skill-router-scope/evals/files/stale-fingerprint-contradiction/project-fingerprint.toml"
+    },
+    {
+      "digest": "sha256:1164847f45f4f4c762cebe40ae384119483c45749e2833c5ad63209707e1e691",
+      "size": 300,
+      "uri": "skill://fleet-skill-router-scope/evals/files/stale-fingerprint-contradiction/project.godot"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://fleet-skill-router-scope/flake.lock"
+    },
+    {
+      "digest": "sha256:daa3f292cff0f5234bdd47064bff450a5f0265188ae134cc86bdbee8d371d70a",
+      "size": 983,
+      "uri": "skill://fleet-skill-router-scope/flake.nix"
+    },
+    {
+      "digest": "sha256:27ee8963f4f761157548bc53dedf822307604cbc174d34051912b1ee436979b0",
+      "size": 9220,
+      "uri": "skill://fleet-skill-router-scope/references/SPEC.md"
+    },
+    {
+      "digest": "sha256:a4b567b55afbb79e33e4a1784f3f9e003daae2472d55fa77f755d5f0c023a371",
+      "size": 278,
+      "uri": "skill://fleet-skill-router-scope/references/examples/diver.project-fingerprint.toml"
+    },
+    {
+      "digest": "sha256:9ba82c4f7ee6c3a527b6faaca515cc3539115745866d8d33c961afba2c9c701f",
+      "size": 1000,
+      "uri": "skill://fleet-skill-router-scope/references/examples/light-show.project-fingerprint.toml"
+    },
+    {
+      "digest": "sha256:b51bb146126b3f16b4167295f9ac3178af4bbeec645c3bb6ceac605388a855ff",
+      "size": 1679,
+      "uri": "skill://fleet-skill-router-scope/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8e0fcbeb22d6e09a9cbec8e6bb78cbd4e382c8d84af0173de00de47ec56ced09",
+      "size": 14464,
+      "uri": "skill://fleet-skill-router-scope/scripts/__pycache__/route.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:32bf83e31b1862815c17b02da728e624baf84af0194796120567e0d3ec7da368",
+      "size": 7776,
+      "uri": "skill://fleet-skill-router-scope/scripts/__pycache__/run_probes.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:eb32ab32dd4689117e83d07955032a07f7af3f62d9fded1cb98300714d7bbc60",
+      "size": 1914,
+      "uri": "skill://fleet-skill-router-scope/scripts/probes.json"
+    },
+    {
+      "digest": "sha256:52d1d4e9a9a78bf0f2bc35115181d098ec125f0033302e13922940b7ff159fa5",
+      "size": 11175,
+      "uri": "skill://fleet-skill-router-scope/scripts/route.py"
+    },
+    {
+      "digest": "sha256:1d9fc4c468e7f0e537efaaab56c1bfb810517b8caf0b5c4d58fe87855097b043",
+      "size": 5951,
+      "uri": "skill://fleet-skill-router-scope/scripts/run_probes.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Route estate skills by project fingerprint: declare a project's engine, languages, pipeline stages and Bloch lane in a project-fingerprint.toml (schema estate-project-fingerprint/1), scope the 250+ skill corpus to the candidates that can apply to that project before ranking, and fall back to the unscoped ranking when the scoped signal is weak. Use when starting work in a project tree and choosing which skills apply, when a lane brief needs its fingerprint admission block, when authoring or amending a project fingerprint, or when skill search returns skills that cannot apply to the project in front of you (Neovim skills inside a game title, RE skills inside an editor config). The router fingerprint is a deterministic pre-filter in front of skill search + skill-trust, never a replacement ranker.",
+    "name": "fleet-skill-router-scope"
+  },
+  "uri": "skill://fleet-skill-router-scope/SKILL.md"
+}

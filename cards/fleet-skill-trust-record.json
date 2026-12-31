@@ -1,0 +1,357 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4e890b327377539ac211bd4c1e385d40f51b4567d162546e4ee9c93d73db2622"
+  },
+  "files": [
+    {
+      "digest": "sha256:603e9a37af461689f9732db85a799702b09ae31e82d557af69cba7cccae78d83",
+      "size": 3601,
+      "uri": "skill://fleet-skill-trust-record/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:4e890b327377539ac211bd4c1e385d40f51b4567d162546e4ee9c93d73db2622",
+      "size": 13556,
+      "uri": "skill://fleet-skill-trust-record/SKILL.md"
+    },
+    {
+      "digest": "sha256:936b5542872592f97d41b71ee5ba3b084b046739eec4e9097dadfbd359c67dc5",
+      "size": 957,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-27/qompassai--skills--design-ui-motion-review.json"
+    },
+    {
+      "digest": "sha256:a317953337fe8d8403fafb596f0dd64a9f57ca056c7fb11d260b8a7a4c1b12e0",
+      "size": 997,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-27/qompassai--skills--dev-minimal-change-apply.json"
+    },
+    {
+      "digest": "sha256:dbc253c7da9297fa8caebd8eacd4b9a0f3c7b6bb31c373b71599382be0d9ea15",
+      "size": 828,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-27/qompassai--skills--fleet-skill-trust-record.json"
+    },
+    {
+      "digest": "sha256:246fdbf46a21066a01321d65b8c6cbae0e4ac0ed2160e619cda98d8aab5a5fe7",
+      "size": 807,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-27/qompassai--skills--fleet-skills-evaluate.json"
+    },
+    {
+      "digest": "sha256:04c02aee7c99559652dc999786f4cd72ac75c722e4d4c0ad936346e51021f653",
+      "size": 882,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-27/qompassai--skills--fleet-skills-write.json"
+    },
+    {
+      "digest": "sha256:b7d9cca6973c77987efca43fb856a86163ae8d977797e787b4f74da14bf3bd2f",
+      "size": 859,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-27/qompassai--skills--game-2d-assemble-sprite-sheets.json"
+    },
+    {
+      "digest": "sha256:e5245ef33517e46f2bc9736ea74f2968bdfdfcb512572828d5c7b7feeaa4be0a",
+      "size": 890,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-27/qompassai--skills--media-img2video-produce.json"
+    },
+    {
+      "digest": "sha256:eeda3470ef7ab49b03d2e30cfbf4cd668872fd3cf0e0c58f8fcd674c92b23ffc",
+      "size": 677,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-27/qompassai--skills--models-gate-run.json"
+    },
+    {
+      "digest": "sha256:f28dcc4fd5ccc7119617e983d8fde056a20698eca31b6f51dd2fffcf3432d723",
+      "size": 783,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-27/qompassai--skills--tao-finetune-run-model.json"
+    },
+    {
+      "digest": "sha256:936b5542872592f97d41b71ee5ba3b084b046739eec4e9097dadfbd359c67dc5",
+      "size": 957,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-28/qompassai--skills--design-ui-motion-review.json"
+    },
+    {
+      "digest": "sha256:a317953337fe8d8403fafb596f0dd64a9f57ca056c7fb11d260b8a7a4c1b12e0",
+      "size": 997,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-28/qompassai--skills--dev-minimal-change-apply.json"
+    },
+    {
+      "digest": "sha256:dbc253c7da9297fa8caebd8eacd4b9a0f3c7b6bb31c373b71599382be0d9ea15",
+      "size": 828,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-28/qompassai--skills--fleet-skill-trust-record.json"
+    },
+    {
+      "digest": "sha256:246fdbf46a21066a01321d65b8c6cbae0e4ac0ed2160e619cda98d8aab5a5fe7",
+      "size": 807,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-28/qompassai--skills--fleet-skills-evaluate.json"
+    },
+    {
+      "digest": "sha256:04c02aee7c99559652dc999786f4cd72ac75c722e4d4c0ad936346e51021f653",
+      "size": 882,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-28/qompassai--skills--fleet-skills-write.json"
+    },
+    {
+      "digest": "sha256:b7d9cca6973c77987efca43fb856a86163ae8d977797e787b4f74da14bf3bd2f",
+      "size": 859,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-28/qompassai--skills--game-2d-assemble-sprite-sheets.json"
+    },
+    {
+      "digest": "sha256:e5245ef33517e46f2bc9736ea74f2968bdfdfcb512572828d5c7b7feeaa4be0a",
+      "size": 890,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-28/qompassai--skills--media-img2video-produce.json"
+    },
+    {
+      "digest": "sha256:eeda3470ef7ab49b03d2e30cfbf4cd668872fd3cf0e0c58f8fcd674c92b23ffc",
+      "size": 677,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-28/qompassai--skills--models-gate-run.json"
+    },
+    {
+      "digest": "sha256:f28dcc4fd5ccc7119617e983d8fde056a20698eca31b6f51dd2fffcf3432d723",
+      "size": 783,
+      "uri": "skill://fleet-skill-trust-record/audit-responses/2026-12-28/qompassai--skills--tao-finetune-run-model.json"
+    },
+    {
+      "digest": "sha256:f095500d77145fe814e72d06a6d884340d8cda414fce5909378da1b330b31fa6",
+      "size": 37313,
+      "uri": "skill://fleet-skill-trust-record/audits.jsonl"
+    },
+    {
+      "digest": "sha256:1efd6bddaa80c87f7b9039922db608a442cc4b8444125d8d7b8ad86cd14fa47e",
+      "size": 15861,
+      "uri": "skill://fleet-skill-trust-record/evals/evals.json"
+    },
+    {
+      "digest": "sha256:514b618aeb0d69e531af5629a5e66611408cfdcf7bf1ef61121f47999723355f",
+      "size": 101,
+      "uri": "skill://fleet-skill-trust-record/evals/files/audit-maturity-drift/code/evidence-block.yaml"
+    },
+    {
+      "digest": "sha256:ac9bf6cbafa60f2fa18fbf3b128cb2cfdcecbdade0cc41309ab65ec58939989b",
+      "size": 521,
+      "uri": "skill://fleet-skill-trust-record/evals/files/audit-maturity-drift/code/outcomes-excerpt.jsonl"
+    },
+    {
+      "digest": "sha256:f4628ba4b303815bfdbd73c5bb999b758c560453188684fb99a0fc421dacd20c",
+      "size": 147,
+      "uri": "skill://fleet-skill-trust-record/evals/files/rank-candidates-by-outcomes/code/candidates.json"
+    },
+    {
+      "digest": "sha256:1a14ad820d5c3a6e7a60f38099cb9f080e03007253ce6aa848879757057d9228",
+      "size": 372,
+      "uri": "skill://fleet-skill-trust-record/evals/files/record-gated-outcome/code/run-note.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://fleet-skill-trust-record/flake.lock"
+    },
+    {
+      "digest": "sha256:a32896a70361eee6f1a19e8f59cd66cd8ec4983abd452d08ac65e73520bbba2b",
+      "size": 960,
+      "uri": "skill://fleet-skill-trust-record/flake.nix"
+    },
+    {
+      "digest": "sha256:99c3beaf7029e97a37508a45cdfe669a2170895009d65597dec8cc9c0859bc4d",
+      "size": 1447720,
+      "uri": "skill://fleet-skill-trust-record/outcomes.jsonl"
+    },
+    {
+      "digest": "sha256:3376071bb11e000251184d65e8c8eeb084d918246afd2baedfe832ca0f227523",
+      "size": 12748,
+      "uri": "skill://fleet-skill-trust-record/outcomes.jsonl.bak-20261108-pre-reattribution"
+    },
+    {
+      "digest": "sha256:399f19942a0b380baddb3e769ce0fd44ee7d15aa6c0a8486f34bd796903f10a5",
+      "size": 100280,
+      "uri": "skill://fleet-skill-trust-record/outcomes.jsonl.bak-20261115"
+    },
+    {
+      "digest": "sha256:51ec2f38cfa5989f440bd6c253c0420b075e240cf404126a04b42185bb5d82c3",
+      "size": 147008,
+      "uri": "skill://fleet-skill-trust-record/outcomes.jsonl.bak-20261117-union"
+    },
+    {
+      "digest": "sha256:794b2322006fdd4df978c4f63b00971b3c064fbe115b2d6231af41909f71aa40",
+      "size": 1018583,
+      "uri": "skill://fleet-skill-trust-record/outcomes.jsonl.bak-20261220-pre-reattribution-p3"
+    },
+    {
+      "digest": "sha256:46990258c65d4c9b3f59331e8c8ecbe16cb7d36d7afe9a8c36319a12830d83d1",
+      "size": 8662,
+      "uri": "skill://fleet-skill-trust-record/references/TWO-PASS-REVIEW.md"
+    },
+    {
+      "digest": "sha256:11f92ec6014cebdbca7102c3811a52351201f16f46ffd2eb310b12c350954bf0",
+      "size": 1623,
+      "uri": "skill://fleet-skill-trust-record/references/category-facet.md"
+    },
+    {
+      "digest": "sha256:514f1ac7f6d90a3132ec997b1ab29c4b329b141438ebb8facccf5ff925e686ca",
+      "size": 30073,
+      "uri": "skill://fleet-skill-trust-record/references/skill-categories.json"
+    },
+    {
+      "digest": "sha256:fec14ef03f848a7a0d75cf054e9c7ef21ae5515f0309aa0d74faa4c7fe9316fe",
+      "size": 2165,
+      "uri": "skill://fleet-skill-trust-record/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:a52eacb076cf6c8173738a7222991006ef033770f857135f2111cb5c02484c30",
+      "size": 193054,
+      "uri": "skill://fleet-skill-trust-record/registry.json"
+    },
+    {
+      "digest": "sha256:96ec9175f13580883f2e04dc8ab6a91443cbd56a7443d3b93c5abfbdee29f0ff",
+      "size": 153468,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261219-gq15"
+    },
+    {
+      "digest": "sha256:8c19fdac5048bc220a2a852d3562985477d3f0e2b36f1fc0a9b26951ece26bd1",
+      "size": 165111,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261220-humanoit"
+    },
+    {
+      "digest": "sha256:c4b93c4344045d05491205d397e76710bbf73580ddd89bffa74d2073e3a3fb1c",
+      "size": 154671,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261220-m9"
+    },
+    {
+      "digest": "sha256:ae924df4652a1ed8864b8b252b1fca8953072a0a0dd97301aa765a910068cc40",
+      "size": 163989,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261220-pixelart-recon"
+    },
+    {
+      "digest": "sha256:d1fb6db5d69c9d443c93720090e6880b87fe8899248e2d1022132c3752b51a72",
+      "size": 160240,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261220-pre-sk0664"
+    },
+    {
+      "digest": "sha256:18fdec94ed5b25dbfc135275ee3d9407940d9e4db7a0b4636236e5aa240b5fdf",
+      "size": 150449,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261220-succubus-legd"
+    },
+    {
+      "digest": "sha256:8c19fdac5048bc220a2a852d3562985477d3f0e2b36f1fc0a9b26951ece26bd1",
+      "size": 165111,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261221-pre-0914-sync"
+    },
+    {
+      "digest": "sha256:1459d81f296d90926d2903a06453ea807c302860f8d216c1c61f8f9a1307a162",
+      "size": 166053,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261221-pre-sk0691-sync"
+    },
+    {
+      "digest": "sha256:5bcc6813d9fd0b89410a52466d0b76a08c74b1b0857b101a41252bb3106317c7",
+      "size": 166234,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261221-pre-sk0693-sync"
+    },
+    {
+      "digest": "sha256:2d5b49dd5e3a3f810cff5eb59f96d38fe9a828660b713a4130d4d938a66bf7f1",
+      "size": 166422,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261221-sk0338-pull"
+    },
+    {
+      "digest": "sha256:0053879f609e017615cecd22f54c865da19493648261363d3a9dde76d5c162fe",
+      "size": 166433,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261222-pre-batch1-sync"
+    },
+    {
+      "digest": "sha256:897eb60500ac836cd5a751ed5de7ba52c4b8b068f730de1b7a331e1822e415a6",
+      "size": 166433,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261222-pre-sk0693-sync"
+    },
+    {
+      "digest": "sha256:a8e49dcab760c95300ba36f9f22af0424f5d54919708249ef95b3ef44508e6ae",
+      "size": 166214,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261222-pre-sk0694-sync"
+    },
+    {
+      "digest": "sha256:ec632205d6cdc548bba65ce664be0f281c8185ae130e444d30501ab64c14b79a",
+      "size": 166490,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261222-sk0011-pull"
+    },
+    {
+      "digest": "sha256:70472cba9a83843300bb680c9b7d314265171b5cad042cd42a09d24fca43db5d",
+      "size": 166640,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261223-anime-batch2"
+    },
+    {
+      "digest": "sha256:e7ebf7f46bce0ae4b82ba943e292724cbf2780cc9751e52be945668a1299381f",
+      "size": 168299,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261223-anime-batch3"
+    },
+    {
+      "digest": "sha256:b6b69634498a9f4abe9f1547a0ea4b159e9159d936cbe0a419c74cf2f59611a0",
+      "size": 166433,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261223-pre-between-games-sync"
+    },
+    {
+      "digest": "sha256:7f3d12a8dbd112492277d9d67c45dcd197068e72c1f485f19ed407cb57b24d21",
+      "size": 166433,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261223-sk0695"
+    },
+    {
+      "digest": "sha256:e7ebf7f46bce0ae4b82ba943e292724cbf2780cc9751e52be945668a1299381f",
+      "size": 168299,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261224-pre-sk0704-sync"
+    },
+    {
+      "digest": "sha256:478aa0435ec5f50ab17957d21f8905f30a93739f2437d9de952b0c7ca6ae8afa",
+      "size": 157715,
+      "uri": "skill://fleet-skill-trust-record/registry.json.bak-20261227-registration"
+    },
+    {
+      "digest": "sha256:500bef903e92db626401e23d8883826a495eb3d0af6ccf8ff2a0c41a63e63cf3",
+      "size": 6415,
+      "uri": "skill://fleet-skill-trust-record/skill-card.md"
+    },
+    {
+      "digest": "sha256:868402681de5372063cf4a72350044aad419b897da041d81f9769ef9cde060fe",
+      "size": 36481,
+      "uri": "skill://fleet-skill-trust-record/tests/__pycache__/test_skill_trust.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:cfe06b36abed1984254209cf1152a43e471e08004d94cfa045a94b4e462be7f7",
+      "size": 30232,
+      "uri": "skill://fleet-skill-trust-record/tests/__pycache__/test_skill_trust_audits.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:4fb9e66ab341f318add6ff2017dcdae5795f9d26cd1ceac897089f3c380e2758",
+      "size": 22517,
+      "uri": "skill://fleet-skill-trust-record/tests/__pycache__/test_skill_trust_registry.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:e150f3de898dc03468094d32f839a0fa793241209f772bec584ad454dda071b2",
+      "size": 26779,
+      "uri": "skill://fleet-skill-trust-record/tests/test_skill_trust.py"
+    },
+    {
+      "digest": "sha256:6c8aceed0fcf15ceee68ec7651f60181e683efc430e95f4924c280df6148c3d2",
+      "size": 20513,
+      "uri": "skill://fleet-skill-trust-record/tests/test_skill_trust_audits.py"
+    },
+    {
+      "digest": "sha256:9149700132389e19cdfc7c7b451ad3f2552ffa6dc3062dd6c62b6cdd5a2e3b8a",
+      "size": 14923,
+      "uri": "skill://fleet-skill-trust-record/tests/test_skill_trust_registry.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Record and use skill outcome evidence: verification-strength labels, maturity tiers with Wilson-interval trust, and outcome-ranked skill retrieval (D-1068, from the Zep Agent Skills adaptation pass). Use when finishing a task that used a skill (record the outcome), when choosing between candidate skills (re-rank by verified outcomes), when a learned skill is admitted or promoted (set its evidence block), or when auditing whether frontmatter maturity still matches the recorded evidence.",
+    "license": "Apache-2.0",
+    "name": "fleet-skill-trust-record"
+  },
+  "uri": "skill://fleet-skill-trust-record/SKILL.md"
+}

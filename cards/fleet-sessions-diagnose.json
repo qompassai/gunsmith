@@ -1,0 +1,92 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e42f5f023f569a29b5615d7e6e4f983262f992106f978e328762feaf2e2c3b42"
+  },
+  "files": [
+    {
+      "digest": "sha256:e42f5f023f569a29b5615d7e6e4f983262f992106f978e328762feaf2e2c3b42",
+      "size": 14907,
+      "uri": "skill://fleet-sessions-diagnose/SKILL.md"
+    },
+    {
+      "digest": "sha256:063e1277bac84f81ddef27ddf32a46110c569049ff310710769cf885f4df91e5",
+      "size": 14594,
+      "uri": "skill://fleet-sessions-diagnose/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b82263007873fadaf55363a6dac99d36659712b5a9a80a5def3f7d5274bc2bde",
+      "size": 232,
+      "uri": "skill://fleet-sessions-diagnose/evals/files/skill-never-fired/NOTICE.md"
+    },
+    {
+      "digest": "sha256:44fa01dcdaf147f4a35eaf4943af9fa61053c63ee5335ed5a77af6bff15380a2",
+      "size": 319,
+      "uri": "skill://fleet-sessions-diagnose/evals/files/skill-never-fired/transcript.jsonl"
+    },
+    {
+      "digest": "sha256:168f8458d0b0747651f94a16d871b8027c56258c9ac6f8771355f66b3b865873",
+      "size": 277,
+      "uri": "skill://fleet-sessions-diagnose/evals/files/too-long-session/NOTICE.md"
+    },
+    {
+      "digest": "sha256:aece968f0335052914f643fada5a75b2f93717e308614475ca59a0024cff33f8",
+      "size": 552,
+      "uri": "skill://fleet-sessions-diagnose/evals/files/too-long-session/transcript.jsonl"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://fleet-sessions-diagnose/flake.lock"
+    },
+    {
+      "digest": "sha256:7f006daebf50a4ef0e6b12c6aded47c40be4fd183efaf86fdc072a8c8c5456d4",
+      "size": 1027,
+      "uri": "skill://fleet-sessions-diagnose/flake.nix"
+    },
+    {
+      "digest": "sha256:0147d12132d769ee2c7a1aa683186a069f2da01ce702bcaf6d05a886b7401f47",
+      "size": 12194,
+      "uri": "skill://fleet-sessions-diagnose/references/analyst-dimensions.md"
+    },
+    {
+      "digest": "sha256:952f94c2b17a771df8650ead455921a97d58f053a3c532883f9646b0c13eca2d",
+      "size": 9939,
+      "uri": "skill://fleet-sessions-diagnose/references/case-and-report.md"
+    },
+    {
+      "digest": "sha256:c5c4ea250ecfb8a8c7d243a5b20cc58da6a881ef8e3795fbc4d81558420dc47f",
+      "size": 6682,
+      "uri": "skill://fleet-sessions-diagnose/references/scrubbing.md"
+    },
+    {
+      "digest": "sha256:6ab97fbce13ac352ff344a47c51ba8729c073b7e27acd5db841974e7f21ace5b",
+      "size": 1744,
+      "uri": "skill://fleet-sessions-diagnose/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Post-mortem a Muse/Pax session that went wrong \u2014 repeated work, ignored plans or briefs, stumbles and dead lanes, poor results, a skill that never fired, \"it took too long\", \"why is it so expensive\", \"what was it doing\" \u2014 for the current session or a past one identified by id, chat, or workdir. Pin a problem statement with the partner first, locate the session's records, dispatch parallel analyst subagents per dimension, and report with citations: every finding carries a record citation, every number comes from the records, never from memory. Ends \u2014 unlike its upstream \u2014 at a diagnosis and a recommended cure. Use whenever the Owner asks why a session, lane, or run went the way it did.",
+    "license": "MIT",
+    "name": "fleet-sessions-diagnose"
+  },
+  "uri": "skill://fleet-sessions-diagnose/SKILL.md"
+}

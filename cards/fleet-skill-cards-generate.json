@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c5b6de74f2b041dae7ec688a4f1ea57506f5fe4a2691e5b7d8bb149e5993b780"
+  },
+  "files": [
+    {
+      "digest": "sha256:c5b6de74f2b041dae7ec688a4f1ea57506f5fe4a2691e5b7d8bb149e5993b780",
+      "size": 3170,
+      "uri": "skill://fleet-skill-cards-generate/SKILL.md"
+    },
+    {
+      "digest": "sha256:48837fabdb3e21cc9fb0adb454f4d6b23b5c578c8b8f73c5db8ed71f58017317",
+      "size": 14571,
+      "uri": "skill://fleet-skill-cards-generate/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b9c7a64931c5ac4d066acfcfe5f250bcd33a5404434be1e7e8b67a22fed117ba",
+      "size": 193,
+      "uri": "skill://fleet-skill-cards-generate/evals/files/credential-dependency/NOTICE.md"
+    },
+    {
+      "digest": "sha256:48945036302fba3a6c2d09e2801aa5b9c4093b0a4f4f5885cc2f835b956a2f20",
+      "size": 269,
+      "uri": "skill://fleet-skill-cards-generate/evals/files/credential-dependency/hook-skill/SKILL.md"
+    },
+    {
+      "digest": "sha256:3ce3988a524edc0b34010ff33a6dc9c326d18e91fa47f41e278d6d648a1d2b70",
+      "size": 138,
+      "uri": "skill://fleet-skill-cards-generate/evals/files/credential-dependency/hook-skill/scripts/notify.py"
+    },
+    {
+      "digest": "sha256:b87580fabfa8ac4f4133d57a4dac46fa4a649ee31bab39923a9c35d9989185fb",
+      "size": 169,
+      "uri": "skill://fleet-skill-cards-generate/evals/files/generate-missing-card/NOTICE.md"
+    },
+    {
+      "digest": "sha256:63ae6c6129c93b1a90be644019610aa9a5ea239243e9be9ee41f580a135e0d48",
+      "size": 238,
+      "uri": "skill://fleet-skill-cards-generate/evals/files/generate-missing-card/widget-census/SKILL.md"
+    },
+    {
+      "digest": "sha256:bb691155746784e63d8bf68007a943c18e69e603de5b695e3765f50c55dafc28",
+      "size": 115,
+      "uri": "skill://fleet-skill-cards-generate/evals/files/generate-missing-card/widget-census/scripts/census.py"
+    },
+    {
+      "digest": "sha256:db6598e18cb11eb97e7ea7b24e1b2cb142396896c4913be9a30f25c004ca71d2",
+      "size": 133,
+      "uri": "skill://fleet-skill-cards-generate/evals/files/licence-not-stated/NOTICE.md"
+    },
+    {
+      "digest": "sha256:c7ca03f13b948d93e0d713513be627f8568fa721eebfe3999b4e5fefd8a3d717",
+      "size": 241,
+      "uri": "skill://fleet-skill-cards-generate/evals/files/licence-not-stated/mystery-skill/SKILL.md"
+    },
+    {
+      "digest": "sha256:70bad82e6830020953ce3e9186d3a086b8b710a995298c7ae08b458a612e4e95",
+      "size": 1144,
+      "uri": "skill://fleet-skill-cards-generate/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Generate or refresh the governance card for an estate skill from its actual source files \u2014 what it does, owner, licence, dependencies, limitations, risks \u2014 through a discover, render, validate pipeline. Use when a skill directory exists and its card is missing or stale.",
+    "name": "fleet-skill-cards-generate"
+  },
+  "uri": "skill://fleet-skill-cards-generate/SKILL.md"
+}

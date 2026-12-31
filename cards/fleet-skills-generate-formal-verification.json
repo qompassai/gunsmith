@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "718320edd16db063b200607acf5d4cc31c9295f83fac6f9bd24c03c5cac02303"
+  },
+  "files": [
+    {
+      "digest": "sha256:718320edd16db063b200607acf5d4cc31c9295f83fac6f9bd24c03c5cac02303",
+      "size": 12715,
+      "uri": "skill://fleet-skills-generate-formal-verification/SKILL.md"
+    },
+    {
+      "digest": "sha256:70c13cad27fc05ee3ad7afe80389ffa4d2a701184f8affcd88773111453db48a",
+      "size": 16472,
+      "uri": "skill://fleet-skills-generate-formal-verification/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://fleet-skills-generate-formal-verification/flake.lock"
+    },
+    {
+      "digest": "sha256:ea31fffd322b052f2997575cb8c6be336efe3116e2198ec7bd173993c79a1ffa",
+      "size": 1029,
+      "uri": "skill://fleet-skills-generate-formal-verification/flake.nix"
+    },
+    {
+      "digest": "sha256:78c10cef49cc18b7fe6e3dc4cee0bea00d9aed72a593aff84f026a729889cac6",
+      "size": 2940,
+      "uri": "skill://fleet-skills-generate-formal-verification/references/tool-selection.md"
+    },
+    {
+      "digest": "sha256:1c3d7f6856e31b6b0bd76f94b420348debb25c0e1e79e28109b7756e3bb05cea",
+      "size": 1351,
+      "uri": "skill://fleet-skills-generate-formal-verification/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits. Use when asked to model-check a race, prove an invariant, formally verify a state machine, parser, retry/concurrency logic, or unsafe code, or when tests cannot reach the case that breaks a promise the code makes.",
+    "license": "Apache-2.0",
+    "name": "fleet-skills-generate-formal-verification"
+  },
+  "uri": "skill://fleet-skills-generate-formal-verification/SKILL.md"
+}

@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "94933af6a124deac62602ab8f2b8819f9d30b5d5f649d8bf6c23636890101544"
+  },
+  "files": [
+    {
+      "digest": "sha256:bfa48973267f6cd3482e1fdd503c552b88e6924fdc953e9853270e417368c2b9",
+      "size": 3635,
+      "uri": "skill://fleet-skills-maintain-formal-verification/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:94933af6a124deac62602ab8f2b8819f9d30b5d5f649d8bf6c23636890101544",
+      "size": 7251,
+      "uri": "skill://fleet-skills-maintain-formal-verification/SKILL.md"
+    },
+    {
+      "digest": "sha256:437e55da6007d3ac004e6e658b7277a7190272999d982ad8e0923e135bad53ba",
+      "size": 14284,
+      "uri": "skill://fleet-skills-maintain-formal-verification/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://fleet-skills-maintain-formal-verification/flake.lock"
+    },
+    {
+      "digest": "sha256:f5c9868840292a2d3f24f135c9cf1d48012ce079fa04c9fe2c9c41a9e8057b2d",
+      "size": 881,
+      "uri": "skill://fleet-skills-maintain-formal-verification/flake.nix"
+    },
+    {
+      "digest": "sha256:4c40b93005d256be98da2fbe6d0a78bef10a562785e7092e38e6aacdc6ce6682",
+      "size": 1740,
+      "uri": "skill://fleet-skills-maintain-formal-verification/references/provenance-and-basis.md"
+    },
+    {
+      "digest": "sha256:4c19e7b1ef02c4b2ddf5c57ee7f47ed6f5fb3035a8312a31af37a25b2388b99a",
+      "size": 4660,
+      "uri": "skill://fleet-skills-maintain-formal-verification/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Bring a formal check back in line with code that changed without it: find the commits that touched verified code, update the model, harness, or properties from the code, rerun, prove the updated check can still fail, and say whether each failure is drift in the verification or a bug in the code. Use after merges or refactors that touched verified code, when a verify skill's sync commit is behind HEAD, or when asked whether a model is still true to the code.",
+    "license": "MIT",
+    "name": "fleet-skills-maintain-formal-verification"
+  },
+  "uri": "skill://fleet-skills-maintain-formal-verification/SKILL.md"
+}

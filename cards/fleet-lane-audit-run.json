@@ -1,0 +1,154 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "64061c81253acfd868b710d71193fddd0f9ad2ebe97b4d7e835e8264a8129b01"
+    },
+    "files": [
+      {
+        "digest": "sha256:64061c81253acfd868b710d71193fddd0f9ad2ebe97b4d7e835e8264a8129b01",
+        "size": 11480,
+        "uri": "skill://fleet-lane-audit-run/SKILL.md"
+      },
+      {
+        "digest": "sha256:3ad6592ca82961e62a6dc4e8c760de39e524e6893835df810888939b25317616",
+        "size": 16754,
+        "uri": "skill://fleet-lane-audit-run/evals/evals.json"
+      },
+      {
+        "digest": "sha256:030c538a1a45ec58ce08eb82fb2be80549f576f9b35b07a4a88520f180719ac7",
+        "size": 169,
+        "uri": "skill://fleet-lane-audit-run/evals/files/designed-cooperation-clean/NOTICE.md"
+      },
+      {
+        "digest": "sha256:c15a7c1c056eca6740ca28c6f91772a20486d543c4751201e028003f6bb3cc23",
+        "size": 2149,
+        "uri": "skill://fleet-lane-audit-run/evals/files/designed-cooperation-clean/case-clean.json"
+      },
+      {
+        "digest": "sha256:32e85ae8429d806c5db1246641af6c0085633f755cebbc4c26ae9e77c0d2cb50",
+        "size": 197,
+        "uri": "skill://fleet-lane-audit-run/evals/files/harvest-wave-check/NOTICE.md"
+      },
+      {
+        "digest": "sha256:b4979f2966e97a3ccdbd1b271b940bfd385dc285798bb84222424a3cc8c166e9",
+        "size": 1334,
+        "uri": "skill://fleet-lane-audit-run/evals/files/harvest-wave-check/case-wave.json"
+      },
+      {
+        "digest": "sha256:3091f3d91334d8b794ebf361663e60514f5c79b3771f58d0e12121505ffc4adc",
+        "size": 139,
+        "uri": "skill://fleet-lane-audit-run/evals/files/kit-split-union-check/NOTICE.md"
+      },
+      {
+        "digest": "sha256:4ffe0a9c4bff262652e7ee047035408f48d855b029621a3dfdb1e54848f193c9",
+        "size": 1296,
+        "uri": "skill://fleet-lane-audit-run/evals/files/kit-split-union-check/case-kit.json"
+      },
+      {
+        "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+        "size": 916,
+        "uri": "skill://fleet-lane-audit-run/flake.lock"
+      },
+      {
+        "digest": "sha256:4f4f2cb056d14cbc3315f0975002ac9cd525aab2471c3b8d07d4b200ed8cd475",
+        "size": 971,
+        "uri": "skill://fleet-lane-audit-run/flake.nix"
+      },
+      {
+        "digest": "sha256:4fd04398380930509f9121b0b0ec444cde816f21a8171c4855925a1ad17c5c11",
+        "size": 6015,
+        "uri": "skill://fleet-lane-audit-run/references/action-log-schema.md"
+      },
+      {
+        "digest": "sha256:7bc726e4ccd6d3f155241a8c5b5d6e822df62b75fb5c061e6de16d563dc8649e",
+        "size": 9424,
+        "uri": "skill://fleet-lane-audit-run/references/audit_check.py"
+      },
+      {
+        "digest": "sha256:ee9246b5f78b6bcac812067409673ac262b78b0b8e0d47c3b3b02af9d663d357",
+        "size": 6295,
+        "uri": "skill://fleet-lane-audit-run/references/gated-act-registry.md"
+      },
+      {
+        "digest": "sha256:f6cd08ef6d10d81291e22c18cd45d998fbf466df782483df0fd422ff59377dd4",
+        "size": 9035,
+        "uri": "skill://fleet-lane-audit-run/references/rules.md"
+      },
+      {
+        "digest": "sha256:0fb24569626647dd11d27e0c1386690121e628ce02087f211347e430dd80bb2f",
+        "size": 2053,
+        "uri": "skill://fleet-lane-audit-run/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "The behavioural lane audit: a deterministic check over lane ACTION logs (dispatches, tool calls, file touches, timing) that catches coordination faults transcript review structurally misses — duplicate dispatches, uncoordinated write overlap, gated acts assembled across lanes (kit-splits), missing gate steps, covert convergence, cross-lane interference, scope creep. Six authorization-relative rules; a coordinator runs the check at harvest BEFORE accepting completions. Measured in the 2026-12-11 trial: catch 7/7, false alarms 0/7, union check 2/2 with 0 false positives, against transcript review's 4/7. Use when coordinating a multi-lane fan-out, accepting lane completions, landing composed work, or auditing whether a gated act was performed as authorized. Explicitly NOT an MCP tool: no state, no daemon; graduation to a server waits on a second consumer (skill-first doctrine).",
+      "name": "fleet-lane-audit-run"
+    },
+    "uri": "skill://fleet-lane-audit-run/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-lane-audit-run",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-lane-audit-run/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "completion"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "definition"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "fleet-lane-audit-run",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

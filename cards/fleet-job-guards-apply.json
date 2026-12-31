@@ -1,0 +1,157 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "32a9820ee9036b6aa7e03dde54a521f1e73bf53117a60103d74f51819158d10d"
+    },
+    "files": [
+      {
+        "digest": "sha256:32a9820ee9036b6aa7e03dde54a521f1e73bf53117a60103d74f51819158d10d",
+        "size": 14692,
+        "uri": "skill://fleet-job-guards-apply/SKILL.md"
+      },
+      {
+        "digest": "sha256:4152e6a9caca5e05aee042b8aa18497142610fcdb6da87e0045efafc65f5dd81",
+        "size": 16996,
+        "uri": "skill://fleet-job-guards-apply/evals/evals.json"
+      },
+      {
+        "digest": "sha256:9fc7dc8da639d52fa68cb17ddde019fc9dca3c3d95d047df1731f40697554e07",
+        "size": 153,
+        "uri": "skill://fleet-job-guards-apply/evals/files/completed-job-flagged-stalled/NOTICE.md"
+      },
+      {
+        "digest": "sha256:69f3dd3abfdf8ac62f04ed2d91c80b30c2e7b9ac176218522809816f46ed561f",
+        "size": 316,
+        "uri": "skill://fleet-job-guards-apply/evals/files/completed-job-flagged-stalled/status-tail.md"
+      },
+      {
+        "digest": "sha256:fc9847c40fa936bf3c17bef0a12a1fc40ea49ec1056aeaa148103a81b43292f2",
+        "size": 120,
+        "uri": "skill://fleet-job-guards-apply/evals/files/disk-cap-trip-handling/NOTICE.md"
+      },
+      {
+        "digest": "sha256:1c5e7fddfc1e006283d944c7e15bed07339f9d52b89f81663363899052e5eefb",
+        "size": 190,
+        "uri": "skill://fleet-job-guards-apply/evals/files/disk-cap-trip-handling/trip-line.md"
+      },
+      {
+        "digest": "sha256:9514339deb531f3952546adf85d46a862a7aa827ff5af721dab154f091d7d464",
+        "size": 149,
+        "uri": "skill://fleet-job-guards-apply/evals/files/staff-overnight-queue/NOTICE.md"
+      },
+      {
+        "digest": "sha256:c0994b9df91de18050df406bb10c5c837f6fca83c7b9f8ef6055758b1baea70f",
+        "size": 285,
+        "uri": "skill://fleet-job-guards-apply/evals/files/staff-overnight-queue/queue-sketch.md"
+      },
+      {
+        "digest": "sha256:4302e2aff40b9b5951be3213b44d9c4faa3b24b232aead894add1344c3a1775c",
+        "size": 123,
+        "uri": "skill://fleet-job-guards-apply/evals/files/write-job-wrapper/NOTICE.md"
+      },
+      {
+        "digest": "sha256:69a68f52fa9b57a08d79aab893a032065861bec2d00ab94e3994c08f01916138",
+        "size": 217,
+        "uri": "skill://fleet-job-guards-apply/evals/files/write-job-wrapper/job-note.md"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://fleet-job-guards-apply/flake.lock"
+      },
+      {
+        "digest": "sha256:5841790c7b8b09189310e26d4b0dbf610ae6abe03c9dc373cd6be0121bee56cc",
+        "size": 1488,
+        "uri": "skill://fleet-job-guards-apply/flake.nix"
+      },
+      {
+        "digest": "sha256:24c817fc8801dd10e64d9aed6a920f01ed3269bc6869608be89d57fb3ae2e1fc",
+        "size": 9613,
+        "uri": "skill://fleet-job-guards-apply/references/EVIDENCE-20261116.md"
+      },
+      {
+        "digest": "sha256:d0cf2256ddbc46c268553f87234ab75d7747c9b6509b231609caf144da284293",
+        "size": 5279,
+        "uri": "skill://fleet-job-guards-apply/references/guard.sh"
+      },
+      {
+        "digest": "sha256:5fd81aea0950c0d069c670b09fbf0fdd58d7717e8a118bccdf18ca2d9a35c2bd",
+        "size": 2056,
+        "uri": "skill://fleet-job-guards-apply/references/job-wrapper-template.sh"
+      },
+      {
+        "digest": "sha256:c0200e8010ecabd431bb4fae55bd51066553ee2279380670145b038bf2640433",
+        "size": 3992,
+        "uri": "skill://fleet-job-guards-apply/references/run-queue.sh"
+      },
+      {
+        "digest": "sha256:64b0698097d237a81f808652c9b2dc0c516167415e00fafaf4c6c4c088feb5f1",
+        "size": 1590,
+        "uri": "skill://fleet-job-guards-apply/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Job guards for local-model work: the guard contract for any local-model job or queue dispatch, local-model staffing, and overnight runs on primo — heartbeat cadence into worker-watch, per-unit step and wall-clock budgets, the no-progress breaker (progress token unchanged across 3 checks), restart cap 2 from checkpoint, per-job timeboxes and queue hard stops, workdir disk caps, the endpoint circuit breaker (3 failed health checks), fail-closed trips with STATUS reasons, and checkpoint + idempotent resume. Codified from the proven night-20261116 queue (D-1667/D-1668/D-1669) with per-guard evidence verdicts; untested trip paths are labelled UNTESTED, never proven. Use whenever dispatching, staffing, briefing, or supervising a job that runs on local models (rose/phlow/gauntlet-style runners), a sequential overnight queue, or any long unattended local job.",
+      "license": "Apache-2.0",
+      "name": "fleet-job-guards-apply"
+    },
+    "uri": "skill://fleet-job-guards-apply/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-job-guards-apply",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-job-guards-apply/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "completion"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "fleet-job-guards-apply",
+  "unresolved_candidates": [
+    "disk_guard",
+    "hb_terminal",
+    "run_unit"
+  ],
+  "verdict": "well-formed"
+}

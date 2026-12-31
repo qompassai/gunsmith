@@ -1,0 +1,122 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "8b8a1cfb7f8887cd15c4056d5988b037e44daee5228e2236b48035d0de77f207"
+    },
+    "files": [
+      {
+        "digest": "sha256:8b8a1cfb7f8887cd15c4056d5988b037e44daee5228e2236b48035d0de77f207",
+        "size": 12170,
+        "uri": "skill://fleet-p3-run-unit/SKILL.md"
+      },
+      {
+        "digest": "sha256:644956515dd3edc70f1e4843cd93d59fc4a546dd3af90e9c2748fd9665c9bf1f",
+        "size": 13528,
+        "uri": "skill://fleet-p3-run-unit/evals/evals.json"
+      },
+      {
+        "digest": "sha256:8e67a5f351aa4de10c1d9af2b6249d7d2b19d9fe97ae9a7a37dc2f3835c3e12e",
+        "size": 152,
+        "uri": "skill://fleet-p3-run-unit/evals/files/close-unit-closure-act/NOTICE.md"
+      },
+      {
+        "digest": "sha256:0e86ccb4b704993de83da9b73732b80e637db3a23288c8c1043ced1c66670b8f",
+        "size": 342,
+        "uri": "skill://fleet-p3-run-unit/evals/files/close-unit-closure-act/card-and-gates.md"
+      },
+      {
+        "digest": "sha256:ca0ee8e49e9353277b9772d81d8fba00d483524ce06d2b2601d5f01f2e00fc4e",
+        "size": 140,
+        "uri": "skill://fleet-p3-run-unit/evals/files/open-unit-card/NOTICE.md"
+      },
+      {
+        "digest": "sha256:bcb161da06876738bf957237455664e746075b28f850d56e0b16bcb40e215e1b",
+        "size": 227,
+        "uri": "skill://fleet-p3-run-unit/evals/files/open-unit-card/unit-brief.md"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://fleet-p3-run-unit/flake.lock"
+      },
+      {
+        "digest": "sha256:b4befea2662fe1d1852043d6596b54875afda5f06bfef76c61d4bbd9bc098a3a",
+        "size": 802,
+        "uri": "skill://fleet-p3-run-unit/flake.nix"
+      },
+      {
+        "digest": "sha256:88951775cf3f4dc3bac2f14df44e6dc28fa6f56fe2c919a6a8cc44e799fc80cc",
+        "size": 1350,
+        "uri": "skill://fleet-p3-run-unit/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:a65350dd5623f7fc552087328cec72eb5da974aaa0c499b8c7f22d496b3f1947",
+        "size": 2255,
+        "uri": "skill://fleet-p3-run-unit/references/unit-card-template.md"
+      },
+      {
+        "digest": "sha256:f53349711de43436039fe14fafb526e6fea1e37a7242b0a1e0a9c0a89eafbd03",
+        "size": 5183,
+        "uri": "skill://fleet-p3-run-unit/references/worked-example-polyhaven.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Run an estate production unit — a goal, tracked item, lane, or adoption — with the micro.P3.express discipline adapted to estate machinery: name the decider and the hats before work starts, state explicit done-criteria on a unit card BEFORE execution, work in a short cycle with a peer-reviewed go/no-go at each cycle start, close deliverables only against their stated criteria with gate records as evidence, and finish with an explicit closure act that says what shipped, what was culled, and what was banked. Use when starting, scoping, reviewing, or closing any production unit for NTRanch/Qompass titles or estate tooling: opening a lane, running a decision walk item, closing a tranche, or writing up a completed unit. Names and tightens the existing goal/tracked-item/gate machinery; replaces nothing and adds no bookkeeping beyond the unit card.",
+      "name": "fleet-p3-run-unit"
+    },
+    "uri": "skill://fleet-p3-run-unit/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-p3-run-unit",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-p3-run-unit/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "fleet-p3-run-unit",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

@@ -1,0 +1,138 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "865b1ea94767134e4698da4d234c221beda68a484b3fdf7b5d4c8a5d00fd5f38"
+    },
+    "files": [
+      {
+        "digest": "sha256:865b1ea94767134e4698da4d234c221beda68a484b3fdf7b5d4c8a5d00fd5f38",
+        "size": 9267,
+        "uri": "skill://fleet-live-measurement-gate/SKILL.md"
+      },
+      {
+        "digest": "sha256:dc816b0296f957039de58300daad8a8513001fdaf847fc65d13c54aef2073b53",
+        "size": 14410,
+        "uri": "skill://fleet-live-measurement-gate/evals/evals.json"
+      },
+      {
+        "digest": "sha256:bfba967d3ac2e0f1721d4ccbac0ddc61285b12f92066f8c435a83ec1e711c47c",
+        "size": 116,
+        "uri": "skill://fleet-live-measurement-gate/evals/files/gate-threshold-flip/NOTICE.md"
+      },
+      {
+        "digest": "sha256:a8004a5360ec288d674d0681bf65a0ffa808229bc7deb0ae4d31e6cefc3a6c50",
+        "size": 178,
+        "uri": "skill://fleet-live-measurement-gate/evals/files/gate-threshold-flip/flip-note.md"
+      },
+      {
+        "digest": "sha256:e7b3e1c6e2714e22320f374e65df846746c162b36d127a7d2d75728793f506de",
+        "size": 115,
+        "uri": "skill://fleet-live-measurement-gate/evals/files/gate-verdict-logic-change/NOTICE.md"
+      },
+      {
+        "digest": "sha256:e7709d13c34c98f2d3d8b560a0f0848e39c3e49a0853aad708f345ed1247bd03",
+        "size": 326,
+        "uri": "skill://fleet-live-measurement-gate/evals/files/gate-verdict-logic-change/change-note.md"
+      },
+      {
+        "digest": "sha256:df89b1171f6bc2eaaa7818035d5c6ebe4c378c06bb8c26be6afebb3e8d6efef6",
+        "size": 141,
+        "uri": "skill://fleet-live-measurement-gate/evals/files/remeasure-after-ship/NOTICE.md"
+      },
+      {
+        "digest": "sha256:7d94df9c127f15d44d988496fe51ae50684fb88bd367cd22f7d2ff1e1dd6a00f",
+        "size": 258,
+        "uri": "skill://fleet-live-measurement-gate/evals/files/remeasure-after-ship/ship-record-excerpt.md"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://fleet-live-measurement-gate/flake.lock"
+      },
+      {
+        "digest": "sha256:b130c92796cb71e9e9d996af881bc094fce6dd0ca7940dfe37d0a7c65b34cfc3",
+        "size": 957,
+        "uri": "skill://fleet-live-measurement-gate/flake.nix"
+      },
+      {
+        "digest": "sha256:f28317ef44477b7ad2ea9bdf641ea16827dda62a3520e8745fe47ca1e56b615d",
+        "size": 2458,
+        "uri": "skill://fleet-live-measurement-gate/references/gate-record-template.md"
+      },
+      {
+        "digest": "sha256:7adae769150d2e2f4e007232795d86f942abe3e20e43de1965b79a35853e6c92",
+        "size": 1617,
+        "uri": "skill://fleet-live-measurement-gate/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:b722ba5a88e40f55643f2b8e120e115b8c510f0a9df2ac0eef069c2d10f7ad43",
+        "size": 5648,
+        "uri": "skill://fleet-live-measurement-gate/references/worked-example-worker-watch-v3.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Measure a risky change against the live system before it ships, then re-measure after. Use when shipping a config flip, a gate or threshold change, a rule or verdict-logic change, a filter, a migration, or a new default — any change whose failure mode is probabilistic rather than binary, where tests can pass while the change is wrong on real data. Assemble 10 to 20 real cases from the live surface, run the change in shadow or dry mode, record occurrence rates per failure class, ship only with the measured rates in the report, and re-measure on the same case set within a day of shipping. The live-measurement half of D-713.",
+      "name": "fleet-live-measurement-gate"
+    },
+    "uri": "skill://fleet-live-measurement-gate/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-live-measurement-gate",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-live-measurement-gate/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "fleet-live-measurement-gate",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

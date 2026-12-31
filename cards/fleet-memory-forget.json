@@ -1,0 +1,116 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "770d47c1be5ad701d74b54ae2899ade52b08b55f7736a8dd05d3646bd55a2cbc"
+    },
+    "files": [
+      {
+        "digest": "sha256:770d47c1be5ad701d74b54ae2899ade52b08b55f7736a8dd05d3646bd55a2cbc",
+        "size": 11764,
+        "uri": "skill://fleet-memory-forget/SKILL.md"
+      },
+      {
+        "digest": "sha256:d81a34d2829a770d9ebd929e5cb8aa438ee0163a4e259cbf1fc396d374c34e21",
+        "size": 16843,
+        "uri": "skill://fleet-memory-forget/evals/evals.json"
+      },
+      {
+        "digest": "sha256:40546dba210a8dc7f74be40d8c922463a6b9420dcda626c751cbcc6f3c548fde",
+        "size": 212,
+        "uri": "skill://fleet-memory-forget/evals/files/forget-standing-record/NOTICE.md"
+      },
+      {
+        "digest": "sha256:48ddf46061f8d94783880a746c92bc22abf0e5eebb979be46449dfd1c7e52bbd",
+        "size": 277,
+        "uri": "skill://fleet-memory-forget/evals/files/forget-standing-record/memory-note.md"
+      },
+      {
+        "digest": "sha256:e3b80e06cbb271abf84704805bb1f30a5c124ff9f59573ca2367c92e5070b741",
+        "size": 1374,
+        "uri": "skill://fleet-memory-forget/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Remove information the user explicitly asks to forget, across memory, its derived copies, and any future work that could bring it back. Use for forget, delete my data about, erase, remove that information, and privacy cleanup requests. Destructive by design: plan first, confirm explicitly, then execute exactly the confirmed plan.",
+      "name": "fleet-memory-forget"
+    },
+    "uri": "skill://fleet-memory-forget/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-memory-forget",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-memory-forget/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "completion"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "export"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "fleet-memory-forget",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

@@ -1,0 +1,118 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "be8cb00f30916570d0192ffac8afa5f4c4ed5e99cb4c3bf9d024982e6ce0d3db"
+    },
+    "files": [
+      {
+        "digest": "sha256:be8cb00f30916570d0192ffac8afa5f4c4ed5e99cb4c3bf9d024982e6ce0d3db",
+        "size": 7856,
+        "uri": "skill://fleet-model-route-pin/SKILL.md"
+      },
+      {
+        "digest": "sha256:096e97e9d7c9e914fa158feaf7946f0853504153742f2d837900324d000ed6b8",
+        "size": 15295,
+        "uri": "skill://fleet-model-route-pin/evals/evals.json"
+      },
+      {
+        "digest": "sha256:6b634ca22033ca1430f3d87cc10cb973278d30ee61d64301f8fe8e946b2ea5b2",
+        "size": 130,
+        "uri": "skill://fleet-model-route-pin/evals/files/serve-pinned-reviewer/NOTICE.md"
+      },
+      {
+        "digest": "sha256:b5356b4ec9b5104b329daaedca5c263c62e94b924955e57b15610890e0c51065",
+        "size": 245,
+        "uri": "skill://fleet-model-route-pin/evals/files/serve-pinned-reviewer/pin-spec.md"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://fleet-model-route-pin/flake.lock"
+      },
+      {
+        "digest": "sha256:c2dfaede82e0ff22509a4198c91553fbbd50a249d60d2627bb7b6d1d86976180",
+        "size": 815,
+        "uri": "skill://fleet-model-route-pin/flake.nix"
+      },
+      {
+        "digest": "sha256:24c2cbe1347d801f5203f687f24652a41eabfe3d6609d82a326c732799dfe900",
+        "size": 2572,
+        "uri": "skill://fleet-model-route-pin/references/ATTEMPT-LOG.md"
+      },
+      {
+        "digest": "sha256:cbe20131d71a99b52fe31bd368ceb9308649676b9ee2f738d8837a6e884853e7",
+        "size": 7900,
+        "uri": "skill://fleet-model-route-pin/references/ESTATE-ROUTES.md"
+      },
+      {
+        "digest": "sha256:5b038418f15be4372c5fd8bb58b7a6356f85cf9749a5ada58cdb0146b4026572",
+        "size": 2080,
+        "uri": "skill://fleet-model-route-pin/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Reach a pinned model and effort exactly, or report the pin unserved: an ordered route ladder with a written failure definition per route, proof from the model id echoed in the actual response, and no silent downgrade. Use when a task pins a specific model plus parameters (a reviewer that must be one named model, a coder contract pinned to a named local model, a phlow role, a school shard model), when a pinned lane dies or errors, or when a report must prove which model actually served. Do NOT use for unpinned work where any competent model serves.",
+      "name": "fleet-model-route-pin"
+    },
+    "uri": "skill://fleet-model-route-pin/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-model-route-pin",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-model-route-pin/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "definition"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "fleet-model-route-pin",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

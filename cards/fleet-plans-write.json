@@ -1,0 +1,127 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "aded578948cf455c3baeedd2c51dc6b53a8426abc9912151b05abfd5a6da34cc"
+    },
+    "files": [
+      {
+        "digest": "sha256:aded578948cf455c3baeedd2c51dc6b53a8426abc9912151b05abfd5a6da34cc",
+        "size": 19167,
+        "uri": "skill://fleet-plans-write/SKILL.md"
+      },
+      {
+        "digest": "sha256:3fc1dded87e3238d9960f3b677f41d99f3b41a1444c16da9c9ddf8376a4fac6d",
+        "size": 14299,
+        "uri": "skill://fleet-plans-write/evals/evals.json"
+      },
+      {
+        "digest": "sha256:eb8673f2355e19b6facc291b7087382f3330cea16304d1c82f3da5416bf2492f",
+        "size": 137,
+        "uri": "skill://fleet-plans-write/evals/files/plan-from-spec/NOTICE.md"
+      },
+      {
+        "digest": "sha256:620aea05c411bd37d9642f8b2f5bfc48b994c39cdff9286786a225ef1d26ef3d",
+        "size": 257,
+        "uri": "skill://fleet-plans-write/evals/files/plan-from-spec/spec.md"
+      },
+      {
+        "digest": "sha256:345c247b45b222005801308a23cddfb7c4ff80c4e9d137d1cac67569e1df5e54",
+        "size": 108,
+        "uri": "skill://fleet-plans-write/evals/files/split-multi-subsystem-spec/NOTICE.md"
+      },
+      {
+        "digest": "sha256:2c6e7f14916998b1ab9589f6a2ccb7bacc520e5d3594f5a3ffec84d962996c9c",
+        "size": 275,
+        "uri": "skill://fleet-plans-write/evals/files/split-multi-subsystem-spec/spec.md"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://fleet-plans-write/flake.lock"
+      },
+      {
+        "digest": "sha256:599d4a132beb35cbceee5c2cb18bd2522bee83894c62776146120d42c0ecb28e",
+        "size": 802,
+        "uri": "skill://fleet-plans-write/flake.nix"
+      },
+      {
+        "digest": "sha256:2d8f7b616de4321143ac1443cbc2ac519eb0f562e8260837d68a8f9a964c3972",
+        "size": 1362,
+        "uri": "skill://fleet-plans-write/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Write an implementation plan for an implementer with no context — a fresh lane worker, a future session after compaction, or the Owner himself working by hand — from a spec or requirements for a multi-step task, before touching code. Map the file structure first, right-size tasks to the smallest unit with its own test cycle and a reviewer's gate, give each task exact Files and Interfaces and checkbox steps with exact commands and expected outputs, name the Review Focus the spec implies but no task yet exercises, and self-review for coverage and proportion. Use whenever a spec, design, or commissioned multi-step task needs a plan or lane brief in this estate.",
+      "license": "MIT",
+      "name": "fleet-plans-write"
+    },
+    "uri": "skill://fleet-plans-write/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-plans-write",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-plans-write/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    },
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "fleet-plans-write",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

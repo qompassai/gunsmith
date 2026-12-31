@@ -1,0 +1,156 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "43eafd6ca944eeedf48c76722e644850d76b175e31a61b3592a86320644c4b9d"
+    },
+    "files": [
+      {
+        "digest": "sha256:43eafd6ca944eeedf48c76722e644850d76b175e31a61b3592a86320644c4b9d",
+        "size": 8034,
+        "uri": "skill://fleet-hyperfine-benchmark/SKILL.md"
+      },
+      {
+        "digest": "sha256:4c70b11a4d5b766800477232770b4f51b88639ff92e58e9573091caabba93abf",
+        "size": 16648,
+        "uri": "skill://fleet-hyperfine-benchmark/evals/evals.json"
+      },
+      {
+        "digest": "sha256:c95818b9e849bab62b44fac31b5d9396615a686e3339837915a13ddbd858d9e2",
+        "size": 133,
+        "uri": "skill://fleet-hyperfine-benchmark/evals/files/before-after-comparison/NOTICE.md"
+      },
+      {
+        "digest": "sha256:e69eb9cd9a291190bf31b4d19c9d076f5c858b157383797d56c259d448847c4c",
+        "size": 176,
+        "uri": "skill://fleet-hyperfine-benchmark/evals/files/before-after-comparison/comparison-request.md"
+      },
+      {
+        "digest": "sha256:da5f8490ebccb49bcdc57bba469a289bbf09e1dd29f49f8d73d54bdc36b8e85d",
+        "size": 137,
+        "uri": "skill://fleet-hyperfine-benchmark/evals/files/bench-command-for-gate/NOTICE.md"
+      },
+      {
+        "digest": "sha256:d34d7f8eae50eb58dd8c4d966c56e0c18f0a83b1295d6b1ed5e1ac9d0f829bea",
+        "size": 166,
+        "uri": "skill://fleet-hyperfine-benchmark/evals/files/bench-command-for-gate/bench-request.md"
+      },
+      {
+        "digest": "sha256:6f038920ea730b0a8c376476c690038cb68be73baa4456003ea11b1cd18e3616",
+        "size": 104,
+        "uri": "skill://fleet-hyperfine-benchmark/evals/files/bench-failing-command/NOTICE.md"
+      },
+      {
+        "digest": "sha256:a3e495e1127bd4d5e03ec818dfc27b783d6b69aa2be3c2405e760034768a46eb",
+        "size": 107,
+        "uri": "skill://fleet-hyperfine-benchmark/evals/files/bench-failing-command/failing-command.sh"
+      },
+      {
+        "digest": "sha256:71cb0b83890114c3fc44ce5831bcac1e00afb456c7d3523c675b7e57f5fb112e",
+        "size": 126,
+        "uri": "skill://fleet-hyperfine-benchmark/evals/files/compliant-citation-from-json/NOTICE.md"
+      },
+      {
+        "digest": "sha256:ea094064e35f9d0c50e60a2b471898385d90dd1bd344999d72edaf8afcd931a6",
+        "size": 333,
+        "uri": "skill://fleet-hyperfine-benchmark/evals/files/compliant-citation-from-json/bench.json"
+      },
+      {
+        "digest": "sha256:b3647a83b50df423eee72d47a7abc4f2674aa2761556590f75efaba92c111ad2",
+        "size": 81,
+        "uri": "skill://fleet-hyperfine-benchmark/evals/files/compliant-citation-from-json/draft-citation.md"
+      },
+      {
+        "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+        "size": 916,
+        "uri": "skill://fleet-hyperfine-benchmark/flake.lock"
+      },
+      {
+        "digest": "sha256:9f7525e65fd95aced7f97ef6672e8dcb663563b76a105d0c475ce61ae76885d7",
+        "size": 990,
+        "uri": "skill://fleet-hyperfine-benchmark/flake.nix"
+      },
+      {
+        "digest": "sha256:d7ccf8decf5cd581534549a9a007e4557a2779e2e90b9325a260f5704b42c560",
+        "size": 1508,
+        "uri": "skill://fleet-hyperfine-benchmark/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:807cf40b8dacb26e8bc58944fa5f85d3cb080e13339f30c5195c6bfc6ccf92cd",
+        "size": 1434,
+        "uri": "skill://fleet-hyperfine-benchmark/scripts/hf-bench.sh"
+      }
+    ],
+    "frontmatter": {
+      "description": "The estate bench convention: any timing or peak-memory number cited as gate evidence (model trials, gate timings, ingest/census timings, before/after comparisons) is a hyperfine 2.0.0 run — warmup, ≥10 runs, JSON export with per-run peak memory — never a single-sample `time` reading. Covers the pinned install (Nix flake, primo seat), the wrapper invocation, and the exact shape of a compliant citation in a lane record. Use when a lane measures how long or how much memory a command takes and intends to cite the number, or when reviewing a record whose timing claims need checking.",
+      "name": "fleet-hyperfine-benchmark"
+    },
+    "uri": "skill://fleet-hyperfine-benchmark/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-hyperfine-benchmark",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-hyperfine-benchmark/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "export"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "tx"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "fleet-hyperfine-benchmark",
+  "unresolved_candidates": [
+    "memory_peak_resident"
+  ],
+  "verdict": "well-formed"
+}

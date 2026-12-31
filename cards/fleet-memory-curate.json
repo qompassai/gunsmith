@@ -1,0 +1,133 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "b06825beadf63a972087da47d3881ef0efe651b11bae12fe3b3f09a49f310438"
+    },
+    "files": [
+      {
+        "digest": "sha256:b06825beadf63a972087da47d3881ef0efe651b11bae12fe3b3f09a49f310438",
+        "size": 7314,
+        "uri": "skill://fleet-memory-curate/SKILL.md"
+      },
+      {
+        "digest": "sha256:dd958fefafd374f218344d861277153c45caefb84bb92688e79378c80f9ed8f8",
+        "size": 13595,
+        "uri": "skill://fleet-memory-curate/evals/evals.json"
+      },
+      {
+        "digest": "sha256:1dc0d545d9542b7e11154189356332d5faa6daf3bfa7e0ebbf5f0dd998f2e200",
+        "size": 156,
+        "uri": "skill://fleet-memory-curate/evals/files/promote-verified-finding/NOTICE.md"
+      },
+      {
+        "digest": "sha256:3689f3ddaa3c607d7b4ff25cef5e4c427170958aca7cc9ac6ea88d66f5536180",
+        "size": 357,
+        "uri": "skill://fleet-memory-curate/evals/files/promote-verified-finding/daily-note-excerpt.md"
+      },
+      {
+        "digest": "sha256:734218f9d4d1d00f3692fbef580b7a2f21c88839bfcff5e430c1b37233f8ed5b",
+        "size": 142,
+        "uri": "skill://fleet-memory-curate/evals/files/propagate-owner-correction/NOTICE.md"
+      },
+      {
+        "digest": "sha256:99f373c624e4ea41743affd7ec22a5a272e6b452cb51e5f4a225bd15286b1c2d",
+        "size": 248,
+        "uri": "skill://fleet-memory-curate/evals/files/propagate-owner-correction/stored-claim.md"
+      },
+      {
+        "digest": "sha256:e5559dd141ecc1181071d9ab208382832024950935ec36a6aaa20ba70891a4e4",
+        "size": 159,
+        "uri": "skill://fleet-memory-curate/evals/files/weekly-two-pass-review/NOTICE.md"
+      },
+      {
+        "digest": "sha256:c28c9465d9931ac49e067cd8a9d434a0fba34210877e5a0c19fb9c1bb6e5e196",
+        "size": 343,
+        "uri": "skill://fleet-memory-curate/evals/files/weekly-two-pass-review/friction-log.md"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://fleet-memory-curate/flake.lock"
+      },
+      {
+        "digest": "sha256:9ff63553e1d67ffec944046cdb519258d35f6ae09cb80c061934da6630ccd83a",
+        "size": 808,
+        "uri": "skill://fleet-memory-curate/flake.nix"
+      },
+      {
+        "digest": "sha256:aa0cdc5fb2d9df054a7945f62d936729e2b5034fbd4f10ca97db810e173c5e8a",
+        "size": 3760,
+        "uri": "skill://fleet-memory-curate/references/TWO-PASS-REVIEW.md"
+      },
+      {
+        "digest": "sha256:3c93941a37636359ff6f4b9c22e1b2e09198aefca2faf70471268eb1fa8caa66",
+        "size": 1499,
+        "uri": "skill://fleet-memory-curate/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Maintain Pax's own stored records of estate work: decide what earns long-term storage, promote validated findings from daily notes and inbox files into the curated record, propagate corrections so superseded claims stop being cited, and keep provenance on every promoted fact. The files changed are the agent's memory files — decisions, findings, and rulings about estate work. Use when a work session produced decisions or findings worth keeping, when a correction lands, when daily notes are reviewed for promotion, or when a stored claim is challenged. Do NOT use to store secrets, transient status, or anything the user has asked to forget.",
+      "name": "fleet-memory-curate"
+    },
+    "uri": "skill://fleet-memory-curate/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-memory-curate",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-memory-curate/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "definition"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "fleet-memory-curate",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

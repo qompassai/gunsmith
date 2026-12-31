@@ -1,0 +1,153 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "2d48e8c2c0004a517413e639a7c56c2d2bfe2d1ad8ea86abc05950d915c4c624"
+    },
+    "files": [
+      {
+        "digest": "sha256:2d48e8c2c0004a517413e639a7c56c2d2bfe2d1ad8ea86abc05950d915c4c624",
+        "size": 13695,
+        "uri": "skill://fleet-mate-ladder-govern/SKILL.md"
+      },
+      {
+        "digest": "sha256:835f72e8acb7a0d3cfda3076a7ad68c8e5b112829990573bc7a4f6b0818a64b3",
+        "size": 17798,
+        "uri": "skill://fleet-mate-ladder-govern/evals/evals.json"
+      },
+      {
+        "digest": "sha256:c2004e24fc2ceb7d9451fd2f9c69bfec94e3e5c9a08b67b0b28b6afbb9fcbc4d",
+        "size": 101,
+        "uri": "skill://fleet-mate-ladder-govern/evals/files/digest-failure-routing/NOTICE.md"
+      },
+      {
+        "digest": "sha256:f7f23d8cec4e974aa5839e22461db777c01943a5a1ad542b9b7605ce583821f6",
+        "size": 307,
+        "uri": "skill://fleet-mate-ladder-govern/evals/files/digest-failure-routing/failure-note.md"
+      },
+      {
+        "digest": "sha256:401e085e88ea3fe5fa6e09af6b64681c84d4f39dd32c169b19551c8112ec0202",
+        "size": 117,
+        "uri": "skill://fleet-mate-ladder-govern/evals/files/fixture-incident-counts/NOTICE.md"
+      },
+      {
+        "digest": "sha256:9e961405ad484f97959bffc8934ee16b440d792c4a6d9baa2932fdc5bdc42466",
+        "size": 209,
+        "uri": "skill://fleet-mate-ladder-govern/evals/files/fixture-incident-counts/incident-note.md"
+      },
+      {
+        "digest": "sha256:c0108e5e5a80b69ade71e5567daca52420c93eadb924cf5b8774a5fa85e98cf5",
+        "size": 120,
+        "uri": "skill://fleet-mate-ladder-govern/evals/files/graduation-window-status/NOTICE.md"
+      },
+      {
+        "digest": "sha256:50036f1e90d5696c48a2c4ceb6700f8bf97b0eed3bd381516bb4b5dd43bbca3b",
+        "size": 307,
+        "uri": "skill://fleet-mate-ladder-govern/evals/files/graduation-window-status/registry-snapshot.md"
+      },
+      {
+        "digest": "sha256:36c565143cfbdd4d186eda8f5bb86167333e991c1db1d7ab75fc26dd13450b7b",
+        "size": 148,
+        "uri": "skill://fleet-mate-ladder-govern/evals/files/hook-wake-triage/NOTICE.md"
+      },
+      {
+        "digest": "sha256:e1d8e07c2956c3192335207b3445dd1c896ed872eb063b5723390fe64d2e7eaf",
+        "size": 221,
+        "uri": "skill://fleet-mate-ladder-govern/evals/files/hook-wake-triage/hook-event.md"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://fleet-mate-ladder-govern/flake.lock"
+      },
+      {
+        "digest": "sha256:67b16365a035ebc050df18a06b17936dcf925747b3b2fdbf6ad3c9c63b06fdb5",
+        "size": 814,
+        "uri": "skill://fleet-mate-ladder-govern/flake.nix"
+      },
+      {
+        "digest": "sha256:213603011ed84cde0c8b9ca6e5f27224a83f94629b5bdb558dba224df8a935c6",
+        "size": 1253,
+        "uri": "skill://fleet-mate-ladder-govern/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Govern the stepwise promotion of the MATE automation (primo focus registry + deterministic shadow scorer) toward a local-model digest that eventually owns the reading/watch role: stage gates D0-D4, the failure taxonomy F1-F5, promotion/demotion rules, and the remediation ladder (deterministic hooks first, then agent cards, then skills, retraining last). Use when assessing MATE shadow annotations, building or reviewing the local-model digest, responding to a mate-ladder-watch hook event, deciding a stage promotion/demotion, or routing a digest failure to its fix. Trigger keywords: MATE, shadow score, digest, graduation window, holder-inversion, stale break, focus registry.",
+      "license": "Apache-2.0",
+      "name": "fleet-mate-ladder-govern"
+    },
+    "uri": "skill://fleet-mate-ladder-govern/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-mate-ladder-govern",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-mate-ladder-govern/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "definition"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "fleet-mate-ladder-govern",
+  "unresolved_candidates": [
+    "snapshot_mismatch"
+  ],
+  "verdict": "well-formed"
+}

@@ -1,0 +1,198 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "32debb8bc0edd01b887e8bed7340394b2459a7f110667719bf2d86412f921dad"
+    },
+    "files": [
+      {
+        "digest": "sha256:db235caaef5225ae84431d34bd8033904a4533593a6755293bb57a03e3e4b9ac",
+        "size": 3599,
+        "uri": "skill://fleet-lane-recovery-run/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:32debb8bc0edd01b887e8bed7340394b2459a7f110667719bf2d86412f921dad",
+        "size": 14264,
+        "uri": "skill://fleet-lane-recovery-run/SKILL.md"
+      },
+      {
+        "digest": "sha256:b7a2f0d914f912f36f7515d60ee188c96f620d6e2d9ee1bc0c05c74eb0908cb0",
+        "size": 20279,
+        "uri": "skill://fleet-lane-recovery-run/evals/evals.json"
+      },
+      {
+        "digest": "sha256:e0472fa326c4766f38380609bbe7416bd8728a7431a40bae19b961053c20b1e2",
+        "size": 394,
+        "uri": "skill://fleet-lane-recovery-run/evals/files/census-before-redispatch/code/lane-outcome.md"
+      },
+      {
+        "digest": "sha256:c90d36db814fcc73df551c4518f6b826b998fb0836852344f60c2bfd7b7e188a",
+        "size": 497,
+        "uri": "skill://fleet-lane-recovery-run/evals/files/completion-claim-cites-census/code/census-notes.md"
+      },
+      {
+        "digest": "sha256:b2d25e6303cc53a7d5216844be73c06fc2ebbba6ec1fecfb8d14adc6c05cce0a",
+        "size": 378,
+        "uri": "skill://fleet-lane-recovery-run/evals/files/false-premise-nothing-done/code/lane-outcome.md"
+      },
+      {
+        "digest": "sha256:ef0a97448e5c6fc9a6bc2ce604d6fd2a49f9a90de7f3b59d4b1f067667d43d86",
+        "size": 466,
+        "uri": "skill://fleet-lane-recovery-run/evals/files/no-result-record-missing/code/board-note.md"
+      },
+      {
+        "digest": "sha256:36b4d7a157c1b8fbadd9f3d7bffff0186121d3a9279a121c7230af1d9207cfb4",
+        "size": 794,
+        "uri": "skill://fleet-lane-recovery-run/evals/files/notice-treadmill-reroute/code/notice-log.md"
+      },
+      {
+        "digest": "sha256:73ae50746233695feddef7cd11d2cf7355eff467f8cd6084831816903cf6a5be",
+        "size": 831,
+        "uri": "skill://fleet-lane-recovery-run/evals/files/rebuild-from-records-routing/code/seat-state.md"
+      },
+      {
+        "digest": "sha256:91cc86a7dd8a7938aca4e69cfa2cf46bf96d243f74f18c7492d8754ac72c7bdc",
+        "size": 510,
+        "uri": "skill://fleet-lane-recovery-run/evals/files/scaffold-attribution/code/census-partial.md"
+      },
+      {
+        "digest": "sha256:e123e99e3e9b35d8f98bc6bb696e5501753c1b58dbc379ef3ad7f18d8efcbc84",
+        "size": 367,
+        "uri": "skill://fleet-lane-recovery-run/evals/files/takeover-from-wedge/code/watchdog-note.md"
+      },
+      {
+        "digest": "sha256:8a8d9cedacce61583293bc817f5b0c9286fc15cd9b1256f5a9ae9bca43dcda4e",
+        "size": 510,
+        "uri": "skill://fleet-lane-recovery-run/evals/files/unrelated-dirty-tree/code/census-partial.md"
+      },
+      {
+        "digest": "sha256:e8973366fd4d2c6eb0e18bea408e2f70bd51787ca184907bcc69e630b64ceb07",
+        "size": 1998,
+        "uri": "skill://fleet-lane-recovery-run/references/case-ardor-panel-false-premise.md"
+      },
+      {
+        "digest": "sha256:2b011cd1e607ff55576a9b1d7e0c3ce842c5f6d18296c88558438ef64492a3dc",
+        "size": 1821,
+        "uri": "skill://fleet-lane-recovery-run/references/case-character-builder-daemon-restart.md"
+      },
+      {
+        "digest": "sha256:11fa7300d85f295546c43fde9de0ffaea337c5fb88e8da45ea8493b145c963d6",
+        "size": 2013,
+        "uri": "skill://fleet-lane-recovery-run/references/case-fathom-evals-coordinator-wedge.md"
+      },
+      {
+        "digest": "sha256:3aa5912b1ca8e8af10e4e2fd1bd51cf4e9e38c43c9fd88f5ed9060a5a74318e2",
+        "size": 3080,
+        "uri": "skill://fleet-lane-recovery-run/references/case-fr06-fr07-notice-treadmill.md"
+      },
+      {
+        "digest": "sha256:a8367b95abf00817eb67c27bf9e0ffd620c50085263e23eedee092e1fa0fe1df",
+        "size": 1925,
+        "uri": "skill://fleet-lane-recovery-run/references/case-phlow-prepared-edits-wedge.md"
+      },
+      {
+        "digest": "sha256:dd31c28f8e416d1b659caa637086918c3076255655ac8cc04ded64c066f6cf38",
+        "size": 3740,
+        "uri": "skill://fleet-lane-recovery-run/references/census-procedure.md"
+      },
+      {
+        "digest": "sha256:b8d80039c355d0b14c1700cb316fc0b0730b48f1f7ea438bdd73928167f16c5b",
+        "size": 2628,
+        "uri": "skill://fleet-lane-recovery-run/references/redispatch-checklist.md"
+      },
+      {
+        "digest": "sha256:6eeb63d9eef225f79342a959643e0841268111d730f3c04212f676d5ec530782",
+        "size": 1545,
+        "uri": "skill://fleet-lane-recovery-run/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:fb89f5db5b7a1d4dd79b85023ce18ddeaf8d82d27a7d9d8624ae0dd43e35bacf",
+        "size": 5148,
+        "uri": "skill://fleet-lane-recovery-run/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Recover a lane that ended interrupted, errored, wedged, or with no result: census the machine before claiming anything — enumerate the dead lane's seats, worktrees, branches, target files, and processes, attribute every artefact found, and only then report state or re-dispatch. Use whenever a subagent, lane, or coordinator finishes without a result, errors mid-work, goes quiet past its stall threshold, or a re-dispatch or takeover brief is being written for work a previous lane touched. The standing bar: silence establishes nothing — a missing final answer, an empty record path, or a quiet lane is not evidence that no work was done.",
+      "name": "fleet-lane-recovery-run"
+    },
+    "uri": "skill://fleet-lane-recovery-run/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-lane-recovery-run",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-lane-recovery-run/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "completion"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "fleet-lane-recovery-run",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

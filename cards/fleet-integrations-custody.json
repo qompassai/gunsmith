@@ -1,0 +1,122 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "40bfceab3e1e6bb4142832cf247b169bc3858b1b9e7efd4d032bbcce42cf9084"
+    },
+    "files": [
+      {
+        "digest": "sha256:40bfceab3e1e6bb4142832cf247b169bc3858b1b9e7efd4d032bbcce42cf9084",
+        "size": 6586,
+        "uri": "skill://fleet-integrations-custody/SKILL.md"
+      },
+      {
+        "digest": "sha256:52cb2992237a2527c8770e68121c6a5553536a9f7176710b78d354c29afb0b32",
+        "size": 16905,
+        "uri": "skill://fleet-integrations-custody/evals/evals.json"
+      },
+      {
+        "digest": "sha256:8982f0d4cf41c7b7f2419b83a07723c8c949ee02a87ab536248f9a46a43ddafa",
+        "size": 153,
+        "uri": "skill://fleet-integrations-custody/evals/files/onboard-new-integration/NOTICE.md"
+      },
+      {
+        "digest": "sha256:9befbc5944a4fbccc9a76f0d59a02981896d7218397adaf28758a9bbb5257570",
+        "size": 243,
+        "uri": "skill://fleet-integrations-custody/evals/files/onboard-new-integration/intake-note.md"
+      },
+      {
+        "digest": "sha256:173fbd6c894bd2418f818b91f70c49fd4f3690cf7ce72989cc5b3f076da84531",
+        "size": 128,
+        "uri": "skill://fleet-integrations-custody/evals/files/online-check-writer-dual-control/NOTICE.md"
+      },
+      {
+        "digest": "sha256:0237cd371a410f4020d81c01a78fc50fbecff7ad314cce822cfaa0675ce273c3",
+        "size": 200,
+        "uri": "skill://fleet-integrations-custody/evals/files/online-check-writer-dual-control/ocw-note.md"
+      },
+      {
+        "digest": "sha256:ec826e944db8672edbea5345bb6ae232836c0a29cedf768667b2908615447613",
+        "size": 179,
+        "uri": "skill://fleet-integrations-custody/evals/files/qbo-refresh-token-custody/NOTICE.md"
+      },
+      {
+        "digest": "sha256:20e914506beacdb9502617db104a7d48f57ab46e1874dbd1f43ef78e04486e2c",
+        "size": 240,
+        "uri": "skill://fleet-integrations-custody/evals/files/qbo-refresh-token-custody/qbo-connection-note.md"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://fleet-integrations-custody/flake.lock"
+      },
+      {
+        "digest": "sha256:db68b3be2a56fe523b5f16c960dfe42f3a78a72ae85031945d80721d82ab0fa2",
+        "size": 826,
+        "uri": "skill://fleet-integrations-custody/flake.nix"
+      },
+      {
+        "digest": "sha256:c19d85d79f1220006b3617fd726b391b0d171f05cc846e56ce54b9da33aad7a4",
+        "size": 2676,
+        "uri": "skill://fleet-integrations-custody/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Custody third-party API integrations as standing credentials with a blast radius: inventory each integration, answer the five custody questions (what connects, what credential, what scope, where secrets live, who can revoke and how fast), apply business-associate analysis, and run per-integration baselines for QuickBooks Online (coarse OAuth scope, refresh-token custody), Online Check Writer (dual control over money movement), and Expensify (shared partner secret). Use when onboarding, auditing, or revoking a SaaS integration. Companion to bacchetta curriculum Module 07.",
+      "name": "fleet-integrations-custody"
+    },
+    "uri": "skill://fleet-integrations-custody/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-integrations-custody",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-integrations-custody/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "export"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "fleet-integrations-custody",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

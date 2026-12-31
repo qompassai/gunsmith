@@ -1,0 +1,206 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0eeba7ccedbc14acf4d955b6f2cea91d4eeefb629f60f01026900145c553a8fe"
+  },
+  "files": [
+    {
+      "digest": "sha256:11f4566f33ec3e6451e5431f21de04c9f07a37681db1f76a9355dd5d298ef754",
+      "size": 3013,
+      "uri": "skill://game-music-generate-midi/PROVENANCE.md"
+    },
+    {
+      "digest": "sha256:0eeba7ccedbc14acf4d955b6f2cea91d4eeefb629f60f01026900145c553a8fe",
+      "size": 5665,
+      "uri": "skill://game-music-generate-midi/SKILL.md"
+    },
+    {
+      "digest": "sha256:ea8a4d4adc04d496b239c0ac0b175dce872c072b4c3fd5189ef76aa41b2c36ef",
+      "size": 12854,
+      "uri": "skill://game-music-generate-midi/evals/evals.json"
+    },
+    {
+      "digest": "sha256:857652e0afe1fbd5e7498d75a1aa29a8446f61ee6ec72952d0fe529a3b0296b4",
+      "size": 137,
+      "uri": "skill://game-music-generate-midi/evals/files/compose-chart-melody/NOTICE.md"
+    },
+    {
+      "digest": "sha256:aac4e1a4d0c02a60dda35d86ab7754e7691e0ad7dd5829683b5501aa210fb275",
+      "size": 256,
+      "uri": "skill://game-music-generate-midi/evals/files/compose-chart-melody/chart-brief.md"
+    },
+    {
+      "digest": "sha256:4d5dcccb9aeff08ea2101e220a24a42fc294b0dc5fa654fd5fd715229225d6fa",
+      "size": 160,
+      "uri": "skill://game-music-generate-midi/evals/files/estate-code-against-midi-types/NOTICE.md"
+    },
+    {
+      "digest": "sha256:f13f47ac730a1e5dea4999438d98585bb995569bbb2ef1da93a1e2ca7b213692",
+      "size": 283,
+      "uri": "skill://game-music-generate-midi/evals/files/estate-code-against-midi-types/composition-spec.md"
+    },
+    {
+      "digest": "sha256:972e19192c163e516627224c28fe456f4aec5fe24bd49d0e5155a650b0cb67be",
+      "size": 136,
+      "uri": "skill://game-music-generate-midi/evals/files/strobe-d6-beat-chart/NOTICE.md"
+    },
+    {
+      "digest": "sha256:ef74271cb6fc15771aca4041d497961effed3b881fa54f1468ab0c242c39f4fc",
+      "size": 174,
+      "uri": "skill://game-music-generate-midi/evals/files/strobe-d6-beat-chart/strobe-brief.md"
+    },
+    {
+      "digest": "sha256:2cc2b3250370bffc9958490f247e6e70a9b335f6fc45895a93663bd1a22c48f9",
+      "size": 157,
+      "uri": "skill://game-music-generate-midi/evals/files/wav-preview-without-soundfont/NOTICE.md"
+    },
+    {
+      "digest": "sha256:e994cecbfdc2732702a461f271dacd3ebc683450122df4153f41600e8db32ba0",
+      "size": 219,
+      "uri": "skill://game-music-generate-midi/evals/files/wav-preview-without-soundfont/preview-brief.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://game-music-generate-midi/flake.lock"
+    },
+    {
+      "digest": "sha256:4bee688c4768fa4f12a64c94a7449ceea75579ccea26f0fa44bf521cb92b3fdf",
+      "size": 1015,
+      "uri": "skill://game-music-generate-midi/flake.nix"
+    },
+    {
+      "digest": "sha256:757022759d0fdbb7e484a6df8566156a9019fcffa8f1b79ac15cd4d01916cdf4",
+      "size": 2201,
+      "uri": "skill://game-music-generate-midi/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:36d8be5c973f5b03b2370ea3df275e6e835d85e671c3f0d28818855675307478",
+      "size": 25282,
+      "uri": "skill://game-music-generate-midi/vendor/bundle.tar.gz"
+    },
+    {
+      "digest": "sha256:6efd3c598267b7b7dc859a2131485c137ac3dadb86022e260ddc78955f711465",
+      "size": 2781,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/.mcprush.json"
+    },
+    {
+      "digest": "sha256:5b5ff201b4c9fa40787b6b32656c0f9ef95592bff9bc55d05f8063ba66a56f80",
+      "size": 2546,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/LICENSE.txt"
+    },
+    {
+      "digest": "sha256:ec54ab5ab45b419e5fe8c5d718ddde557809c3a4a91602638538e1a7d11f4139",
+      "size": 6577,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/README.md"
+    },
+    {
+      "digest": "sha256:a19c5131bb605e510bcdcbebb28f1442ca42a5cdef9c0b402ad78360948439bd",
+      "size": 4779,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/SKILL.md"
+    },
+    {
+      "digest": "sha256:c51c53120b08dfdab01dee72dd9044994ed76d6b37fe5d7f2e896cc6298a0fa6",
+      "size": 436,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/midi_types/__init__.py"
+    },
+    {
+      "digest": "sha256:30af652db4249f2da5dccb5dfcb666e0360b51a53064d2542715b8c91be71c96",
+      "size": 6523,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/midi_types/gm_instruments.py"
+    },
+    {
+      "digest": "sha256:a88bf1b50b1a3120d8584c1e27ebc68233941c6ddb067482833da3b41e04074c",
+      "size": 1585,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/midi_types/music.py"
+    },
+    {
+      "digest": "sha256:fdb2e7ef2a14b9ab52cab36fb07414bcdcf8949f1aa3c4dbf4462f852b7148ea",
+      "size": 178,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/requirements.txt"
+    },
+    {
+      "digest": "sha256:00e9cc2f7a838f96dec935121b0983fcb54935de961998acefca5c3b2bc31a21",
+      "size": 3135,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/resources/chord-progressions.md"
+    },
+    {
+      "digest": "sha256:b27151a4a9124e017414a83c492448d4770699edf8a140f4285fd3dd44e66a25",
+      "size": 5085,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/resources/counterpoint.md"
+    },
+    {
+      "digest": "sha256:ee577838ef2bd1e17fcec89c8e522c1a802f656de92f37773311e4bfcf8ecb77",
+      "size": 4640,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/resources/modes-scales.md"
+    },
+    {
+      "digest": "sha256:781e587c1dccc2b09f58a336cee7832261ce310b815c24cd48fc482a930d6d59",
+      "size": 3480,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/resources/music-theory.md"
+    },
+    {
+      "digest": "sha256:9c13e96384b74d8807c25576f6658f627462b554231f8424f96e335e512c4d99",
+      "size": 5983,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/resources/orchestration.md"
+    },
+    {
+      "digest": "sha256:09dfabf79b48a203dbbf2608c5254e5a3d0b2a706033e503a0c9b1027e07c6af",
+      "size": 4980,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/resources/rhythm-patterns.md"
+    },
+    {
+      "digest": "sha256:e46e2244bd959ed8df2398353fc97eb0ec018083af03778158de99b74ebb6ef0",
+      "size": 4077,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/resources/voice-leading.md"
+    },
+    {
+      "digest": "sha256:1aeda83251e2430ffe8e6b4a49bb8ca7c0f3daa66fff5f441aa4994d0cd63ce9",
+      "size": 624,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/skills/__init__.py"
+    },
+    {
+      "digest": "sha256:686db018221ad0db97ba12e7d3363b9771ad86526862560271f2e11183ebf859",
+      "size": 5145,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/skills/convert_to_wav.py"
+    },
+    {
+      "digest": "sha256:46feaeed71e4c9d510ea47c5e8e63df5f6df92471d471370fcd7daa52d35e991",
+      "size": 6507,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/skills/generate_midi.py"
+    },
+    {
+      "digest": "sha256:23e09d1666ae759fe6bff5ad3a122cedf793130375ce996a1b8baca859e5f5b6",
+      "size": 3335,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/skills/normalize_composition.py"
+    },
+    {
+      "digest": "sha256:210c19f4a0f4ccb756a11bc39ccaf9525010014fc3f2f8a7ea28ebc45fdd280e",
+      "size": 3978,
+      "uri": "skill://game-music-generate-midi/vendor/midi-generation/skills/refine_composition.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Generate MIDI files as chart-source music for the estate's games: compose melodies, chord progressions, and rhythm patterns with proper music theory using the vendored, audited MIDI Generation bundle (MIT, tubone24 via mcprush). Use when creating or prototyping music for light-show (chart extraction), Strobe's D6 music layer (beat charts), or as design input to atelier S3 (Aria) \u2014 notation work, not rendered audio. Do NOT use for trailer-music selection (tabled) or for generating finished audio (that is ACE-Step/Aria's lane).",
+    "name": "game-music-generate-midi"
+  },
+  "uri": "skill://game-music-generate-midi/SKILL.md"
+}

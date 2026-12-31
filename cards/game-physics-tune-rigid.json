@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "02e132a37e5f0eda12dcf679fe1939cf21c91532fa3afb7fc0b977f1ab13048c"
+  },
+  "files": [
+    {
+      "digest": "sha256:585d2afd577118a11d53f24af4addc622a44a31e1e16603c7e676601f2ca28ec",
+      "size": 3599,
+      "uri": "skill://game-physics-tune-rigid/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+      "size": 11395,
+      "uri": "skill://game-physics-tune-rigid/LICENSE"
+    },
+    {
+      "digest": "sha256:02e132a37e5f0eda12dcf679fe1939cf21c91532fa3afb7fc0b977f1ab13048c",
+      "size": 6272,
+      "uri": "skill://game-physics-tune-rigid/SKILL.md"
+    },
+    {
+      "digest": "sha256:09a0e7d5526d43625bc627a1ef9aa42df1ea4c0847b186cce818c05d331917a5",
+      "size": 7895,
+      "uri": "skill://game-physics-tune-rigid/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f880364a599a54075cd9321b954c17b19015ccee436827975d075ae186d190be",
+      "size": 1889,
+      "uri": "skill://game-physics-tune-rigid/references/rigid-probes.md"
+    },
+    {
+      "digest": "sha256:084088b036d39cf4acc9fd02d040fc86f635a2edf0a92ad792e54fc54dd11b4d",
+      "size": 2036,
+      "uri": "skill://game-physics-tune-rigid/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8952abcfa99ae7d17cfcf640a2c9ef3f4efc2075941032d99b3c251479f8c897",
+      "size": 1543,
+      "uri": "skill://game-physics-tune-rigid/references/upstream-provenance.md"
+    },
+    {
+      "digest": "sha256:2117d46bae9f7d0cf7b59268d9dd8504124c810fe5e500772e87f9bcc4c76330",
+      "size": 4770,
+      "uri": "skill://game-physics-tune-rigid/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Tune rigid-body physics in estate titles on the fixed-step simulation \u2014 solver step rate, collision margins, friction and restitution, continuous collision for fast movers \u2014 verified by two probes re-implemented in Rust against the estate sim, namely a tunnelling test and a step-rate probe. Use when bodies tunnel through geometry, jitter, stack badly, or feel wrong in ways that trace to solver parameters. Rigid bodies only \u2014 bone, spring and auxiliary-chain dynamics are a disjoint system (estate_bone_dynamics and the R-6 spring work) and are never tuned here.",
+    "license": "Apache-2.0",
+    "name": "game-physics-tune-rigid"
+  },
+  "uri": "skill://game-physics-tune-rigid/SKILL.md"
+}

@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "033727c14adddc35237f88b006408ffbc119aff521d510463677251294673a28"
+  },
+  "files": [
+    {
+      "digest": "sha256:24ea9e3ac758e1b2255fe0246811ecbd090c3169ea54d1b6e420094c21ec5467",
+      "size": 8225,
+      "uri": "skill://game-motion-freeze-recorded-motion/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:033727c14adddc35237f88b006408ffbc119aff521d510463677251294673a28",
+      "size": 12385,
+      "uri": "skill://game-motion-freeze-recorded-motion/SKILL.md"
+    },
+    {
+      "digest": "sha256:f331278b60cf7140e08ccc4bf953297e09004bcafb7328c1752e52ed1b7f5bf7",
+      "size": 18401,
+      "uri": "skill://game-motion-freeze-recorded-motion/evals/evals.json"
+    },
+    {
+      "digest": "sha256:5d30a08b2e85e145e2d6cab1c61b174ae547b16eab9ad086379086db5265f477",
+      "size": 3772,
+      "uri": "skill://game-motion-freeze-recorded-motion/references/harvest-and-gate.md"
+    },
+    {
+      "digest": "sha256:d5cd91494c6f38690dde633c98a5629779f4aab9082a8ed6d9ee71a02d5d17dc",
+      "size": 1139,
+      "uri": "skill://game-motion-freeze-recorded-motion/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:c0e0b57f0a433295b827db762bf07cbfa72b1f2f7a52c3c129613a2144ec7f19",
+      "size": 4184,
+      "uri": "skill://game-motion-freeze-recorded-motion/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Freeze recorded motion into spec form with the motion-freeze tool: video frame tracks (webm/mp4 \u2014 the frames/timing a recording plays) and Spine skeleton JSON timelines (bones, slots, deform, IK, path, events, draw order) become recorded-motion/1 documents \u2014 SHA-256 freeze-hashed, provenance-stamped \u2014 under the D-1397 frozen-spec discipline (twin freeze/render byte-identical, fidelity-checked). Use when a title's motion exists as recorded content (video loops, Spine variants) that must enter the fleet's frozen-spec pipeline rather than be re-authored, or for a harvest-vs-re-author call. Do NOT use for code-authored clips (motion-clip/2), tracked pose vectors (sprite-motion/1 \u2014 game-2d-operate-sprite-motion), part-rig data (sprite-part/1 \u2014 game-2d-build-partrig), or pose estimation from video (licence-blocked weights; frame tracks only, not inferred poses). Trigger keywords: recorded motion, motion-freeze, recorded-motion/1, video loop freeze, Spine freeze, frame track, D-1397 intake.",
+    "name": "game-motion-freeze-recorded-motion"
+  },
+  "uri": "skill://game-motion-freeze-recorded-motion/SKILL.md"
+}

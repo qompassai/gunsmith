@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f1f3692690f19785810654e54ddb509254f376b2614710441ad8644797f5c9ee"
+  },
+  "files": [
+    {
+      "digest": "sha256:f1f3692690f19785810654e54ddb509254f376b2614710441ad8644797f5c9ee",
+      "size": 13373,
+      "uri": "skill://game-playthrough-seahawk-end-to-end/SKILL.md"
+    },
+    {
+      "digest": "sha256:734cb71ac5b7d753580b0a2621ab3c4ab0870704ac3bdf14654a4099e74633f3",
+      "size": 7833,
+      "uri": "skill://game-playthrough-seahawk-end-to-end/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a7bd92521b931d51127857190c16e83a047bb3f95dfd44e7ca137708fb2fc106",
+      "size": 2867,
+      "uri": "skill://game-playthrough-seahawk-end-to-end/references/input-models.md"
+    },
+    {
+      "digest": "sha256:66819737fa7c9934e7655defbbcd0328b84889f77ad7e58c7a68d772f3fcda34",
+      "size": 4449,
+      "uri": "skill://game-playthrough-seahawk-end-to-end/references/seat-recipe.md"
+    },
+    {
+      "digest": "sha256:bf081ff948f7a528eb647a7a3e4fccefd6d792fc1ebd1b7c99b09979db510486",
+      "size": 2087,
+      "uri": "skill://game-playthrough-seahawk-end-to-end/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Play a clean-room game build end to end through Seahawk's brokered computer use (observe -> ground -> act_verified, decide()-gated, op-logged) as closure-grade play evidence: seat the build on an isolated Xvfb display with an EWMH window manager, register it in a seahawk config, drive it with a driver harness, keep a run journal, and land the evidence package (op log hash, frame manifest, coverage statement, outcome class). Use when a game's closure needs its Seahawk playthrough under the 2026-12-23 ruling (every game's closure includes a Seahawk end-to-end playthrough; scripted transcript gates are mechanism evidence only), when planning an agent-plays-the-game session, or when a play gate is challenged as not real play. Hard gates: brokered surface only (no raw floor, no xdotool, no unbrokered input), isolated seat only (never the Owner's live session), and the input-model gate \u2014 poll-based keyboard builds are BLOCKED-INPUT until the broker grows a key-hold; do not burn a seat on them.",
+    "name": "game-playthrough-seahawk-end-to-end"
+  },
+  "uri": "skill://game-playthrough-seahawk-end-to-end/SKILL.md"
+}

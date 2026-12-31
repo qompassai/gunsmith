@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f3214a21d27fae32af41bcd668be1415be7061ef0b1631a498b0774e140613df"
+  },
+  "files": [
+    {
+      "digest": "sha256:f3214a21d27fae32af41bcd668be1415be7061ef0b1631a498b0774e140613df",
+      "size": 19262,
+      "uri": "skill://game-motion-apply-timeline-semantics/SKILL.md"
+    },
+    {
+      "digest": "sha256:7d6d805fc887420fc4d833137df15f7a6349ad9f91e73bc39b8a55d8fc19e7f6",
+      "size": 13630,
+      "uri": "skill://game-motion-apply-timeline-semantics/evals/evals.json"
+    },
+    {
+      "digest": "sha256:713f64491c24e45482666feb397f663df1080898a2656446a2246d29a213d016",
+      "size": 192,
+      "uri": "skill://game-motion-apply-timeline-semantics/evals/files/author-stagger-distribution/beat-brief.md"
+    },
+    {
+      "digest": "sha256:cfa4de3b75309ebb71791cfec4b643efe25af82904fcd840cf44ef8c68a4e69b",
+      "size": 175,
+      "uri": "skill://game-motion-apply-timeline-semantics/evals/files/resolve-overlap-conflict/conflict.md"
+    },
+    {
+      "digest": "sha256:e01bf711db83f71fc2fb23be87edde06e428d9c1c8a8ad1fdb1de3d435267232",
+      "size": 221,
+      "uri": "skill://game-motion-apply-timeline-semantics/evals/files/translate-gsap-snippet/gsap-ref.js"
+    },
+    {
+      "digest": "sha256:be28db3fbeacbe4eae6b39eca5acb9bd9d91b3562a60836cf41f35948942e2b1",
+      "size": 1295,
+      "uri": "skill://game-motion-apply-timeline-semantics/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Timeline semantics for the estate timeline compiler and motion-clip authoring: GSAP's model in estate vocabulary \u2014 placement expressions (append, absolute, relative, label, previous-start/end anchors), nested clips, label markers, defaults inheritance, segment kinds (to/from/fromTo/set), compile-time resolution, ease catalogue (power/back/bounce/circ/elastic/expo/sine \u00d7 in/out/inOut, parameterised/free curves), stagger/distribution (each/amount, from start/center/end/edges/random, grid, distribution easing), value semantics (relative keys, per-target generators, rotation-path qualifiers), loop semantics; GSAP concepts with no estate counterpart. Use when authoring/reviewing clip structure, specifying what the compiler must express, or translating GSAP-described references. Trigger keywords: timeline semantics, position parameter, stagger, nested timeline, labels, ease catalogue, fromTo, distribution, timeline compiler vocabulary. Judgement lives in game-motion-apply-design; this is its grammar.",
+    "name": "game-motion-apply-timeline-semantics"
+  },
+  "uri": "skill://game-motion-apply-timeline-semantics/SKILL.md"
+}

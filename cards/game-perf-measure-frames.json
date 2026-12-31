@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a36e5266df70a1982cc4f64d81ba20285a31b9cadd7d164789ad14e54b59bce6"
+  },
+  "files": [
+    {
+      "digest": "sha256:308787ffd06c4ceea4e2802eb2dec37d13cad1e92948a16056bb5a30d7612ada",
+      "size": 3601,
+      "uri": "skill://game-perf-measure-frames/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+      "size": 11395,
+      "uri": "skill://game-perf-measure-frames/LICENSE"
+    },
+    {
+      "digest": "sha256:a36e5266df70a1982cc4f64d81ba20285a31b9cadd7d164789ad14e54b59bce6",
+      "size": 6633,
+      "uri": "skill://game-perf-measure-frames/SKILL.md"
+    },
+    {
+      "digest": "sha256:6d7f15b8e8e9c2c43dcc3297bdbddfac2fffa65e8b58f7b66516f39f53d3d8fc",
+      "size": 7508,
+      "uri": "skill://game-perf-measure-frames/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b2e90f623848e9fa2d23461aa9969758a4f321b9174d54b944e868cf53dfc391",
+      "size": 1948,
+      "uri": "skill://game-perf-measure-frames/references/frame-loop.md"
+    },
+    {
+      "digest": "sha256:ff43b9e9bb1aee8196a203c5aa91b065be0122f889d709a32701a90631feef8f",
+      "size": 2153,
+      "uri": "skill://game-perf-measure-frames/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:7333e3eb237f8be5cf1da12895247c8ac47d9b25d4adcd19e63ca6fa134d6d9f",
+      "size": 1779,
+      "uri": "skill://game-perf-measure-frames/references/upstream-provenance.md"
+    },
+    {
+      "digest": "sha256:357fd571418b1568f474eb301b8e8d0114059be749189302356dc58cacca3580",
+      "size": 4658,
+      "uri": "skill://game-perf-measure-frames/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Performance work for estate titles as a measured loop \u2014 profile before touching code, triage by frame-time share, fix at the cause, re-measure, and report frame-time distributions (median and p95) against the title's own recorded baselines, with the p95 CI-gate shape kept. Use when a title misses its frame budget, when a regression is suspected, or when someone proposes an optimisation. Budgets come from estate measurements or are labelled unmeasured; no typical-value tables are inherited. Distinct from game-engine-optimize-godot-performance, which is engine-specific Godot tuning.",
+    "license": "Apache-2.0",
+    "name": "game-perf-measure-frames"
+  },
+  "uri": "skill://game-perf-measure-frames/SKILL.md"
+}

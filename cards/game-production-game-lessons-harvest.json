@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "374a69a5a2b802cf3525a63dff78131d4b3505053e0b31695b16fae3c49361db"
+  },
+  "files": [
+    {
+      "digest": "sha256:374a69a5a2b802cf3525a63dff78131d4b3505053e0b31695b16fae3c49361db",
+      "size": 14173,
+      "uri": "skill://game-production-game-lessons-harvest/SKILL.md"
+    },
+    {
+      "digest": "sha256:4d770c4aae311168f042827cbb11c25f03f14c58c49dbfecca15c2c5ba39c4be",
+      "size": 16080,
+      "uri": "skill://game-production-game-lessons-harvest/evals/evals.json"
+    },
+    {
+      "digest": "sha256:785d60646f8afb691793e1b59f62c832a217f856acadde790f723b07b1d94864",
+      "size": 171,
+      "uri": "skill://game-production-game-lessons-harvest/evals/files/fleet-naming-census/NOTICE.md"
+    },
+    {
+      "digest": "sha256:96d5ff68faaa9bf6793b909e27d51483849a8633bee36d291d8b4b16fecca935",
+      "size": 519,
+      "uri": "skill://game-production-game-lessons-harvest/evals/files/fleet-naming-census/fleet-extracts.md"
+    },
+    {
+      "digest": "sha256:95c9790094f992abc7e52e521df2a5af178ecd1e473a2de916387483cc9364a9",
+      "size": 172,
+      "uri": "skill://game-production-game-lessons-harvest/evals/files/harvest-at-milestone/NOTICE.md"
+    },
+    {
+      "digest": "sha256:aa5aab3a5f4d733f452469309cf1ddb68d99432ce0959a6447e708f049685f90",
+      "size": 644,
+      "uri": "skill://game-production-game-lessons-harvest/evals/files/harvest-at-milestone/game-pile.md"
+    },
+    {
+      "digest": "sha256:7b158a51cc443f3e41fb1e7b5e2cecaa5e0ab2a5760134c4ee0c4eda87ad32c3",
+      "size": 138,
+      "uri": "skill://game-production-game-lessons-harvest/evals/files/mapping-block-per-item/NOTICE.md"
+    },
+    {
+      "digest": "sha256:c66b0fb5c62811dc2790215f50cc918eb19f10564a68fcd761ab515d2dedd5e9",
+      "size": 515,
+      "uri": "skill://game-production-game-lessons-harvest/evals/files/mapping-block-per-item/item-ardor-sheet.md"
+    },
+    {
+      "digest": "sha256:ceab0c0fc99a25e7998020dcafb523bdbab20068be14a02acfe469b47462ad82",
+      "size": 1198,
+      "uri": "skill://game-production-game-lessons-harvest/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:430380132881ad2000341d6bde2641a08473e2d0bb2945a6b5f83aca1aa89026",
+      "size": 659,
+      "uri": "skill://game-production-game-lessons-harvest/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Harvest a game in active production into the estate's existing MCPs: census the game's codified tools and lessons ledger, decompose each item into game-specific config vs universal mechanism, census the MCP fleet's real tool-naming conventions from quoted tool names, then produce a mapping \u2014 per item: generalized form, Bloch content label, target existing MCP, proposed tool names in that host's convention, effort, dependencies \u2014 with genuine host/label forks walked to the Owner one at a time and a sequenced implementation plan (verification lane first). Use when a game's lanes have accumulated one-off tools and hard-won lessons that should serve future titles, when asked to 'fold this game's lessons into the MCPs', 'make this reusable for other games', or at a production milestone (portrait lock, slice complete, ship) where the harvest is ripe.",
+    "name": "game-production-game-lessons-harvest"
+  },
+  "uri": "skill://game-production-game-lessons-harvest/SKILL.md"
+}

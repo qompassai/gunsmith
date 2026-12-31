@@ -1,0 +1,121 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "adeebd8d81c99d3b94f3cba7837b883af2a82244118f17b52e9f267791770f3a"
+  },
+  "files": [
+    {
+      "digest": "sha256:86f788624fa5eb308029c45a95412b65d57f007ebdf38b4b4ff0b2d1137f94e6",
+      "size": 162,
+      "uri": "skill://game-motion-grow-library/Cargo.lock"
+    },
+    {
+      "digest": "sha256:ed95ca27f06e123558e5f1e28347723a04f0c633c9d885d0343734f64905ec58",
+      "size": 436,
+      "uri": "skill://game-motion-grow-library/Cargo.toml"
+    },
+    {
+      "digest": "sha256:adeebd8d81c99d3b94f3cba7837b883af2a82244118f17b52e9f267791770f3a",
+      "size": 9959,
+      "uri": "skill://game-motion-grow-library/SKILL.md"
+    },
+    {
+      "digest": "sha256:3f568441a92445803164d4edf7473adb19445ae1af7820ff9a05c5d9d5a9b4e9",
+      "size": 11485,
+      "uri": "skill://game-motion-grow-library/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c286da39a23f6494406d8a6f1ab79c15e87f2129bdcab27f023b6b969be80c85",
+      "size": 235,
+      "uri": "skill://game-motion-grow-library/evals/files/distil-move-from-breakdown/breakdown.md"
+    },
+    {
+      "digest": "sha256:85ccc364510a05a9e2a6aa01415a10150f53c7fc3477377d745817ec1814f258",
+      "size": 953,
+      "uri": "skill://game-motion-grow-library/evals/files/gate-defective-library/library.json"
+    },
+    {
+      "digest": "sha256:1579ba693a842e45d7315e49b4d4e6cebf0dc0efc16ed36b4825ed1f536e3360",
+      "size": 2802,
+      "uri": "skill://game-motion-grow-library/examples/library.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://game-motion-grow-library/flake.lock"
+    },
+    {
+      "digest": "sha256:18775310f78ffc86dad1abb4f8973475032a73e81bd2190fb9da505e4e2e957d",
+      "size": 981,
+      "uri": "skill://game-motion-grow-library/flake.nix"
+    },
+    {
+      "digest": "sha256:79f077f8404969e74c89b5870266b0f15e7166427f50e9f734283d8217f6b0f4",
+      "size": 7236,
+      "uri": "skill://game-motion-grow-library/references/MOVE-FORMAT.md"
+    },
+    {
+      "digest": "sha256:db97ae582d8047471697122019060df4545c06d002f87224d79157d5d8a93301",
+      "size": 9650,
+      "uri": "skill://game-motion-grow-library/references/TAXONOMY.md"
+    },
+    {
+      "digest": "sha256:168f1cbaacc0c775d041b0c7ef3e3937bdf2c3f4e4034913f563ab35518704a3",
+      "size": 1154,
+      "uri": "skill://game-motion-grow-library/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:23dc20a175825683aad8545283d7add4e3c29b6e2a61f1184ef07e49331fb743",
+      "size": 98,
+      "uri": "skill://game-motion-grow-library/rust-toolchain.toml"
+    },
+    {
+      "digest": "sha256:d5d88fa9e94c87fd606b850d11f8de5e8c13cf10af85f79aa315990c7da476d7",
+      "size": 532232,
+      "uri": "skill://game-motion-grow-library/scripts/move-library-check"
+    },
+    {
+      "digest": "sha256:854b347f0d941ccc4b4a7e8353741c6559977e8c693c01688228090a51b2b995",
+      "size": 768,
+      "uri": "skill://game-motion-grow-library/skill.yaml"
+    },
+    {
+      "digest": "sha256:4a71aefa90e9b375331da09066fbf8600e7390f950c881b0bfe2fd041ea9bdee",
+      "size": 28760,
+      "uri": "skill://game-motion-grow-library/src/lib.rs"
+    },
+    {
+      "digest": "sha256:7f36e14ea728c909f540ec88692b2dcc6a71d1cab73563f96e350d1546c778e2",
+      "size": 1745,
+      "uri": "skill://game-motion-grow-library/src/main.rs"
+    },
+    {
+      "digest": "sha256:ebed70f5b3d2ce7a244259194af20fcc015ed23f0adf7e980ccb3170d36dce8d",
+      "size": 8412,
+      "uri": "skill://game-motion-grow-library/tests/cli.rs"
+    }
+  ],
+  "frontmatter": {
+    "description": "Grow an estate library of measured motion moves from studied reference films and clips, then recombine them into original work: the move-library data model (a move is a name, a technique family, measured parameters, job tags, and full source provenance), the study \u2192 measure \u2192 recombine workflow that feeds the animation-grammar atlas and the reference-frame intake pattern, the 45-family / 10-principle / 8-operator taxonomy, and the zero-dependency Rust checker that validates a library file against the model \u2014 a move with missing provenance, no real measurement, or an unknown family is refused by name. Use when breaking down a reference film or clip into reusable moves, growing or auditing a move library, or picking measured moves for a beat before authoring. Explicitly NOT an MCP tool.",
+    "name": "game-motion-grow-library"
+  },
+  "uri": "skill://game-motion-grow-library/SKILL.md"
+}

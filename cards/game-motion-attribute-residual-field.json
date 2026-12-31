@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "8e928def213f1123e1508baa8cfef962d7fd94277d0507525ab1274e510b2e31"
+  },
+  "files": [
+    {
+      "digest": "sha256:8e928def213f1123e1508baa8cfef962d7fd94277d0507525ab1274e510b2e31",
+      "size": 9271,
+      "uri": "skill://game-motion-attribute-residual-field/SKILL.md"
+    },
+    {
+      "digest": "sha256:5a656378bfce2db1f1829523917dc479917309ae62f928c182c66b4126bf225a",
+      "size": 12127,
+      "uri": "skill://game-motion-attribute-residual-field/evals/evals.json"
+    },
+    {
+      "digest": "sha256:fdde0057c21d0196d0d83dd34bb030c516cda061d19d842706a2351b47ef881f",
+      "size": 201,
+      "uri": "skill://game-motion-attribute-residual-field/evals/files/attribute-loop-residual/residual.md"
+    },
+    {
+      "digest": "sha256:484fc10291ba61f14e3220727fdfccbe5a484fcf9f8a0034bb0a4a6bd121c31d",
+      "size": 202,
+      "uri": "skill://game-motion-attribute-residual-field/evals/files/certify-adjustment-sheet/deltas.md"
+    },
+    {
+      "digest": "sha256:155a34fa679ac0182eda23daa6aa9e10e2b6fa4194de182d313530cc9e8d7b79",
+      "size": 122,
+      "uri": "skill://game-motion-attribute-residual-field/evals/files/skip-planted-controls/demand.md"
+    },
+    {
+      "digest": "sha256:0c1e65c93c00d8ac720b2f5d61ee5f6d829b25ee683aa8e4d7f6f573573db00c",
+      "size": 153,
+      "uri": "skill://game-motion-attribute-residual-field/evals/files/solver-counterfactual/toe.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://game-motion-attribute-residual-field/flake.lock"
+    },
+    {
+      "digest": "sha256:9105b98bb99cf4dd17e26c54fc31d52d8b84f0251dbbac8affb1bd7089adf843",
+      "size": 1019,
+      "uri": "skill://game-motion-attribute-residual-field/flake.nix"
+    },
+    {
+      "digest": "sha256:8be9c6b98cc34893d288553d8b0ffbef1cd293c186565f75047d897c0a4eb76f",
+      "size": 1559,
+      "uri": "skill://game-motion-attribute-residual-field/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Attribute a clip's per-joint residual field to its cause \u2014 rig dimensions vs source-track error vs solver/IK behaviour vs unexplained \u2014 and convert only the proven dimensional part into a rig adjustment sheet, using the dimfit.py + scenespec.py fitter in the mocap validity toolchain. Trigger when a replica/retarget residual needs a cause, not just a size; a rig adjustment is proposed from a photographic track; or a validity verdict rests on analyst elimination and should be a measurement instead.",
+    "name": "game-motion-attribute-residual-field"
+  },
+  "uri": "skill://game-motion-attribute-residual-field/SKILL.md"
+}

@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d75564007f803701b81f38df23199a8cf44ed9122a0e5d75dc72a4ac59610a0a"
+  },
+  "files": [
+    {
+      "digest": "sha256:4d2093a1567c542030f75f30f6698f212a87f1391a811505ef18a069bd23fe3a",
+      "size": 3605,
+      "uri": "skill://game-motion-census-grammar/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:d75564007f803701b81f38df23199a8cf44ed9122a0e5d75dc72a4ac59610a0a",
+      "size": 8904,
+      "uri": "skill://game-motion-census-grammar/SKILL.md"
+    },
+    {
+      "digest": "sha256:7329def5c1f54dd4c119fa9cf5c0e7a3367847e79eea9efe0bbc6c7a009c9cda",
+      "size": 13373,
+      "uri": "skill://game-motion-census-grammar/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://game-motion-census-grammar/flake.lock"
+    },
+    {
+      "digest": "sha256:756306db34df2856cc3337a3f710ac0eb3975a3698783d83ebf20f88184bd9de",
+      "size": 828,
+      "uri": "skill://game-motion-census-grammar/flake.nix"
+    },
+    {
+      "digest": "sha256:47ae1f92c6dd5a36048e9d134bc4f8c7a446afec73c573bc35de985a587df1a2",
+      "size": 2207,
+      "uri": "skill://game-motion-census-grammar/references/grammar-basis.md"
+    },
+    {
+      "digest": "sha256:0333a80050c72fb0d62de505512c6a8e27d2f32dfbbcb19e6945b4ece04d7621",
+      "size": 4446,
+      "uri": "skill://game-motion-census-grammar/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Classify and census motion evidence with the typed motion grammar in motion-scene-core's `grammar` module (`motion-grammar/1`): held poses, steps (discrete ticks), continuous curves, expression vectors, whole-model swaps and runtime springs, with denominators and confidence preserved and no forced interpolation. Covers the channel classification rules and their tolerances, the census document, the spring-row admission independence law, and the spring-response comparison reading of record (Q-SECO, witnesses W1\u2013W4) with its planted controls. Use when a lane must inventory what kinds of motion a corpus actually contains, emit the grammar rows the secondary-motion ladder consumes, reconcile held/step/continuous coverage across titles, or measure a chain's follower response. Trigger keywords: motion grammar, grammar census, held pose, step channel, discrete ticks, expression vector, whole-model swap, runtime spring census, seco_position, measure_response, motion-grammar/1.",
+    "name": "game-motion-census-grammar"
+  },
+  "uri": "skill://game-motion-census-grammar/SKILL.md"
+}

@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e80a6f1089aedd9432c6d14c6c56d56502fcf46cee98ec18f87fb4d33bedcd1a"
+  },
+  "files": [
+    {
+      "digest": "sha256:e80a6f1089aedd9432c6d14c6c56d56502fcf46cee98ec18f87fb4d33bedcd1a",
+      "size": 11534,
+      "uri": "skill://dev-rust-iced-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:4349165eb7fe2c41e930b06d5d08ac6f63eff4593d9d380ac2b27de93701fd6a",
+      "size": 14797,
+      "uri": "skill://dev-rust-iced-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8fc28a6c43ced92cefc04991cc68e94b46f8c4e3e4425eb5826a50454d484d1d",
+      "size": 205,
+      "uri": "skill://dev-rust-iced-work-on/evals/files/add-surface-unit/unit-request.md"
+    },
+    {
+      "digest": "sha256:cb8dfb60d73af3ced1defbc046bcf4239f3c2f5c7ba83b6338fdcdd3e8dba02c",
+      "size": 214,
+      "uri": "skill://dev-rust-iced-work-on/evals/files/create-desktop-app/brief.md"
+    },
+    {
+      "digest": "sha256:f1f36ebfa6a561a8968309b1a3d0609828c9d8048750e4a59fa0cd034f6cd7a8",
+      "size": 256,
+      "uri": "skill://dev-rust-iced-work-on/evals/files/simulator-substring-find/code/sim_test.rs"
+    },
+    {
+      "digest": "sha256:8f0ead5e8db51453e3a2cd197bfe7c68c1bd19eec4b2d7685c92d4312a4d9de0",
+      "size": 165,
+      "uri": "skill://dev-rust-iced-work-on/evals/files/tester-feature-for-tests/request-note.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-iced-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:b61fe872d911eb75729279b495b85aede0fde32d2e7520d24f918c6c9e6f1cb8",
+      "size": 1203,
+      "uri": "skill://dev-rust-iced-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:211aa22600b26cfd61e7da7390f490ad661de95be18600972d95327384ddd982",
+      "size": 12417,
+      "uri": "skill://dev-rust-iced-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:94a878dfd93f266b9c87aac71856958352c60852d764e3e453815c8394989935",
+      "size": 1381,
+      "uri": "skill://dev-rust-iced-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:921f3acd52d65e139b2286b637a1c9e57c14fd4e3f5fb47db5068519e1017c91",
+      "size": 911,
+      "uri": "skill://dev-rust-iced-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Iced 0.14.0 desktop applications in the estate shape: a framework-free core crate holding the domain store, and a surface crate that alone pins iced at =0.14.0, owns the Elm-style new/update/view triplet wired through the documented iced::application builder, and is exercised headlessly by driving update directly and through the documented iced_test Simulator. Covers the core types and entry points, the Task/Subscription model, the iced::Error startup-error model, the full feature graph (default features only), and checked procedures for creating a desktop app from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing an Iced app, a Message enum, an update/view pair, or a headless GUI test. Trigger keywords: iced, Element, Message, Task, Subscription, iced_test, Simulator, desktop-app, Elm architecture.",
+    "name": "dev-rust-iced-work-on"
+  },
+  "uri": "skill://dev-rust-iced-work-on/SKILL.md"
+}

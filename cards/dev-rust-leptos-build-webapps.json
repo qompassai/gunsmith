@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b61e7518f86112791a0f3c274b062c7749283ab60593ce758ea239ee9f6433fb"
+  },
+  "files": [
+    {
+      "digest": "sha256:b61e7518f86112791a0f3c274b062c7749283ab60593ce758ea239ee9f6433fb",
+      "size": 11538,
+      "uri": "skill://dev-rust-leptos-build-webapps/SKILL.md"
+    },
+    {
+      "digest": "sha256:54c827a5c1dc2ff838e983159da458ebd018f2cbb6439640190d809676afb7b1",
+      "size": 7167,
+      "uri": "skill://dev-rust-leptos-build-webapps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:2f527ece4e25937c5d8dafe0a16dbe715c0e9f304950483cd7cd3b0507225bf3",
+      "size": 228,
+      "uri": "skill://dev-rust-leptos-build-webapps/evals/files/aarch64-server-deploy/spec.md"
+    },
+    {
+      "digest": "sha256:10974b857979b22b1c80fd0d237f8c58c227a0c249ccd5c421a00b9a7e295858",
+      "size": 110,
+      "uri": "skill://dev-rust-leptos-build-webapps/evals/files/android-apk-request/brief.md"
+    },
+    {
+      "digest": "sha256:f33546a159c4f4430259219c0b20930b6d16fc3248ce89d95f875bdeb5dcfec6",
+      "size": 196,
+      "uri": "skill://dev-rust-leptos-build-webapps/evals/files/scaffold-ssr-webapp/brief.md"
+    },
+    {
+      "digest": "sha256:d21c206b3c91df79b2604136545e77a3e4e537505db718d51bd862b706d10452",
+      "size": 2868,
+      "uri": "skill://dev-rust-leptos-build-webapps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:947afa82cb90a3d040851cfc76f15eaa749390f85f66d5ec953ff5c3f8d5cc4e",
+      "size": 1643,
+      "uri": "skill://dev-rust-leptos-build-webapps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:5925cda2a390a82471cc9521efb698dbb848649ec9c14f0273d979d9ac1a585f",
+      "size": 1079,
+      "uri": "skill://dev-rust-leptos-build-webapps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a Leptos web application in Rust with Axum: server-side rendering with WASM hydration, server functions, and a single native server binary plus static WASM assets deployed on Windows, Linux x86_64 and Linux aarch64 servers. Covers cargo-leptos scaffold from the start-axum template, the ssr/hydrate feature split, cross-compiling the server binary, and the bounded gate. Android is not a Leptos target. Use when scaffolding, extending or deploying a Leptos SSR webapp. Trigger keywords: Leptos, cargo-leptos, leptos_axum, SSR, hydration, server functions, Rust webapp.",
+    "license": "MIT",
+    "name": "dev-rust-leptos-build-webapps"
+  },
+  "uri": "skill://dev-rust-leptos-build-webapps/SKILL.md"
+}

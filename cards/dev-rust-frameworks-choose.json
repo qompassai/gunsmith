@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "66e953e36746c92398bec574ec33b24cf4397c6e8b05150ab1e1e1402580e369"
+  },
+  "files": [
+    {
+      "digest": "sha256:66e953e36746c92398bec574ec33b24cf4397c6e8b05150ab1e1e1402580e369",
+      "size": 11229,
+      "uri": "skill://dev-rust-frameworks-choose/SKILL.md"
+    },
+    {
+      "digest": "sha256:17111147abcff8e95d122206c7dbaeacf73d5b527b1961e165e763048a5510c8",
+      "size": 14114,
+      "uri": "skill://dev-rust-frameworks-choose/evals/evals.json"
+    },
+    {
+      "digest": "sha256:894fd7a52bbc8e13b64a865ffb4914a641da854c00f36d143f776db2f945184a",
+      "size": 252,
+      "uri": "skill://dev-rust-frameworks-choose/evals/files/choose-full-stack-loco/requirements.md"
+    },
+    {
+      "digest": "sha256:cff753f5faaa914a013a232b74d418b2d6be5ebfc620107919c1a5129bb01699",
+      "size": 278,
+      "uri": "skill://dev-rust-frameworks-choose/evals/files/choose-http-service/brief.md"
+    },
+    {
+      "digest": "sha256:4cb1e5b04e6cab747147e0d7fb3be4f06c9ad287c2b8cb508f0158eca6d0c080",
+      "size": 202,
+      "uri": "skill://dev-rust-frameworks-choose/evals/files/choose-qompass-site-surface/site-notes.md"
+    },
+    {
+      "digest": "sha256:ea5111b10524a1a80325bff68b9ddc6c0d329a10e3977418a5cb2c03d79b4f55",
+      "size": 201,
+      "uri": "skill://dev-rust-frameworks-choose/evals/files/two-frameworks-one-job/workspace-note.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-frameworks-choose/flake.lock"
+    },
+    {
+      "digest": "sha256:8f20691305303658844f70264320294b49bf6a665330f7559c3eb6b48457408f",
+      "size": 824,
+      "uri": "skill://dev-rust-frameworks-choose/flake.nix"
+    },
+    {
+      "digest": "sha256:ad4d4a359d4ada067535a879f72e471390bd42e12393dd019a84a5731298a0bc",
+      "size": 1980,
+      "uri": "skill://dev-rust-frameworks-choose/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Choose the estate framework surface for a new Rust build and start it in the estate shape: a decision table over the 25 code-frameworks skills (axum, actix, loco, rocket, poem, warp, salvo; leptos, dioxus, yew, sycamore; slint, egui, iced, tauri, relm4, gpui; ratatui; bevy, fyrox, macroquad; clap; uniffi; embassy, rtic), selection criteria in stated order, the core+surface scaffold gate, and each member's pinned version and headless test route. Trigger when starting a new Rust service, app, site, tool, game scene, or embedded build; when the request names a job but no framework \u2014 \"build me a service\", \"I need a small app for this\", \"what should this be written in\", \"make a tool that\u2026\" \u2014 or when two framework skills both seem to fit and the choice needs criteria, not taste.",
+    "name": "dev-rust-frameworks-choose"
+  },
+  "uri": "skill://dev-rust-frameworks-choose/SKILL.md"
+}

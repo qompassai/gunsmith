@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "989605f62daacaa5230739bcc4f17382089ca4cf43f07109a61a909f11a285be"
+  },
+  "files": [
+    {
+      "digest": "sha256:989605f62daacaa5230739bcc4f17382089ca4cf43f07109a61a909f11a285be",
+      "size": 11945,
+      "uri": "skill://dev-rust-egui-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:ddf34b53de76b996ecf03544884ca4cef6e8a386142115e2d0625678cb6b6e57",
+      "size": 18108,
+      "uri": "skill://dev-rust-egui-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8e565b6da9b411d08164c753749e36eeaa293bf4e3468886743e898cba06f45f",
+      "size": 291,
+      "uri": "skill://dev-rust-egui-work-on/evals/files/add-surface-unit/NOTICE.md"
+    },
+    {
+      "digest": "sha256:163e0ab213d654a433d1ec873ebbbdc172e00cda465ca104b23899e29247a0fe",
+      "size": 1170,
+      "uri": "skill://dev-rust-egui-work-on/evals/files/add-surface-unit/app.rs"
+    },
+    {
+      "digest": "sha256:496564ef020250a1ae71f5e60b78f545681658fa6a1e0e511ac76fe5f790eb83",
+      "size": 192,
+      "uri": "skill://dev-rust-egui-work-on/evals/files/create-desktop-app/NOTICE.md"
+    },
+    {
+      "digest": "sha256:f3ac193907276e4e023fe76b61ed98d34aa59a519095b4c84f741ea9336d6e53",
+      "size": 299,
+      "uri": "skill://dev-rust-egui-work-on/evals/files/create-desktop-app/domain.md"
+    },
+    {
+      "digest": "sha256:87c8eefda7e14e7cef67288f080eb5fe673e1b25be1012e194d3bbca27378694",
+      "size": 258,
+      "uri": "skill://dev-rust-egui-work-on/evals/files/dropped-fulloutput-panic/NOTICE.md"
+    },
+    {
+      "digest": "sha256:6fd05ee4cc3394807def2c2d31e3945a6166ce485c7068c562424f886c58796b",
+      "size": 626,
+      "uri": "skill://dev-rust-egui-work-on/evals/files/dropped-fulloutput-panic/panel_test.rs"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-egui-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:db6e548a91ed6b7ae648d5aa541e3a96f1f4f15b84ac36984fdd097f54fc86b2",
+      "size": 1203,
+      "uri": "skill://dev-rust-egui-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:8fde93a573a5e9268775b33dc2786630558de9786706cfbfe970da59868a226d",
+      "size": 12376,
+      "uri": "skill://dev-rust-egui-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:0782f2a2b8e40ac9dc907463a6be45f3e1e98f2c8b8d81306d4114b33f18a9d2",
+      "size": 1476,
+      "uri": "skill://dev-rust-egui-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:57eb4cfde9bc3791271f21494854e12227484341d86555cb60e2e187db86295d",
+      "size": 845,
+      "uri": "skill://dev-rust-egui-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on egui 0.38.0 native/desktop apps in the estate shape: a framework-free core crate holding the domain store, and a surface crate that alone pins egui at =0.38.0 (arriving through eframe =0.38.0), owns the eframe::App implementation and the CentralPanel content, and is exercised headlessly through egui's documented Context::run_ui route (RawInput::default(), no viewport, no GPU) in tests. Covers the immediate-mode frame model, the eframe App shape (required method ui, not update), the feature graph (egui defaults off; eframe enables default_fonts), and checked procedures for creating a desktop app from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing an egui app, an eframe App, a Context frame, or a Ui widget tree. Trigger keywords: egui, eframe, Context, run_ui, run_pass, CentralPanel, immediate mode, desktop-app.",
+    "name": "dev-rust-egui-work-on"
+  },
+  "uri": "skill://dev-rust-egui-work-on/SKILL.md"
+}

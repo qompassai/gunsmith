@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f9cd008d3b267bfeff044845f9805b9c76bd154e3cf4eb19e9ab7ca5343376d9"
+  },
+  "files": [
+    {
+      "digest": "sha256:f9cd008d3b267bfeff044845f9805b9c76bd154e3cf4eb19e9ab7ca5343376d9",
+      "size": 7349,
+      "uri": "skill://dev-rust-fintech-build-money-handling/SKILL.md"
+    },
+    {
+      "digest": "sha256:66f4ce8efa5b3eb2dca29e267c59815aa5fed1c758cbb95fe8e60dc8ff3ced95",
+      "size": 17616,
+      "uri": "skill://dev-rust-fintech-build-money-handling/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ee4776a856513a49f3aaae7ce51696ae9d0f2d38620ae8f7c3a6c25f88a44391",
+      "size": 208,
+      "uri": "skill://dev-rust-fintech-build-money-handling/evals/files/add-money-operation/NOTICE.md"
+    },
+    {
+      "digest": "sha256:3104937d4055737c5a69738290b4da8bda2568b02489cb41e3b051769a473a36",
+      "size": 434,
+      "uri": "skill://dev-rust-fintech-build-money-handling/evals/files/add-money-operation/money.rs"
+    },
+    {
+      "digest": "sha256:34d57ab79770e706a5bcca943a372b43571e3d417af96d8a8fae435fc27ae842",
+      "size": 217,
+      "uri": "skill://dev-rust-fintech-build-money-handling/evals/files/float-parse-at-edge/NOTICE.md"
+    },
+    {
+      "digest": "sha256:d52db90ccb3156f653941b898fbc8858ad1f9d33ca874039435b188b007be97a",
+      "size": 442,
+      "uri": "skill://dev-rust-fintech-build-money-handling/evals/files/float-parse-at-edge/parse.rs"
+    },
+    {
+      "digest": "sha256:29cb632a1842dec59ed5c0342f0e19ee324ae60b5873e4305bd48767e930d0f3",
+      "size": 235,
+      "uri": "skill://dev-rust-fintech-build-money-handling/evals/files/ledger-transfer-replay/NOTICE.md"
+    },
+    {
+      "digest": "sha256:2d37ac43f3ac76e42538a92c917a4de547ebba9465fdb0a41236a5b1f59c9be5",
+      "size": 223,
+      "uri": "skill://dev-rust-fintech-build-money-handling/evals/files/ledger-transfer-replay/spec.md"
+    },
+    {
+      "digest": "sha256:f372a446bd44fb9500823118d10fe942a4061b350787af77753621eadf0e1c96",
+      "size": 1808,
+      "uri": "skill://dev-rust-fintech-build-money-handling/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:04d1b83172c87decf7eceb18c72099b1494a941d8d83874f10cfd7bcabf24cd3",
+      "size": 1350,
+      "uri": "skill://dev-rust-fintech-build-money-handling/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build money-handling Rust in the estate shape: monetary values are never floating point \u2014 a currency-tagged newtype over an exact decimal (rust_decimal) with an explicit, named rounding policy at every operation that can round; transactions are immutable, append-only records whose debits and credits must balance to zero before commit (money is never created or destroyed by a transfer); and every state change carries a structured audit entry with a trace id. Covers the money type, the balanced-transaction gate, rounding policy, and the checked procedure for adding a money operation to a core crate. Use when writing or reviewing Rust that moves, prices, ledgers, or settles money. Trigger keywords: fintech, money, amount, currency, decimal, rust_decimal, ledger, double entry, rounding, audit trail, transaction.",
+    "name": "dev-rust-fintech-build-money-handling"
+  },
+  "uri": "skill://dev-rust-fintech-build-money-handling/SKILL.md"
+}

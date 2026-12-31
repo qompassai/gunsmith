@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "82990524b60e870adaf37d5ffd15c678998af0d72afa82d9e10bed7cfa6e46b9"
+  },
+  "files": [
+    {
+      "digest": "sha256:82990524b60e870adaf37d5ffd15c678998af0d72afa82d9e10bed7cfa6e46b9",
+      "size": 11648,
+      "uri": "skill://dev-rust-fyrox-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:4b615b456eab0fce725b7eaadcea30e61fe3bb17fb96f1fcb314ec392bc85d33",
+      "size": 14870,
+      "uri": "skill://dev-rust-fyrox-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:aeea4eb33e641d5db07c11503d139f7c413e50da07d689ae21f46cab36e20c0f",
+      "size": 253,
+      "uri": "skill://dev-rust-fyrox-work-on/evals/files/add-surface-unit/unit-request.md"
+    },
+    {
+      "digest": "sha256:4b74bcff1a3a310063633aff2efd5ef64ac3b9dd5c7e05e74346389c53e17e88",
+      "size": 253,
+      "uri": "skill://dev-rust-fyrox-work-on/evals/files/controller-missing-derives/code/controller.rs"
+    },
+    {
+      "digest": "sha256:a4442f877c21e6520067fc5f2923d53abc8967b6bf696f212561c956146eee05",
+      "size": 264,
+      "uri": "skill://dev-rust-fyrox-work-on/evals/files/create-game-scene/domain-brief.md"
+    },
+    {
+      "digest": "sha256:bce0e60c9ad758ebdfc79cce8a270410abd5de6612c4e1237cf96727d10665ed",
+      "size": 197,
+      "uri": "skill://dev-rust-fyrox-work-on/evals/files/scene-default-trap/code/scene_setup.rs"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-rust-fyrox-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:193774ec61d54fd51fc6fbb617b8155296e09e2f5017c208fe6fcd996919bfcc",
+      "size": 985,
+      "uri": "skill://dev-rust-fyrox-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:38680b51e1229a2d7266fa2bc261e16ca7ada3f7c59537ceeac5d6f203a20a12",
+      "size": 10477,
+      "uri": "skill://dev-rust-fyrox-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:5fd40b2db947f7eea21666bfb8182114a6d13c976e64de0e2f9b21f807d5b404",
+      "size": 1577,
+      "uri": "skill://dev-rust-fyrox-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d0b57a0ced89449e50509600193c5784e8754159e6e90c6d3bc5608ea324ac84",
+      "size": 845,
+      "uri": "skill://dev-rust-fyrox-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Fyrox 1.0.1 game scenes in the estate shape: a framework-free core crate holding the domain store, and a surface crate that alone pins fyrox at =1.0.1, owns a Fyrox Scene whose node graph mirrors the core store, and carries a plugin-shaped controller implementing the documented Plugin trait over the store, exercised headlessly at scene-graph level (Scene::new, builders, Scene::update \u2014 no engine window) in tests. Covers the Scene/Graph model, the Plugin trait shape and its derive bounds, the Executor bootstrap, the feature graph (default fyrox-impl route; dylib not used), and checked procedures for creating a game scene from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing a Fyrox scene, a Graph, a Plugin, or a scene node builder. Trigger keywords: fyrox, Scene, Graph, Plugin, PivotBuilder, BaseBuilder, game-scene, Executor.",
+    "name": "dev-rust-fyrox-work-on"
+  },
+  "uri": "skill://dev-rust-fyrox-work-on/SKILL.md"
+}

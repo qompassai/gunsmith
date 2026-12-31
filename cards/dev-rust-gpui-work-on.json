@@ -1,0 +1,87 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4bff35ad77d52ad8c3f0f8f582ea00f0c11eb34572eaca5871a301c9051fff3f"
+  },
+  "files": [
+    {
+      "digest": "sha256:4bff35ad77d52ad8c3f0f8f582ea00f0c11eb34572eaca5871a301c9051fff3f",
+      "size": 15931,
+      "uri": "skill://dev-rust-gpui-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:12c4664802769864fde38a73714d71389cee1bcd42cad5c2ec2e15e772e7dc6e",
+      "size": 15088,
+      "uri": "skill://dev-rust-gpui-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:3fb0fa5aebea03983d9a1c4b0765017dd6f9ef2eff1c6cfbf896e017d87a72ae",
+      "size": 190,
+      "uri": "skill://dev-rust-gpui-work-on/evals/files/add-operation-both-surfaces/unit-request.md"
+    },
+    {
+      "digest": "sha256:6d1d38a659f0efd9cac9835599d9a8864d275f0e94c17285ff8ab63b33617086",
+      "size": 234,
+      "uri": "skill://dev-rust-gpui-work-on/evals/files/create-dual-surface-app/brief.md"
+    },
+    {
+      "digest": "sha256:ba25e54d61c9e2b23b270ce4b9c1858744f4ac3c6c17ca9e230552ced0251325",
+      "size": 235,
+      "uri": "skill://dev-rust-gpui-work-on/evals/files/pre-split-api-snippet/code/bootstrap.rs"
+    },
+    {
+      "digest": "sha256:0f0b4f035c6a45edb75e39439153d6a5d8e71a20609d30af7016dd33085aa4e6",
+      "size": 217,
+      "uri": "skill://dev-rust-gpui-work-on/evals/files/stub-tui-surface/review-note.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-gpui-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:4b335849087a280c8725a13be08840c49e312d7a22a512ca4cd7fb087e89bf37",
+      "size": 1260,
+      "uri": "skill://dev-rust-gpui-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:dacfe9914f2346b29cd5818ba278db876180339c94f63eee2b5e5fa135ecfa09",
+      "size": 7839,
+      "uri": "skill://dev-rust-gpui-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:e9732e37cdc8533ffead69751b0f5140052d8af00af1aaa88a840bd3ba0b8978",
+      "size": 1354,
+      "uri": "skill://dev-rust-gpui-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:39d50621a894eb1aa2844bf6f49b228840c510b48e6cec7b98f5b9b8a766e312",
+      "size": 954,
+      "uri": "skill://dev-rust-gpui-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on GPUI 0.3.0 desktop apps in the estate dual-surface shape: a framework-free core crate holding the domain logic, and TWO surface crates over it \u2014 a GPUI surface that alone pins gpui/gpui_platform at =0.3.0 and owns the root view, and a ratatui TUI surface with the same factored operations over the same core \u2014 both exercised headlessly (GPUI through the TestAppContext route, the TUI through ratatui's TestBackend) and held to a parity battery. Covers the entity/context model, the gpui_platform bootstrap, the div builder and listener discipline, the feature graph, and checked procedures for creating a dual-surface app from the ardor scaffold / wannier cell, adding a surface unit to both surfaces, and upgrading the pinned version. Use when writing or reviewing a GPUI app, a root view, an Entity, a Render impl, or a dual-surface template. Trigger keywords: gpui, gpui_platform, Entity, TestAppContext, VisualTestContext, Render, dual-surface, dual-app, parity.",
+    "license": "Apache-2.0",
+    "name": "dev-rust-gpui-work-on"
+  },
+  "uri": "skill://dev-rust-gpui-work-on/SKILL.md"
+}

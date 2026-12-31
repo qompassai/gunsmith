@@ -1,0 +1,112 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "ddd0c0efde2c0b5ac90c3990672828bfb4478e8780a17762acf555f678f50909"
+  },
+  "files": [
+    {
+      "digest": "sha256:ddd0c0efde2c0b5ac90c3990672828bfb4478e8780a17762acf555f678f50909",
+      "size": 19093,
+      "uri": "skill://dev-rust-javascript-port-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:eb2e188c89fdab6c48f1554111fe4dd6d325d9b74140b7799af227da167bcc86",
+      "size": 15966,
+      "uri": "skill://dev-rust-javascript-port-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:2bcbee52bfb236b5e9b2392fbd738a8af3db94a77f4f75c14b45ff9ef128d962",
+      "size": 220,
+      "uri": "skill://dev-rust-javascript-port-code/evals/files/census-build-output-only/dist-note.md"
+    },
+    {
+      "digest": "sha256:b759d329efee28b8d83d7adfc6aae51279a60dec9b1a14d8bc324ae035203e6e",
+      "size": 159,
+      "uri": "skill://dev-rust-javascript-port-code/evals/files/census-build-output-only/dist/manifest.json"
+    },
+    {
+      "digest": "sha256:3615f4a635ac07e5b1955add198bb379d3f8a848682bc3e8ca2c7b5b3bc92f08",
+      "size": 140,
+      "uri": "skill://dev-rust-javascript-port-code/evals/files/census-source-tree/NOTICE.md"
+    },
+    {
+      "digest": "sha256:6987a024a2a291633ccd2b164c71935b42fb918608d64f8a4ce684fc63866428",
+      "size": 110,
+      "uri": "skill://dev-rust-javascript-port-code/evals/files/census-source-tree/code/package.json"
+    },
+    {
+      "digest": "sha256:b6ee83b48d2feac83d0f0d330cb28ef9b66c6be701ae851ef1e956af8ccded29",
+      "size": 175,
+      "uri": "skill://dev-rust-javascript-port-code/evals/files/census-source-tree/code/src/main.js"
+    },
+    {
+      "digest": "sha256:85ec25ad03f36b1fed237e60f423d0c99c4487c7d29f85adcc5f66953be54c87",
+      "size": 275,
+      "uri": "skill://dev-rust-javascript-port-code/evals/files/combined-python-js-app/seam-note.md"
+    },
+    {
+      "digest": "sha256:8e32a66b71efe0de332e89f198c1c6e4ee53d6b93bc34900484cc2ebc8abb2ae",
+      "size": 308,
+      "uri": "skill://dev-rust-javascript-port-code/evals/files/oracle-differential-coercion/corpus-note.md"
+    },
+    {
+      "digest": "sha256:5be773658a2032aed633dca56419e92a20b4cc2664f92e715fb5c59c696fd9a0",
+      "size": 208,
+      "uri": "skill://dev-rust-javascript-port-code/evals/files/substitute-dependency-by-name/module-note.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-javascript-port-code/flake.lock"
+    },
+    {
+      "digest": "sha256:c153928e72d01f9500c4933684af961cff762ed1fb19bd822ae806b7eac49196",
+      "size": 1079,
+      "uri": "skill://dev-rust-javascript-port-code/flake.nix"
+    },
+    {
+      "digest": "sha256:9d5f09f0f8a7f259235868aaa5b02ae4dcd627766504acca7debdad139b6e1d6",
+      "size": 6898,
+      "uri": "skill://dev-rust-javascript-port-code/references/framework-semantics.md"
+    },
+    {
+      "digest": "sha256:e70ca1f8bb290e56192b0ad5acc5a59873cde68017fc104f5de364a593cbade6",
+      "size": 9913,
+      "uri": "skill://dev-rust-javascript-port-code/references/mapping-tables.md"
+    },
+    {
+      "digest": "sha256:37e2bb6ecf270c49b5503c33653ce3841c813ad334525c8010b255e7b5a0bb6d",
+      "size": 1896,
+      "uri": "skill://dev-rust-javascript-port-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:64aad040dd05c2bffaaf0f3820033ac93fcd786d20bb0fc3290ca8235a0bad76",
+      "size": 1243,
+      "uri": "skill://dev-rust-javascript-port-code/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Port JavaScript/TypeScript to Tiger Style Rust, estate shape: fathom census first (analyze_javascript_application/source trees; census_js_bundle/build output; census_combined_app/JS frontend + Python backend); framework semantics from frameworks tracker (incl. Python-combination classes a-e); per-module wannier port (framework-free core + pinned surface crate) via phlow planner/coder/reviewer loop; oracle differential vs original. Idiom mapping; framework mapping (React/Vue/Angular/Svelte/SvelteKit/Next.js/Nuxt, Express-class, htmx/Alpine templates, PyScript/Brython/Transcrypt Python-in-browser); contract checklist; failure modes: silent semantic drift, transliteration without behaviour, dependency substitution without crates.io availability check. Use: porting/rewriting/reviewing such ports (app/frontend/server/Electron) to Rust. Trigger keywords: javascript to rust, typescript to rust, port js, port ts, react rust, node rust, census_js_bundle, oracle differential, wannier cell port.",
+    "license": "Apache-2.0",
+    "name": "dev-rust-javascript-port-code"
+  },
+  "uri": "skill://dev-rust-javascript-port-code/SKILL.md"
+}

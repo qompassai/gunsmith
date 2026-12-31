@@ -1,0 +1,111 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e02f724907227b118bf41b5d6ad478d6a9f7e0d88fda52c97022628229eca4cf"
+  },
+  "files": [
+    {
+      "digest": "sha256:e02f724907227b118bf41b5d6ad478d6a9f7e0d88fda52c97022628229eca4cf",
+      "size": 21492,
+      "uri": "skill://dev-rust-leptos-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:45070f3b4322091989fbe94f17465671b45e8aabe62efdb3644a2da125819c4b",
+      "size": 15326,
+      "uri": "skill://dev-rust-leptos-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d245e282db5119ee99977375d1761864cd18790deac0fff9f7913dc49e6dc746",
+      "size": 215,
+      "uri": "skill://dev-rust-leptos-work-on/evals/files/add-static-page/page-brief.md"
+    },
+    {
+      "digest": "sha256:655daac85f2937a14bbd30fed67aea9238e3e04c39adf181e7d31959db395398",
+      "size": 170,
+      "uri": "skill://dev-rust-leptos-work-on/evals/files/page-404-in-production/prerender-excerpt.sh"
+    },
+    {
+      "digest": "sha256:ca86b252c95fd55d1cc4d16a294ca0f1b1b64236755010cbd159e06041278c6a",
+      "size": 200,
+      "uri": "skill://dev-rust-leptos-work-on/evals/files/page-404-in-production/route-note.md"
+    },
+    {
+      "digest": "sha256:866de6c899af65dc8b6d25106d875347e10bdd644fcac544f083e17ba884eaf6",
+      "size": 271,
+      "uri": "skill://dev-rust-leptos-work-on/evals/files/plain-js-mutates-before-hydration/code/orcid-snippet.js"
+    },
+    {
+      "digest": "sha256:7ba5901eaa713ee5adc855f7c8a74cdebdfb8c43eaff05e7227938d4a24cf139",
+      "size": 234,
+      "uri": "skill://dev-rust-leptos-work-on/evals/files/upgrade-leptos-csp-hashes/upgrade-note.md"
+    },
+    {
+      "digest": "sha256:44b1abb44f5138e381a4752a2b7dad9ce0454bf3807b15ce9fef20092594e696",
+      "size": 366,
+      "uri": "skill://dev-rust-leptos-work-on/evals/files/wasm-size-regression/measurement-note.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-leptos-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:0fc16f2872c6f39a7650f050b3183d02ebcbfc0bf64031ffff8a878c414d2088",
+      "size": 1352,
+      "uri": "skill://dev-rust-leptos-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:fadfb977952d6f2db7a030605cf4644dd52461e4d2bda5b9336dd23f4f27f03b",
+      "size": 3693,
+      "uri": "skill://dev-rust-leptos-work-on/references/binary-size.md"
+    },
+    {
+      "digest": "sha256:424e7e528e16ddd4ee60de56749b48e4f7d5629b2539756b7049071e37ad7b61",
+      "size": 12219,
+      "uri": "skill://dev-rust-leptos-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:57378be251b2b3506bddbd0a98bc58633a6cb4aeadf3b0b7dae67d4e482ac2bf",
+      "size": 3001,
+      "uri": "skill://dev-rust-leptos-work-on/references/hydration-bugs.md"
+    },
+    {
+      "digest": "sha256:ed9e2d9923cf72a181df43782b86c1972f563ad17fb156446fcfe0c8d48c57e2",
+      "size": 2940,
+      "uri": "skill://dev-rust-leptos-work-on/references/islands.md"
+    },
+    {
+      "digest": "sha256:a4b2f51b0c6058ff2473b0694bc17084d9a22b04fcfba0d8d9fb831b4a26eecf",
+      "size": 1591,
+      "uri": "skill://dev-rust-leptos-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:44054e044939af249e9a8a6c9fb54da78a2cebc9f191006010c0087ce2870791",
+      "size": 789,
+      "uri": "skill://dev-rust-leptos-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Leptos 0.8 sites in the estate's shape \u2014 above all qompass.ai: a cargo-leptos SSG prerendered to a static dist/ by an axum build-time binary. Covers the islands-first shape decision, the checked page-add procedure (page file, mod.rs registration, app.rs route, prerender reachability, nav entry, data module), CSP-hash discipline for the hydration bootstrap on Leptos upgrades, the split WASM profile, WASM-size measurement and budgets, and the hydration-complete contract plain-JS subtrees (orcid.js) depend on. Use when adding or changing a page on qompass.ai, scaffolding from the Rust \u00d7 Leptos SSG wannier cell, upgrading Leptos, or chasing a WASM-size or CSP regression. Trigger keywords: leptos, qompass.ai, islands, hydrate, prerender, cargo-leptos, CSP hash, wasm bundle.",
+    "name": "dev-rust-leptos-work-on"
+  },
+  "uri": "skill://dev-rust-leptos-work-on/SKILL.md"
+}

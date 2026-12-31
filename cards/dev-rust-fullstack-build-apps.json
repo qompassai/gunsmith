@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a75c6ad26037ec796f45509f356bc29e639c4febf16c1d86a837777efe95e0e3"
+  },
+  "files": [
+    {
+      "digest": "sha256:a75c6ad26037ec796f45509f356bc29e639c4febf16c1d86a837777efe95e0e3",
+      "size": 7115,
+      "uri": "skill://dev-rust-fullstack-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:3eb5bb6705b2bb0aa677764b01279a2f1bfe09fe002c6b4fb5e1025b5c32fa78",
+      "size": 8473,
+      "uri": "skill://dev-rust-fullstack-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a8bf88007fcd16d6a181ed9b3ab7fa8992a186ad72a3a4ff8e28f15b8af8fdbd",
+      "size": 275,
+      "uri": "skill://dev-rust-fullstack-build-apps/evals/files/extend-existing-service/spec.md"
+    },
+    {
+      "digest": "sha256:a567d9f3d8c9ad87549547dcda7bca8220bf9eb5db2dd67c095d7e4b557105ee",
+      "size": 239,
+      "uri": "skill://dev-rust-fullstack-build-apps/evals/files/new-api-plus-frontend/brief.md"
+    },
+    {
+      "digest": "sha256:34733dc0958745a1401f8bfd83ac606b69e0cb202d17259ade08dc17ae25d290",
+      "size": 1797,
+      "uri": "skill://dev-rust-fullstack-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:e15c2067e1d8151d9cf8d726722c8e0ee444e3dcb22a435f5afd019e0dbd9ebc",
+      "size": 1386,
+      "uri": "skill://dev-rust-fullstack-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a full-stack Rust application end to end in the estate shape: choose the framework surface, then wire API, frontend, data layer, and tests as one route from day one. Composes the estate framework work-on skills (axum, actix, rocket, poem, salvo, warp; leptos, dioxus, yew, sycamore; iced, egui, gpui, relm4, slint, tauri; loco) with dev-rust-frameworks-choose, dev-rust-testing-write-tests, and dev-rust-tdd-drive-development. Use when starting or extending a Rust service, web app, desktop app, or full-stack product that needs more than one layer. Trigger keywords: full-stack Rust, new Rust app, Rust web service, API plus frontend, axum app, tauri app, loco app, scaffold Rust project.",
+    "license": "MIT",
+    "name": "dev-rust-fullstack-build-apps"
+  },
+  "uri": "skill://dev-rust-fullstack-build-apps/SKILL.md"
+}

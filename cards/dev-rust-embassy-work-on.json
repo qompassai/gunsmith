@@ -1,0 +1,106 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "556f749cb140581d46773a856eea361a53c6461291c0a08692a6d15f577d0401"
+  },
+  "files": [
+    {
+      "digest": "sha256:556f749cb140581d46773a856eea361a53c6461291c0a08692a6d15f577d0401",
+      "size": 12151,
+      "uri": "skill://dev-rust-embassy-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:49309ed9fd5047baa79c682cec4957c409a27d297b841c623d71da113819f98f",
+      "size": 19315,
+      "uri": "skill://dev-rust-embassy-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0608d42500fc824a5085c837273ad3cc75fa0e21afca97b80651a502c8e9cbee",
+      "size": 248,
+      "uri": "skill://dev-rust-embassy-work-on/evals/files/add-task/NOTICE.md"
+    },
+    {
+      "digest": "sha256:520b402107c58cc15697ac8825c2b53e7e8a7619f5c41ffe2bbad20e7277d817",
+      "size": 1070,
+      "uri": "skill://dev-rust-embassy-work-on/evals/files/add-task/tasks.rs"
+    },
+    {
+      "digest": "sha256:10435047e886cb57d1de61857f7335fe955fba755cd7e28970accd08168f5899",
+      "size": 319,
+      "uri": "skill://dev-rust-embassy-work-on/evals/files/arch-std-feature/Cargo.toml"
+    },
+    {
+      "digest": "sha256:1a7be56e64b75ba207c6a909516ca03ae5d9fa2d295637cf2105ecf1bf61c5d4",
+      "size": 192,
+      "uri": "skill://dev-rust-embassy-work-on/evals/files/arch-std-feature/NOTICE.md"
+    },
+    {
+      "digest": "sha256:c3a87d01e310b852ee752bfdc775ceed1bb348337308260febd16e960e9d7e39",
+      "size": 206,
+      "uri": "skill://dev-rust-embassy-work-on/evals/files/create-embedded-task-app/NOTICE.md"
+    },
+    {
+      "digest": "sha256:955191408077f1338465128fda7d7d57ed369484086bce1265a68a2bf05d741b",
+      "size": 371,
+      "uri": "skill://dev-rust-embassy-work-on/evals/files/create-embedded-task-app/domain.md"
+    },
+    {
+      "digest": "sha256:cbca7baeef89b9fd6e76152efece2e7440cc30c7ed64eba8111b996eaf4b7ab9",
+      "size": 244,
+      "uri": "skill://dev-rust-embassy-work-on/evals/files/tasks-stall-diagnosis/NOTICE.md"
+    },
+    {
+      "digest": "sha256:7471086674b3fc2361a45df72d484db349173ba7956fd613b28863b8bc55fbda",
+      "size": 393,
+      "uri": "skill://dev-rust-embassy-work-on/evals/files/tasks-stall-diagnosis/consumer.rs"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-embassy-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:d797fa289dbd7b27e1935c598b642c5d61cd7af8c3a31d9c3f8691962cb86bc3",
+      "size": 1212,
+      "uri": "skill://dev-rust-embassy-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:9ebddbc5c001e2f3e2ae1954321c8062ff4e166b594446e7a907129f326f17ed",
+      "size": 11342,
+      "uri": "skill://dev-rust-embassy-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:bd46c23ed4f5c4d9d40b8b9b359cad9f4f92890fb6f3138e3ca43ce043c5df52",
+      "size": 1362,
+      "uri": "skill://dev-rust-embassy-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:895535a272c25080f9b1068b2c0e01120e6ee81ac18011667c815fa7d80c1ed0",
+      "size": 1058,
+      "uri": "skill://dev-rust-embassy-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Embassy embedded-task apps, estate shape: framework-free core crate (domain store) + surface crate alone pinning embassy-executor =0.10.0 (host route: platform-std + executor-thread), owning Executor bootstrap and #[task] producer/consumer pair over embassy-sync statics (Mutex + Signal, pin =0.9.0) with embassy-time pacing (pin =0.5.2, std driver), exercised headlessly by running real executor on a std thread, asserting on consumer's report over mpsc bridge. Covers executor/platform model (exactly one platform; no arch-std feature in 0.10.0), task/Spawner model, feature graph, checked procedures for creating an embedded-task app from ardor scaffold / wannier cell, adding a task, upgrading pinned crate set. Use: writing/reviewing an Embassy app, embassy-executor Executor, #[task] function, or embassy-sync / embassy-time surface. Trigger keywords: embassy, embassy-executor, embassy-sync, embassy-time, Executor, Spawner, task macro, platform-std, embedded, embedded-task.",
+    "name": "dev-rust-embassy-work-on"
+  },
+  "uri": "skill://dev-rust-embassy-work-on/SKILL.md"
+}

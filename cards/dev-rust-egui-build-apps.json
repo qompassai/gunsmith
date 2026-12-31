@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "52cea33745820b033620a1f33aba81b9b49bf4f4076f2d46b5fc78088ba5719a"
+  },
+  "files": [
+    {
+      "digest": "sha256:52cea33745820b033620a1f33aba81b9b49bf4f4076f2d46b5fc78088ba5719a",
+      "size": 13724,
+      "uri": "skill://dev-rust-egui-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:a9b41c2acf291118eeb9ba5292b5b8f0666666790550dec341d3ed5df89698a0",
+      "size": 7556,
+      "uri": "skill://dev-rust-egui-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:77ba1febd89d38f880ee4d2e7113069cb94b5b3764309b6f392b0ecaa844f013",
+      "size": 309,
+      "uri": "skill://dev-rust-egui-build-apps/evals/files/android-apk-route/spec.md"
+    },
+    {
+      "digest": "sha256:7c3fab6c2ce001fbfbfe919fe6db56b8ea8988a9a69ca20433ba7fa7d6b8c884",
+      "size": 217,
+      "uri": "skill://dev-rust-egui-build-apps/evals/files/scaffold-inspector-app/brief.md"
+    },
+    {
+      "digest": "sha256:040b91fa9e2356ff78eb107eff2b7e28f3d879afc05fd4fe4ed4a13e8eb5061b",
+      "size": 137,
+      "uri": "skill://dev-rust-egui-build-apps/evals/files/ship-so-as-android-release/brief.md"
+    },
+    {
+      "digest": "sha256:c7bd4c2cf575c444f83ef05538daf1eb9669aef45fbeff9c5fb953382b5538b7",
+      "size": 3082,
+      "uri": "skill://dev-rust-egui-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:0a4a27a83e5cf4cca248ccd9e08fa9916b2c9dc6dc897cd9e64c6a4b3f62f093",
+      "size": 1434,
+      "uri": "skill://dev-rust-egui-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:12a10b75fcddb976278eee051c7bcb09d10c42e65888375b4e3b4f6fe307a2c9",
+      "size": 1071,
+      "uri": "skill://dev-rust-egui-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build an egui application in Rust with eframe: an immediate-mode native GUI compiled for Windows, Linux x86_64 and Linux aarch64, plus an Android build through eframe's android-activity backends and cargo-ndk packaging, with the route's experimental edges stated. Covers cargo scaffold from the eframe model, the App ui loop, persistence, cross-compilation, Android APK building with cargo-apk and signing, and the bounded gate. Use when scaffolding, extending, packaging or cross-compiling an egui app. Trigger keywords: egui, eframe, immediate mode GUI, cargo-ndk, android-activity, Rust native GUI.",
+    "license": "MIT",
+    "name": "dev-rust-egui-build-apps"
+  },
+  "uri": "skill://dev-rust-egui-build-apps/SKILL.md"
+}

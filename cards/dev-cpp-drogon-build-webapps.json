@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "894a615ff6fc6f370dec4c2adcf0a2a226c350d24f6dd8e6805a4dca737caef5"
+  },
+  "files": [
+    {
+      "digest": "sha256:894a615ff6fc6f370dec4c2adcf0a2a226c350d24f6dd8e6805a4dca737caef5",
+      "size": 13211,
+      "uri": "skill://dev-cpp-drogon-build-webapps/SKILL.md"
+    },
+    {
+      "digest": "sha256:255de2001fa611135a75b8de693854344e393f58361b3729fbc56e9a3f2af66e",
+      "size": 8365,
+      "uri": "skill://dev-cpp-drogon-build-webapps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:cbf22ce9ef651d262d327b16466ca0a31383470a120b788664329b2110bdc019",
+      "size": 149,
+      "uri": "skill://dev-cpp-drogon-build-webapps/evals/files/aarch64-cross-expert/spec.md"
+    },
+    {
+      "digest": "sha256:cb31dcaa668954095e94ad8552b768eebcda654ab526730a115216c2e750a2c2",
+      "size": 99,
+      "uri": "skill://dev-cpp-drogon-build-webapps/evals/files/android-server-claim/note.md"
+    },
+    {
+      "digest": "sha256:f2b6d95663a9972e914a2568ad2f49e45cd9e530a9ae10bc41507139b10a39d2",
+      "size": 162,
+      "uri": "skill://dev-cpp-drogon-build-webapps/evals/files/filter-auth-rate-limit/brief.md"
+    },
+    {
+      "digest": "sha256:24bbb1d28dc607f404e7ff1b0ce552582ee44c6e28edb1bb8ce76b44b26b093a",
+      "size": 192,
+      "uri": "skill://dev-cpp-drogon-build-webapps/evals/files/scaffold-drogon-api/brief.md"
+    },
+    {
+      "digest": "sha256:9126bfd59729cb548a818b086d5ccf50e7e4bafc40fa96b69e89fe2178cb60ea",
+      "size": 2850,
+      "uri": "skill://dev-cpp-drogon-build-webapps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:fc1e35d8348f284b48eab4dd1e013c4ecf6ff6551300b1dd512221c33ed5f5bc",
+      "size": 1792,
+      "uri": "skill://dev-cpp-drogon-build-webapps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:4d125e572a63dcb641214b9b9b11fcd30b0734e3eb76206374c6c8086060e18b",
+      "size": 1190,
+      "uri": "skill://dev-cpp-drogon-build-webapps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a web application or HTTP/WebSocket API server in C++ with the Drogon framework: drogon_ctl project scaffolding, controllers and filters, a models layer with parameterised data access, config.json discipline, drogon_test cases under CTest, and an ASan/UBSan gate build with a live curl health check. Covers Linux x86_64 native deployment, Linux aarch64 cross-compilation with a CMake toolchain file and sysroot-built dependencies, Windows via MSVC and Conan, and states that Android is not a Drogon target, naming the Qt and NDK client skills instead. Use when scaffolding, extending, testing or cross-compiling a Drogon service. Trigger keywords: Drogon, drogon_ctl, C++ web framework, HTTP controller, filter, drogon_test, Conan Windows, aarch64 toolchain.",
+    "license": "MIT",
+    "name": "dev-cpp-drogon-build-webapps"
+  },
+  "uri": "skill://dev-cpp-drogon-build-webapps/SKILL.md"
+}

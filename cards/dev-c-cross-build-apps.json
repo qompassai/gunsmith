@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "01ec8c95a9cec1f07992e657ab7c099678b6f7c7462d6331fe7b96aecf87745b"
+  },
+  "files": [
+    {
+      "digest": "sha256:01ec8c95a9cec1f07992e657ab7c099678b6f7c7462d6331fe7b96aecf87745b",
+      "size": 11926,
+      "uri": "skill://dev-c-cross-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:45860888e205b5c5179c388b18a48cd8ccc9953b12fdf4ed3913ecd95b98fd90",
+      "size": 8258,
+      "uri": "skill://dev-c-cross-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:11266f0a5c8e501cabd9874bfc5b8b03b388604b9e1754613682c5e271837057",
+      "size": 138,
+      "uri": "skill://dev-c-cross-build-apps/evals/files/add-aarch64-target/brief.md"
+    },
+    {
+      "digest": "sha256:114866170739fe0812862a64702d1f46e0f5c034366395dce36b3f0aa586f867",
+      "size": 123,
+      "uri": "skill://dev-c-cross-build-apps/evals/files/claim-untested-cross/note.md"
+    },
+    {
+      "digest": "sha256:9ddb49e5b3ed43b620ce79215b864d16c22c6e7b79f81d9b6db5fc8b42483270",
+      "size": 189,
+      "uri": "skill://dev-c-cross-build-apps/evals/files/fix-host-leak-expert/spec.md"
+    },
+    {
+      "digest": "sha256:767c7db53dc1d75661bbad48058af4476884ddfd35b3eb761712cccc2145b0cf",
+      "size": 251,
+      "uri": "skill://dev-c-cross-build-apps/evals/files/verify-all-targets-matrix/brief.md"
+    },
+    {
+      "digest": "sha256:f3f6212d1a4c99ff9be1e1d057c558f9f2f99326195779ca92790ccfd300b34a",
+      "size": 3057,
+      "uri": "skill://dev-c-cross-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:9808a328ff3047a31418643ceb15e85c1d7a15d15e25b80aab4dde0c701864b3",
+      "size": 1805,
+      "uri": "skill://dev-c-cross-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:80f95ede0136addf60f1838a4a5d2a4e20f5d9adf9f69b9e1d0aa8169a66b9b7",
+      "size": 1169,
+      "uri": "skill://dev-c-cross-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Cross-compile C applications with the two mechanisms that cover every estate target: Meson cross files and CMake toolchain files. Gives the checked-in toolchain scaffold layout, the load-bearing sections of each file type, per-target setup for x86_64-w64-mingw32 Windows, aarch64-linux-gnu with sysroot and pkg-config discipline, and the Android NDK Clang route (API-levelled compiler names, android.toolchain.cmake, ANDROID_ABI and STL selection), plus artefact verification with file and readelf and the rule that cross tests need an executor or are reported not run. Use when adding a target, writing or fixing a cross or toolchain file, or diagnosing a cross build that linked host libraries. Trigger keywords: cross file, toolchain file, mingw-w64, aarch64-linux-gnu, sysroot, NDK clang, CMAKE_TOOLCHAIN_FILE.",
+    "license": "MIT",
+    "name": "dev-c-cross-build-apps"
+  },
+  "uri": "skill://dev-c-cross-build-apps/SKILL.md"
+}

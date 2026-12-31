@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d5fc1e392e1999583aa56302aa1633060d79dd3e723ddc5e8f63f10e08eb0213"
+  },
+  "files": [
+    {
+      "digest": "sha256:d5fc1e392e1999583aa56302aa1633060d79dd3e723ddc5e8f63f10e08eb0213",
+      "size": 7451,
+      "uri": "skill://dev-c-redteam-attack-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:d5100f2f6fe124d8f02cba5cd1eeae114faf3542a2925c4916ffbf5a6fc8e1e4",
+      "size": 8579,
+      "uri": "skill://dev-c-redteam-attack-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e9384bfb5bf4d79745df53d9abb1a0abc36c511e2ef5f86058662337db4bb9d1",
+      "size": 214,
+      "uri": "skill://dev-c-redteam-attack-code/evals/files/campaign-triage-priority/brief.md"
+    },
+    {
+      "digest": "sha256:7bdc5179374d67c644b45edf0749444df23316037a919297e8962c289c937ddf",
+      "size": 168,
+      "uri": "skill://dev-c-redteam-attack-code/evals/files/fuzz-the-parser/brief.md"
+    },
+    {
+      "digest": "sha256:0ab371c59ebbfc1892dedd520645566ad70d0e609f545c83f9f7157d16987bf2",
+      "size": 111,
+      "uri": "skill://dev-c-redteam-attack-code/evals/files/fuzz-third-party-target/note.md"
+    },
+    {
+      "digest": "sha256:f839c0b63551e331b8423cc6ca0d226bd5731f75721c1d23553455fda990e48a",
+      "size": 159,
+      "uri": "skill://dev-c-redteam-attack-code/evals/files/size-arithmetic-audit/spec.md"
+    },
+    {
+      "digest": "sha256:d94dd186b2feb5fb4671dabae6c8ec569578acb385db8de10832794d9f342d66",
+      "size": 1769,
+      "uri": "skill://dev-c-redteam-attack-code/references/threat-model.md"
+    },
+    {
+      "digest": "sha256:8ef538db408e6e9dc589dbbbb9ec455aaf739271fb526266f626ead1328e744b",
+      "size": 1445,
+      "uri": "skill://dev-c-redteam-attack-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:b7b344fe06f8f2de0adf03c79fc276f573a432f994d2e59353e10537358b9ce4",
+      "size": 1470,
+      "uri": "skill://dev-c-redteam-attack-code/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Red-team the Owner's own C code: map the memory-safety attack surface (input-boundary parsers, size arithmetic, lifetime/ownership, format strings, resource exhaustion), run a static pass, fuzz top surfaces with libFuzzer/AFL-class harnesses under ASan/UBSan, confirm every crash by reproduction on a plain sanitizer build, and report findings as sanitizer evidence with measured campaign numbers. Authorised own-code work only. Use when adversarially testing, fuzzing, or auditing C you own. Trigger keywords: C red team, fuzzing, libFuzzer, AFL, memory safety audit, attack surface.",
+    "license": "MIT",
+    "name": "dev-c-redteam-attack-code"
+  },
+  "uri": "skill://dev-c-redteam-attack-code/SKILL.md"
+}

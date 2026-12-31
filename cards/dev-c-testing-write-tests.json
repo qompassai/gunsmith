@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "9a1ad5a8c9eccd69fcc3a197d9dfc591d1e22be8d4be84a1e641579e6e8f1c83"
+  },
+  "files": [
+    {
+      "digest": "sha256:9a1ad5a8c9eccd69fcc3a197d9dfc591d1e22be8d4be84a1e641579e6e8f1c83",
+      "size": 6222,
+      "uri": "skill://dev-c-testing-write-tests/SKILL.md"
+    },
+    {
+      "digest": "sha256:360361184d6c70a7ce2417570aaefc08c0d9961b510ce92c34bb3b4398773444",
+      "size": 8491,
+      "uri": "skill://dev-c-testing-write-tests/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4884f21bc2e0477a4d3258f845408bd4e26dbaab6e7da58cc9e6be91e8c8a188",
+      "size": 178,
+      "uri": "skill://dev-c-testing-write-tests/evals/files/alloc-failure-injection/spec.md"
+    },
+    {
+      "digest": "sha256:42e94482a5b1a458c3cdc9e2e8a840625bf02b2f830c9e45f5d51a9104a89f1b",
+      "size": 135,
+      "uri": "skill://dev-c-testing-write-tests/evals/files/loosen-sanitizer-failure/note.md"
+    },
+    {
+      "digest": "sha256:9aba6c6f5bed749e0b7bfb3e3ab911f1bb71db3c4b909f6f80d877f6c3480557",
+      "size": 149,
+      "uri": "skill://dev-c-testing-write-tests/evals/files/parser-suite-split/brief.md"
+    },
+    {
+      "digest": "sha256:736a4642ea5303b3657202934c0e5ba9c31b3a6175cb1a16414b3f1a531dc01d",
+      "size": 169,
+      "uri": "skill://dev-c-testing-write-tests/evals/files/split-count-audit/brief.md"
+    },
+    {
+      "digest": "sha256:b8c2367185e7e7d774612b7fd1738c71a804b72536352ba86e5733ce63989ec4",
+      "size": 1327,
+      "uri": "skill://dev-c-testing-write-tests/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:2be62ed39872bd56476b738824a0c158343113f49eede4b00da7c1c4d2537040",
+      "size": 1355,
+      "uri": "skill://dev-c-testing-write-tests/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write C test suites in the estate shape: ctest as the runner of record, one unit framework in the Unity/CMocka class, sanitizer runs (ASan/UBSan, plus valgrind where supported) as gate evidence, an NDEBUG pass, and the half-validation / half-adversarial split \u2014 boundaries, malformed input, overflow edges, allocation-failure injection. Use when writing, extending, or auditing tests for a C module or application. Trigger keywords: C tests, ctest, Unity, CMocka, sanitizer testing, adversarial tests.",
+    "license": "MIT",
+    "name": "dev-c-testing-write-tests"
+  },
+  "uri": "skill://dev-c-testing-write-tests/SKILL.md"
+}

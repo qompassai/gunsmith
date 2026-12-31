@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "eb5e01598897e829fa75227db3623a58e7ef390615c811cc37df05832cdd8ba6"
+  },
+  "files": [
+    {
+      "digest": "sha256:eb5e01598897e829fa75227db3623a58e7ef390615c811cc37df05832cdd8ba6",
+      "size": 11904,
+      "uri": "skill://dev-cpp-android-ndk-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:55dfb3d1a3b4c8657ea2044fac319d6ca1aeec32eb83b1ae7fd7423c7170e5ad",
+      "size": 8454,
+      "uri": "skill://dev-cpp-android-ndk-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:cf42f1152457ba48e32bf8ff0bf8224df28da728ad911a1ae47b1dacd9b07a16",
+      "size": 203,
+      "uri": "skill://dev-cpp-android-ndk-build-apps/evals/files/abi-split-verification/brief.md"
+    },
+    {
+      "digest": "sha256:7684303bb679b2aa38e75c189565d8bc2f7b98d014af43559fbfa49250c54f8f",
+      "size": 121,
+      "uri": "skill://dev-cpp-android-ndk-build-apps/evals/files/linux-desktop-version/note.md"
+    },
+    {
+      "digest": "sha256:cbbc4699da267bb01eb5bc0b11a4d9a8973c38d86d555983e19215dcaad70552",
+      "size": 212,
+      "uri": "skill://dev-cpp-android-ndk-build-apps/evals/files/release-signing-expert/spec.md"
+    },
+    {
+      "digest": "sha256:c126bccaee3a5ead7ee405f449a5f2d1376d6af52724fa35298459ca18ab521a",
+      "size": 211,
+      "uri": "skill://dev-cpp-android-ndk-build-apps/evals/files/scaffold-ndk-app/brief.md"
+    },
+    {
+      "digest": "sha256:8c22369f051d1c0586ca881de6bca1b246d97af102ec0e617e7e08bbe0be0954",
+      "size": 3238,
+      "uri": "skill://dev-cpp-android-ndk-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:9cc44da01dd5ebe3f91c16d0d9ac25b6041d172ab2fef4779d1566e7e0f95384",
+      "size": 1857,
+      "uri": "skill://dev-cpp-android-ndk-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:9cff476b53af6dbac6b5194d78be121cdf9abf7dbe5400ced990460dbea51397",
+      "size": 1095,
+      "uri": "skill://dev-cpp-android-ndk-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a real Android phone app in C++ with the Android NDK and no framework: NativeActivity or a JNI-hosting activity, ANativeWindow rendering with Vulkan or OpenGL ES, the NDK's android.toolchain.cmake with explicit ANDROID_ABI, ANDROID_PLATFORM and ANDROID_STL, Gradle externalNativeBuild packaging, and release signing verified with apksigner. States plainly that Linux x86_64 and aarch64 are build-host roles only and Windows is not a target. Covers host CTest unit tests under sanitizers, on-device native tests via adb, an adb-driven lifecycle smoke suite, and traps such as API-level drift and 16 KB page alignment. Use when scaffolding, extending, testing or packaging a native NDK app. Trigger keywords: Android NDK, NativeActivity, ANativeWindow, android.toolchain.cmake, ANDROID_ABI, JNI, native_app_glue, apksigner.",
+    "license": "MIT",
+    "name": "dev-cpp-android-ndk-build-apps"
+  },
+  "uri": "skill://dev-cpp-android-ndk-build-apps/SKILL.md"
+}

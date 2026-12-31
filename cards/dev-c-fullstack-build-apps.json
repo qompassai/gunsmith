@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "bc9c99c7f99dbc6742d366e6328a6885c0b465ad0d03c5f42753d079d23c45fa"
+  },
+  "files": [
+    {
+      "digest": "sha256:bc9c99c7f99dbc6742d366e6328a6885c0b465ad0d03c5f42753d079d23c45fa",
+      "size": 7132,
+      "uri": "skill://dev-c-fullstack-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:339a177cecedae2a8efbc0b17077c686444efaabad92176db5c982c17eb7bf17",
+      "size": 8615,
+      "uri": "skill://dev-c-fullstack-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8dd93ebeb20dec050b6c849419a3cf1601c45a30cd2afd28d0429882958017e3",
+      "size": 174,
+      "uri": "skill://dev-c-fullstack-build-apps/evals/files/daemon-persistence-layer/spec.md"
+    },
+    {
+      "digest": "sha256:38a3515def9fa980d0e7764d97811856afc9017e36397b14a22e5b0d219a2a5d",
+      "size": 167,
+      "uri": "skill://dev-c-fullstack-build-apps/evals/files/layered-cli-tool/brief.md"
+    },
+    {
+      "digest": "sha256:ed3898e7f11eced462cf22fc3c5a4b57db1d7e5f55f69d0c6df8bfbd4aada2ad",
+      "size": 210,
+      "uri": "skill://dev-c-fullstack-build-apps/evals/files/persistence-format-version-bump/brief.md"
+    },
+    {
+      "digest": "sha256:b00ee8c701bd7230f491844708125a9ae39cf4d8a2a7ca4a859431504a6fddde",
+      "size": 97,
+      "uri": "skill://dev-c-fullstack-build-apps/evals/files/skip-tests-scaffold/note.md"
+    },
+    {
+      "digest": "sha256:d445af34dc424dd5f680dee3261d4a9e4878f5edb84d717c5dc732c9e2c87dd8",
+      "size": 1356,
+      "uri": "skill://dev-c-fullstack-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:2a0ff89a8a41b0e5a50903cd9deaee2a6fbfeae2a4dd6c88d9f343e1384c5b2e",
+      "size": 1265,
+      "uri": "skill://dev-c-fullstack-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a complete application in C: entry point, domain, persistence, and IO layers, a disciplined CMake or Makefile build, and tests wired in from day one, in the estate's Tiger Style C idiom. Covers layered project shape, validated input at the entry boundary, explicit allocator ownership in the domain layer, bounded persistence with versioned formats, isolated POSIX/Linux IO adapters, and the clean-build, ctest, sanitizer, and clang-tidy gates. Use when starting, structuring, or extending a C systems program or application. Trigger keywords: C application, full-stack C, CMake project layout, layered C, build a C program.",
+    "license": "MIT",
+    "name": "dev-c-fullstack-build-apps"
+  },
+  "uri": "skill://dev-c-fullstack-build-apps/SKILL.md"
+}

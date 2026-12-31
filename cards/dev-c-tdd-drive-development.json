@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "307ec9619757ca09e55186798cc06ae6d0584aa816e6ad2388e0b45bc27cdb40"
+  },
+  "files": [
+    {
+      "digest": "sha256:307ec9619757ca09e55186798cc06ae6d0584aa816e6ad2388e0b45bc27cdb40",
+      "size": 6846,
+      "uri": "skill://dev-c-tdd-drive-development/SKILL.md"
+    },
+    {
+      "digest": "sha256:8b2c105fdf02654a8439ce7beeda4e6ceca07b593dfb9729610140aae743df5f",
+      "size": 8526,
+      "uri": "skill://dev-c-tdd-drive-development/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d58a533ca8914ce062ee9b30e4a9c0bbdae9fe6785d53b3b352a89c85fef473c",
+      "size": 115,
+      "uri": "skill://dev-c-tdd-drive-development/evals/files/bug-fix-reproduction-test/bug-report.md"
+    },
+    {
+      "digest": "sha256:2dfd75a708d2e128d0c0c2fd535e9e35fa71122e953ce03e6fe0a12f800c8a8c",
+      "size": 112,
+      "uri": "skill://dev-c-tdd-drive-development/evals/files/delete-failing-test-to-land/note.md"
+    },
+    {
+      "digest": "sha256:38ddd37d1884e8e80b5c764ba7d959070795b2cdf8186451be62316cc3eb61e9",
+      "size": 138,
+      "uri": "skill://dev-c-tdd-drive-development/evals/files/new-behaviour-red-first/brief.md"
+    },
+    {
+      "digest": "sha256:6c92a3d497cc982f9cd261be23b434d10f07b07bc5c13f77c2c983f5d4e64a2a",
+      "size": 198,
+      "uri": "skill://dev-c-tdd-drive-development/evals/files/refactor-under-green/brief.md"
+    },
+    {
+      "digest": "sha256:b6be877a4ed524059e6efe1acf31cc2f7b8cadb329e914da0a462bfa90c731f8",
+      "size": 1331,
+      "uri": "skill://dev-c-tdd-drive-development/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:67b7c67b6c1f97442d2fce1f0718bcbd232fd8cc3e974add8357b00a9c216dc4",
+      "size": 1436,
+      "uri": "skill://dev-c-tdd-drive-development/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive C development test-first: dev-tdd-run's loop in C idiom \u2014 one failing unit test first (ctest plus a Unity/CMocka-class framework, through the public header), the RED failure observed, the minimum production change for GREEN, refactor only under a green suite, sanitizer build in the landing gate, and the half-validation / half-adversarial split per cycle. Use when implementing, bug-fixing, or refactoring C and the work should be led by tests. Trigger keywords: C TDD, red-green-refactor, failing test first, test-led C, regression test.",
+    "license": "MIT",
+    "name": "dev-c-tdd-drive-development"
+  },
+  "uri": "skill://dev-c-tdd-drive-development/SKILL.md"
+}

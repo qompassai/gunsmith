@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "86c573b2e190c379a7314efc686ed73c5f07db4f30521ae646c81b0303dd1890"
+  },
+  "files": [
+    {
+      "digest": "sha256:86c573b2e190c379a7314efc686ed73c5f07db4f30521ae646c81b0303dd1890",
+      "size": 12383,
+      "uri": "skill://dev-c-ncurses-build-tui-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:9e21029165d31e1fdcc3d2eaa0057f7acd1b8eac91e3e3a9fff11c4c38fd66de",
+      "size": 8075,
+      "uri": "skill://dev-c-ncurses-build-tui-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d22c50e1c34dca4b1344dd0e2d0d90c0991125a161b5e10aee2b3b2366975ce0",
+      "size": 173,
+      "uri": "skill://dev-c-ncurses-build-tui-apps/evals/files/port-windows-aarch64/spec.md"
+    },
+    {
+      "digest": "sha256:050efc6c90bb980ee7e959fd6524df55b710ba69ef5286517b4de158dfce4d50",
+      "size": 187,
+      "uri": "skill://dev-c-ncurses-build-tui-apps/evals/files/resize-geometry-clamp/brief.md"
+    },
+    {
+      "digest": "sha256:497c7806917a34af2b06a4c29fd4f4104ae288f0b88a42026761a720733a5bee",
+      "size": 178,
+      "uri": "skill://dev-c-ncurses-build-tui-apps/evals/files/scaffold-tui-core/brief.md"
+    },
+    {
+      "digest": "sha256:2de28557e9116d94d65eefaec8b747b6f9914552b015581e90d2a4870874f679",
+      "size": 121,
+      "uri": "skill://dev-c-ncurses-build-tui-apps/evals/files/ship-apk-from-tui/note.md"
+    },
+    {
+      "digest": "sha256:c483e8a0c96a660f410cc38c653c288571dbbecbb356c82ffda4ca85a26bf341",
+      "size": 2908,
+      "uri": "skill://dev-c-ncurses-build-tui-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:9752d3f74f1c46345d901611d9b780a979e2a5dbe960678f80a1cd97c0d14272",
+      "size": 1640,
+      "uri": "skill://dev-c-ncurses-build-tui-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:9a79baee7a5347d5982e826449b43f3a91ead146e9d029adb5af927e1e54da11",
+      "size": 1118,
+      "uri": "skill://dev-c-ncurses-build-tui-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a terminal UI application in C with the curses API: a curses-free core layer under a thin ncurses UI layer, CMake with find_package(Curses), CTest unit tests plus a pseudo-terminal keystroke harness, and an ASan/UBSan gate build. Covers Linux x86_64 native ncursesw, Linux aarch64 cross-compilation with a sysroot toolchain file, Windows as the curses API via PDCursesMod or the MinGW ncurses port with the common-subset rule, and states that Android is a terminal session, not an app target. Use when scaffolding, extending, porting or cross-compiling an ncurses or curses TUI in C. Trigger keywords: ncurses, curses, TUI, PDCurses, initscr, WINDOW, terminfo, pty test.",
+    "license": "MIT",
+    "name": "dev-c-ncurses-build-tui-apps"
+  },
+  "uri": "skill://dev-c-ncurses-build-tui-apps/SKILL.md"
+}

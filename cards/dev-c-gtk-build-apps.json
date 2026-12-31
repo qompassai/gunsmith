@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "415f2494876634f62801712627c16a3ba01ea9b4a2b868d9a89bdbc69f561d85"
+  },
+  "files": [
+    {
+      "digest": "sha256:415f2494876634f62801712627c16a3ba01ea9b4a2b868d9a89bdbc69f561d85",
+      "size": 14106,
+      "uri": "skill://dev-c-gtk-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:5478488ce4ef2de84483c86fe4d9e7ec46b31c24a1736e60120866813db27738",
+      "size": 8365,
+      "uri": "skill://dev-c-gtk-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f220bd280a0afd39e22340eb490e9131fca7d70fe33051d5321c8d1411bba423",
+      "size": 183,
+      "uri": "skill://dev-c-gtk-build-apps/evals/files/aarch64-cross-check-log/brief.md"
+    },
+    {
+      "digest": "sha256:2669ce4e0f67e699511390b08354fc3f002fcb563877736b30282bedad808e9b",
+      "size": 108,
+      "uri": "skill://dev-c-gtk-build-apps/evals/files/android-port-claim/note.md"
+    },
+    {
+      "digest": "sha256:784ad64f45262377b64b18eb1475fffccc505527e641a96209c8388fc30e987c",
+      "size": 186,
+      "uri": "skill://dev-c-gtk-build-apps/evals/files/scaffold-first-window/brief.md"
+    },
+    {
+      "digest": "sha256:25245c77fa0ee268f3b5d5c9c05b133597e2d1a8f46751ecaaad3ea61050b3a5",
+      "size": 192,
+      "uri": "skill://dev-c-gtk-build-apps/evals/files/windows-bundle-expert/spec.md"
+    },
+    {
+      "digest": "sha256:250707899545cfd29ea2a9859d9bcc03e494d6e7452b84e06dafdae23cf20e35",
+      "size": 2435,
+      "uri": "skill://dev-c-gtk-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:b1ac08636e20e37bdb4d68f946f43343b6c04f0581a0a9a7fee75fc71a6663c9",
+      "size": 1717,
+      "uri": "skill://dev-c-gtk-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:557205a3afd482ce8ac8f6f6970f6a4a47b5cf46eb994b69d5890692fe72a9b6",
+      "size": 1031,
+      "uri": "skill://dev-c-gtk-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a desktop GUI application in C with GTK 4: GtkApplication structure, widgets in code or GtkBuilder .ui files, GResource assets, a Meson build with dependency('gtk4'), GLib-framework tests under meson test, and an ASan/UBSan gate build. Covers Windows bundling (MSYS2 UCRT64 native, MinGW Meson cross file from Linux), Linux x86_64 packaging, Linux aarch64 cross-compilation with a sysroot-scoped pkg-config, and states plainly that GTK has no Android app route, naming the Qt, NDK and ImGui alternatives. Use when scaffolding, extending, cross-compiling or packaging a GTK 4 C app. Trigger keywords: GTK4, GtkApplication, GtkBuilder, GResource, Meson, MinGW cross, MSYS2 gtk4.",
+    "license": "MIT",
+    "name": "dev-c-gtk-build-apps"
+  },
+  "uri": "skill://dev-c-gtk-build-apps/SKILL.md"
+}

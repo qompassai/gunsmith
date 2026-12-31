@@ -1,0 +1,102 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f7fcc0535f9360b7389874c1adc54fb87e7055abf4270fdd6f1a6eaa7726c261"
+  },
+  "files": [
+    {
+      "digest": "sha256:a6701a3b0c1a44c2087d266f9e755fdbd1cda58934f54d3600e77bccb0bf5119",
+      "size": 3611,
+      "uri": "skill://dev-python-uv-release-package/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:f7fcc0535f9360b7389874c1adc54fb87e7055abf4270fdd6f1a6eaa7726c261",
+      "size": 6075,
+      "uri": "skill://dev-python-uv-release-package/SKILL.md"
+    },
+    {
+      "digest": "sha256:e0cb926bdf8f92080bf2a73657342e457954b680d50b2c5502e7190739889475",
+      "size": 12545,
+      "uri": "skill://dev-python-uv-release-package/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-python-uv-release-package/flake.lock"
+    },
+    {
+      "digest": "sha256:6625718f7b26cd88011d3e6b4f0383add3807b23bee683dc54fbf7df09643d90",
+      "size": 1054,
+      "uri": "skill://dev-python-uv-release-package/flake.nix"
+    },
+    {
+      "digest": "sha256:dff32841fcbc08790aee70ab9ccbd65db4940ed3617b7a69710184cb44e0362b",
+      "size": 871,
+      "uri": "skill://dev-python-uv-release-package/references/CENSUS.md"
+    },
+    {
+      "digest": "sha256:08035c0e58b0ea780a385957f21f1c96f793bbb9330eb898c60a9ecbac36345c",
+      "size": 6037,
+      "uri": "skill://dev-python-uv-release-package/scripts/check_release.py"
+    },
+    {
+      "digest": "sha256:8e7adbfaaea005db0c46d475152b733453cde162b161e33bafcb6d834362ed1c",
+      "size": 5027,
+      "uri": "skill://dev-python-uv-release-package/skill-card.md"
+    },
+    {
+      "digest": "sha256:13496c2edb687288c320525e378afde5b90c2b3edff0a5fedba91ed279315829",
+      "size": 11341,
+      "uri": "skill://dev-python-uv-release-package/templates/tide/LICENSE"
+    },
+    {
+      "digest": "sha256:8ec5ae2b07c71c0f2e3ae783f03e6af1b14d84e4510ab043f45fa771801231da",
+      "size": 43,
+      "uri": "skill://dev-python-uv-release-package/templates/tide/README.md"
+    },
+    {
+      "digest": "sha256:b8b1bf26a67bdc397cbbfcb064437517bde7b550872b8d64882528c1d2cecf5a",
+      "size": 375,
+      "uri": "skill://dev-python-uv-release-package/templates/tide/pyproject.toml"
+    },
+    {
+      "digest": "sha256:43b11954b67928afe374d4763d5b9aaf033cd9ffced815ee35bafb99d6185054",
+      "size": 361,
+      "uri": "skill://dev-python-uv-release-package/templates/tide/src/tide/__init__.py"
+    },
+    {
+      "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "uri": "skill://dev-python-uv-release-package/templates/tide/src/tide/py.typed"
+    },
+    {
+      "digest": "sha256:26cf65b16c1bce60d3a53d66b863b24ec314a391a478dcd0bf406ce031fb392f",
+      "size": 3478,
+      "uri": "skill://dev-python-uv-release-package/tests/test_check_release.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a Python library or command-line tool into a wheel and a source archive with uv, then check the files before anyone uploads them: right version, intact contents, licence included, no secrets or stray files, no moving build tool. Ships a template and a checker that installs nothing. Use before a PyPI release, or when a package installs but fails to import. Not for how the Python is written (dev-python-tiger-style-apply-tiger-style), Rust crates (dev-rust-cargo-publish-crates) or PowerShell modules.",
+    "license": "Apache-2.0",
+    "name": "dev-python-uv-release-package"
+  },
+  "uri": "skill://dev-python-uv-release-package/SKILL.md"
+}

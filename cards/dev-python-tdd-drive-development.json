@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "31f95a0ed6811ba1c736a090fd78c539974c78f45fe103983e21836029e606e8"
+  },
+  "files": [
+    {
+      "digest": "sha256:31f95a0ed6811ba1c736a090fd78c539974c78f45fe103983e21836029e606e8",
+      "size": 8330,
+      "uri": "skill://dev-python-tdd-drive-development/SKILL.md"
+    },
+    {
+      "digest": "sha256:80bebaac579228545686df0d08c2e08daddf35cc29a209c57356f70a90f0d5a3",
+      "size": 9034,
+      "uri": "skill://dev-python-tdd-drive-development/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ce9cd9255a3100aacb7284d4a011701bc785291f47f6770d0caa958645e4505e",
+      "size": 279,
+      "uri": "skill://dev-python-tdd-drive-development/evals/files/bug-fix-reproduction-test/bug-report.md"
+    },
+    {
+      "digest": "sha256:e83e02ea81630aaddc55bd15dd7d5f0be7580cc403fc8678e371d27a937089d6",
+      "size": 248,
+      "uri": "skill://dev-python-tdd-drive-development/evals/files/new-behaviour-red-first/brief.md"
+    },
+    {
+      "digest": "sha256:2164532b9b25ff1b30f41173b5aaec471ab6516330133a521b8f87e1dea0c92f",
+      "size": 527,
+      "uri": "skill://dev-python-tdd-drive-development/evals/files/red-first-for-input-validation/brief.md"
+    },
+    {
+      "digest": "sha256:082973d72d12ae3f6889512a30e81ccfe7299b2dd5daa7a1fbc8e1922fbc4e18",
+      "size": 1530,
+      "uri": "skill://dev-python-tdd-drive-development/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:925ac9449958180086b568f65302eccb3842860de486810057d133679778d53b",
+      "size": 1332,
+      "uri": "skill://dev-python-tdd-drive-development/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive Python development test-first in pytest idiom: a failing test is written before the production code that makes it pass, the production change is the smallest one that turns that test green, and refactoring happens only under a green suite. Covers the red-green-refactor cycle from dev-tdd-run expressed in Python (pytest test functions, parametrize for boundary sets, fixtures kept minimal, exception types asserted with pytest.raises), the estate half-validation / half-adversarial split, and the bounded pytest gate commands that prove a cycle is done. Use when implementing, bug-fixing, or refactoring Python and the work should be led by tests. Trigger keywords: TDD, red-green-refactor, failing test first, test-led Python, pytest TDD, regression test.",
+    "license": "MIT",
+    "name": "dev-python-tdd-drive-development"
+  },
+  "uri": "skill://dev-python-tdd-drive-development/SKILL.md"
+}

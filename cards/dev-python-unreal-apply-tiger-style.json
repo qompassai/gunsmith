@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "26e5bf769c59bad97111f776654f3266b9cd36e34ae880b594123fc76e9a0224"
+  },
+  "files": [
+    {
+      "digest": "sha256:26e5bf769c59bad97111f776654f3266b9cd36e34ae880b594123fc76e9a0224",
+      "size": 13315,
+      "uri": "skill://dev-python-unreal-apply-tiger-style/SKILL.md"
+    },
+    {
+      "digest": "sha256:6c5155c5d29d27ff4bb1e40dbdc581f5f6e3e52bf2c8943795642113d12e4f18",
+      "size": 13859,
+      "uri": "skill://dev-python-unreal-apply-tiger-style/evals/evals.json"
+    },
+    {
+      "digest": "sha256:fe8c491ba4d34f9973a427cef082486f0a718e9c8c73fe4e67c5d372854c7d4e",
+      "size": 215,
+      "uri": "skill://dev-python-unreal-apply-tiger-style/evals/files/headless-census-scratch-copy/project-note.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-python-unreal-apply-tiger-style/flake.lock"
+    },
+    {
+      "digest": "sha256:4306e65e2a1918117abe7133eddd4e906f42c45dccba975e0e44078bccb06686",
+      "size": 1010,
+      "uri": "skill://dev-python-unreal-apply-tiger-style/flake.nix"
+    },
+    {
+      "digest": "sha256:a6b6a1e1bce5f7df99883f813a73db4e9f4fd2b151149aee7b8a4442faf1dc1a",
+      "size": 19963,
+      "uri": "skill://dev-python-unreal-apply-tiger-style/references/TIGER_STYLE_UNREAL.md"
+    },
+    {
+      "digest": "sha256:4975b41700f2ba359f229a2cb84fb805e4e01bd23390017600222115c3ca4c62",
+      "size": 2323,
+      "uri": "skill://dev-python-unreal-apply-tiger-style/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:6932f9f33e5cf920ff9e71a8d82bc127c0734338f577e08c86a05d3d4725a664",
+      "size": 3284,
+      "uri": "skill://dev-python-unreal-apply-tiger-style/references/unreal-cli.md"
+    },
+    {
+      "digest": "sha256:85a241b2f55a770bc318ca77de6cbe3610bbb89de13710516d31cfd4e928654b",
+      "size": 2190,
+      "uri": "skill://dev-python-unreal-apply-tiger-style/references/unreal-python-api.md"
+    },
+    {
+      "digest": "sha256:3c2a8f52aa4e72c8a81768da149180a5ca6ce75927661e2e7edfe236e7cc3cf5",
+      "size": 1071,
+      "uri": "skill://dev-python-unreal-apply-tiger-style/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive Unreal Engine 5.8 in the Owner's Tiger Style: UnrealEditor-Cmd commandlets and -run=pythonscript headless routes on scratch projects only (project Python/startup scripts auto-run, so project content is executable), RunUAT BuildCookRun packaging judged by log and outputs never exit code alone, named deterministic converters with deterministic asset GUIDs, static-only RE rules for studied Unreal games, and the Seahawk broker as the only agent GUI route (observe, ground, act_verified; execute-class default-deny; append-only op log). Use when working with .uproject projects, commandlets, Editor Python, morph targets and facial rigs, Movie Render Queue, or studied Unreal games. See references/TIGER_STYLE_UNREAL.md for the full guide and references/unreal-cli.md and references/unreal-python-api.md for the command and API tables.",
+    "name": "dev-python-unreal-apply-tiger-style"
+  },
+  "uri": "skill://dev-python-unreal-apply-tiger-style/SKILL.md"
+}

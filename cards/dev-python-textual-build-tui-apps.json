@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d483d9485ce2c00cf2b52d7860e328744788c6e83e2827af6b90997433258369"
+  },
+  "files": [
+    {
+      "digest": "sha256:d483d9485ce2c00cf2b52d7860e328744788c6e83e2827af6b90997433258369",
+      "size": 10817,
+      "uri": "skill://dev-python-textual-build-tui-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:15400a1a8da4edfa5f8a6cf24524c57f60ce5aebdd49259133be4c6f0006071f",
+      "size": 8095,
+      "uri": "skill://dev-python-textual-build-tui-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b5d084476d4779a1f6dc40dc8b562a4fb29ad246f2acd7c1d3cff864abfc2085",
+      "size": 450,
+      "uri": "skill://dev-python-textual-build-tui-apps/evals/files/bounded-table-at-terminal-bounds/brief.md"
+    },
+    {
+      "digest": "sha256:9efb974747afff106ded81704c65539ad94def6722bccb0a066c2fcf4dc4da5a",
+      "size": 156,
+      "uri": "skill://dev-python-textual-build-tui-apps/evals/files/package-aarch64-expert/spec.md"
+    },
+    {
+      "digest": "sha256:824beff1ab6acf363c6ec9d3b58e7598f077cb0bb9f67d819b16a19790c062aa",
+      "size": 188,
+      "uri": "skill://dev-python-textual-build-tui-apps/evals/files/scaffold-first-screen/brief.md"
+    },
+    {
+      "digest": "sha256:72f6df81585964a60c765d9737137f696622762f7392e38aebb4c6a107eb2bc9",
+      "size": 133,
+      "uri": "skill://dev-python-textual-build-tui-apps/evals/files/sell-textual-as-android-app/note.md"
+    },
+    {
+      "digest": "sha256:258993455515e323c5f69197eda1cdae3019bfc82d647effdd63fc9d2e9a869a",
+      "size": 2895,
+      "uri": "skill://dev-python-textual-build-tui-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:14901fd5ed7837c2fad8a573ad70d4637332e154e6d7d6735c9d94efa54d6bd0",
+      "size": 1759,
+      "uri": "skill://dev-python-textual-build-tui-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:42ee7d8dc3524ec9a5db8188bd213a44cfa864806e1e87fd41e87cb107e84c69",
+      "size": 1192,
+      "uri": "skill://dev-python-textual-build-tui-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a Textual terminal application in the estate shape: uv-managed project, an App with screens, widgets and TCSS styling, logic kept free of Textual imports, Pilot-driven tests and SVG snapshot tests wired from day one, and PyInstaller standalone packaging built per target host. Covers the dev console loop, worker discipline, the Windows and Linux terminal matrix, Linux aarch64 build-host requirements, the experimental textual serve browser route labelled as experimental, and why Android is not a Textual target. Use when scaffolding, extending, or packaging a Textual TUI. Trigger keywords: Textual, TUI, terminal app, Pilot, snapshot testing, textual serve, TCSS.",
+    "license": "MIT",
+    "name": "dev-python-textual-build-tui-apps"
+  },
+  "uri": "skill://dev-python-textual-build-tui-apps/SKILL.md"
+}

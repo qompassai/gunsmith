@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "fc785bb54af268ee1b10fd1e6f0954f6ccd2f04bb5badd61966ffd0014b497ee"
+  },
+  "files": [
+    {
+      "digest": "sha256:fc785bb54af268ee1b10fd1e6f0954f6ccd2f04bb5badd61966ffd0014b497ee",
+      "size": 4060,
+      "uri": "skill://dev-python-pytorch-tune-memory/SKILL.md"
+    },
+    {
+      "digest": "sha256:4c80e473cb697878cd458edeef5cb949159cad16946ce66c51b9e9464f645609",
+      "size": 13425,
+      "uri": "skill://dev-python-pytorch-tune-memory/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f592928eb95b727b0122332a124230e673761ae8c7f72a224fcfaa6bfc0e9c7d",
+      "size": 250,
+      "uri": "skill://dev-python-pytorch-tune-memory/evals/files/account-consumers-in-order/profile-note.md"
+    },
+    {
+      "digest": "sha256:baf4d9f88f593cb1c6a392d2d4ec6de17cef471989d6bec4bdae98b3199c102f",
+      "size": 204,
+      "uri": "skill://dev-python-pytorch-tune-memory/evals/files/fragmentation-first-move/memory-note.md"
+    },
+    {
+      "digest": "sha256:431f6245070b0f013f0ccdfa7f03df3badf829b2a9123074f40076630575a9db",
+      "size": 255,
+      "uri": "skill://dev-python-pytorch-tune-memory/evals/files/other-tenant-on-primo/nvidia-smi-note.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-python-pytorch-tune-memory/flake.lock"
+    },
+    {
+      "digest": "sha256:4a9fa5d81d1932c4b502e707be0ce44877099423d00dc03a5221f41341c405eb",
+      "size": 1001,
+      "uri": "skill://dev-python-pytorch-tune-memory/flake.nix"
+    },
+    {
+      "digest": "sha256:5b91b872d861a9ce8c77d548caf84defce80b4ef45a3942ae8af175ff48d2a48",
+      "size": 1860,
+      "uri": "skill://dev-python-pytorch-tune-memory/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Diagnose and cure PyTorch GPU memory problems in order \u2014 allocator fragmentation first, then the real consumers \u2014 with each fix measured. Use for OOMs, creeping memory, and fit problems in estate training/inference on primo.",
+    "name": "dev-python-pytorch-tune-memory"
+  },
+  "uri": "skill://dev-python-pytorch-tune-memory/SKILL.md"
+}

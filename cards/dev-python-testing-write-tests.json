@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a641d7d72c55e10b6932c5af4975c430172d798c4da300d38300569791677ca7"
+  },
+  "files": [
+    {
+      "digest": "sha256:a641d7d72c55e10b6932c5af4975c430172d798c4da300d38300569791677ca7",
+      "size": 8959,
+      "uri": "skill://dev-python-testing-write-tests/SKILL.md"
+    },
+    {
+      "digest": "sha256:48ce2fbb029eee97b5e05fda3db04ffc9580fc99dee35ab9daed7652bea11020",
+      "size": 9288,
+      "uri": "skill://dev-python-testing-write-tests/evals/evals.json"
+    },
+    {
+      "digest": "sha256:650b44742d5a7855dbe42d72f3cd2748f83849b1906c0853c1f2a8ea3267a22b",
+      "size": 357,
+      "uri": "skill://dev-python-testing-write-tests/evals/files/complete-adversarial-half/spec.md"
+    },
+    {
+      "digest": "sha256:17dc231e67e069aafe62b2f813e3e2d8bfcde6fbb051952140e59096c4557f2c",
+      "size": 530,
+      "uri": "skill://dev-python-testing-write-tests/evals/files/property-test-with-bounded-examples/brief.md"
+    },
+    {
+      "digest": "sha256:0b7fd7fc0a24b0e9dd83537eec67136b653c682fcab43d2ee1f83acc000ba787",
+      "size": 327,
+      "uri": "skill://dev-python-testing-write-tests/evals/files/write-suite-for-module/brief.md"
+    },
+    {
+      "digest": "sha256:ccbd029aab131a22ece11b4e14fb8947675365b3e50af3968e9555ff12c1a37f",
+      "size": 1666,
+      "uri": "skill://dev-python-testing-write-tests/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bdd43ac383b1acab27238038244f5be44578c7773219d535f1681ff989a91d5e",
+      "size": 1375,
+      "uri": "skill://dev-python-testing-write-tests/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write tests for Python code in pytest idiom: fixtures, parametrize, markers, tmp_path and monkeypatch, and Hypothesis property-based tests, in the estate split of half validation and half adversarial. Covers what a good Python test is (behaviour through a public interface, one behaviour per test, exception types asserted not message text), fixture scope discipline, mocking only at boundaries, and the bounded pytest gate commands. Use when writing, completing, or reviewing a Python test suite. Trigger keywords: pytest, fixtures, parametrize, hypothesis, property-based tests, Python test suite, adversarial tests, conftest.",
+    "license": "MIT",
+    "name": "dev-python-testing-write-tests"
+  },
+  "uri": "skill://dev-python-testing-write-tests/SKILL.md"
+}

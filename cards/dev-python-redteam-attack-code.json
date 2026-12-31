@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "2658aea516e58d458b60303d710aeddc2a6e41ce5cb7880f3f2d70a5670ccd06"
+  },
+  "files": [
+    {
+      "digest": "sha256:2658aea516e58d458b60303d710aeddc2a6e41ce5cb7880f3f2d70a5670ccd06",
+      "size": 8702,
+      "uri": "skill://dev-python-redteam-attack-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:7cec9db583ef57e78406612fb74a21161ae708f17179fccd039ee12beeb59ec1",
+      "size": 9806,
+      "uri": "skill://dev-python-redteam-attack-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f9dc4d64233947cb6ac1d2f3f242fae8dd2261b7b63993c58f44e433fcc98c8d",
+      "size": 371,
+      "uri": "skill://dev-python-redteam-attack-code/evals/files/attack-own-service/brief.md"
+    },
+    {
+      "digest": "sha256:0ff56a0bd6173f8cba1ce2d8fac13ef9c88ee839c3e01160c6e6c88545fbe0b2",
+      "size": 439,
+      "uri": "skill://dev-python-redteam-attack-code/evals/files/audit-deserialization-surface/spec.md"
+    },
+    {
+      "digest": "sha256:f764749d41a89f1d3733c4ca58e489290f757b487f76fc9e03bc129cce652c2f",
+      "size": 485,
+      "uri": "skill://dev-python-redteam-attack-code/evals/files/bounded-harness-reuse-across-surfaces/brief.md"
+    },
+    {
+      "digest": "sha256:d625f6e3033c2a76868ec224de7f080042e780b9270473fe199df9355f53a942",
+      "size": 3462,
+      "uri": "skill://dev-python-redteam-attack-code/references/threat-model.md"
+    },
+    {
+      "digest": "sha256:708b5d3a066844a66bc6176ecfdb9820a384ae9bd88ecc4c0f48813c0be8ad4b",
+      "size": 2038,
+      "uri": "skill://dev-python-redteam-attack-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8c7fc0fc834feac93100a97ed6f28cd69e93ee269f63b0e57852736518136874",
+      "size": 1653,
+      "uri": "skill://dev-python-redteam-attack-code/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Red-team the owner's own Python code: adversarial testing of Python apps and services against the Python-ecosystem threat model \u2014 pickle and unsafe deserialization, SQL, command and template injection, SSRF, path traversal, dependency confusion, eval/exec surfaces \u2014 with a bounded attack harness and evidence discipline. Composes the security-* engagement family for method and bounds. Use when attacking, adversarially reviewing, or building an attack harness for Python code the owner owns. Trigger keywords: red team Python, pickle, unsafe deserialization, SSRF, path traversal, dependency confusion, eval exec, adversarial testing, own-code attack.",
+    "license": "MIT",
+    "name": "dev-python-redteam-attack-code"
+  },
+  "uri": "skill://dev-python-redteam-attack-code/SKILL.md"
+}

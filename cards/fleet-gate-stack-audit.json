@@ -1,0 +1,136 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "0a60e6c592600d02dc5b823806b7c435e3814406b66355fa228ec57443c71418"
+    },
+    "files": [
+      {
+        "digest": "sha256:0a60e6c592600d02dc5b823806b7c435e3814406b66355fa228ec57443c71418",
+        "size": 12329,
+        "uri": "skill://fleet-gate-stack-audit/SKILL.md"
+      },
+      {
+        "digest": "sha256:1ac9046b87a1bcc253a31d104cf1e5e76e906717b34320d134b4ff9c760651d7",
+        "size": 15039,
+        "uri": "skill://fleet-gate-stack-audit/evals/evals.json"
+      },
+      {
+        "digest": "sha256:c27380b6e332e9db92f6c128ded43b810fe6137fddadbc27c767980ffaec1cfa",
+        "size": 433,
+        "uri": "skill://fleet-gate-stack-audit/evals/files/audit-member-registration-paths/src-snippet.md"
+      },
+      {
+        "digest": "sha256:327f79ac18b0193828cd49509ab071aad64bcb7b6e1ba0b3da784db5b98b73c9",
+        "size": 294,
+        "uri": "skill://fleet-gate-stack-audit/evals/files/leg3-eligibility-shapes/src-snippet.md"
+      },
+      {
+        "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+        "size": 916,
+        "uri": "skill://fleet-gate-stack-audit/flake.lock"
+      },
+      {
+        "digest": "sha256:122fff12bbca5ffafe10b02d90fb44784ba283bfafb7fbe8763a3137b344aa23",
+        "size": 972,
+        "uri": "skill://fleet-gate-stack-audit/flake.nix"
+      },
+      {
+        "digest": "sha256:01cca51f34a66a9219bdb9793345529a640fc82c677e8faadb20e629b90de09a",
+        "size": 1493,
+        "uri": "skill://fleet-gate-stack-audit/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:71ecc1c4a8f9e51cefc27689bf25b365e2d65244668ca61352b026731fa333f2",
+        "size": 747,
+        "uri": "skill://fleet-gate-stack-audit/skill.yaml"
+      }
+    ],
+    "frontmatter": {
+      "description": "Prevent the registration-without-gates defect class: a member's job/finetune track registering outputs that were hashed but never artefact-scanned, with serving eligibility written as a constant or not computed at all, zero-gate jobs registering as eligible or bare, and a FAIL behavioural verdict registering with only a prose warning. Carries the four-leg audit procedure for censusing ANY member's registration paths against the Adapter gate stack, and the gate_stack_conformance Rust battery (named cases, fail-first proof obligation) that members adopt into their own suites. Use when auditing a member that registers artefacts, when a member gains a NEW track, or when accepting a registration-path change.",
+      "name": "fleet-gate-stack-audit"
+    },
+    "uri": "skill://fleet-gate-stack-audit/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-gate-stack-audit",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-gate-stack-audit/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "netorare",
+        "twilight"
+      ],
+      "tool": "artefact_verify"
+    },
+    {
+      "owners": [
+        "bespoke",
+        "gunsmith"
+      ],
+      "tool": "card_verify"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "fleet-gate-stack-audit",
+  "unresolved_candidates": [
+    "gate_stack_conformance",
+    "validate_spec"
+  ],
+  "verdict": "well-formed"
+}

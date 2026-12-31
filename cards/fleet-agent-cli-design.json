@@ -1,0 +1,97 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "555f88d61f1653b16444077c7b61eec1e11a107790bc5182f5ab4ae687e6ae1e"
+    },
+    "files": [
+      {
+        "digest": "sha256:33d060e2156668e176ca1e09b835d369f5d573a3ad4556c85ddaf94ee8b8a6cf",
+        "size": 3805,
+        "uri": "skill://fleet-agent-cli-design/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:555f88d61f1653b16444077c7b61eec1e11a107790bc5182f5ab4ae687e6ae1e",
+        "size": 4778,
+        "uri": "skill://fleet-agent-cli-design/SKILL.md"
+      },
+      {
+        "digest": "sha256:7dd08cf074ca5f0b4af5d0896db059f1ac16b85ca376f51311b9abb09c64aa0f",
+        "size": 11519,
+        "uri": "skill://fleet-agent-cli-design/evals/evals.json"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://fleet-agent-cli-design/flake.lock"
+      },
+      {
+        "digest": "sha256:1613032bbf000a59582cbeef2d93156b7b82efd7d5540db343dd6c65161c9286",
+        "size": 933,
+        "uri": "skill://fleet-agent-cli-design/flake.nix"
+      },
+      {
+        "digest": "sha256:ffd4086fbe478c81c3dd17e4b2455257c42c32308fe0a67532c89717a8bdf36d",
+        "size": 1555,
+        "uri": "skill://fleet-agent-cli-design/references/provenance-and-basis.md"
+      },
+      {
+        "digest": "sha256:fe1bae690882405edb1757385ed677f4efa42bd6ba58421729a71a31cab281ff",
+        "size": 4432,
+        "uri": "skill://fleet-agent-cli-design/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Design or review a command-line tool so an agent can run it without getting stuck: flags before prompts, layered --help with real examples, errors that show the correct command, safe retries, a dry run before destructive acts, and machine-readable results. Use when building an estate CLI or adding a subcommand, when writing --help text, or when a tool hangs, prompts, or mis-parses --help under an agent.",
+      "license": "MIT",
+      "name": "fleet-agent-cli-design"
+    },
+    "uri": "skill://fleet-agent-cli-design/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-agent-cli-design",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-agent-cli-design/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "fleet-agent-cli-design",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

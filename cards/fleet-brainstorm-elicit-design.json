@@ -1,0 +1,108 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "5b41c597bb209b9b9edb790f0174298fdc5a544a02251b0e44ba05433cd7144c"
+    },
+    "files": [
+      {
+        "digest": "sha256:5b41c597bb209b9b9edb790f0174298fdc5a544a02251b0e44ba05433cd7144c",
+        "size": 19040,
+        "uri": "skill://fleet-brainstorm-elicit-design/SKILL.md"
+      },
+      {
+        "digest": "sha256:9bd098c43c6a79ee581e0843ea3eb9df35df2ecd8c9514823875861501a493c5",
+        "size": 14171,
+        "uri": "skill://fleet-brainstorm-elicit-design/evals/evals.json"
+      },
+      {
+        "digest": "sha256:3b58f5f7b8607dc9c6178bd982545a748a664fc61c1bb82f4c4a8ef61a5ab188",
+        "size": 301,
+        "uri": "skill://fleet-brainstorm-elicit-design/evals/files/approaches-for-detailed-spec/spec.md"
+      },
+      {
+        "digest": "sha256:38794111a8987f41cc9caab77a25c29cb335bc2d0391864ff57ec183207b8485",
+        "size": 238,
+        "uri": "skill://fleet-brainstorm-elicit-design/evals/files/elicit-new-internal-tool/request.md"
+      },
+      {
+        "digest": "sha256:77a784691ef349a55fe856353217b6f52577cb3ad41c61d9b69b9de1418c7a4a",
+        "size": 238,
+        "uri": "skill://fleet-brainstorm-elicit-design/evals/files/playback-and-written-design/NOTICE.md"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://fleet-brainstorm-elicit-design/flake.lock"
+      },
+      {
+        "digest": "sha256:f5fcd4165865dc28358924ff0557d86e58ebb625471a8a3498fdf5ffac206be3",
+        "size": 828,
+        "uri": "skill://fleet-brainstorm-elicit-design/flake.nix"
+      },
+      {
+        "digest": "sha256:1d9fcebdb770ad3ddbb70af5e8f705e44db74aa0bb07b2adc6393bca72f3ec2e",
+        "size": 1597,
+        "uri": "skill://fleet-brainstorm-elicit-design/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Elicit a design before building anything non-trivial — new features, components, tools, behaviour changes, or other general software and non-game work — by reading the project first, asking only the questions whose answers change what gets built (one at a time, open until the why is known), laying out 2–3 approaches with tradeoffs for the partner to pick, and playing the design back in chunks until the partner approves it at the scale the work needs. Use when a request leaves something non-trivial open, when the Owner asks for a design discussion or brainstorm, or before implementation starts on work whose shape is not yet settled. For game concepts and pillars use game-production-studio-brainstorm instead — this skill is the general equivalent and does not cover that scope.",
+      "license": "MIT",
+      "name": "fleet-brainstorm-elicit-design"
+    },
+    "uri": "skill://fleet-brainstorm-elicit-design/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-brainstorm-elicit-design",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-brainstorm-elicit-design/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "fleet-brainstorm-elicit-design",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

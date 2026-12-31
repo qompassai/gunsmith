@@ -1,0 +1,97 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "c2a9ae761f5692e28cd7a1e83aa0e79f3c45dab7eea300b70cfa9e36cf0c030d"
+    },
+    "files": [
+      {
+        "digest": "sha256:2fd54df0c047615fa50c32bc7850ea43b801bb65179bb609e18da29f7cd30e71",
+        "size": 3617,
+        "uri": "skill://fleet-change-assess-blast-radius/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:c2a9ae761f5692e28cd7a1e83aa0e79f3c45dab7eea300b70cfa9e36cf0c030d",
+        "size": 5755,
+        "uri": "skill://fleet-change-assess-blast-radius/SKILL.md"
+      },
+      {
+        "digest": "sha256:cae8648b65a025cfa53dab9aae0476b195a831a71da572bcea6ce47fbc458232",
+        "size": 11724,
+        "uri": "skill://fleet-change-assess-blast-radius/evals/evals.json"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://fleet-change-assess-blast-radius/flake.lock"
+      },
+      {
+        "digest": "sha256:d8d287b2ea1c4043b45a4994107e6ddf9b8d9c6ac0ebf94afa1aa5db0cacd770",
+        "size": 831,
+        "uri": "skill://fleet-change-assess-blast-radius/flake.nix"
+      },
+      {
+        "digest": "sha256:04d0f3efeda40a333579821a3405633ad5266dd4ba900361db0535a71bd0dff3",
+        "size": 1284,
+        "uri": "skill://fleet-change-assess-blast-radius/references/provenance-and-basis.md"
+      },
+      {
+        "digest": "sha256:9df7819a230c211a0c5e5cc35e488f7fe3fe97b2a4a849e8cb6ae3ac5d2792f5",
+        "size": 4668,
+        "uri": "skill://fleet-change-assess-blast-radius/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Find what a change could break somewhere else before it lands, then prove the one fact its safety rests on by running real code. Use when asked what a change could break, when reviewing a small diff that feels too easy, or before changing something other repos, generated files, or installed binaries consume: a card, schema, wire format, generator, shared crate, or file path baked in elsewhere.",
+      "license": "MIT",
+      "name": "fleet-change-assess-blast-radius"
+    },
+    "uri": "skill://fleet-change-assess-blast-radius/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-change-assess-blast-radius",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-change-assess-blast-radius/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "fleet-change-assess-blast-radius",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

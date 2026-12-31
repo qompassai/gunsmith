@@ -1,0 +1,119 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "470eb6a1056c00e64303d9ac071b5dc455eb4896edac559029d4175864a392cb"
+    },
+    "files": [
+      {
+        "digest": "sha256:470eb6a1056c00e64303d9ac071b5dc455eb4896edac559029d4175864a392cb",
+        "size": 5979,
+        "uri": "skill://fleet-connector-leads-query/SKILL.md"
+      },
+      {
+        "digest": "sha256:0137b3ef100c1e03b0cfe6f1acee5b1a9e09ee765d025fc935ed8e46a221178e",
+        "size": 12425,
+        "uri": "skill://fleet-connector-leads-query/evals/evals.json"
+      },
+      {
+        "digest": "sha256:7836d9f3e06b71722273d7236ac0198a909ebe39bca37ff9b577124028230d68",
+        "size": 158,
+        "uri": "skill://fleet-connector-leads-query/evals/files/capability-first-sourcing/sourcing-note.md"
+      },
+      {
+        "digest": "sha256:d25825d7d3f362629ae4caca1a4dd180dfca64b2152983dd974b2db156abe703",
+        "size": 194,
+        "uri": "skill://fleet-connector-leads-query/evals/files/exchange-rate-leads/NOTICE.md"
+      },
+      {
+        "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+        "size": 916,
+        "uri": "skill://fleet-connector-leads-query/flake.lock"
+      },
+      {
+        "digest": "sha256:f71ff8be3aa203152d6508c0fc3e709cd09d476461dad41b390e442f99850109",
+        "size": 992,
+        "uri": "skill://fleet-connector-leads-query/flake.nix"
+      },
+      {
+        "digest": "sha256:79c5830a1f2af82ac99fd444092dab37621c0f194b5dd32e16ebc5cee289ea5b",
+        "size": 1681,
+        "uri": "skill://fleet-connector-leads-query/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:f6a3d1f6481ebace336bc89e07c7636122eb472cda9f230ff4607556ef58b185",
+        "size": 5755,
+        "uri": "skill://fleet-connector-leads-query/scripts/__pycache__/public_apis_leads.cpython-312.pyc"
+      },
+      {
+        "digest": "sha256:e130a21c5f8b1cc30b1563d7daef7dc798037a7e339b2de976cc0c54f86bcade",
+        "size": 3904,
+        "uri": "skill://fleet-connector-leads-query/scripts/public_apis_leads.py"
+      },
+      {
+        "digest": "sha256:cc1b984fc63f2565ad36d79bc3834654ab1cf24b041c81175b5976bc8d1ddea8",
+        "size": 774,
+        "uri": "skill://fleet-connector-leads-query/skill.yaml"
+      }
+    ],
+    "frontmatter": {
+      "description": "Amendment to the custom_connector_setup skill: when sourcing a service to connect, query the marcelscruz/public-apis index live (db/resources.json) as a lead source via scripts/public_apis_leads.py. Results are UNVERIFIED leads only — the index validates format and link reachability, and records no licence, pricing, rate limits, or terms; verify all of those from the provider's own pages before building anything. The index is never ingested or vendored.",
+      "name": "fleet-connector-leads-query"
+    },
+    "uri": "skill://fleet-connector-leads-query/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-connector-leads-query",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-connector-leads-query/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "fleet-connector-leads-query",
+  "unresolved_candidates": [
+    "custom_connector_setup"
+  ],
+  "verdict": "well-formed"
+}

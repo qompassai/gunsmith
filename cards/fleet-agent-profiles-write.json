@@ -1,0 +1,128 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "0fb292c8b959fd8bba1021005699acbd002106cb3fb00acd40ee85faa4de9375"
+    },
+    "files": [
+      {
+        "digest": "sha256:0fb292c8b959fd8bba1021005699acbd002106cb3fb00acd40ee85faa4de9375",
+        "size": 9834,
+        "uri": "skill://fleet-agent-profiles-write/SKILL.md"
+      },
+      {
+        "digest": "sha256:c31617013d3ae603062be260d02cc12cd9addad9d40620b89c184009934e8c26",
+        "size": 14762,
+        "uri": "skill://fleet-agent-profiles-write/evals/evals.json"
+      },
+      {
+        "digest": "sha256:3e2218bc4ce8661597362acbed844c257f6d7512ad26cb32e048b0afbb4e29da",
+        "size": 43,
+        "uri": "skill://fleet-agent-profiles-write/evals/files/add-new-host-to-table/NOTICE.md"
+      },
+      {
+        "digest": "sha256:808f9aa3797870367ac135a29268515b54ffa8e52cb04b373f1ef7acb1ae3662",
+        "size": 268,
+        "uri": "skill://fleet-agent-profiles-write/evals/files/add-new-host-to-table/host-facts.md"
+      },
+      {
+        "digest": "sha256:8608c4e4a60803eab58c6c590a809e869f9f45b25e7243bfaee4308085f415d8",
+        "size": 47,
+        "uri": "skill://fleet-agent-profiles-write/evals/files/hostile-slug-and-path-segments/NOTICE.md"
+      },
+      {
+        "digest": "sha256:2fed4f740d9c8394ba300242411f41cb004ffbb85221bbd058781ee0ea461bbf",
+        "size": 158,
+        "uri": "skill://fleet-agent-profiles-write/evals/files/hostile-slug-and-path-segments/name-cases.md"
+      },
+      {
+        "digest": "sha256:c8cce62f4ba14057631ed307547f13cdad6d7825e0087f459ef01e1b4505fd46",
+        "size": 49,
+        "uri": "skill://fleet-agent-profiles-write/evals/files/write-profile-through-writer/NOTICE.md"
+      },
+      {
+        "digest": "sha256:3dda1bd24285d1b69a0685b13cab84ae6547b458109d6b006df825d2d4f26d28",
+        "size": 157,
+        "uri": "skill://fleet-agent-profiles-write/evals/files/write-profile-through-writer/profile-request.md"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://fleet-agent-profiles-write/flake.lock"
+      },
+      {
+        "digest": "sha256:b79d907786f5035229e6277bd1f08ad0d0c3ef5558836483e28670df214c891a",
+        "size": 824,
+        "uri": "skill://fleet-agent-profiles-write/flake.nix"
+      },
+      {
+        "digest": "sha256:46b0a97526023ff0dd4917f6c577d59828d241966c427fad4daa17fc65325040",
+        "size": 1880,
+        "uri": "skill://fleet-agent-profiles-write/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "The transferable machinery behind generated agent profiles, stripped of any profiling product: a schema-validated profile writer as the only write path (versioned metadata schema, deterministic portable slugs, safe path segments with containment checks, a manifest built from the same metadata), a single host table as the one source of install locations, and per-host install tests that prove a generated profile lands where each host actually looks. Use when authoring or generating estate agent profiles or skill bundles that must be written once and installed, tested, and updated across several agent hosts without hand-edited files. Trigger keywords: profile writer, generated skill, schema-validated profile, per-host install, host table, skill manifest, portable slug.",
+      "name": "fleet-agent-profiles-write"
+    },
+    "uri": "skill://fleet-agent-profiles-write/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-agent-profiles-write",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-agent-profiles-write/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "fleet-agent-profiles-write",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

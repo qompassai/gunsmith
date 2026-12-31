@@ -1,0 +1,212 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "e95db642940e5aba956f714282ee5bb5eb994b1cec5089a4c15335fe85b59a26"
+    },
+    "files": [
+      {
+        "digest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size": 11358,
+        "uri": "skill://firebase-firestore-manage/LICENSE"
+      },
+      {
+        "digest": "sha256:e95db642940e5aba956f714282ee5bb5eb994b1cec5089a4c15335fe85b59a26",
+        "size": 8992,
+        "uri": "skill://firebase-firestore-manage/SKILL.md"
+      },
+      {
+        "digest": "sha256:ef2bb7efb9aeb24597deda76b7bd230378d589d6c3a610b519363a9e67c15027",
+        "size": 12217,
+        "uri": "skill://firebase-firestore-manage/evals/evals.json"
+      },
+      {
+        "digest": "sha256:1a9083a595737640081857876ce1b192a89f95fceb3cc2fc20317761a1608bb4",
+        "size": 109,
+        "uri": "skill://firebase-firestore-manage/evals/files/detect-standard-instance/databases.txt"
+      },
+      {
+        "digest": "sha256:05e72483a1c26c159b8e6f815a6ae37392595bd2bdb9ea975f65784b3201a5f5",
+        "size": 137,
+        "uri": "skill://firebase-firestore-manage/evals/files/enterprise-python-query/scenario.md"
+      },
+      {
+        "digest": "sha256:a48ff72d03bbe1189f528ffcb28eea4858d05f305b3827ec8a6226885cfcd2a0",
+        "size": 97,
+        "uri": "skill://firebase-firestore-manage/evals/files/new-database-edition-choice/request.md"
+      },
+      {
+        "digest": "sha256:5d3dc3e0fc4bd2c5d89330ee8bb23e33c10d9f7d5faf6edfca66c59276c2c600",
+        "size": 148,
+        "uri": "skill://firebase-firestore-manage/evals/files/rules-authoring-and-deploy-gate/app-note.md"
+      },
+      {
+        "digest": "sha256:adcfef82282785df54c65c69549ea9ab0db1f95286546f5284baef2c1069790e",
+        "size": 203,
+        "uri": "skill://firebase-firestore-manage/evals/files/standard-indexes-plan/queries.md"
+      },
+      {
+        "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+        "size": 916,
+        "uri": "skill://firebase-firestore-manage/flake.lock"
+      },
+      {
+        "digest": "sha256:2a7312998dba06d73c31610f6bd7bcef0958ac1d1ed8b48a2a7cc5cff7d20707",
+        "size": 981,
+        "uri": "skill://firebase-firestore-manage/flake.nix"
+      },
+      {
+        "digest": "sha256:994585d99c147bced2c413a33579d09667c652dbe8a9b02d1ea91a6dfb31dca7",
+        "size": 9920,
+        "uri": "skill://firebase-firestore-manage/references/enterprise/android_sdk_usage.md"
+      },
+      {
+        "digest": "sha256:3703a4a5671395d564cfa55b2127fdcdd05ba9c2d45d2e259beeeed5b9e5bb94",
+        "size": 2898,
+        "uri": "skill://firebase-firestore-manage/references/enterprise/data_model.md"
+      },
+      {
+        "digest": "sha256:56915ee88796b65656e5dbbf2fce433615231b4705d07e41ebc998e19eef5e8d",
+        "size": 4761,
+        "uri": "skill://firebase-firestore-manage/references/enterprise/flutter_setup.md"
+      },
+      {
+        "digest": "sha256:3de922b4c18a32a78f223367bb8da655272ab5012c0cb0e26363b2d460f0ba92",
+        "size": 3972,
+        "uri": "skill://firebase-firestore-manage/references/enterprise/indexes.md"
+      },
+      {
+        "digest": "sha256:9e6fc564e0e716aebf451845b1fe5bd64a7ad5348c9d1173c2290c0391268247",
+        "size": 5970,
+        "uri": "skill://firebase-firestore-manage/references/enterprise/ios_setup.md"
+      },
+      {
+        "digest": "sha256:5f7554a797412fbc1f819aace51b5966c99253d63f608bcc4ddd910281a6fad5",
+        "size": 3255,
+        "uri": "skill://firebase-firestore-manage/references/enterprise/provisioning.md"
+      },
+      {
+        "digest": "sha256:cecb1efc10f2da5e603d15a36ee473e91f264d0efb68f94363063555a4376b0a",
+        "size": 3061,
+        "uri": "skill://firebase-firestore-manage/references/enterprise/python_sdk_usage.md"
+      },
+      {
+        "digest": "sha256:196737ae456c907e7a315b259406fe424fe0e75c0d8508bfa0f5ff5da2578341",
+        "size": 4760,
+        "uri": "skill://firebase-firestore-manage/references/enterprise/web_sdk_usage.md"
+      },
+      {
+        "digest": "sha256:4245b24574f5335a3b2e542388bb24bc8567353ef561381746b5998f36fbed90",
+        "size": 6762,
+        "uri": "skill://firebase-firestore-manage/references/standard/android_sdk_usage.md"
+      },
+      {
+        "digest": "sha256:cd990f1cb760d5b3b5cc5f627da478b4b7bbf0fd9011d126b9c70b3626dde50d",
+        "size": 4608,
+        "uri": "skill://firebase-firestore-manage/references/standard/flutter_setup.md"
+      },
+      {
+        "digest": "sha256:6581183f1b4d2cadef81a600e192b346983c9a4bbc8ef3b806531907136025db",
+        "size": 3439,
+        "uri": "skill://firebase-firestore-manage/references/standard/indexes.md"
+      },
+      {
+        "digest": "sha256:0e327d20a725bfe2dc151b08182540b1f4b208e0119b44b85f680085d628a071",
+        "size": 5376,
+        "uri": "skill://firebase-firestore-manage/references/standard/ios_setup.md"
+      },
+      {
+        "digest": "sha256:b953078ffeb93cc5a82aa8f1f95c49aab026e6d1dede9a25bc229a5110fc77cf",
+        "size": 2899,
+        "uri": "skill://firebase-firestore-manage/references/standard/provisioning.md"
+      },
+      {
+        "digest": "sha256:1cf1a78158a8be6e02bbf43d8f33bb4b15d88803924ba88e624e762f5e57e15a",
+        "size": 4547,
+        "uri": "skill://firebase-firestore-manage/references/standard/web_sdk_usage.md"
+      },
+      {
+        "digest": "sha256:bf3fc1d2535c2ee7b9d88c7bcb336a8262a05e69fc05e8dca2be965135c8e82f",
+        "size": 2444,
+        "uri": "skill://firebase-firestore-manage/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Sets up, manages, queries, and configures Cloud Firestore databases (Standard/Enterprise edition), including data modeling, security rules, indexes, and SDK integrations (Web, Admin, Python, iOS, Android, Flutter). Use when adding or migrating app databases, creating/listing Firestore databases, defining data models/indexes, writing SDK queries, or integrating Firestore SDKs. For authoring or modifying Firestore Security Rules (firestore.rules), delegate to the firestore-rules-author subagent if subagent delegation is available, or use firestore-rules-creation otherwise. Don't use for Data Connect, BigQuery, or standalone Hosting, Auth, Storage/GCS, Crashlytics, or Functions tasks.",
+      "name": "firebase-firestore-manage"
+    },
+    "uri": "skill://firebase-firestore-manage/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "firebase-firestore-manage",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/firebase-firestore-manage/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "definition"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "firebase-firestore-manage",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

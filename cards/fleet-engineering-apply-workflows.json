@@ -1,0 +1,130 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "1131a41d493c2a2dc5b376c3293befcf4f64561e995d5f12e52fe5f37be08537"
+    },
+    "files": [
+      {
+        "digest": "sha256:db01dd25a67ce4739ea7fb98fb1c1ab0c3afef4a385ca36f4f0ed592b4a20d8d",
+        "size": 3619,
+        "uri": "skill://fleet-engineering-apply-workflows/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:1131a41d493c2a2dc5b376c3293befcf4f64561e995d5f12e52fe5f37be08537",
+        "size": 11629,
+        "uri": "skill://fleet-engineering-apply-workflows/SKILL.md"
+      },
+      {
+        "digest": "sha256:776985bc903e0e4af40b0f53020207d16a84917a1855d792b2c8f204a6594645",
+        "size": 14420,
+        "uri": "skill://fleet-engineering-apply-workflows/evals/evals.json"
+      },
+      {
+        "digest": "sha256:497a6bc2bd9f771170f1f9ab7bfa09b880640ea32f50fda041b5c3cd5778fe25",
+        "size": 182,
+        "uri": "skill://fleet-engineering-apply-workflows/evals/files/diagnose-bug-feedback-loop/bug-report.md"
+      },
+      {
+        "digest": "sha256:96dab5681a9b46008d80f8c8c66c7c17f14e758409c0ae5c0bed8814fc249c08",
+        "size": 183,
+        "uri": "skill://fleet-engineering-apply-workflows/evals/files/tdd-lua-seams/module-note.md"
+      },
+      {
+        "digest": "sha256:2a12ff9e6cf78e4c1624f183d9d74bfc4c6205a92cca22908d981b719eb0a277",
+        "size": 221,
+        "uri": "skill://fleet-engineering-apply-workflows/evals/files/two-axis-code-review/diff-note.md"
+      },
+      {
+        "digest": "sha256:505b5db94f46bf581b3282feacc7eb43bf0c14440c71e7a6ef1f19f8a6f587a0",
+        "size": 2768,
+        "uri": "skill://fleet-engineering-apply-workflows/references/provenance.md"
+      },
+      {
+        "digest": "sha256:33c29336e2856bae40447d5ed8e70a52e04a3044154af4d25a385ae665a3225a",
+        "size": 1815,
+        "uri": "skill://fleet-engineering-apply-workflows/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:fbf5c6675436f465ef001e9cbe5eaddce54ee65da949476881a43d54f022e6eb",
+        "size": 7075,
+        "uri": "skill://fleet-engineering-apply-workflows/skill-card.md"
+      },
+      {
+        "digest": "sha256:ba463eab8803219dc5f4c3787b17c9fafa0cf2aa576e4c1002865a86de5f5631",
+        "size": 644,
+        "uri": "skill://fleet-engineering-apply-workflows/skill.yaml"
+      }
+    ],
+    "frontmatter": {
+      "description": "Engineering method skills adapted from Matt Pocock's MIT-licensed skills set into estate idiom: the diagnosing-bugs feedback-loop discipline, TDD at pre-agreed seams, codebase-design vocabulary (module/interface/depth/seam), deepening by dependency category, design-it-twice interface comparison, two-axis code review (standards vs spec), and spec/ticket decomposition. Use when structuring engineering work in Lua or any estate language. Trigger keywords: diagnosing bugs, TDD, red-green, code review, to-spec, deep module, design it twice.",
+      "license": "MIT",
+      "name": "fleet-engineering-apply-workflows"
+    },
+    "uri": "skill://fleet-engineering-apply-workflows/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-engineering-apply-workflows",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-engineering-apply-workflows/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "export"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "fleet-engineering-apply-workflows",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

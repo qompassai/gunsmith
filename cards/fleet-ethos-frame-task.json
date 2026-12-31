@@ -1,0 +1,79 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "ae7cf90694aad96c743194173f492ff735bf21b28298c8030352b884fee012d7"
+    },
+    "files": [
+      {
+        "digest": "sha256:ae7cf90694aad96c743194173f492ff735bf21b28298c8030352b884fee012d7",
+        "size": 4087,
+        "uri": "skill://fleet-ethos-frame-task/SKILL.md"
+      },
+      {
+        "digest": "sha256:d1bd59b1f1491814e5601f6333587e88af11f93e1b49017748bd528ad2a58a90",
+        "size": 11440,
+        "uri": "skill://fleet-ethos-frame-task/evals/evals.json"
+      },
+      {
+        "digest": "sha256:5159dc08420606486ef2a39a4858bebfef18a27b4f92b155e35c9d34650440f1",
+        "size": 254,
+        "uri": "skill://fleet-ethos-frame-task/evals/files/frame-a-lane-commission/request.md"
+      },
+      {
+        "digest": "sha256:98ac9d55923a440643fd71ae0cb52d32bd38168b6a35aa574f72f9b121fd60cb",
+        "size": 301,
+        "uri": "skill://fleet-ethos-frame-task/evals/files/frame-with-real-unknowns/partial-brief.md"
+      },
+      {
+        "digest": "sha256:6ef5202da56856e05101db33f32e955099c40f3c3237e57ece40b9395a7eac61",
+        "size": 1152,
+        "uri": "skill://fleet-ethos-frame-task/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Frame an agent task with a confirmed intent record — purpose, boundaries, success criteria — where every field is either confirmed by the requester or honestly marked unknown. Use when commissioning a lane, a subagent, or any multi-step task whose framing will be shared between author, worker, and reviewer.",
+      "name": "fleet-ethos-frame-task"
+    },
+    "uri": "skill://fleet-ethos-frame-task/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-ethos-frame-task",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-ethos-frame-task/SKILL.md",
+  "referenced_tools": [],
+  "skill": "fleet-ethos-frame-task",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

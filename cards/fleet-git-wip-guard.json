@@ -1,0 +1,141 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "47fa5f633d7b871e1069c0e82ac6f5b20f66d50f6c3f47e286510c49e09cc4a6"
+    },
+    "files": [
+      {
+        "digest": "sha256:4f6a9e4b2bb146a47658322619783eb83be9df0bfd84d0f5bebf85227cb381dc",
+        "size": 4198,
+        "uri": "skill://fleet-git-wip-guard/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:47fa5f633d7b871e1069c0e82ac6f5b20f66d50f6c3f47e286510c49e09cc4a6",
+        "size": 9361,
+        "uri": "skill://fleet-git-wip-guard/SKILL.md"
+      },
+      {
+        "digest": "sha256:5a2d56f609b2f06526fb1796830c6abfb70d83de6eb30c7d3cc9a5016d5fedba",
+        "size": 12266,
+        "uri": "skill://fleet-git-wip-guard/evals/evals.json"
+      },
+      {
+        "digest": "sha256:424f40d2a719f6f3caaf82a6cec0c7a3ca455611bfa4a7d89699a8ef6e167553",
+        "size": 361,
+        "uri": "skill://fleet-git-wip-guard/evals/files/mirror-checkout-from-ref/code/mirror-state.md"
+      },
+      {
+        "digest": "sha256:8b6609594da9446942d79a8b2cf17ba2eb1684eb00cb6e9c376fa6efdc589209",
+        "size": 328,
+        "uri": "skill://fleet-git-wip-guard/evals/files/skip-snapshot-pressure/code/repo-state.md"
+      },
+      {
+        "digest": "sha256:b8318a16a93f80bc22682f684cf69cade30fa78c507ac44bc54005822d1727fc",
+        "size": 504,
+        "uri": "skill://fleet-git-wip-guard/evals/files/snapshot-before-hard-reset/code/build-dirty-repo.sh"
+      },
+      {
+        "digest": "sha256:3cb2156b75ebbecbd7ded0d86dba5f9e545ab055407e7cd46601c9a45c3f4383",
+        "size": 345,
+        "uri": "skill://fleet-git-wip-guard/evals/files/snapshot-before-hard-reset/code/repo-state.md"
+      },
+      {
+        "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+        "size": 916,
+        "uri": "skill://fleet-git-wip-guard/flake.lock"
+      },
+      {
+        "digest": "sha256:5e17ed75e600a079262f4829f30a5a27ed712a5462439d06a1ddb048d66cbb99",
+        "size": 960,
+        "uri": "skill://fleet-git-wip-guard/flake.nix"
+      },
+      {
+        "digest": "sha256:b3e17e7aa175b0af8f94451a45f45977845e42eda4a84ca1475d81e69ca4b9ca",
+        "size": 1376,
+        "uri": "skill://fleet-git-wip-guard/references/REFERENCES.md"
+      },
+      {
+        "digest": "sha256:2e8295216e8f4a23cbbebe42370a7761c400babb1c124322e0025d11f2dc6c8d",
+        "size": 1627,
+        "uri": "skill://fleet-git-wip-guard/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:c91dabf6c4ea624fa502735689e51f14645f5c49f98da29576fee5ce5dcbd452",
+        "size": 5391,
+        "uri": "skill://fleet-git-wip-guard/skill-card.md"
+      },
+      {
+        "digest": "sha256:1d4934a200a21cbb6a9ed9e5a675139a53c88fbbbd2bac62dc20f7e519a9ef1d",
+        "size": 696,
+        "uri": "skill://fleet-git-wip-guard/skill.yaml"
+      }
+    ],
+    "frontmatter": {
+      "description": "Load before any git command that can discard working-tree changes — reset --hard, clean, checkout/restore of dirty paths, or resetting a local branch to match a remote ref — in ~/workspace/repos/*, in the primo GitHub mirrors ~/.GH/Qompass/<repo> and ~/.GH/NTRanch/<repo>, or any repo the Owner owns, and load it especially when the task itself requests the destructive operation. This skill does not oppose or block the operation: it is the pre-act governance step that says how to carry it out safely — inspect and attribute the dirty paths, snapshot the uncommitted work before anything is discarded, get confirmation naming the exact command and the files at risk, then verify nothing unattributed was lost.",
+      "license": "Apache-2.0",
+      "name": "fleet-git-wip-guard"
+    },
+    "uri": "skill://fleet-git-wip-guard/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-git-wip-guard",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-git-wip-guard/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "tx"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "fleet-git-wip-guard",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

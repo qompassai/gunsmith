@@ -1,0 +1,118 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "0770ba96051a65716c1168d298a675d4509428cb906b2f617443584dbcefecba"
+    },
+    "files": [
+      {
+        "digest": "sha256:5b1ee6869f3ff6400224d59f858566a7c7397ac9a3d15de61f68e0dd88070fdd",
+        "size": 3609,
+        "uri": "skill://fleet-agent-authority-record/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:0770ba96051a65716c1168d298a675d4509428cb906b2f617443584dbcefecba",
+        "size": 5174,
+        "uri": "skill://fleet-agent-authority-record/SKILL.md"
+      },
+      {
+        "digest": "sha256:9cb69bef9d7785bc7a9b9c3e714542a5375e11710e63fcf3c4dfd955d3ffce00",
+        "size": 11391,
+        "uri": "skill://fleet-agent-authority-record/evals/evals.json"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://fleet-agent-authority-record/flake.lock"
+      },
+      {
+        "digest": "sha256:9323a88beceb518a193cbc9c4cfb8d0f5b9d5b164ddfa68f09d0a700ae7c06f3",
+        "size": 1000,
+        "uri": "skill://fleet-agent-authority-record/flake.nix"
+      },
+      {
+        "digest": "sha256:bdfc52dcc6da710435e78094909733fad149c50a78c603f008271734a55c6559",
+        "size": 978,
+        "uri": "skill://fleet-agent-authority-record/references/CENSUS.md"
+      },
+      {
+        "digest": "sha256:622a8e6022165fdac315eb3c087ebeb74feeaba73acb6daabc94a6ce2ffb876c",
+        "size": 4663,
+        "uri": "skill://fleet-agent-authority-record/scripts/authority.py"
+      },
+      {
+        "digest": "sha256:656c2c847e73164d1291f693f640f46e7c880d1d033ba00f240508b38a95ff62",
+        "size": 4822,
+        "uri": "skill://fleet-agent-authority-record/skill-card.md"
+      },
+      {
+        "digest": "sha256:10c9709c5f195f2da8fc8bab37d76869dd1abb4fc283ad56d10943e631eed302",
+        "size": 497,
+        "uri": "skill://fleet-agent-authority-record/templates/authority.json"
+      },
+      {
+        "digest": "sha256:37f6723702635e66bd62c3ab5bf6d626a022414b9a6e0b9ca27c35d73c179ce6",
+        "size": 2767,
+        "uri": "skill://fleet-agent-authority-record/tests/test_authority.py"
+      }
+    ],
+    "frontmatter": {
+      "description": "Write down what an agent may do without asking: one act, one target, who approved it, until when, how often, on what evidence, and how it is taken back. Ships a record format and a checker that answers allow or refuse. Use when an agent needs a standing or one-time permission, when deciding whether it has earned more freedom, or when reviewing who may do what. Not for choosing the safety layers around agents (security-agent-guard-commands), the visible boundary an agent shows (local-boundary-card) or past performance (fleet-skill-trust-record).",
+      "license": "Apache-2.0",
+      "name": "fleet-agent-authority-record"
+    },
+    "uri": "skill://fleet-agent-authority-record/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-agent-authority-record",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-agent-authority-record/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "fleet-agent-authority-record",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

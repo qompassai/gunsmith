@@ -1,0 +1,222 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "533dca84d715e9118f21051312a4ff411cc40e71b177e582290bc775ff447f38"
+    },
+    "files": [
+      {
+        "digest": "sha256:7e799591ce8fd6c53456bdcabd9e20e24338780b74769f084abcf939c386c35e",
+        "size": 3599,
+        "uri": "skill://fleet-census-reconcile/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:80a1e1963570b3ec59a2e242e7f831bf39965a07f4884c8c1506e984b62ee3cc",
+        "size": 160,
+        "uri": "skill://fleet-census-reconcile/Cargo.lock"
+      },
+      {
+        "digest": "sha256:1dd96e08549166c0773c466e88942cead74542f250f4100fa80bb7b61512becb",
+        "size": 408,
+        "uri": "skill://fleet-census-reconcile/Cargo.toml"
+      },
+      {
+        "digest": "sha256:533dca84d715e9118f21051312a4ff411cc40e71b177e582290bc775ff447f38",
+        "size": 12409,
+        "uri": "skill://fleet-census-reconcile/SKILL.md"
+      },
+      {
+        "digest": "sha256:bf42afb8843e8506a99cc4e81672a3a9dca68d47b57f05b967e60f621435d8dc",
+        "size": 25604,
+        "uri": "skill://fleet-census-reconcile/evals/evals.json"
+      },
+      {
+        "digest": "sha256:8cae059b018fceaadaf59de51a1aed99aa8731e8cbf54460b5563eedc44c4d88",
+        "size": 189,
+        "uri": "skill://fleet-census-reconcile/evals/files/duplicate-removal-sha256-proof/NOTICE.md"
+      },
+      {
+        "digest": "sha256:5ee9e9f86598a36cb4e9456135091cac48daedf67388c9d4daa4f1e332397d6a",
+        "size": 208,
+        "uri": "skill://fleet-census-reconcile/evals/files/hostile-fixture-first-run/NOTICE.md"
+      },
+      {
+        "digest": "sha256:1d304ca409ebe599ea9b6edaa3ae1b5026649c8fd1f71f80db797b6034cae929",
+        "size": 234,
+        "uri": "skill://fleet-census-reconcile/evals/files/reconcile-reported-count/NOTICE.md"
+      },
+      {
+        "digest": "sha256:aef37dc9a9451363bec6eabd094c7073d11cecfc8f2f107b29ef48deb415a6c7",
+        "size": 32,
+        "uri": "skill://fleet-census-reconcile/evals/files/reconcile-reported-count/claimed-count.txt"
+      },
+      {
+        "digest": "sha256:f8359416cedbf4b44bd1cab71b791b4121e3b33748187c530e70207af87c3f39",
+        "size": 5,
+        "uri": "skill://fleet-census-reconcile/evals/files/reconcile-reported-count/tree/-leading-dash.txt"
+      },
+      {
+        "digest": "sha256:e47fbedb2823cf1ae4d4cdb8273635be2024cb870588e259c9b23d76ae49d484",
+        "size": 7,
+        "uri": "skill://fleet-census-reconcile/evals/files/reconcile-reported-count/tree/name with spaces.txt"
+      },
+      {
+        "digest": "sha256:dacf36547c7774a0a170806363b5d412991fbc0d6260b2c00b1d3a80a816c23f",
+        "size": 6,
+        "uri": "skill://fleet-census-reconcile/evals/files/reconcile-reported-count/tree/plain.txt"
+      },
+      {
+        "digest": "sha256:fa69d7a9c4b0f5ac5b26fd00856f613febaae22857f7f337f3fc156a8360f858",
+        "size": 9,
+        "uri": "skill://fleet-census-reconcile/evals/files/reconcile-reported-count/tree/trailing-space .txt"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://fleet-census-reconcile/flake.lock"
+      },
+      {
+        "digest": "sha256:6f1fba9b6e9ebcedf621d6ae43d18594bdf844d93f3242504af6e4fed2b4bbab",
+        "size": 1219,
+        "uri": "skill://fleet-census-reconcile/flake.nix"
+      },
+      {
+        "digest": "sha256:88cd8454e4a68e356380fd6dbc9586fba97b14bb2b87ff2bad7739b09c6e1ad9",
+        "size": 3894,
+        "uri": "skill://fleet-census-reconcile/references/scripts/clusters.py"
+      },
+      {
+        "digest": "sha256:bc0b1c0655d36c78e4014484c49970e2bb3da4884fef29f435a735d3c0b02bbe",
+        "size": 16347,
+        "uri": "skill://fleet-census-reconcile/references/scripts/sweep.py"
+      },
+      {
+        "digest": "sha256:8f40d120b02da81cbace48f43d5e21de5eb9deecdf3b4a12f25c5d399ddef157",
+        "size": 3099,
+        "uri": "skill://fleet-census-reconcile/references/sweep-scripts.md"
+      },
+      {
+        "digest": "sha256:dc07a449bf6d53e65f84c83db0001cb8df1ee537f02c97dc47077f55f44fff4e",
+        "size": 1929,
+        "uri": "skill://fleet-census-reconcile/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:23dc20a175825683aad8545283d7add4e3c29b6e2a61f1184ef07e49331fb743",
+        "size": 98,
+        "uri": "skill://fleet-census-reconcile/rust-toolchain.toml"
+      },
+      {
+        "digest": "sha256:97ff511969ec827389e8e3aa2a6024e6cabebadf116913b479d0877a36b1d330",
+        "size": 571128,
+        "uri": "skill://fleet-census-reconcile/scripts/census-reconcile"
+      },
+      {
+        "digest": "sha256:98e348d8e6d2695087e57059505f87e7025b948baa991b2c8124b436837b376d",
+        "size": 4490,
+        "uri": "skill://fleet-census-reconcile/skill-card.md"
+      },
+      {
+        "digest": "sha256:623b70f973ff658e0846cde3aabd5bc6c94519b038f87f29c9068c5d2757b243",
+        "size": 481,
+        "uri": "skill://fleet-census-reconcile/skill.yaml"
+      },
+      {
+        "digest": "sha256:c2c22839197c2d21a2d33f71197f682915b1b660589ed7b00067917d292c71bb",
+        "size": 13111,
+        "uri": "skill://fleet-census-reconcile/src/json.rs"
+      },
+      {
+        "digest": "sha256:6f33f4820714841d1e4692d4b688473a06240f7e082b39fdbfc99e773a822339",
+        "size": 6648,
+        "uri": "skill://fleet-census-reconcile/src/lib.rs"
+      },
+      {
+        "digest": "sha256:cb45f5cee84425347547f099b5097801ad058af12fe943a2fd1837a014c05b59",
+        "size": 4606,
+        "uri": "skill://fleet-census-reconcile/src/main.rs"
+      },
+      {
+        "digest": "sha256:8cb2b92cd460ce9981bd6d659f2235f5a78d3d66058dda236b4ddd36e3e25058",
+        "size": 9413,
+        "uri": "skill://fleet-census-reconcile/tests/cli.rs"
+      }
+    ],
+    "frontmatter": {
+      "description": "Reconcile a file count against an independent NUL-delimited enumeration before the count is reported: the driver counts a tree itself (filenames as data, never through a shell), takes the harness's count as an integer or from a shell-free command, and returns AGREE (exit 0) or DISAGREE (both counts printed, exit 1). Ships a hostile-name fixture generator (spaces, leading dashes, an embedded newline, a trailing space, unicode, flag-shaped names) that any census harness can be pointed at as a standing control. Zero-dependency Rust, no state. Use when a census or count will carry a verdict — corpus censuses, extraction totals, coverage counts — or when a count looks surprising. Explicitly NOT an MCP tool: no state, no enforcement, no daemon.",
+      "name": "fleet-census-reconcile"
+    },
+    "uri": "skill://fleet-census-reconcile/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "fleet-census-reconcile",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/fleet-census-reconcile/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "definition"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "fleet-census-reconcile",
+  "unresolved_candidates": [
+    "title_key"
+  ],
+  "verdict": "well-formed"
+}

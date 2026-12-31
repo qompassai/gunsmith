@@ -1,0 +1,97 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0153159162bf2e742345b9382ead92462696f4242240f17128ede832347e1d9f"
+  },
+  "files": [
+    {
+      "digest": "sha256:0153159162bf2e742345b9382ead92462696f4242240f17128ede832347e1d9f",
+      "size": 23930,
+      "uri": "skill://dev-lua-aseprite-apply-tiger-style/SKILL.md"
+    },
+    {
+      "digest": "sha256:f28ee7233ba03d94783a1d67642d7f641200f72933cc98f6bbec157d07012500",
+      "size": 17199,
+      "uri": "skill://dev-lua-aseprite-apply-tiger-style/evals/evals.json"
+    },
+    {
+      "digest": "sha256:693541ed34c016c5d150789cd332fea0f1f1b5eab9492ffd6deb28b5640d83b3",
+      "size": 404,
+      "uri": "skill://dev-lua-aseprite-apply-tiger-style/evals/files/batch-lua-script-review/script-under-review.lua"
+    },
+    {
+      "digest": "sha256:8b5f3733882ce4526c7ce40c61262f6eeea02be2475424635e2e9f5cbc35095f",
+      "size": 489,
+      "uri": "skill://dev-lua-aseprite-apply-tiger-style/evals/files/batch-sheet-export/sprite-notes.md"
+    },
+    {
+      "digest": "sha256:720faaf80de014553afcd911499f29a271e758dc20e2e7447b9d1ad282cda73c",
+      "size": 401,
+      "uri": "skill://dev-lua-aseprite-apply-tiger-style/evals/files/libresprite-target/libresprite-brief.md"
+    },
+    {
+      "digest": "sha256:fb54a28578615eef9b1fc25c3f1de07b29357c4f923d93c9ce4201c524b3a0c6",
+      "size": 414,
+      "uri": "skill://dev-lua-aseprite-apply-tiger-style/evals/files/studied-game-asset-open/asset-note.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-lua-aseprite-apply-tiger-style/flake.lock"
+    },
+    {
+      "digest": "sha256:f2f763c0895f9990b3e153befcf9771bb40e98d4676c9be92b16b9c5f9ecfa1f",
+      "size": 1025,
+      "uri": "skill://dev-lua-aseprite-apply-tiger-style/flake.nix"
+    },
+    {
+      "digest": "sha256:0a9958f4867c0d5b123d8bc1d2d1f9a74fbb93eac80504da12c5f3f82a9f5361",
+      "size": 38093,
+      "uri": "skill://dev-lua-aseprite-apply-tiger-style/references/TIGER_STYLE_ASEPRITE.md"
+    },
+    {
+      "digest": "sha256:a49529797969daee2c192dca2f73d631663347351df50ffc0706f66e3072bfd5",
+      "size": 14239,
+      "uri": "skill://dev-lua-aseprite-apply-tiger-style/references/aseprite-cli.md"
+    },
+    {
+      "digest": "sha256:336141e627ddff02354625492473fe21938d9b55c4a44779d27487cf71beebae",
+      "size": 24575,
+      "uri": "skill://dev-lua-aseprite-apply-tiger-style/references/aseprite-scripting-api.md"
+    },
+    {
+      "digest": "sha256:edfc7942158d19f104f76d931b988aeb287793df13bba84cfb5726e040085c01",
+      "size": 2274,
+      "uri": "skill://dev-lua-aseprite-apply-tiger-style/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:a81e811e88bb0e5133183cb0d33ad0706918824b92cb73afc1bbbd6158ce52af",
+      "size": 826,
+      "uri": "skill://dev-lua-aseprite-apply-tiger-style/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive Aseprite from the CLI and Lua in the Owner's Tiger Style: headless batch exports, sprite-sheet pipelines, and scripted pixel work with explicit contracts, isolated runs, named deterministic converters, version guards, static-only RE rules, and a documented LibreSprite divergence table. Use when working with .aseprite files, sprite sheets, frame exports, palettes, studied-game sprite assets, or the diver games/aseprite module. See references/TIGER_STYLE_ASEPRITE.md for the full guide and references/aseprite-cli.md and references/aseprite-scripting-api.md for the flag and API tables.",
+    "license": "Apache-2.0",
+    "name": "dev-lua-aseprite-apply-tiger-style"
+  },
+  "uri": "skill://dev-lua-aseprite-apply-tiger-style/SKILL.md"
+}

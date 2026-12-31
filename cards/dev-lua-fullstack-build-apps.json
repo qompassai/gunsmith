@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "cb2dd8a2862520ef8769b7931d2c0844847676135d89e6d788b9d66e50e1c7b0"
+  },
+  "files": [
+    {
+      "digest": "sha256:cb2dd8a2862520ef8769b7931d2c0844847676135d89e6d788b9d66e50e1c7b0",
+      "size": 9940,
+      "uri": "skill://dev-lua-fullstack-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:ed5cd38f4284445491835754e062a44ad4652c64fbf3caf8c0d5c2cb44c2225d",
+      "size": 9266,
+      "uri": "skill://dev-lua-fullstack-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:28330394191721a4bfd04d626335ac4ab3fefd7238008480ca79b6d8ff2dc0cc",
+      "size": 708,
+      "uri": "skill://dev-lua-fullstack-build-apps/evals/files/boundary-and-gate-audit/brief.md"
+    },
+    {
+      "digest": "sha256:2f6f20404c34509e36c4b172299d11d7d9eb5830e01ba5b27406d0cc11191e64",
+      "size": 306,
+      "uri": "skill://dev-lua-fullstack-build-apps/evals/files/build-host-app/brief.md"
+    },
+    {
+      "digest": "sha256:2d31172a45bb3e29201568b7d4636aed18ef0032edaaa527693003d0a6f5dae1",
+      "size": 374,
+      "uri": "skill://dev-lua-fullstack-build-apps/evals/files/neovim-plugin-architecture/spec.md"
+    },
+    {
+      "digest": "sha256:4b07a80c319b02565734259064e48cbf46cccffa59f27d76e58b2a856fa5abdc",
+      "size": 1689,
+      "uri": "skill://dev-lua-fullstack-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:48e65a963f5704b66bede8380f708015cb33336cd38b1faf5d6ddf9a806e3e81",
+      "size": 1162,
+      "uri": "skill://dev-lua-fullstack-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build full-stack Lua applications beyond games: host applications with an embedded or standalone Lua layer, Neovim plugin and config architecture, CLI and service programs, and the scripting layer inside a larger system. Covers project shape (entry point, domain modules, data and IO boundaries, tests wired from day one), the runtime decision (Lua 5.1/LuaJIT, 5.4, or Neovim's runtime), and the LuaRocks lifecycle that ships the result. Use when starting, structuring, or extending a non-game Lua application. Trigger keywords: Lua application, host app, embedded Lua, scripting layer, Neovim plugin architecture, Lua project layout, luarocks app.",
+    "name": "dev-lua-fullstack-build-apps"
+  },
+  "uri": "skill://dev-lua-fullstack-build-apps/SKILL.md"
+}

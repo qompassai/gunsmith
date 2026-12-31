@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b593cf3a7efc3171dfa0ad25e3b8972175bb7cc316d38e4d90c83e85c3516471"
+  },
+  "files": [
+    {
+      "digest": "sha256:b593cf3a7efc3171dfa0ad25e3b8972175bb7cc316d38e4d90c83e85c3516471",
+      "size": 7576,
+      "uri": "skill://dev-lua-ai-agent-assess-threats/SKILL.md"
+    },
+    {
+      "digest": "sha256:d88c55a4f651ee30fb39eff9a216cc35baa0eb52a3a841b5ef02598879ae2a83",
+      "size": 14998,
+      "uri": "skill://dev-lua-ai-agent-assess-threats/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0e6da77efb0ab868330821a192e972b6962b14fcc06a12c6392856e411333f10",
+      "size": 451,
+      "uri": "skill://dev-lua-ai-agent-assess-threats/evals/files/weigh-detection-claim/claim-excerpt.md"
+    },
+    {
+      "digest": "sha256:6ef50d68fdb4cd26dc9b8b705c1b8389d4f953e4fb2345639adcd5b3c0545d35",
+      "size": 1096,
+      "uri": "skill://dev-lua-ai-agent-assess-threats/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:6dce281d26b7adc84f5b0ec725dbd1dfab1a1eec829f8fe8ea39e097dbd4c559",
+      "size": 456,
+      "uri": "skill://dev-lua-ai-agent-assess-threats/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Understand the Lua-based AI malware-agent pattern (the Luai proof of concept) at architecture level: clean embedded-interpreter host, remote tasking, just-in-time LLM-generated Lua executed in memory, and why it shifts detection to egress and runtime telemetry. Study subject for authorized testing and defence \u2014 never a construction recipe. Trigger keywords: Luai, AI malware agent, LLM-generated code, mlua, embedded LuaJIT, codegen implant.",
+    "name": "dev-lua-ai-agent-assess-threats"
+  },
+  "uri": "skill://dev-lua-ai-agent-assess-threats/SKILL.md"
+}

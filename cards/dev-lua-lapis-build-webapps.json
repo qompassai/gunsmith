@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "1df84f1834675cf1634f8492a3a2d015a4df817e42e4f4ee739992e50b0280db"
+  },
+  "files": [
+    {
+      "digest": "sha256:1df84f1834675cf1634f8492a3a2d015a4df817e42e4f4ee739992e50b0280db",
+      "size": 9631,
+      "uri": "skill://dev-lua-lapis-build-webapps/SKILL.md"
+    },
+    {
+      "digest": "sha256:a753d7346738e9e8d58d85024feda55a81034ffbd9900e6a5c66a79bb64a3bee",
+      "size": 7471,
+      "uri": "skill://dev-lua-lapis-build-webapps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:1ecd172943bdd09470e33d825fd2c0cc2331160e6ff68f9e30bb44a9fa645f28",
+      "size": 92,
+      "uri": "skill://dev-lua-lapis-build-webapps/evals/files/android-app-claim/note.md"
+    },
+    {
+      "digest": "sha256:fc74db61fa77737c4b686ab5082c9b5c51b9012521b56d5a57f1ae7d18ff7bde",
+      "size": 149,
+      "uri": "skill://dev-lua-lapis-build-webapps/evals/files/deploy-aarch64-host/spec.md"
+    },
+    {
+      "digest": "sha256:55e4d0c9fe30d5bb31dcefcd6532b8c69a561d2fc40bf06b24b0d57dea1eecba",
+      "size": 632,
+      "uri": "skill://dev-lua-lapis-build-webapps/evals/files/gate-and-secret-audit/brief.md"
+    },
+    {
+      "digest": "sha256:e3493eb462f1c4d5025512ae36a3fef3e3ba8a1c93735e86321cfbd83f33a7d0",
+      "size": 129,
+      "uri": "skill://dev-lua-lapis-build-webapps/evals/files/scaffold-lapis-webapp/brief.md"
+    },
+    {
+      "digest": "sha256:8b26d4994838f8946d72c5e8d34cc3ed32454f72280f4bd11e456e650d68b585",
+      "size": 2728,
+      "uri": "skill://dev-lua-lapis-build-webapps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:ee2ec93cf0eae370ca3fc4e6e5447aa711a4d867374f08c301e329e8088b556d",
+      "size": 1393,
+      "uri": "skill://dev-lua-lapis-build-webapps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:1425cd71f1fb6d2eeaae13b4d97ec806e6c63988153cc6675be09c643b249c0f",
+      "size": 1101,
+      "uri": "skill://dev-lua-lapis-build-webapps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a Lapis Lua web application on OpenResty: lapis new scaffold, LuaRocks install for Lua 5.1 and LuaJIT, routing, etlua templates, sessions and CSRF, database models and migrations, busted specs, and deployment bundles for Windows and Linux x86_64 and aarch64 OpenResty hosts. States plainly that Android is not a Lapis target and names the alternative. Use when scaffolding, extending or deploying a Lapis webapp. Trigger keywords: Lapis, OpenResty, Lua web framework, lapis new, lapis server, LuaJIT, luarocks lapis.",
+    "license": "MIT",
+    "name": "dev-lua-lapis-build-webapps"
+  },
+  "uri": "skill://dev-lua-lapis-build-webapps/SKILL.md"
+}

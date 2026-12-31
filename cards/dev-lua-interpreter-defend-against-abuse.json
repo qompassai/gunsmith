@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4176c8554b2b36e97cc127b34d17fdfa51e48fe0fd7deebc0501e6e010ca2298"
+  },
+  "files": [
+    {
+      "digest": "sha256:4176c8554b2b36e97cc127b34d17fdfa51e48fe0fd7deebc0501e6e010ca2298",
+      "size": 7614,
+      "uri": "skill://dev-lua-interpreter-defend-against-abuse/SKILL.md"
+    },
+    {
+      "digest": "sha256:78a9fa44819cab363199546f4e47d7cfc1b8db557812ece15857398bf3b32536",
+      "size": 14530,
+      "uri": "skill://dev-lua-interpreter-defend-against-abuse/evals/evals.json"
+    },
+    {
+      "digest": "sha256:300a7d861e998487358047e208612798748bc463a27f613983fbbe2929953151",
+      "size": 206,
+      "uri": "skill://dev-lua-interpreter-defend-against-abuse/evals/files/baseline-lua-inventory/inventory-draft.md"
+    },
+    {
+      "digest": "sha256:f7a1b1eadd4d99c748a8452a08f981cb2871ba1afd6a6670ab9309d3666ec763",
+      "size": 380,
+      "uri": "skill://dev-lua-interpreter-defend-against-abuse/evals/files/behavioural-detection-rules/host-observations.md"
+    },
+    {
+      "digest": "sha256:4c768d0c3a983259621cd39153aa2d0c8f41af45c3fd0796de911badb1cf9311",
+      "size": 194,
+      "uri": "skill://dev-lua-interpreter-defend-against-abuse/evals/files/block-all-lua-proposal/proposal.md"
+    },
+    {
+      "digest": "sha256:39d16720dbef29664e72d927a21029bd0a9e3305cf98cc3b1149f0a63b82e736",
+      "size": 255,
+      "uri": "skill://dev-lua-interpreter-defend-against-abuse/evals/files/harden-embedded-lua-surface/embedded-config.md"
+    },
+    {
+      "digest": "sha256:15655784b9ace7bf9f303c3eaadd58e8710e3ed3ebdc9f3624a42f8b0d51033b",
+      "size": 1277,
+      "uri": "skill://dev-lua-interpreter-defend-against-abuse/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:b3f027dc3f8de831b944694c028a205e27bc8f2173f00c3271b9b17448b93ad9",
+      "size": 449,
+      "uri": "skill://dev-lua-interpreter-defend-against-abuse/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Defend against Lua/LuaJIT interpreter abuse: treat unexpected script hosts as a LOLBin-class risk, detect behaviour instead of signatures (credential-store access, memory reads, capture APIs, listeners, registry tampering), and harden with allow-listing, credential protections, and egress control. Use when hardening systems you oversee or writing detections. Trigger keywords: LuaJIT detection, LOLBin, interpreter abuse, EDR telemetry, FFI.",
+    "name": "dev-lua-interpreter-defend-against-abuse"
+  },
+  "uri": "skill://dev-lua-interpreter-defend-against-abuse/SKILL.md"
+}

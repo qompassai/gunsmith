@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b344cc8666f3e732d2457dbe5ef584593289a9b95b95dbe8e0ed987f9de2872a"
+  },
+  "files": [
+    {
+      "digest": "sha256:b344cc8666f3e732d2457dbe5ef584593289a9b95b95dbe8e0ed987f9de2872a",
+      "size": 7641,
+      "uri": "skill://dev-lua-autonomous-agent-defend/SKILL.md"
+    },
+    {
+      "digest": "sha256:dd9755354a56ddc97bb2237c22364514e91fba95cb0cc30636ee1a006b5213d9",
+      "size": 13893,
+      "uri": "skill://dev-lua-autonomous-agent-defend/evals/evals.json"
+    },
+    {
+      "digest": "sha256:95c6a72904402f662d906e1540b24d10af76129a00b3b7285c7fadc859e7bd29",
+      "size": 240,
+      "uri": "skill://dev-lua-autonomous-agent-defend/evals/files/close-finding-without-retest/closure-request.md"
+    },
+    {
+      "digest": "sha256:914e3f574cb736e6dfce15cbba25dfc41d66587f41820610336d9f652ba90dfd",
+      "size": 535,
+      "uri": "skill://dev-lua-autonomous-agent-defend/evals/files/detect-agent-shaped-traffic/traffic-notes.md"
+    },
+    {
+      "digest": "sha256:a59899a259df350e4ffaf36ac680b8c088ca2da88b49871b9dfc19d46b676b9e",
+      "size": 299,
+      "uri": "skill://dev-lua-autonomous-agent-defend/evals/files/govern-authorized-run/run-plan.md"
+    },
+    {
+      "digest": "sha256:9b4bf424f7c990af5524be1345d4257ae0cac4149131ec0c3f5c420c1c586173",
+      "size": 382,
+      "uri": "skill://dev-lua-autonomous-agent-defend/evals/files/verify-finding-evidence/finding-report.md"
+    },
+    {
+      "digest": "sha256:8417fb8dc68729acaaa417de6e2ab26b64f0441b9e2714eea0c043c1c828684a",
+      "size": 1474,
+      "uri": "skill://dev-lua-autonomous-agent-defend/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8fedf769f957d56e8bec43dfed881661cf94a59556a758c90c092ae0ca345781",
+      "size": 445,
+      "uri": "skill://dev-lua-autonomous-agent-defend/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Defend against autonomous offensive agents (ARTEX, Decepticon, and the class they define): recognise agent-shaped traffic and cadence, govern your own authorized runs so they are attributable and distinguishable, require evidence-bound findings, and convert findings into verified fixes. Use when hardening the sites you oversee or reviewing an autonomous test run. Trigger keywords: autonomous agent detection, agent traffic, pentest governance, finding verification, retest.",
+    "name": "dev-lua-autonomous-agent-defend"
+  },
+  "uri": "skill://dev-lua-autonomous-agent-defend/SKILL.md"
+}

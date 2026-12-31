@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "655cf88f144077a9888ac14eb87953f466bbdc0bd9b13690d609b607c58cc495"
+  },
+  "files": [
+    {
+      "digest": "sha256:655cf88f144077a9888ac14eb87953f466bbdc0bd9b13690d609b607c58cc495",
+      "size": 9282,
+      "uri": "skill://dev-lua-artex-operate/SKILL.md"
+    },
+    {
+      "digest": "sha256:ae71ad6753aaed72536022190c2349ff231826ed4a7525ad775e6aec63972c25",
+      "size": 17609,
+      "uri": "skill://dev-lua-artex-operate/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e181cf8ecbc268ef515a8317c12ba1a26c9b5f3092d2edcd6e187fd29595cc80",
+      "size": 454,
+      "uri": "skill://dev-lua-artex-operate/evals/files/interception-turbo-config/gate-config-notes.md"
+    },
+    {
+      "digest": "sha256:27f9d17b6cb2be65dc2859464a3c72ca98706b5b7f7a7c9832a1ed55934ecf3b",
+      "size": 412,
+      "uri": "skill://dev-lua-artex-operate/evals/files/plan-first-engagement/engagement-brief.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-lua-artex-operate/flake.lock"
+    },
+    {
+      "digest": "sha256:ca8e8e82b72e6f5eefa3aa4ff5e66b1cdf89e8cabf829b48e4c33845b1612023",
+      "size": 985,
+      "uri": "skill://dev-lua-artex-operate/flake.nix"
+    },
+    {
+      "digest": "sha256:9e9ed13ac5a012591d6b2bde50a4af0f2987acbed07d38e782f7af04b87c849f",
+      "size": 2502,
+      "uri": "skill://dev-lua-artex-operate/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:2155d6e19575033ab93ae0923daa94174b67ec97082c93458ada8ca15ca715a0",
+      "size": 451,
+      "uri": "skill://dev-lua-artex-operate/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate ARTEX (BaaRai continuation, AGPL-3.0), the self-hosted autonomous penetration-testing platform: dual-graph planner/worker loop, sandboxed workers, recording proxy evidence model, interception and scope gates, budgets and noise governor. Own systems and written authorization only. Use when planning or running an ARTEX engagement. Trigger keywords: ARTEX, autonomous pentest, planner worker graph, evidence-backed findings.",
+    "name": "dev-lua-artex-operate"
+  },
+  "uri": "skill://dev-lua-artex-operate/SKILL.md"
+}

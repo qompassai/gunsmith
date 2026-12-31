@@ -1,0 +1,111 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "560359c164e54ebc5a4b4459a0e4d8860beafeb639e41af584f93b82d9cf920a"
+  },
+  "files": [
+    {
+      "digest": "sha256:560359c164e54ebc5a4b4459a0e4d8860beafeb639e41af584f93b82d9cf920a",
+      "size": 6558,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/SKILL.md"
+    },
+    {
+      "digest": "sha256:b4150c51398598667c9704b3bd5085fbb818807263811e778d50e9bc5b55bb0a",
+      "size": 15108,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/evals/evals.json"
+    },
+    {
+      "digest": "sha256:495b396e33fc42b71933bb948647a167a4dac5c80ab940e13c7abd3bf22215e1",
+      "size": 209,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/evals/files/android-lifecycle-leak/ProfileScreen.kt"
+    },
+    {
+      "digest": "sha256:6d69a6911fa1cf6d8f775e10a5a1a3843c0c349625abfe76e8f991776fa1b3ed",
+      "size": 133,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/evals/files/bounded-upload-queue/UploadNote.md"
+    },
+    {
+      "digest": "sha256:6fd3073bd3a2dc4aef840f39bffb9925a8acd6ea71ea7e2a983fe30215b84bba",
+      "size": 213,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/evals/files/multiplatform-claim/Shared.kt"
+    },
+    {
+      "digest": "sha256:34e9aff29ee34f6eef5d78b4f2159aa9bf0315f4f25b55160550ca61a45d77fc",
+      "size": 240,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/evals/files/sealed-result-service/OrderService.kt"
+    },
+    {
+      "digest": "sha256:bf9e15738853a3ca1a2468fe32e75975ce922f6d2503896a2979df84696c3f5c",
+      "size": 118,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/evals/files/secret-in-config/AppConfig.kt"
+    },
+    {
+      "digest": "sha256:c5ac9bd101a291f234be80df92a0d8f00ecc2a9cb2e77fe9d51e90b441216d66",
+      "size": 232,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/evals/files/structured-coroutines/Sync.kt"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/flake.lock"
+    },
+    {
+      "digest": "sha256:c126ffc86647736f9f09450ce2de3b5138d3a79649f3ec5e0ead05d951f92c72",
+      "size": 1061,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/flake.nix"
+    },
+    {
+      "digest": "sha256:489141c4f6e1e1ca59a77e595f733ab77b7fb48d3557d25fadcb11c07c7d2260",
+      "size": 20016,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/references/TIGER_STYLE_KOTLIN.md"
+    },
+    {
+      "digest": "sha256:cf05974928b49e07c2c753f0cbcda7046e946242c8e68a51a95ee5a068603108",
+      "size": 7800,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/references/platforms-architecture-and-deployment.md"
+    },
+    {
+      "digest": "sha256:e09c150acb092405b3c0e6ad7d62214915e2e5500fdbf3d6758e565474566d68",
+      "size": 5298,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/references/reference-module.md"
+    },
+    {
+      "digest": "sha256:5d51759a28d714deea745e42e02710cb4cd6cc9e24f5e41bf858b56aff85bff8",
+      "size": 5465,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/references/toolchain-evidence-and-review.md"
+    },
+    {
+      "digest": "sha256:8b7bc2d658c27ee6c363c9e9736e95f5a9785f2806367243e96dac2d57103d63",
+      "size": 1574,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:a927a4c1cedb3da7fe70647ff1ed54b2721bb89d88822aab25764c5f52736c0d",
+      "size": 611,
+      "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write or review Kotlin code in the Owner's Tiger Style: safety-first Kotlin standard with explicit contracts, assertions, bounded work, and disciplined resource ownership. Use when writing, regenerating, refactoring, or reviewing Kotlin \u2014 especially Android apps, Kotlin Multiplatform shared logic, and JVM services. Toolchain pairing: Kotlin LSP (kotlin-lsp, JetBrains \u2014 currently Alpha; pin v263.6379.0) for LSP (diagnostics, completions, code actions), ktlint (pin 2.0.0) for formatting, detekt (pin 1.23.8) for static analysis, with the Kotlin compiler's warnings-as-errors as the load-bearing gate. See references/TIGER_STYLE_KOTLIN.md for the full guide.",
+    "name": "dev-kotlin-tiger-style-apply-tiger-style"
+  },
+  "uri": "skill://dev-kotlin-tiger-style-apply-tiger-style/SKILL.md"
+}

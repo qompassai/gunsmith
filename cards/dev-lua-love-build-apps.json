@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "776235fa2824fdc37c1e4b01099a9258067bb930d46d9a3e2c3dd0a04d36a48c"
+  },
+  "files": [
+    {
+      "digest": "sha256:776235fa2824fdc37c1e4b01099a9258067bb930d46d9a3e2c3dd0a04d36a48c",
+      "size": 10472,
+      "uri": "skill://dev-lua-love-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:bc8b72c6460610fb80641346d62c9cc48b76849a29945304e1c128f69d63327f",
+      "size": 7637,
+      "uri": "skill://dev-lua-love-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:5eb276d44ac902852ff58515dce8c6a110eb74a1fe64693c605809cb47a76e52",
+      "size": 162,
+      "uri": "skill://dev-lua-love-build-apps/evals/files/android-embed-release/spec.md"
+    },
+    {
+      "digest": "sha256:3d32c072669f86821a4f188771af81ea390dd2c6d4947b29779faf62baf57359",
+      "size": 562,
+      "uri": "skill://dev-lua-love-build-apps/evals/files/packaging-and-signing-audit/brief.md"
+    },
+    {
+      "digest": "sha256:71ed5b60c515059e1c5bd77b7caf1fdc070a181cae85b98c0d7a3c25321b57fe",
+      "size": 145,
+      "uri": "skill://dev-lua-love-build-apps/evals/files/scaffold-love-app/brief.md"
+    },
+    {
+      "digest": "sha256:1ecd172943bdd09470e33d825fd2c0cc2331160e6ff68f9e30bb44a9fa645f28",
+      "size": 92,
+      "uri": "skill://dev-lua-love-build-apps/evals/files/ship-unsigned-android/note.md"
+    },
+    {
+      "digest": "sha256:2904093afe1ceaa33de64c5f11eed007875011c9452496b2169ee0caf0981494",
+      "size": 2560,
+      "uri": "skill://dev-lua-love-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:a3f150848ae59dd8c7d8eaee4d134692782777eb9d7bd78de8a46c8d2aa13c26",
+      "size": 1643,
+      "uri": "skill://dev-lua-love-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:db519aecfe5c30f4252741cc00b28cd75aeda9048c1fe42952bb33b8822f0e56",
+      "size": 1097,
+      "uri": "skill://dev-lua-love-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a L\u00d6VE (love2d) Lua application: main.lua and conf.lua project, .love packaging, fused Windows executable, Linux bundles for x86_64 and aarch64, and a real native Android app through love-android Gradle embed builds producing signed APK and AAB artefacts. Covers the dev loop, headless busted tests for love-free modules, per-platform packaging commands, version pinning and signing traps. Use when scaffolding, packaging or cross-building a L\u00d6VE app or game. Trigger keywords: L\u00d6VE, love2d, .love file, love-android, fused exe, Lua game app.",
+    "license": "MIT",
+    "name": "dev-lua-love-build-apps"
+  },
+  "uri": "skill://dev-lua-love-build-apps/SKILL.md"
+}

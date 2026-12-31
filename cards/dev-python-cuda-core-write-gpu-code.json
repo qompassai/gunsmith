@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b6eafb681d81393d56d0fccc12cad4623288d31d37bd940a17d2f6f6bea9bd71"
+  },
+  "files": [
+    {
+      "digest": "sha256:5f2d2b201e63ad175c8b3135140f4939404f58e2626e78775ab2b868b1b23568",
+      "size": 3623,
+      "uri": "skill://dev-python-cuda-core-write-gpu-code/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:b6eafb681d81393d56d0fccc12cad4623288d31d37bd940a17d2f6f6bea9bd71",
+      "size": 3565,
+      "uri": "skill://dev-python-cuda-core-write-gpu-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:83d4d5d313d4facc38a70e3f7288cd6744ca7e793992e0111e6d746140061bea",
+      "size": 13986,
+      "uri": "skill://dev-python-cuda-core-write-gpu-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:76f8b3bfd9dde8dd233fe50a6471822fb85c26521db0784557482e7040d6d073",
+      "size": 541,
+      "uri": "skill://dev-python-cuda-core-write-gpu-code/evals/files/bindings-gap-wrapper/code/context_info.py"
+    },
+    {
+      "digest": "sha256:375179dfd448252515330d88fab0645d8a645374bc135111e4a6f8843f4efb47",
+      "size": 846,
+      "uri": "skill://dev-python-cuda-core-write-gpu-code/evals/files/port-pycuda-saxpy/code/saxpy_pycuda.py"
+    },
+    {
+      "digest": "sha256:53f81c5581b85d9fe871fb96924ef9bc460315c433231b00d49a635cf19bc7a7",
+      "size": 316,
+      "uri": "skill://dev-python-cuda-core-write-gpu-code/evals/files/select-a6000-on-primo/code/device_probe.py"
+    },
+    {
+      "digest": "sha256:8203cd444f62b70602f7090d31f9d87b628f001ebe28b3b1f12059fb020db2ef",
+      "size": 377,
+      "uri": "skill://dev-python-cuda-core-write-gpu-code/evals/files/torch-interop-kernel/code/interop_apply.py"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-python-cuda-core-write-gpu-code/flake.lock"
+    },
+    {
+      "digest": "sha256:5ea1e5b002a696b5fd3b7141daaf5e09710a79e47c6d782f00804b8f2f5eda70",
+      "size": 1016,
+      "uri": "skill://dev-python-cuda-core-write-gpu-code/flake.nix"
+    },
+    {
+      "digest": "sha256:ab7dee92e2a3cf90c950a748bba0919b3f310c0992ab3cf7444badcad6a98292",
+      "size": 1419,
+      "uri": "skill://dev-python-cuda-core-write-gpu-code/references/REFERENCES.md"
+    },
+    {
+      "digest": "sha256:6738e9aac58b905387e684fa82bff7cb340dd70d96d7d8782c4f9891b65fc78d",
+      "size": 1959,
+      "uri": "skill://dev-python-cuda-core-write-gpu-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:215910c007c3f2a45a70c535be818ed50dbc11f9db0d5237439ace9e2eaa7c75",
+      "size": 5142,
+      "uri": "skill://dev-python-cuda-core-write-gpu-code/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write Python GPU code the cuda.core way (Program, launch, Device, Stream) with cuda-pathfinder for headers/libraries \u2014 for estate Python-side CUDA work around PyTorch inference, whisper, and Clef. Use instead of PyCUDA idioms or hard-coded CUDA paths.",
+    "name": "dev-python-cuda-core-write-gpu-code"
+  },
+  "uri": "skill://dev-python-cuda-core-write-gpu-code/SKILL.md"
+}

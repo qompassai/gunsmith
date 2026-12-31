@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d3e12e3d97d8897e74998c2f0b8f8c2a8301e41a0f6d199aeae14e6508d9eb2c"
+  },
+  "files": [
+    {
+      "digest": "sha256:d3e12e3d97d8897e74998c2f0b8f8c2a8301e41a0f6d199aeae14e6508d9eb2c",
+      "size": 14553,
+      "uri": "skill://dev-python-pyside-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:d285b7f3f8c9fff272f9574433a2f9419e0a0a204ee757aa14c9a8cea86e23d5",
+      "size": 8809,
+      "uri": "skill://dev-python-pyside-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a2965a140d5a3825ebc11e520a03ff81ad066edb50908f38eccf4c0ce8a1275d",
+      "size": 178,
+      "uri": "skill://dev-python-pyside-build-apps/evals/files/android-deploy-expert/spec.md"
+    },
+    {
+      "digest": "sha256:6c6d51068667b65ffbeb5706f59f62ba4961ab0a3b57701f2fe75672b06a2434",
+      "size": 129,
+      "uri": "skill://dev-python-pyside-build-apps/evals/files/claim-android-from-windows/note.md"
+    },
+    {
+      "digest": "sha256:969dc901b1bc9ec391928bb7c18bd813caf8523b548170c9a960a60cbdfcb9f0",
+      "size": 360,
+      "uri": "skill://dev-python-pyside-build-apps/evals/files/offscreen-tests-before-packaging/brief.md"
+    },
+    {
+      "digest": "sha256:a14b034044a36caa85048c1040d6eb3d33230fbc9d177019212f0d8178e688c5",
+      "size": 182,
+      "uri": "skill://dev-python-pyside-build-apps/evals/files/scaffold-first-window/brief.md"
+    },
+    {
+      "digest": "sha256:32f29569f03a93f4b520dd5ff651fdbe638cb07d040dacfe7ffc322b773535c6",
+      "size": 3810,
+      "uri": "skill://dev-python-pyside-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:bf96a1addbd5721e6953d2da365fade06cb22dfefc55051d8fb8ab87c0afa832",
+      "size": 1907,
+      "uri": "skill://dev-python-pyside-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:6d20d73aa38240f5e89bd6f548c0a9c2258be78f13b462840f94ddfb4e419a92",
+      "size": 1173,
+      "uri": "skill://dev-python-pyside-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a PySide6 Qt application in the estate shape: uv-managed project, main.py entry, Widgets or Qt Quick interface over Qt-free logic modules, pytest-qt tests running headless from day one, and pyside6-deploy standalone packaging for Windows and Linux. Covers the pyside6-android-deploy route with its maturity stated: Unix host only, pinned NDK, subset of Qt modules, signed APK/AAB output. Use when scaffolding, extending, or packaging a PySide6 desktop app, or evaluating its Android route. Trigger keywords: PySide6, Qt for Python, pyside6-deploy, pyside6-android-deploy, Qt Widgets, QML, desktop GUI.",
+    "license": "MIT",
+    "name": "dev-python-pyside-build-apps"
+  },
+  "uri": "skill://dev-python-pyside-build-apps/SKILL.md"
+}

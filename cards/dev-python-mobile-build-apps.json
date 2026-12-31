@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6ff115793898fc82f1fcf884766f020715d4b85a8fc1fed8003d218798574a07"
+  },
+  "files": [
+    {
+      "digest": "sha256:6ff115793898fc82f1fcf884766f020715d4b85a8fc1fed8003d218798574a07",
+      "size": 13379,
+      "uri": "skill://dev-python-mobile-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:5f2bb3348ff143b52ded759d88867f876554054d78cc2e0a8c1aea2f7955c367",
+      "size": 8479,
+      "uri": "skill://dev-python-mobile-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f98ccf493d9c959abb798cf4a1748adf2dc9cfa0c2c8d769abab606da573b76d",
+      "size": 213,
+      "uri": "skill://dev-python-mobile-build-apps/evals/files/choose-route-and-scaffold/brief.md"
+    },
+    {
+      "digest": "sha256:9f7140b984ec49a089871c46b2c60241a83c04831e2d911bd7740937dc33ee4e",
+      "size": 379,
+      "uri": "skill://dev-python-mobile-build-apps/evals/files/desktop-loop-before-phone-build/brief.md"
+    },
+    {
+      "digest": "sha256:963d861a1203514ba27f51cb8c6d3cac27404be807b80dd25afdbb5a39f220df",
+      "size": 189,
+      "uri": "skill://dev-python-mobile-build-apps/evals/files/kivy-android-release-expert/spec.md"
+    },
+    {
+      "digest": "sha256:096d7e9e745cb3a0274e1c320cf494f65828da3db572cb4612cb35c204fccf06",
+      "size": 150,
+      "uri": "skill://dev-python-mobile-build-apps/evals/files/pass-kivy-off-as-native/note.md"
+    },
+    {
+      "digest": "sha256:321673bc71494d0d052ebd2e46719a10b1d30953a6524ce52cfcb870f62166c2",
+      "size": 3519,
+      "uri": "skill://dev-python-mobile-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:fe8a26603b18f4b0b4d8d4bd741589813ad921f2003c9f8a9afebe2b39caef50",
+      "size": 1916,
+      "uri": "skill://dev-python-mobile-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:9147edabffac10af7d871e492307ccecb8fcbca33484fdb2346d32793f66dae7",
+      "size": 1235,
+      "uri": "skill://dev-python-mobile-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a real Android phone app in Python, choosing between the estate's two routes: Kivy with buildozer (self-drawn OpenGL ES UI, python-for-android packaging) and BeeWare Briefcase with Toga (native platform widgets, Gradle/Chaquopy Android packaging, native desktop installers). Covers what the artefact on each platform really is, scaffolding both routes, the desktop-first test loop, Android signing with the project keystore, and Linux aarch64 host-bound packaging. Use when scaffolding or packaging a Python mobile app, or choosing between Kivy and BeeWare. Trigger keywords: Kivy, buildozer, BeeWare, Briefcase, Toga, Android APK, AAB, python-for-android, mobile app.",
+    "license": "MIT",
+    "name": "dev-python-mobile-build-apps"
+  },
+  "uri": "skill://dev-python-mobile-build-apps/SKILL.md"
+}

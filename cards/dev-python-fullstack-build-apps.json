@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "cecd7adf6a9edde927a1c423731a2583afc205486ad9efe2a21e35e264bda5d7"
+  },
+  "files": [
+    {
+      "digest": "sha256:cecd7adf6a9edde927a1c423731a2583afc205486ad9efe2a21e35e264bda5d7",
+      "size": 8760,
+      "uri": "skill://dev-python-fullstack-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:25ad4f4bd9704b650dabb608abdb54091ac768012667834475ff2f0309bf023a",
+      "size": 8768,
+      "uri": "skill://dev-python-fullstack-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a933d125895329f0cdd916839345ccc552239ead35e8e81fabecd2825eb6858f",
+      "size": 401,
+      "uri": "skill://dev-python-fullstack-build-apps/evals/files/extend-existing-app/spec.md"
+    },
+    {
+      "digest": "sha256:6c4866d10cacdd4165a78927d24a417dc167070cc26e814a3a12f157048419d9",
+      "size": 360,
+      "uri": "skill://dev-python-fullstack-build-apps/evals/files/layer-scoped-change-with-scoped-gate/brief.md"
+    },
+    {
+      "digest": "sha256:948e800c8a4447d4e397ee31ca53384760413fdfc3a626f4c6a1cbb6678f1e3e",
+      "size": 316,
+      "uri": "skill://dev-python-fullstack-build-apps/evals/files/new-service-scaffold/brief.md"
+    },
+    {
+      "digest": "sha256:2f7781e8fea8633e1b7ef3d7716f4f1f6ebc0ecc871e2e80d2ef6ac80a251818",
+      "size": 1688,
+      "uri": "skill://dev-python-fullstack-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:f0782118b3db9c6beded8f3a5106a7386c5c1efab3a36d68c046309091704655",
+      "size": 1323,
+      "uri": "skill://dev-python-fullstack-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a full-stack application in Python: a uv-managed project with a service/API layer, a frontend-serving layer, a data layer, and pytest tests wired from day one. Covers project shape (src layout, pyproject.toml, uv lock), framework choice in Python idiom (FastAPI or Django for the API, templates or a served frontend bundle), settings and secrets discipline, migrations, and the bounded gate commands that prove the app builds and its tests pass. Use when starting, extending, or restructuring a Python web service, API, or full-stack app. Trigger keywords: FastAPI, Django, Flask, uv, pyproject, full-stack Python, Python API, migrations, uvicorn.",
+    "license": "MIT",
+    "name": "dev-python-fullstack-build-apps"
+  },
+  "uri": "skill://dev-python-fullstack-build-apps/SKILL.md"
+}

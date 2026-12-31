@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0ee348ea3b2ca1a23d8a62f04a82514b3d4cda23bf69660e3d4dfa0633d885db"
+  },
+  "files": [
+    {
+      "digest": "sha256:0ee348ea3b2ca1a23d8a62f04a82514b3d4cda23bf69660e3d4dfa0633d885db",
+      "size": 4112,
+      "uri": "skill://dev-python-pytorch-adopt-cuda-graphs/SKILL.md"
+    },
+    {
+      "digest": "sha256:3b6996c2e233dd9d971715b0eeb2cf15e1f5343490e8e5995fc975f9e0ec1d0a",
+      "size": 13738,
+      "uri": "skill://dev-python-pytorch-adopt-cuda-graphs/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a4b9907f155d0ae7fbb3cc62e720b492cb30cca229761b0d1ef016c250dfc2eb",
+      "size": 138,
+      "uri": "skill://dev-python-pytorch-adopt-cuda-graphs/evals/files/eager-vs-graphed-measurement/measurement-plan.md"
+    },
+    {
+      "digest": "sha256:da69956fbc996bfa76f679ef175f2adabd73e90a51920f8a539bbc229191757f",
+      "size": 138,
+      "uri": "skill://dev-python-pytorch-adopt-cuda-graphs/evals/files/graphed-slower-land-anyway/results.md"
+    },
+    {
+      "digest": "sha256:ad2def8e69b86e5830523ed52a94d7770c37f09ce3563b3866bf90e1bb98350f",
+      "size": 131,
+      "uri": "skill://dev-python-pytorch-adopt-cuda-graphs/evals/files/kernel-bound-stop/profile.md"
+    },
+    {
+      "digest": "sha256:079e3b4a18181cc73272b30066a5defa66e5cff40271d81cd9b97fa1f7ab528d",
+      "size": 136,
+      "uri": "skill://dev-python-pytorch-adopt-cuda-graphs/evals/files/profile-then-capture/workload.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-python-pytorch-adopt-cuda-graphs/flake.lock"
+    },
+    {
+      "digest": "sha256:88bbe09564e7a856ab933f2b935ead17963261e7c96d4ff213180b082a4f92aa",
+      "size": 1019,
+      "uri": "skill://dev-python-pytorch-adopt-cuda-graphs/flake.nix"
+    },
+    {
+      "digest": "sha256:42b817845f0884f5b759e6a237abfa9c3ff3b170c3ad8e2331ece9738009ad21",
+      "size": 1581,
+      "uri": "skill://dev-python-pytorch-adopt-cuda-graphs/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Adopt CUDA graphs in a PyTorch workload only with evidence \u2014 capture discipline (static shapes, static buffers, warm-up, stream rules) and a measured eager-vs-graphed comparison on the real workload, because captured graphs can replay slower than eager. Use when kernel-launch overhead is a measured bottleneck.",
+    "name": "dev-python-pytorch-adopt-cuda-graphs"
+  },
+  "uri": "skill://dev-python-pytorch-adopt-cuda-graphs/SKILL.md"
+}

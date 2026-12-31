@@ -1,0 +1,101 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "1273d31dd69cf1969475ea181d2465e9f5d8cc47b9c788019ad072fc1210922c"
+  },
+  "files": [
+    {
+      "digest": "sha256:6d5b6bf38fcc00b7788394c43807584ee81c76909a6499fb999d97ed1e7f744f",
+      "size": 3619,
+      "uri": "skill://dev-python-pytorch-pack-sequences/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:1273d31dd69cf1969475ea181d2465e9f5d8cc47b9c788019ad072fc1210922c",
+      "size": 3721,
+      "uri": "skill://dev-python-pytorch-pack-sequences/SKILL.md"
+    },
+    {
+      "digest": "sha256:021deae95c9cb4d4e6bb79b6ac5b77ba9a83cbb3d4a263d6aa1e68d9e64b821f",
+      "size": 12190,
+      "uri": "skill://dev-python-pytorch-pack-sequences/evals/evals.json"
+    },
+    {
+      "digest": "sha256:27fed5e9d77c436e99b7137f289ff10b1384b9aec3e7c1c344d464cd8cca42b7",
+      "size": 62,
+      "uri": "skill://dev-python-pytorch-pack-sequences/evals/files/measure-waste-first/code/lengths.csv"
+    },
+    {
+      "digest": "sha256:403d626d512c44adf1c87c82157b933b606c192da704883c70d82760cb316a0b",
+      "size": 252,
+      "uri": "skill://dev-python-pytorch-pack-sequences/evals/files/measure-waste-first/code/measure.py"
+    },
+    {
+      "digest": "sha256:5c69e6712dc841dcffc6cb4d4b4660bdcc211c279f93cecc45274279c2a8547a",
+      "size": 52,
+      "uri": "skill://dev-python-pytorch-pack-sequences/evals/files/pack-with-boundaries/code/sequences.json"
+    },
+    {
+      "digest": "sha256:b4e7e733c611c81ae8e261a7e4c9cdf4228e0b210979fd0f3ec0f1d8626a93f3",
+      "size": 480,
+      "uri": "skill://dev-python-pytorch-pack-sequences/evals/files/pack-with-boundaries/code/train_step.py"
+    },
+    {
+      "digest": "sha256:c89e44bfa4012250f66f527ba7eaefa5efc5f54c33759f76cad25db1ebce1a5d",
+      "size": 178,
+      "uri": "skill://dev-python-pytorch-pack-sequences/evals/files/throughput-after-correctness/code/bench_notes.md"
+    },
+    {
+      "digest": "sha256:2ea90b96f53f30e8f561162bf756ccd7e76afb50efec0a14c4247bec8efba2a0",
+      "size": 220,
+      "uri": "skill://dev-python-pytorch-pack-sequences/evals/files/throughput-after-correctness/code/train_step.py"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-python-pytorch-pack-sequences/flake.lock"
+    },
+    {
+      "digest": "sha256:4e0884b4a0f6e67a7002dc14c52c735ff7426e84da619ae6e09d0eec2199b819",
+      "size": 1010,
+      "uri": "skill://dev-python-pytorch-pack-sequences/flake.nix"
+    },
+    {
+      "digest": "sha256:245bac88767b2f6c750cc7bc732ff972d41afef31c8864503bbf49f57acbc087",
+      "size": 1370,
+      "uri": "skill://dev-python-pytorch-pack-sequences/references/REFERENCES.md"
+    },
+    {
+      "digest": "sha256:7373b663e80dac0015f017cbac1edbae04d30641ce8d5f285c48ab37d3707ee3",
+      "size": 1558,
+      "uri": "skill://dev-python-pytorch-pack-sequences/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bc1d5b4c32107ead7c718a52e1e112ccc25639fb0832c877c7a9a4b4c9c16901",
+      "size": 5323,
+      "uri": "skill://dev-python-pytorch-pack-sequences/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Pack multiple short sequences into single training examples to remove padding waste \u2014 with correct attention separation (position ids / attention boundaries), a measured padding-waste baseline, and a correctness check that packing did not change the model's answers. Use for LLM/VLM fine-tuning where sequences vary widely in length.",
+    "name": "dev-python-pytorch-pack-sequences"
+  },
+  "uri": "skill://dev-python-pytorch-pack-sequences/SKILL.md"
+}

@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6f3cb4e292d16e1f2bebf4dbfa4754e012078780a2b689c1e6a956f30b0f7c6b"
+  },
+  "files": [
+    {
+      "digest": "sha256:6f3cb4e292d16e1f2bebf4dbfa4754e012078780a2b689c1e6a956f30b0f7c6b",
+      "size": 9198,
+      "uri": "skill://dev-python-fastapi-build-webapps/SKILL.md"
+    },
+    {
+      "digest": "sha256:53c34776079d9050e27ae2d58b35c27de1f607a1a9f8a50ec99c4c73ff545761",
+      "size": 8042,
+      "uri": "skill://dev-python-fastapi-build-webapps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:088c31d03a14bb92da9e7d5802ec14ddede563e5269ac43bc19fb3a280476bec",
+      "size": 392,
+      "uri": "skill://dev-python-fastapi-build-webapps/evals/files/bounded-query-budget-for-list-endpoint/brief.md"
+    },
+    {
+      "digest": "sha256:f235171579470160726e101cdffd83bb0a18785f38a58309c18e4b3c451e5d60",
+      "size": 178,
+      "uri": "skill://dev-python-fastapi-build-webapps/evals/files/deploy-aarch64-expert/spec.md"
+    },
+    {
+      "digest": "sha256:33d19fd219c105f8731a406ce2d5062453bc828e2758af71fc159d633c6fe71d",
+      "size": 173,
+      "uri": "skill://dev-python-fastapi-build-webapps/evals/files/scaffold-first-endpoints/brief.md"
+    },
+    {
+      "digest": "sha256:64f7713a614e49db898ed68149b0f1100b37a68472bad9b5fe458515fffb7b72",
+      "size": 108,
+      "uri": "skill://dev-python-fastapi-build-webapps/evals/files/ship-unsigned-android-api/note.md"
+    },
+    {
+      "digest": "sha256:2f0f485336908a873342562e331c30c2f7125e645faac630e1537089441b1078",
+      "size": 2682,
+      "uri": "skill://dev-python-fastapi-build-webapps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:a3cb8be62410e51dd28c8620ff53d49ae77e7266a6ac7d82228e94083da56bd2",
+      "size": 1715,
+      "uri": "skill://dev-python-fastapi-build-webapps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:0e20008864a31386b9ec53508407deee799c0e0a7528ec6ff94d70a8c3041587",
+      "size": 1154,
+      "uri": "skill://dev-python-fastapi-build-webapps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a FastAPI web application or API in the estate shape: uv-managed project, typed endpoints over a framework-free service layer, Pydantic request and response models at every boundary, generated OpenAPI checked by tests, and pytest with TestClient wired from day one. Covers the fastapi dev and uvicorn serving loop, dependency injection discipline, Linux aarch64 wheel auditing for the compiled pydantic-core dependency, and why Android is not a FastAPI target. Use when scaffolding, extending, or deploying a FastAPI API or templated webapp. Trigger keywords: FastAPI, API, ASGI, uvicorn, Pydantic, OpenAPI, endpoints.",
+    "license": "MIT",
+    "name": "dev-python-fastapi-build-webapps"
+  },
+  "uri": "skill://dev-python-fastapi-build-webapps/SKILL.md"
+}

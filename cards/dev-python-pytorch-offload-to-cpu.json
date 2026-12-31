@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d5aad77e9073df767e1495e7b092b6d2da53bf0a5c76888a309ba85c6a92c2cd"
+  },
+  "files": [
+    {
+      "digest": "sha256:d5aad77e9073df767e1495e7b092b6d2da53bf0a5c76888a309ba85c6a92c2cd",
+      "size": 4026,
+      "uri": "skill://dev-python-pytorch-offload-to-cpu/SKILL.md"
+    },
+    {
+      "digest": "sha256:9d33ae9df60b47cc9a0cb239d62fe0a4f9800254b661c4889d673473068e3039",
+      "size": 16161,
+      "uri": "skill://dev-python-pytorch-offload-to-cpu/evals/evals.json"
+    },
+    {
+      "digest": "sha256:62b04462c1cd91f3082b7beae915554216b954ee52f8ceb1fe65ccb81bdd7512",
+      "size": 148,
+      "uri": "skill://dev-python-pytorch-offload-to-cpu/evals/files/activations-offload-order/plan.md"
+    },
+    {
+      "digest": "sha256:28c4c6cd15e32ec65c65269e5812db26db92896bb817799e70cbde0ac0b061e2",
+      "size": 144,
+      "uri": "skill://dev-python-pytorch-offload-to-cpu/evals/files/fragmentation-before-offload/oom-note.md"
+    },
+    {
+      "digest": "sha256:53d4516a8334873b9ac5aeff0f63197f08f18d8ce3903c2a1b13acf2231639ad",
+      "size": 117,
+      "uri": "skill://dev-python-pytorch-offload-to-cpu/evals/files/gradients-parameters-second-step/status.md"
+    },
+    {
+      "digest": "sha256:864a8c34fa68909df256943c13a885a84f11c9401e4d7b9e6e7ec677b4c20050",
+      "size": 158,
+      "uri": "skill://dev-python-pytorch-offload-to-cpu/evals/files/measure-offload-trade/measurement.md"
+    },
+    {
+      "digest": "sha256:9feeda48be1d291c1dffde785a0ff17ba03dbea68fe72c278b37efe405889688",
+      "size": 127,
+      "uri": "skill://dev-python-pytorch-offload-to-cpu/evals/files/optimizer-state-first/job.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-python-pytorch-offload-to-cpu/flake.lock"
+    },
+    {
+      "digest": "sha256:9f7efa273019d7c7d6b9bef6a3b27f3a1fd304bf66db3c619fd5c7ca9fa6e6b6",
+      "size": 1010,
+      "uri": "skill://dev-python-pytorch-offload-to-cpu/flake.nix"
+    },
+    {
+      "digest": "sha256:ef7735f4f2dd58b19c8facf10330e2d09f1efc33830a06c7167404cdb178b050",
+      "size": 1661,
+      "uri": "skill://dev-python-pytorch-offload-to-cpu/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Use CPU offloading (optimizer state, parameters, activations) to fit a PyTorch training or inference job that exceeds GPU memory \u2014 knowing what it costs, in what order to offload, and how to verify the job is compute-bound again rather than PCIe-bound. Use on primo when a job OOMs or must fit the 8 GB 4070.",
+    "name": "dev-python-pytorch-offload-to-cpu"
+  },
+  "uri": "skill://dev-python-pytorch-offload-to-cpu/SKILL.md"
+}

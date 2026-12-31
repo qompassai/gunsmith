@@ -1,0 +1,137 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c1536690d3539f6c356d571ca356c41e04d0a16d4f376bed401a5d031f01f565"
+  },
+  "files": [
+    {
+      "digest": "sha256:c1536690d3539f6c356d571ca356c41e04d0a16d4f376bed401a5d031f01f565",
+      "size": 14754,
+      "uri": "skill://dev-python-blender-apply-tiger-style/SKILL.md"
+    },
+    {
+      "digest": "sha256:40bace5ee0ca97c8d49db82babff661b96dc7a2033ca3a532c00ffef55af2e96",
+      "size": 14081,
+      "uri": "skill://dev-python-blender-apply-tiger-style/evals/evals.json"
+    },
+    {
+      "digest": "sha256:97fd6736838882d1504550cc3680dd5858e5e66e043f5fea816369e64c5bc8a5",
+      "size": 155,
+      "uri": "skill://dev-python-blender-apply-tiger-style/evals/files/autoexec-studied-blend/study-note.md"
+    },
+    {
+      "digest": "sha256:ad498e341df27183cf787ae547459294ee54ed6d1d855357de2b614ff1d3af07",
+      "size": 188,
+      "uri": "skill://dev-python-blender-apply-tiger-style/evals/files/census-blend-file/brief.md"
+    },
+    {
+      "digest": "sha256:b3b0215c2ea9650e0654e6e2eacd5f9cdc7ed63e4a2fc93c0f77cddeea17ac20",
+      "size": 140,
+      "uri": "skill://dev-python-blender-apply-tiger-style/evals/files/facial-work-cite-reference/facial-request.md"
+    },
+    {
+      "digest": "sha256:444ee2c1cba69d3a95b82dbd383708d256763dd2ee8ed8c51ba8d7aec6f52b20",
+      "size": 139,
+      "uri": "skill://dev-python-blender-apply-tiger-style/evals/files/ik-rigging-gate/rig-request.md"
+    },
+    {
+      "digest": "sha256:2e5c7299861ea9cc09438dca0be8725503487362d162c509c092bc09f4a7b793",
+      "size": 128,
+      "uri": "skill://dev-python-blender-apply-tiger-style/evals/files/single-frame-render/render-request.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-python-blender-apply-tiger-style/flake.lock"
+    },
+    {
+      "digest": "sha256:864f93a07dc07605f153accb8ba3c8354d5abb00757d1c32aa51e4fd899a80f2",
+      "size": 1059,
+      "uri": "skill://dev-python-blender-apply-tiger-style/flake.nix"
+    },
+    {
+      "digest": "sha256:ec73ca5166e34db0585490ba50ee914ead2b56d879ae3809ac4a2529794b996f",
+      "size": 9571,
+      "uri": "skill://dev-python-blender-apply-tiger-style/references/CHECKLIST-RENDER-LANE.md"
+    },
+    {
+      "digest": "sha256:4fa87cfc2bcb6d2a1534289be10f4164f6104e33fd18cd53f0f7d0a8134cbf83",
+      "size": 8061,
+      "uri": "skill://dev-python-blender-apply-tiger-style/references/FACIAL-CENSUS-SCRIPTS.md"
+    },
+    {
+      "digest": "sha256:6b4e1d42de2ddb098d08fd41c884dcad0dddcc2ad6a53023cd1b45358b9b9e9d",
+      "size": 14550,
+      "uri": "skill://dev-python-blender-apply-tiger-style/references/FACIAL-ENGINE-DETAIL.md"
+    },
+    {
+      "digest": "sha256:6573e015f2302c541636983f59635d7eb3c63e46f9746d271763aed3795a11e9",
+      "size": 20101,
+      "uri": "skill://dev-python-blender-apply-tiger-style/references/FACIAL-RIGGING.md"
+    },
+    {
+      "digest": "sha256:05b7f088352cf2476127a4179b50f4b162a2f8f549d36bd02f0b5d2ab701804f",
+      "size": 4979,
+      "uri": "skill://dev-python-blender-apply-tiger-style/references/FACIAL-TOROGAO-DETAIL.md"
+    },
+    {
+      "digest": "sha256:18b337c3ae0c83f966429de9cbd362f00cf7fc0844b3f40ab85fd33db54826a4",
+      "size": 8363,
+      "uri": "skill://dev-python-blender-apply-tiger-style/references/STILLS-LANE.md"
+    },
+    {
+      "digest": "sha256:6a6b26a65a7db9bacbd2605908ba248784dce3fbbcbdd9b4ef3a1b0996b8b305",
+      "size": 34602,
+      "uri": "skill://dev-python-blender-apply-tiger-style/references/TIGER_STYLE_BLENDER.md"
+    },
+    {
+      "digest": "sha256:7b2acc646f55ac18af66eb3cabfa5371b65243eab25a4db8aacd7fee902425fb",
+      "size": 4085,
+      "uri": "skill://dev-python-blender-apply-tiger-style/references/TOOLCHAIN-DESCRIPTOR.md"
+    },
+    {
+      "digest": "sha256:c09ddff360a59b4b8db8c8af68ab4f47672dc56028f55b808e37d8b85dd95039",
+      "size": 12646,
+      "uri": "skill://dev-python-blender-apply-tiger-style/references/blender-cli.md"
+    },
+    {
+      "digest": "sha256:d26c66b7a214a73d3b92953787e403372e12dd44fe5d7afa71ae8399e99e48a5",
+      "size": 8787,
+      "uri": "skill://dev-python-blender-apply-tiger-style/references/bpy-scripting-api.md"
+    },
+    {
+      "digest": "sha256:94b18c3a7db3a5b564a613d988711156d725b28af340a404a0f002a6284b0663",
+      "size": 5369,
+      "uri": "skill://dev-python-blender-apply-tiger-style/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:9ece897449697b18c78db13edaaaf8d5f580f5adf399649169bdeba2c49005d5",
+      "size": 938,
+      "uri": "skill://dev-python-blender-apply-tiger-style/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive Blender from the CLI and bpy in the Owner's Tiger Style: headless census, conversion, renders and rigging gates with explicit contracts, the two-build rule (Arch build segfaults on IK/Rigify; official build pinned for rigging), autoexec discipline (-Y always, -y never), named deterministic converters, static-only RE rules, and the FACIAL-RIGGING cross-reference for facial work. Use when working with .blend or GLB files, Blender scripts, rigs, shape keys, studied-game 3D assets, the custom.blender connector, or the diver games/blender module. See references/TIGER_STYLE_BLENDER.md for the full guide and references/blender-cli.md and references/bpy-scripting-api.md for the flag and API tables.",
+    "license": "Apache-2.0",
+    "name": "dev-python-blender-apply-tiger-style"
+  },
+  "uri": "skill://dev-python-blender-apply-tiger-style/SKILL.md"
+}

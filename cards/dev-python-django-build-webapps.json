@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4ae277b60879a7bf3a594dba0031836a9eff4f4f5c1bdadfe84be5a66b99fea3"
+  },
+  "files": [
+    {
+      "digest": "sha256:4ae277b60879a7bf3a594dba0031836a9eff4f4f5c1bdadfe84be5a66b99fea3",
+      "size": 10641,
+      "uri": "skill://dev-python-django-build-webapps/SKILL.md"
+    },
+    {
+      "digest": "sha256:5eeedccaf8e1be694f5feee56967dd75891dcbb21989846b997224a3b4b7b717",
+      "size": 8053,
+      "uri": "skill://dev-python-django-build-webapps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:7cd8d814838598be5a28134e7bfb126cf78a5c8e3d1b81fd6430f13bc16c57ab",
+      "size": 372,
+      "uri": "skill://dev-python-django-build-webapps/evals/files/bounded-query-budget-for-list-view/brief.md"
+    },
+    {
+      "digest": "sha256:ab72e1f209002429d88d989bc0c819a1e0775577e29a18a6465477bc8c7ff089",
+      "size": 169,
+      "uri": "skill://dev-python-django-build-webapps/evals/files/deploy-aarch64-expert/spec.md"
+    },
+    {
+      "digest": "sha256:ad928b122cee5c754762c8d00da8a0df94a2c8511b42d342e9b2cff38df5f41d",
+      "size": 158,
+      "uri": "skill://dev-python-django-build-webapps/evals/files/scaffold-first-app/brief.md"
+    },
+    {
+      "digest": "sha256:cee5f0fe68273a33cce1e71ac93a94ea1f6cbcad9ede582787c91836e6826807",
+      "size": 115,
+      "uri": "skill://dev-python-django-build-webapps/evals/files/ship-django-on-android/note.md"
+    },
+    {
+      "digest": "sha256:378c72239817b208cc7b43b81045a845f9b9bc18b05de0bb5df71429079f4031",
+      "size": 3829,
+      "uri": "skill://dev-python-django-build-webapps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:2d056ff89038c9dfde2fe109518f3a308d68dc2c0b1d279b24032eb7fe8b663d",
+      "size": 1727,
+      "uri": "skill://dev-python-django-build-webapps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:02589b487b28ef78007423bddb0cc4c3e4cc6953dac0240592aae91a80a8b08f",
+      "size": 1191,
+      "uri": "skill://dev-python-django-build-webapps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a Django web application in the estate shape: uv-managed project, django-admin scaffold, one app package per domain area, environment-read settings, ORM-only parameterised data access, and pytest-django tests wired from day one. Covers the dev loop, migrations, the gunicorn/uvicorn and waitress serving routes, Linux aarch64 dependency-wheel auditing, and why Android is not a Django target. Use when scaffolding, extending, or deploying a Django webapp or server-rendered site. Trigger keywords: Django, webapp, django-admin, ORM, migrations, templates, gunicorn.",
+    "license": "MIT",
+    "name": "dev-python-django-build-webapps"
+  },
+  "uri": "skill://dev-python-django-build-webapps/SKILL.md"
+}

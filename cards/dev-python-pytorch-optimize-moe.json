@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "86d13292dc09f2bc35919959ae6d3b604d1b4ce5abae573eddc5a262271ce84d"
+  },
+  "files": [
+    {
+      "digest": "sha256:86d13292dc09f2bc35919959ae6d3b604d1b4ce5abae573eddc5a262271ce84d",
+      "size": 4410,
+      "uri": "skill://dev-python-pytorch-optimize-moe/SKILL.md"
+    },
+    {
+      "digest": "sha256:f170e9812e70cba4772578b613139ddc60be0d1311ed41f2006bde121af6ae3f",
+      "size": 13695,
+      "uri": "skill://dev-python-pytorch-optimize-moe/evals/evals.json"
+    },
+    {
+      "digest": "sha256:cbac416a0e319494a4bbd9212a41ae927e9817f46a67dd59953d6265d10afed6",
+      "size": 227,
+      "uri": "skill://dev-python-pytorch-optimize-moe/evals/files/freeze-contract-and-baseline/workload.md"
+    },
+    {
+      "digest": "sha256:6819a50b08de4a8e691c9a21f5e6feaa516635db9a4ea59e7ad6b60f9bdd1dc9",
+      "size": 153,
+      "uri": "skill://dev-python-pytorch-optimize-moe/evals/files/moe-variable-order/moe-job.md"
+    },
+    {
+      "digest": "sha256:223f4225038963d77af0507fb388cd7146094e34e2c78b7e7de5a5215cdd3bbc",
+      "size": 124,
+      "uri": "skill://dev-python-pytorch-optimize-moe/evals/files/validate-fifty-steps/run-note.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-python-pytorch-optimize-moe/flake.lock"
+    },
+    {
+      "digest": "sha256:73fa6826f9827e086d98988739ea4f4aeb70eab2b22e6d2a54541984c18d232d",
+      "size": 1004,
+      "uri": "skill://dev-python-pytorch-optimize-moe/flake.nix"
+    },
+    {
+      "digest": "sha256:2504fb0513eef15f4b661c8ab1420e8488fc97ce5d6e81946fa14c866138dd66",
+      "size": 1623,
+      "uri": "skill://dev-python-pytorch-optimize-moe/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "The general tuning workflow for PyTorch performance work (MoE or otherwise) \u2014 freeze the contract, change one variable at a time, validate each change over at least 50 steps, and keep a tuning ledger. Use as the skeleton for any structured performance investigation; the MoE-specific checks ride inside it.",
+    "name": "dev-python-pytorch-optimize-moe"
+  },
+  "uri": "skill://dev-python-pytorch-optimize-moe/SKILL.md"
+}

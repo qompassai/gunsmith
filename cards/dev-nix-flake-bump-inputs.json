@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "9927be9144b93cf04abfcd47033f7db4b3a5ed104be025ae777aa1b1fd28bb75"
+  },
+  "files": [
+    {
+      "digest": "sha256:15de396b36e76e7280ba39c43d375e433abb53b543a5f8c61f386f2befdcfc7c",
+      "size": 3603,
+      "uri": "skill://dev-nix-flake-bump-inputs/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:9927be9144b93cf04abfcd47033f7db4b3a5ed104be025ae777aa1b1fd28bb75",
+      "size": 5578,
+      "uri": "skill://dev-nix-flake-bump-inputs/SKILL.md"
+    },
+    {
+      "digest": "sha256:d053f763428bc2c85b483c3e419f76185265adc50c5a59525e51609edfd373f0",
+      "size": 12026,
+      "uri": "skill://dev-nix-flake-bump-inputs/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-nix-flake-bump-inputs/flake.lock"
+    },
+    {
+      "digest": "sha256:30288da4c44396aab7aa32e02a9de08d5ace6b60c3d93e040454577de828ccdf",
+      "size": 1091,
+      "uri": "skill://dev-nix-flake-bump-inputs/flake.nix"
+    },
+    {
+      "digest": "sha256:9165ad95614a319ce2731c296d8efbe00b35d37731dfe0ff07a77273b377c678",
+      "size": 1437,
+      "uri": "skill://dev-nix-flake-bump-inputs/references/CENSUS.md"
+    },
+    {
+      "digest": "sha256:5ba8896353096fc1585b574ef2adf91869438e3f6b914d866d6bd4d25046b8dc",
+      "size": 7007,
+      "uri": "skill://dev-nix-flake-bump-inputs/scripts/flake_fleet.py"
+    },
+    {
+      "digest": "sha256:e758bcfc4d4afb56f704a63d6e4c7dfc66527e19b3f6ebcd52f9b365f12861fe",
+      "size": 4664,
+      "uri": "skill://dev-nix-flake-bump-inputs/skill-card.md"
+    },
+    {
+      "digest": "sha256:9c309db998497918bcea4b1ed3e6bfbb01fab82bc9c143218b01cc246d4cc291",
+      "size": 4382,
+      "uri": "skill://dev-nix-flake-bump-inputs/tests/test_flake_fleet.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Move one Nix flake input, most often nixpkgs, to a new revision across many repositories. Ships a read-only tool that shows which lock files disagree with the shared pin and prints the order to bump them in. Use when the fleet's pin moves, when two repositories build against different nixpkgs, or when a flake picks up an old input through another repository. Not for how to write or lint Nix code (dev-nix-tiger-style-apply-tiger-style).",
+    "license": "Apache-2.0",
+    "name": "dev-nix-flake-bump-inputs"
+  },
+  "uri": "skill://dev-nix-flake-bump-inputs/SKILL.md"
+}

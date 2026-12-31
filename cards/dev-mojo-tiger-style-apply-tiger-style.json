@@ -1,0 +1,106 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4d9ba6595ffcfa454fd2cb4d48358609b7fb497a42a0b50be3ef31c0f9f072e8"
+  },
+  "files": [
+    {
+      "digest": "sha256:4d9ba6595ffcfa454fd2cb4d48358609b7fb497a42a0b50be3ef31c0f9f072e8",
+      "size": 5790,
+      "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/SKILL.md"
+    },
+    {
+      "digest": "sha256:8e009eb527324739cf36294fa95ecfd2437e960f2d1a38ff2b36d1a625366cb0",
+      "size": 14974,
+      "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/evals/evals.json"
+    },
+    {
+      "digest": "sha256:3acfd757ad20ab24e576a51b29f88548bf906fef031826dbae836c24453156fd",
+      "size": 245,
+      "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/evals/files/bound-batch-service/service.mojo"
+    },
+    {
+      "digest": "sha256:e19704af07ff0fd7b2aa7a3c4ab3a30ae6e697072cb056df06db01da8c988279",
+      "size": 81,
+      "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/evals/files/pin-toolchain-evidence/mojoproject.toml"
+    },
+    {
+      "digest": "sha256:cfacbf6428d2ad93a79342974f6c0807081f6debbabb7ee533c9ce35d828540d",
+      "size": 247,
+      "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/evals/files/python-interop-boundary/interop.mojo"
+    },
+    {
+      "digest": "sha256:f8b162a96a99ed591f21bcb7a10c93dbe88ac28ab9afd66e202143d0fb3b28f7",
+      "size": 222,
+      "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/evals/files/write-numerical-kernel/kernel.mojo"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/flake.lock"
+    },
+    {
+      "digest": "sha256:ca1d5e333687e772b4472f1c781c96e0b76587d41de30bb6d993e6f229e37c0f",
+      "size": 952,
+      "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/flake.nix"
+    },
+    {
+      "digest": "sha256:15d35719b1f57fba7f4fcb9663cc965f887f3064c7fd1eb2298b8b5860bd2b2c",
+      "size": 3047,
+      "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/references/EDITOR_AND_DOCS.md"
+    },
+    {
+      "digest": "sha256:7a9bbfcc2085e6a004e8c950bd2bf2132919cd99bc0fc33ca43f825e736f6318",
+      "size": 6520,
+      "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/references/KERNELS_AND_BOUNDARIES.md"
+    },
+    {
+      "digest": "sha256:7c7ff9dfeba66877fb8257da67c71608c1dc1bde3b8ba960321e553d49940eda",
+      "size": 3466,
+      "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/references/MEMORY_AND_UNSAFE.md"
+    },
+    {
+      "digest": "sha256:1f2b450166041bc108b7f18b75de346ddccd8333d76c5bc4f67dcdfc28eb4861",
+      "size": 5586,
+      "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/references/REFERENCE_EXAMPLE_AND_COMMANDS.md"
+    },
+    {
+      "digest": "sha256:e6b3ea7a84d21da1caa3d8923266fd2df162221f91fa3ac495e4ed5f8a4c0a70",
+      "size": 19478,
+      "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/references/TIGER_STYLE_MOJO.md"
+    },
+    {
+      "digest": "sha256:7f0d95b448e19b587d4ea3fbb346e9ca3fc6d4b1588df59e6f7cff7876a37a61",
+      "size": 1733,
+      "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:e0687bed1db4e8d7abebf543797a94ae9ebee31fa948e324bc440d29153bcd21",
+      "size": 598,
+      "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write or review Mojo code in the Owner's Tiger Style: safety-first Mojo standard with explicit contracts, assertions, bounded work, and disciplined ownership. Use when writing, regenerating, refactoring, or reviewing Mojo \u2014 especially numerical kernels, GPU/accelerator code, and Python-interop orchestration. See references/TIGER_STYLE_MOJO.md for the full guide.",
+    "name": "dev-mojo-tiger-style-apply-tiger-style"
+  },
+  "uri": "skill://dev-mojo-tiger-style-apply-tiger-style/SKILL.md"
+}

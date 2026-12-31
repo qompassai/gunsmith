@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "bb6e7aebf9f5b1826c5e6378e4e86b22af1ebc49baccdb5ff15b6206ac4cd85e"
+  },
+  "files": [
+    {
+      "digest": "sha256:bb6e7aebf9f5b1826c5e6378e4e86b22af1ebc49baccdb5ff15b6206ac4cd85e",
+      "size": 7091,
+      "uri": "skill://dev-lua-tiger-style-apply-tiger-style/SKILL.md"
+    },
+    {
+      "digest": "sha256:e6d2217b02ff1308aa674419138177a785abe064101333c561b5e1ebf6db73b0",
+      "size": 12204,
+      "uri": "skill://dev-lua-tiger-style-apply-tiger-style/evals/evals.json"
+    },
+    {
+      "digest": "sha256:dc1b256c4e8f870f185c7e24f3f49aa867ae685d6c5f32310d5217de1ca77689",
+      "size": 214,
+      "uri": "skill://dev-lua-tiger-style-apply-tiger-style/evals/files/repair-alphabetical-reorder/code/keys.lua"
+    },
+    {
+      "digest": "sha256:45952939045c760cf0a86d054462c2544ee4798ffe35b39d31f9189410bf54c7",
+      "size": 324,
+      "uri": "skill://dev-lua-tiger-style-apply-tiger-style/evals/files/review-unsafe-plugin-snippet/code/worker.lua"
+    },
+    {
+      "digest": "sha256:bc041e9be98dab1983cf41b5b6f8828fa435908b83d6bb9059b06852c7c2565d",
+      "size": 419,
+      "uri": "skill://dev-lua-tiger-style-apply-tiger-style/evals/files/write-bounded-retry-module/code/brief.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-lua-tiger-style-apply-tiger-style/flake.lock"
+    },
+    {
+      "digest": "sha256:0edfdc1ae7941e3c998314fb83a249e5b2fb5c2212879a5fec3a547e81518be8",
+      "size": 1060,
+      "uri": "skill://dev-lua-tiger-style-apply-tiger-style/flake.nix"
+    },
+    {
+      "digest": "sha256:df99abe8513c4a2efa674f42ed0f4464ac0bbf746f8ae695d5eb281e1d46ffce",
+      "size": 11426,
+      "uri": "skill://dev-lua-tiger-style-apply-tiger-style/references/EXAMPLES.md"
+    },
+    {
+      "digest": "sha256:74e76ff26f4477ce1199e568bc9c615a3e4e1ba94043cfb2ff9297cb71e7add3",
+      "size": 14376,
+      "uri": "skill://dev-lua-tiger-style-apply-tiger-style/references/RICH_MARKDOWN.md"
+    },
+    {
+      "digest": "sha256:279f9b9be6163c1501b0224fa886cc5063c69283ba930ae2f7d9b53632195356",
+      "size": 19505,
+      "uri": "skill://dev-lua-tiger-style-apply-tiger-style/references/TIGER_STYLE_LUA.md"
+    },
+    {
+      "digest": "sha256:42ed7186e5d038d90c72c63464730f9d97366a3ffa0b7b7c794c73fe86f98f3e",
+      "size": 1661,
+      "uri": "skill://dev-lua-tiger-style-apply-tiger-style/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:05ec59c412f231cad7e1dd0cd31d46f1f968ded7d0c0736dc61f2ab77162fdd5",
+      "size": 544,
+      "uri": "skill://dev-lua-tiger-style-apply-tiger-style/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write or review Lua code in the Owner's Tiger Style: safety-first Lua standard with explicit contracts, assertions, bounded work, and disciplined ownership. Use when writing, regenerating, refactoring, or reviewing Lua \u2014 especially Neovim config and plugins. See references/TIGER_STYLE_LUA.md for the full guide.",
+    "name": "dev-lua-tiger-style-apply-tiger-style"
+  },
+  "uri": "skill://dev-lua-tiger-style-apply-tiger-style/SKILL.md"
+}

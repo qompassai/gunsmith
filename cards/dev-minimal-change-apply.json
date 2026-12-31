@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4cfac51f6b40c55755fa3be664a9378270b8df3929fc499dbf11ea06b4afe24c"
+  },
+  "files": [
+    {
+      "digest": "sha256:1f19b7310686130cf67c4fbfc9d1f7e2f09f34de435521b50a08440e0836b10e",
+      "size": 11039,
+      "uri": "skill://dev-minimal-change-apply/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:4cfac51f6b40c55755fa3be664a9378270b8df3929fc499dbf11ea06b4afe24c",
+      "size": 8645,
+      "uri": "skill://dev-minimal-change-apply/SKILL.md"
+    },
+    {
+      "digest": "sha256:e59443f2342fc714f9cc7aa3c229c7340751ddffc3fd76d3730e765afeb67790",
+      "size": 19905,
+      "uri": "skill://dev-minimal-change-apply/evals/evals.json"
+    },
+    {
+      "digest": "sha256:1b27d1e54d3a4a547240e56912c53eed060e6caad70256886aebf7cd7136ddb0",
+      "size": 13408,
+      "uri": "skill://dev-minimal-change-apply/references/intake-record.md"
+    },
+    {
+      "digest": "sha256:9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+      "size": 3496,
+      "uri": "skill://dev-minimal-change-apply/references/upstream-skill.md"
+    },
+    {
+      "digest": "sha256:d96b6a20891f677a7d1d203c979adb00ebeb7da135f3af051d4f94b8fe0109ec",
+      "size": 8087,
+      "uri": "skill://dev-minimal-change-apply/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use when the user explicitly invokes it (\"ponytail\", \"be lazy\", \"simplest solution\", \"yagni\"), when the user complains about over-engineering or bloat in code, or when a coding task's live risk is over-building. Not on any coding task by default, and never on a non-coding task. Levels: lite, full (default), ultra.",
+    "license": "MIT",
+    "name": "dev-minimal-change-apply"
+  },
+  "uri": "skill://dev-minimal-change-apply/SKILL.md"
+}

@@ -1,0 +1,176 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "15b269c79ef2629c1406e5462e2f3cdbb1349934224cada0554e369a0ecb21df"
+  },
+  "files": [
+    {
+      "digest": "sha256:15b269c79ef2629c1406e5462e2f3cdbb1349934224cada0554e369a0ecb21df",
+      "size": 9426,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/SKILL.md"
+    },
+    {
+      "digest": "sha256:88484ed89619d30a344f42465cf8a8709fe78b78b935e5478708452baf3bf509",
+      "size": 15237,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e02a7e2cb544604fed26eb9e0d4a8063a92a001b7c038fd4df52fcfc361cbe3d",
+      "size": 191,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/evals/files/scaffold-python-package/NOTICE.md"
+    },
+    {
+      "digest": "sha256:60fae7139ac23eea31c6f0e27bd860f8c294a524dd2378ed14b210ef11fefcff",
+      "size": 195,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/evals/files/scaffold-rust-crate/NOTICE.md"
+    },
+    {
+      "digest": "sha256:77c35f2d84b395d544313b18ae7591baa6e84868ac4474fb1954cd539902e61c",
+      "size": 188,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/evals/files/verify-drifted-flake/flake.lock"
+    },
+    {
+      "digest": "sha256:4c14606b6c7055d6493aeb790af5786246d8a27bde5af4548f60531320a5323c",
+      "size": 129,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/evals/files/verify-drifted-flake/flake.nix"
+    },
+    {
+      "digest": "sha256:9f5dd3163a6f4b93c31fb814f3a809af8ba2b6b773b592ed0b3b344d94aa9a8f",
+      "size": 188,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/evals/files/verify-fmt-drift/flake.lock"
+    },
+    {
+      "digest": "sha256:18d722278ed8b395cbd74b455256e9cff8017fc6e10358570c33ba13f1200aea",
+      "size": 496,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/evals/files/verify-fmt-drift/flake.nix"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/flake.lock"
+    },
+    {
+      "digest": "sha256:ed277f479858a6c86cd255f61c381ec938952015a0cb587e443d4309b7b4da42",
+      "size": 1034,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/flake.nix"
+    },
+    {
+      "digest": "sha256:cebf0893634bd5e80eb4bb955d374371927c7c54dbc8e330674186e4059b11fb",
+      "size": 2314,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/kinds.json"
+    },
+    {
+      "digest": "sha256:57dcf5c6e002bdb403b4414567d69f6727070dcff6fbadbb8fe1d2d9b98492e9",
+      "size": 696,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/blender-python.drive.py.tmpl"
+    },
+    {
+      "digest": "sha256:04ff596f8c8bd1a0694bc052328157d3d941fca56b9ced562f8eb150d1341386",
+      "size": 1549,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/blender-python.flake.nix.tmpl"
+    },
+    {
+      "digest": "sha256:665a1860681199ab201115dcdf2bd8d5397f6c2e2f7cbb23bb95faa5120fe0bc",
+      "size": 170,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/python.__init__.py.tmpl"
+    },
+    {
+      "digest": "sha256:f462d2b6c058c5caccc7161e776bfd1c971f8dd1a9975f00043ea9d9b5a33149",
+      "size": 1127,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/python.flake.nix.tmpl"
+    },
+    {
+      "digest": "sha256:d3c5394f84b42f9a78d1bbd8652a7df7eacaaddfbfe8f80cf0660e9c8acfe917",
+      "size": 263,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/python.pyproject.toml.tmpl"
+    },
+    {
+      "digest": "sha256:f95716404ce88f9b9ac63bdcc7da52d9166de90330b4845e016e52e7e7f4bd9b",
+      "size": 223,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/python.test_smoke.py.tmpl"
+    },
+    {
+      "digest": "sha256:f1e1122bcd2be88236c35082b48160e952a494c6163190f35c617f74da0116e3",
+      "size": 152,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/rust-crate.Cargo.lock.tmpl"
+    },
+    {
+      "digest": "sha256:d7916c0c530a58c67b70cbd93a12c49e351347569947cc9496f37418fa9cb012",
+      "size": 79,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/rust-crate.Cargo.toml.tmpl"
+    },
+    {
+      "digest": "sha256:30a14c3487aaf938da011e41b6f74ebe0315ecc159c3f5b7db94c49984575d18",
+      "size": 1836,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/rust-crate.flake.nix.tmpl"
+    },
+    {
+      "digest": "sha256:acf98f58328e74af13a55347cf688f1de0ae7b903400b3254ac10a912b1c26c2",
+      "size": 496,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/rust-crate.lib.rs.tmpl"
+    },
+    {
+      "digest": "sha256:a87b09b3ab18e6fb2908693870453a139fcba764c3bd65328e75e426f8144b40",
+      "size": 243,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/rust-workspace.Cargo.lock.tmpl"
+    },
+    {
+      "digest": "sha256:86d806cea9f7305812b5e59b7da9f7e89f1e36745c9c18a1751235111355a1b8",
+      "size": 142,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/rust-workspace.Cargo.toml.tmpl"
+    },
+    {
+      "digest": "sha256:42a0bda1809c9c8354ab4b6308bcae4adb2fadc351bd14f608015817dbf41c23",
+      "size": 158,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/rust-workspace.app.Cargo.toml.tmpl"
+    },
+    {
+      "digest": "sha256:762787dba0adbe844c6feadf459ab9116e5d86097bb64f7495b31136365754c1",
+      "size": 168,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/rust-workspace.app.main.rs.tmpl"
+    },
+    {
+      "digest": "sha256:1462f04c88464246c796d7830dbf47484ecf3cd9bedf6718dfefe6530e4079c5",
+      "size": 117,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/rust-workspace.core.Cargo.toml.tmpl"
+    },
+    {
+      "digest": "sha256:171de809a62b3b337b3c2c6a23a4d5536b836d3a778cf635242449ff605346e3",
+      "size": 356,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/rust-workspace.core.lib.rs.tmpl"
+    },
+    {
+      "digest": "sha256:8ef165bfaffcefebdcfa94738b4bc34eac5723b8121ad9718b1c8106d4e79b83",
+      "size": 1862,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/templates/rust-workspace.flake.nix.tmpl"
+    },
+    {
+      "digest": "sha256:fb26fa0d03a28e49d0e214e945b94727b28a849487cac6c70f06ae175f27a159",
+      "size": 1354,
+      "uri": "skill://dev-nix-flake-foundry-scaffold/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Scaffold a new test/build/project dir with the estate's Tiger Style Nix flake \u2014 pinned nixpkgs, committed lock, nixfmt formatter, checks wired to the project battery (+ clippy for Rust kinds) \u2014 by hand or through the flake-foundry MCP server (scaffold_flake / verify_flake; server deployment pending), and verify an existing dir's flake against the same conventions. Trigger keywords: flake scaffold, new test dir, nix flake template, flake foundry, verify flake, nixpkgs pin.",
+    "name": "dev-nix-flake-foundry-scaffold"
+  },
+  "uri": "skill://dev-nix-flake-foundry-scaffold/SKILL.md"
+}

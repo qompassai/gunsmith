@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "83959f1d987e3d56db868746c707ea4b6f9c1d9885a02e163221b36591e6c334"
+  },
+  "files": [
+    {
+      "digest": "sha256:3f99e7729430396da3de96b18bcc12d8153c9ce27d4f77b94ef91a65ee4d0259",
+      "size": 3575,
+      "uri": "skill://mojo-syntax/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:3340babe8ac7bc6ae294d93aa01c310a250d43d5b760e5c12954882d4e5c83c7",
+      "size": 15140,
+      "uri": "skill://mojo-syntax/LICENSE"
+    },
+    {
+      "digest": "sha256:83959f1d987e3d56db868746c707ea4b6f9c1d9885a02e163221b36591e6c334",
+      "size": 22443,
+      "uri": "skill://mojo-syntax/SKILL.md"
+    },
+    {
+      "digest": "sha256:f977819d94022483c6242dc49768081f84106c0b44828962fc0c1b41774d6dca",
+      "size": 10415,
+      "uri": "skill://mojo-syntax/evals/evals.json"
+    },
+    {
+      "digest": "sha256:bd510e13819c20fe5aa366f645e12c1fff6ca6b5a964ca20307d9f8ca64787bb",
+      "size": 4069,
+      "uri": "skill://mojo-syntax/references/errors-functions-types.md"
+    },
+    {
+      "digest": "sha256:6cf3d76ce464ab143caa65394fb1475e46b2ac3ec289f961a8267be1d8b4c6fa",
+      "size": 5094,
+      "uri": "skill://mojo-syntax/references/estate-intake-notes.md"
+    },
+    {
+      "digest": "sha256:c7ef98b4e103caf176fbb5874ca3a6cb2bb066dbed47dc30b681f75e4b334c33",
+      "size": 33679,
+      "uri": "skill://mojo-syntax/references/idiomatic-mojo.md"
+    },
+    {
+      "digest": "sha256:690b5328123a0973e9f7cf570866870783dc380f6dee892b8584a54ffca26c1f",
+      "size": 8587,
+      "uri": "skill://mojo-syntax/references/memory-and-origins.md"
+    },
+    {
+      "digest": "sha256:4dcbc603265e86eae07dbe46bf0f27faa1913ea3fa97563449336d3991a87504",
+      "size": 3565,
+      "uri": "skill://mojo-syntax/references/numerics-simd-strings.md"
+    },
+    {
+      "digest": "sha256:eb7eaa81c9aa111eb3c1f5bb6db172b410a14d816829b080edba2937cfb7cc07",
+      "size": 1024,
+      "uri": "skill://mojo-syntax/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:5d9607654db07ea7f77f1436789a5be54a057ff1aa0dacad9fbb1e6df2c2a13f",
+      "size": 4846,
+      "uri": "skill://mojo-syntax/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Help to write Mojo code using current syntax and conventions. Always use this skill when writing any Mojo code, including when other Mojo-specific skills (e.g., mojo-gpu-fundamentals) also apply. Use when writing or reviewing Mojo code, translating projects to Mojo, or otherwise generating Mojo. Use this skill to overcome misconceptions with how Mojo is written.",
+    "name": "mojo-syntax"
+  },
+  "uri": "skill://mojo-syntax/SKILL.md"
+}

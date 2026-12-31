@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "08cde125b08ba28b7ac1c13e47d172dfcf7e968560e55889aa12a749f6b7daef"
+  },
+  "files": [
+    {
+      "digest": "sha256:08cde125b08ba28b7ac1c13e47d172dfcf7e968560e55889aa12a749f6b7daef",
+      "size": 7675,
+      "uri": "skill://network-unifi-design/SKILL.md"
+    },
+    {
+      "digest": "sha256:30090cea94c3a3772b51e42a75625333df29ed3734dc8fddc27fd70e64c2368d",
+      "size": 17406,
+      "uri": "skill://network-unifi-design/evals/evals.json"
+    },
+    {
+      "digest": "sha256:24030a14b0200dfb8fcf550b4752a8dc79926fd1fe5fa033eb9800dc85016951",
+      "size": 342,
+      "uri": "skill://network-unifi-design/evals/files/azure-tunnel-remote-access/requirements.md"
+    },
+    {
+      "digest": "sha256:e1dd776e4b194e2bfe082edc410b8dbeb59397870a8a60aa25f1b1ed297eb050",
+      "size": 346,
+      "uri": "skill://network-unifi-design/evals/files/baseline-five-site-design/site-notes.md"
+    },
+    {
+      "digest": "sha256:bab7b21f9cd4346f705307c05af3f884ff4140149d8e10315f7fbae334bb8052",
+      "size": 462,
+      "uri": "skill://network-unifi-design/evals/files/clinic-zone-matrix/current-networks.md"
+    },
+    {
+      "digest": "sha256:7769d8b6623eccd1714cb48740204ce033c84de0902d5f89a3ac4cceec0f398c",
+      "size": 357,
+      "uri": "skill://network-unifi-design/evals/files/firmware-window-plan/firmware-status.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://network-unifi-design/flake.lock"
+    },
+    {
+      "digest": "sha256:251ffddc9ca0e9894378567607e5b59b37a997e2b53d6928432539021212ebdc",
+      "size": 814,
+      "uri": "skill://network-unifi-design/flake.nix"
+    },
+    {
+      "digest": "sha256:c7f2bb9fdd310b3802ed614bc1c0a190a3071fce453b1b780e265182c656200a",
+      "size": 2632,
+      "uri": "skill://network-unifi-design/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Design and run a five-site network on UniFi Dream Machine Pro/Pro Max gateways: a non-overlapping subnet plan, zone-based firewall segmentation that isolates IoT/guest from clinical traffic, per-site IPsec tunnels to Azure, an explicit site-to-site decision, and the firmware/configuration discipline (staged updates, off-box backups, change log) that survives a one-person IT shop. Use when baselining a site, planning segmentation or VPN changes, or running the monthly firmware window. Companion to bacchetta curriculum Module 08.",
+    "name": "network-unifi-design"
+  },
+  "uri": "skill://network-unifi-design/SKILL.md"
+}

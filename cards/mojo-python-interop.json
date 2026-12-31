@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7c4027fefe08840302cbde0d2bdc21b4c2db64277ae31125b66498933dabed70"
+  },
+  "files": [
+    {
+      "digest": "sha256:aff938c8152f0ec51d15a2fcedd10602c21ee105c616f137968f129efc1451e0",
+      "size": 3591,
+      "uri": "skill://mojo-python-interop/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:3340babe8ac7bc6ae294d93aa01c310a250d43d5b760e5c12954882d4e5c83c7",
+      "size": 15140,
+      "uri": "skill://mojo-python-interop/LICENSE"
+    },
+    {
+      "digest": "sha256:7c4027fefe08840302cbde0d2bdc21b4c2db64277ae31125b66498933dabed70",
+      "size": 11824,
+      "uri": "skill://mojo-python-interop/SKILL.md"
+    },
+    {
+      "digest": "sha256:8afe8b937c9f0916e1b5def7cb00735fd5a2981537e83b178394977decbe026a",
+      "size": 10030,
+      "uri": "skill://mojo-python-interop/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://mojo-python-interop/flake.lock"
+    },
+    {
+      "digest": "sha256:6de1090ac6fd6b69c5b99ae0083120c243615af1120d945f964490b6099da5e3",
+      "size": 968,
+      "uri": "skill://mojo-python-interop/flake.nix"
+    },
+    {
+      "digest": "sha256:3aee4d816aefb31fb055c3bafd3e982b3b126f1283e6280f50072fcbefa2b873",
+      "size": 5027,
+      "uri": "skill://mojo-python-interop/references/estate-intake-notes.md"
+    },
+    {
+      "digest": "sha256:78e81076b63cb2c08b7dbb2013a321a73aa1b22e7ac838511065795f8dab0180",
+      "size": 2261,
+      "uri": "skill://mojo-python-interop/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:08669cc5a2c4c461781401e75f2760b502751122421e4e8bda1c978da824b1cf",
+      "size": 4907,
+      "uri": "skill://mojo-python-interop/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Aids in writing Mojo code that interoperates with Python using current syntax and conventions. Use this skill in addition to mojo-syntax when writing Mojo code that interacts with Python, calls Python libraries from Mojo, or exposes Mojo types/functions to Python. Also use when the user wants to build Python extension modules in Mojo, wrap Mojo structs for Python consumption, or convert between Python and Mojo types.",
+    "name": "mojo-python-interop"
+  },
+  "uri": "skill://mojo-python-interop/SKILL.md"
+}

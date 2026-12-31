@@ -1,0 +1,151 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d5868f5662961ab7f14aefbce5f497a3bc714f49fab1a43d3c13ba30f1b65499"
+  },
+  "files": [
+    {
+      "digest": "sha256:d5868f5662961ab7f14aefbce5f497a3bc714f49fab1a43d3c13ba30f1b65499",
+      "size": 6645,
+      "uri": "skill://phlow-patterns-consult/SKILL.md"
+    },
+    {
+      "digest": "sha256:03b47e64d40b272db42f996e55e41d9795b7c56e5d80fe15de5ccdeefb54d309",
+      "size": 15196,
+      "uri": "skill://phlow-patterns-consult/evals/evals.json"
+    },
+    {
+      "digest": "sha256:65a504a21380062c69dbcf04c4ea06f9d083e9e42ca621e71556690f1d8a37ce",
+      "size": 555,
+      "uri": "skill://phlow-patterns-consult/evals/files/add-pattern-entry/draft-entry.yaml"
+    },
+    {
+      "digest": "sha256:3a8ae2b53bc12089bd0097bd40b106eacc63ab6c578c9356664368c76c1067dc",
+      "size": 402,
+      "uri": "skill://phlow-patterns-consult/evals/files/design-pattern-cell-review/cell-draft.md"
+    },
+    {
+      "digest": "sha256:341458fdefc6301841a3f63118cfebcf7256eea62a8d1083f0f7e00a64240faf",
+      "size": 321,
+      "uri": "skill://phlow-patterns-consult/evals/files/speculative-entry-no-consumer/pitch.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://phlow-patterns-consult/flake.lock"
+    },
+    {
+      "digest": "sha256:a7ce93a3adde2cc406c7a30cfe5950de2d709afabe6b18c8b47b455ac0f35e38",
+      "size": 977,
+      "uri": "skill://phlow-patterns-consult/flake.nix"
+    },
+    {
+      "digest": "sha256:3d0de1afd64b649000ca9f9e308f78bb2acf32a227328e36f20b8348743d1d46",
+      "size": 1223,
+      "uri": "skill://phlow-patterns-consult/references/design-patterns/LICENCE-LEDGER.md"
+    },
+    {
+      "digest": "sha256:a240bd7be469e876be50356440a16c28485cf59d214dac6e32bb21a55cc6eb53",
+      "size": 1176,
+      "uri": "skill://phlow-patterns-consult/references/design-patterns/adapter.md"
+    },
+    {
+      "digest": "sha256:169d4120e994df492abb5359e8adb9775481aeb0fd6509c911bb625434a546a1",
+      "size": 1221,
+      "uri": "skill://phlow-patterns-consult/references/design-patterns/anti-corruption-layer.md"
+    },
+    {
+      "digest": "sha256:1e148120ec6b3118c552d6a2af333961a41e11cdc11f3cecac4dd8076fc20fbc",
+      "size": 1201,
+      "uri": "skill://phlow-patterns-consult/references/design-patterns/append-only-log.md"
+    },
+    {
+      "digest": "sha256:8170f8572119d8d7e7e8ee5b8a8cb1f06b9aee1a3fb6fe98e850377e58d7c472",
+      "size": 1101,
+      "uri": "skill://phlow-patterns-consult/references/design-patterns/bulkhead.md"
+    },
+    {
+      "digest": "sha256:6eae67c8463b27a4ca553c400dbfb41d20dba4aacad36821e7aa040e31346d88",
+      "size": 1424,
+      "uri": "skill://phlow-patterns-consult/references/design-patterns/catalogue.yml"
+    },
+    {
+      "digest": "sha256:e73b89425337367a82d7fc9cbe1c111f296383f5e49b8f464996c479dae0656e",
+      "size": 1183,
+      "uri": "skill://phlow-patterns-consult/references/design-patterns/circuit-breaker.md"
+    },
+    {
+      "digest": "sha256:b01d760d1539b7323b24e574b0fc4ae87829359e417cb7c148042d1e09f78966",
+      "size": 1156,
+      "uri": "skill://phlow-patterns-consult/references/design-patterns/cqrs.md"
+    },
+    {
+      "digest": "sha256:7b20796814c06e5ba6362cf07f0bd80e92408096197f6639d68c060a0b765ebb",
+      "size": 1226,
+      "uri": "skill://phlow-patterns-consult/references/design-patterns/fail-closed-gateway.md"
+    },
+    {
+      "digest": "sha256:ba6d9019798d2c533bfc12eb5bfb4423de2a8da2f6a795cdb890da0df54f3cb5",
+      "size": 1069,
+      "uri": "skill://phlow-patterns-consult/references/design-patterns/idempotent-consumer.md"
+    },
+    {
+      "digest": "sha256:6a49bced063c5d26d6387345c5e04665286f763c49ddd30becbd33eef73e2233",
+      "size": 1199,
+      "uri": "skill://phlow-patterns-consult/references/design-patterns/saga.md"
+    },
+    {
+      "digest": "sha256:843ce9acbf73406f291f726ec702f8d41518c9d887d87b6d47aa5b9875d18e60",
+      "size": 1230,
+      "uri": "skill://phlow-patterns-consult/references/design-patterns/strangler-fig.md"
+    },
+    {
+      "digest": "sha256:ddd78d10c930b4b062bbdece8f8feecf9152f536edc7d38ff5f5b03a0cd2bc79",
+      "size": 6976,
+      "uri": "skill://phlow-patterns-consult/references/rebuild-candidates.yaml"
+    },
+    {
+      "digest": "sha256:9555c47cbb130f56de95d11293b083210758923793b1c8fdd4ee17e524bafea7",
+      "size": 2584,
+      "uri": "skill://phlow-patterns-consult/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:260f1b464b41c9183d9d3a26508c4ac43756ea5166ed76ecdb86cd8dcd44071b",
+      "size": 1267,
+      "uri": "skill://phlow-patterns-consult/registry.schema.json"
+    },
+    {
+      "digest": "sha256:b6a586fb2b55ac158061bf09e1c886b06acea09280becf2b147c168d671a5acc",
+      "size": 18040,
+      "uri": "skill://phlow-patterns-consult/registry.yaml"
+    },
+    {
+      "digest": "sha256:252d4e59d39058c36053bff277de4d8f7b3e9a318420cbfb092207fce01465c5",
+      "size": 6941,
+      "uri": "skill://phlow-patterns-consult/scripts/validate_registry.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Consult the estate's phlow pattern catalogue: a registry (cookbook-shaped YAML grammar, estate-authored) of phlow workflow, gate, and MCP tool-use patterns \u2014 bounded planner/coder/reviewer, operator-approved checks, phlowgard decide() fold, narrowing-only passports, era guard, single-sourced tool specs \u2014 each entry tagged, with a pattern statement, applicability, and its worked estate instance. Includes the design-patterns annex (wannier-shape cells: circuit breaker, saga, CQRS, adapter, bulkhead, and more, each with estate instance and counter-instance) and the rebuild-candidates annex (build-your-own-x categories filtered to estate correspondence, as clean-room brief seeds). Use when designing a phlow workflow, choosing a gate shape, declaring an MCP tool surface, or checking whether a pattern already has an estate instance before inventing one.",
+    "name": "phlow-patterns-consult"
+  },
+  "uri": "skill://phlow-patterns-consult/SKILL.md"
+}

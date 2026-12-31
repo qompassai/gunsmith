@@ -1,0 +1,101 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d1e6924ba717213f25a028520cac03337501abe4751ec3baa6af83b50d676495"
+  },
+  "files": [
+    {
+      "digest": "sha256:4d2b183fa8dac7ca13eb6ea4a66525392eb5d8d3b4144fe6091452fc4afa0622",
+      "size": 3542,
+      "uri": "skill://ontrack-release-publish/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:d1e6924ba717213f25a028520cac03337501abe4751ec3baa6af83b50d676495",
+      "size": 13443,
+      "uri": "skill://ontrack-release-publish/SKILL.md"
+    },
+    {
+      "digest": "sha256:7d571205f49a1b29efe468f6e9ac214e0c2b2d53b5979e60a92c17ab9373b013",
+      "size": 16833,
+      "uri": "skill://ontrack-release-publish/evals/evals.json"
+    },
+    {
+      "digest": "sha256:de5df9c9dfbe515ac90b1a15cf22f23a6c6aef01cb20fad84a443c3482e55f1a",
+      "size": 297,
+      "uri": "skill://ontrack-release-publish/evals/files/data-safety-from-json/google-play-excerpt.json"
+    },
+    {
+      "digest": "sha256:a1d51c058d2d28216d6c62130d4a8ef56850614b06fb8d2ab9953e7756b1df13",
+      "size": 245,
+      "uri": "skill://ontrack-release-publish/evals/files/data-safety-from-json/teammate-note.md"
+    },
+    {
+      "digest": "sha256:6011283f60d8d80c63874ead0d46afe5eff596dde7c04c7c05c9b8a9cdf5c7d8",
+      "size": 219,
+      "uri": "skill://ontrack-release-publish/evals/files/fdroid-recipe-dry-run/recipe-draft.yml"
+    },
+    {
+      "digest": "sha256:b17b58efba6fc36ad13dd1d8939c016e05e4fb6f38e3d59411d6c44eb76136d7",
+      "size": 412,
+      "uri": "skill://ontrack-release-publish/evals/files/listing-images-alpha-check/image-inventory.md"
+    },
+    {
+      "digest": "sha256:e13e35065c1f0332ff20d488c288514c519430e33f2f42f071cf4245649a4fbe",
+      "size": 660,
+      "uri": "skill://ontrack-release-publish/evals/files/release-readiness-check/release-state.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://ontrack-release-publish/flake.lock"
+    },
+    {
+      "digest": "sha256:df82285b39b299843249d29c93ec049963ad3303945602a3393b9958aa297bf4",
+      "size": 1238,
+      "uri": "skill://ontrack-release-publish/flake.nix"
+    },
+    {
+      "digest": "sha256:5fa1d7c3fbdf07d7646a239ddd1865c8a0fffe38861c5bc965f9b5101f9cfa65",
+      "size": 2610,
+      "uri": "skill://ontrack-release-publish/references/REFERENCES.md"
+    },
+    {
+      "digest": "sha256:cf490f5323a32e45f78366a9d12bb413a949ab6e2de7129f2b48d9fb3df93e45",
+      "size": 1154,
+      "uri": "skill://ontrack-release-publish/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:7aca74235ed30f64c24dd1dc4c6d899874ac29a39e5e50b1c1c9a5c5b2ea74cd",
+      "size": 4294,
+      "uri": "skill://ontrack-release-publish/skill-card.md"
+    },
+    {
+      "digest": "sha256:08c10654c9362515e880f3912b5a3a2aa54d4e79e0d6403ab7e7c80d3af2a0dd",
+      "size": 554,
+      "uri": "skill://ontrack-release-publish/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Publish the Owner's ONTrack app (ai.qompass.ontrack) to Google Play and F-Droid: build/sign flow, its networked-app Data Safety posture, and its fdroiddata recipe. Use when asked to publish, release, ship, or check release readiness for ONTrack / ontrack. Companion to light-show-publish; generic F-Droid mechanics live in fdroid-publish.",
+    "name": "ontrack-release-publish"
+  },
+  "uri": "skill://ontrack-release-publish/SKILL.md"
+}

@@ -1,0 +1,121 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "385482f31b5733d006fff6dfd0f0356e4bcb9381988474df75182c6b0db34c65"
+  },
+  "files": [
+    {
+      "digest": "sha256:385482f31b5733d006fff6dfd0f0356e4bcb9381988474df75182c6b0db34c65",
+      "size": 13217,
+      "uri": "skill://nanolize-freeze-run/SKILL.md"
+    },
+    {
+      "digest": "sha256:dac2965ff104f5268b16baa49c135b08c2f7c7db759054bb198f72ce4cca6406",
+      "size": 13993,
+      "uri": "skill://nanolize-freeze-run/evals/evals.json"
+    },
+    {
+      "digest": "sha256:7a849f29026cf2609de37a2d7652e1dc9d12d0658e9417bb42405288082fd536",
+      "size": 297,
+      "uri": "skill://nanolize-freeze-run/evals/files/capability-census-first/target-note.md"
+    },
+    {
+      "digest": "sha256:519fffd7053224d862c99f189e53b66cb0f4477f0779fcbfb7f03615d62e092b",
+      "size": 257,
+      "uri": "skill://nanolize-freeze-run/evals/files/knockout-then-freeze/census-note.md"
+    },
+    {
+      "digest": "sha256:54cd4114fcbec1177105818d3b03af0a6c6e2ea8a96d22ed7298d7d0a5e985ff",
+      "size": 216,
+      "uri": "skill://nanolize-freeze-run/evals/files/refuse-live-config-tree/target-note.md"
+    },
+    {
+      "digest": "sha256:2d0c565e98625a262699725f1c496f9f1b07abaa285299801681d361a26c5d33",
+      "size": 274,
+      "uri": "skill://nanolize-freeze-run/evals/files/third-party-clean-room-branch/target-note.md"
+    },
+    {
+      "digest": "sha256:e7786e1591bb0ec8c695aa1049a0a007ff9320f2507598e1c2959c8ffd125415",
+      "size": 293,
+      "uri": "skill://nanolize-freeze-run/evals/files/verify-under-freeze/candidate-note.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://nanolize-freeze-run/flake.lock"
+    },
+    {
+      "digest": "sha256:35d03aaa88a69aa75773f442e137e1511bf4c3453244cc35e105875d971226ba",
+      "size": 978,
+      "uri": "skill://nanolize-freeze-run/flake.nix"
+    },
+    {
+      "digest": "sha256:880160665d93be3c8d1b4e9d7b0a24e4f1178ba92fa2360f1ac3dc83c3ee0608",
+      "size": 3816,
+      "uri": "skill://nanolize-freeze-run/references/protocol.md"
+    },
+    {
+      "digest": "sha256:309d88a62c4e69690df37b6fb4819a9eca66344ca917081aff1f102d64853386",
+      "size": 1719,
+      "uri": "skill://nanolize-freeze-run/references/provenance.md"
+    },
+    {
+      "digest": "sha256:fcb06e159672d6e486eb7976dedaf1d5606bd23d528a61c9772160e90e56d44c",
+      "size": 3066,
+      "uri": "skill://nanolize-freeze-run/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:9e09ea5c3472243d1055c663a80b178cba2c68c3724e9f213e506228857ecb9c",
+      "size": 10843,
+      "uri": "skill://nanolize-freeze-run/scripts/__pycache__/nano_common.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:a5243dbca00ed20282592121a0b8b549212f0b76ac837f957bdc52beb47d6699",
+      "size": 5203,
+      "uri": "skill://nanolize-freeze-run/scripts/freeze.py"
+    },
+    {
+      "digest": "sha256:7201b322ad76d2397c5893b54c67e51f72e933cc938b545b8ac592efa399ffbc",
+      "size": 3501,
+      "uri": "skill://nanolize-freeze-run/scripts/knockout.py"
+    },
+    {
+      "digest": "sha256:c517dcedf119a5f4ed5fe37e9e3ab715a0b995b558556efc8e7b35b8da9d3ae7",
+      "size": 6837,
+      "uri": "skill://nanolize-freeze-run/scripts/nano_common.py"
+    },
+    {
+      "digest": "sha256:d6d351ab4ca70caf6ac5ac3aae1629a32ce11932e5824095b1d190543192914a",
+      "size": 1867,
+      "uri": "skill://nanolize-freeze-run/scripts/sizecensus.py"
+    },
+    {
+      "digest": "sha256:3d5b57d2fc8bf9762ff790a4ce91af820e5bd1c768ce626b8c0f12ee7901c501",
+      "size": 8018,
+      "uri": "skill://nanolize-freeze-run/scripts/verify.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run a nano-freeze/1 rewrite: a repository rewritten from scratch into a compact implementation whose selected behavior is proven against checks frozen on the original, under a deterministic verifier neither the author nor the test designer can move. Covers the capability census and Owner feature selection, check strengthening with the per-capability knock-out census, the hash-bound freeze, blind author / blind test-designer roles, sentinel-pair verification with the paper's three-status delivery, and the refusal gates R-1 to R-7. Use when asked to nanolize a repo, shrink or rewrite a codebase while preserving behavior, freeze behavior checks before a rewrite, run a knock-out census on a test suite, or design a verified-compact rewrite of an estate tree.",
+    "name": "nanolize-freeze-run"
+  },
+  "uri": "skill://nanolize-freeze-run/SKILL.md"
+}

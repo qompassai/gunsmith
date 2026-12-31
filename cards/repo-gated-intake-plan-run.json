@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "cf639d79c81bccfe95fb39b2e0dc8d71968452aaba7d9612a5d30385b17faa80"
+  },
+  "files": [
+    {
+      "digest": "sha256:c9d0d73375f712dc05154ad3a971b90e70b2c8d67cdfb4c1c81ca78705b1d765",
+      "size": 3605,
+      "uri": "skill://repo-gated-intake-plan-run/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:3925c988925b998884eba71d1237b6b20d7add53295605f65abf2e85b58202e9",
+      "size": 1069,
+      "uri": "skill://repo-gated-intake-plan-run/LICENSE"
+    },
+    {
+      "digest": "sha256:cf639d79c81bccfe95fb39b2e0dc8d71968452aaba7d9612a5d30385b17faa80",
+      "size": 4757,
+      "uri": "skill://repo-gated-intake-plan-run/SKILL.md"
+    },
+    {
+      "digest": "sha256:3ba681c4fec6528bff9f04db0ff4e11d6c0ff008f626adcdc74abb66db1980d4",
+      "size": 10342,
+      "uri": "skill://repo-gated-intake-plan-run/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://repo-gated-intake-plan-run/flake.lock"
+    },
+    {
+      "digest": "sha256:df8ed7dab1497dfe309bd6e052c3cf0dc5f564ee8a591ab3cf05dc53c6f6c2d5",
+      "size": 989,
+      "uri": "skill://repo-gated-intake-plan-run/flake.nix"
+    },
+    {
+      "digest": "sha256:dd198d20ce352ccab115decbdd1aa7aaab49ab5cb9c1f5e9d08027dde95878e4",
+      "size": 2165,
+      "uri": "skill://repo-gated-intake-plan-run/references/estate-gates.md"
+    },
+    {
+      "digest": "sha256:4c545ab72c8b8a5d9ccaf1aa5569885d46133547199399db010b1990efa766db",
+      "size": 2012,
+      "uri": "skill://repo-gated-intake-plan-run/references/scan-rules.md"
+    },
+    {
+      "digest": "sha256:c06aba8c79e49212fb348379d1a9f1f661aab2c8f46508f7f0b781bba77f5f16",
+      "size": 2034,
+      "uri": "skill://repo-gated-intake-plan-run/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:5e3e25e778d1f8c322eb547272f79aa77d0d83dd5d594a0530fad769b8b62e0a",
+      "size": 3007,
+      "uri": "skill://repo-gated-intake-plan-run/references/upstream-provenance.md"
+    },
+    {
+      "digest": "sha256:140283bbbb4f5e58f693aa38c2e002638181725137b618e99ef8718a87d4fddf",
+      "size": 14207,
+      "uri": "skill://repo-gated-intake-plan-run/scripts/extract_commands.py"
+    },
+    {
+      "digest": "sha256:e718428d0fc9445e6b0fae2d31374d738718ea4da3ad416de4eec487f394d289",
+      "size": 3450,
+      "uri": "skill://repo-gated-intake-plan-run/scripts/scan_repo.py"
+    },
+    {
+      "digest": "sha256:3a1c0a454f6f4b119b06e56fd086902f1537dcb9bcc7d41e06c610592b64293e",
+      "size": 3569,
+      "uri": "skill://repo-gated-intake-plan-run/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Scan a repository README-first and return the smallest trustworthy plan for working with it \u2014 structure summary, documented-command inventory classified inference / evaluation / training / other with an anti-bypass training gate, and the estate's intake gates applied (licence/terms recorded, hash manifest, model-artefact gate, lane-brief-shaped output). Use at the start of repo intake or reproduction work, when a fast honest map must exist before anything is run. Scan and plan only \u2014 it never installs, downloads assets, executes the target's commands, or decides high-risk patching.",
+    "name": "repo-gated-intake-plan-run"
+  },
+  "uri": "skill://repo-gated-intake-plan-run/SKILL.md"
+}

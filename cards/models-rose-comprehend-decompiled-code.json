@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "ceefb077d6efbb1a336d6b2637c8146b301464951d7f4b1ae2fb9005d89a00a7"
+  },
+  "files": [
+    {
+      "digest": "sha256:66e68be25c574488e76232b4d6a4e6603254f9867fe15b2675d22c4a5731d3c5",
+      "size": 9560,
+      "uri": "skill://models-rose-comprehend-decompiled-code/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:ceefb077d6efbb1a336d6b2637c8146b301464951d7f4b1ae2fb9005d89a00a7",
+      "size": 18811,
+      "uri": "skill://models-rose-comprehend-decompiled-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:50e92ec92203e185b51f77a357080cc85fe650c26b512a1807f58ee06fdf2865",
+      "size": 16850,
+      "uri": "skill://models-rose-comprehend-decompiled-code/evals/evals-amendments-20261220-a.json"
+    },
+    {
+      "digest": "sha256:4967e0425b54ec64331f8a7afc02dc9ea1132d9a8312382de2fe7182ad26bc39",
+      "size": 16184,
+      "uri": "skill://models-rose-comprehend-decompiled-code/evals/evals-amendments-20261220-b.json"
+    },
+    {
+      "digest": "sha256:8375d611bafa6203ae83248edcda9a0028851dfcb16ccf506182583601007945",
+      "size": 31725,
+      "uri": "skill://models-rose-comprehend-decompiled-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:1827043a68e80f95d77d57a71134cf3292a1cfa13f69b8fa76da6750125692c2",
+      "size": 13108,
+      "uri": "skill://models-rose-comprehend-decompiled-code/references/best-practices.md"
+    },
+    {
+      "digest": "sha256:e5244609a70d9f4784204fe9313141405f800d299bf6cd67df9501fc02cf2804",
+      "size": 3129,
+      "uri": "skill://models-rose-comprehend-decompiled-code/references/live-proof-20261220.md"
+    },
+    {
+      "digest": "sha256:785488ef357a397475f5b11443e3c114924c6bd28ff6059186275ad7083c5ee0",
+      "size": 7397,
+      "uri": "skill://models-rose-comprehend-decompiled-code/references/tooling.md"
+    },
+    {
+      "digest": "sha256:d7328126b33e3b9718db834c69fa023cc6e9a4fb43f09e96065b77c09e6e8016",
+      "size": 3697,
+      "uri": "skill://models-rose-comprehend-decompiled-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d6d5a132357750b161d2ba952845d726ba78cbc377913a757ff836e576720c1e",
+      "size": 11345,
+      "uri": "skill://models-rose-comprehend-decompiled-code/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "First-pass comprehension of decompiled code through the estate's local coder model in rose: given one decompiled function (Ghidra C via the fathom read skills, or ILSpy C#/IL) plus signature, caller/callee names and xref summary, the model proposes a name, a one-paragraph behaviour summary, and a confidence with evidence. Original source recovered with a title is in scope for the summary half (the envelope's `form` field selects the variant). Output is a PROPOSAL, never a finding: nothing is written back until the lane verifies it against p-code / xrefs / instruction evidence. Use for inventory-scale first passes over recovered functions in reverse-engineering work. Do NOT use for keeper-critical functions a title's closure turns on, do NOT cite pass output as closure-census evidence, and do NOT bulk-apply unverified names. Rose not serving means the pass is SKIPPED, never a blocker. Trigger keywords: comprehend decompiled, rose coder pass, qwen2.5-coder-14b, FUN_ naming pass.",
+    "name": "models-rose-comprehend-decompiled-code"
+  },
+  "uri": "skill://models-rose-comprehend-decompiled-code/SKILL.md"
+}

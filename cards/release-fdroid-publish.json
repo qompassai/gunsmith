@@ -1,0 +1,141 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6b2ea35a97f57c06eeebd2e37b5f7ea1bc3167da0d28975a7928245a2d6a2593"
+  },
+  "files": [
+    {
+      "digest": "sha256:6b2ea35a97f57c06eeebd2e37b5f7ea1bc3167da0d28975a7928245a2d6a2593",
+      "size": 7341,
+      "uri": "skill://release-fdroid-publish/SKILL.md"
+    },
+    {
+      "digest": "sha256:41d4011ca5dadbc25ad9206a7e5ebdccfa624af1ef6037a54302286c0472713d",
+      "size": 1438,
+      "uri": "skill://release-fdroid-publish/assets/metadata-template.yml"
+    },
+    {
+      "digest": "sha256:45016becd07ce9418c2781080a3f5b2283461104186bca040e706bbcfc06e643",
+      "size": 16689,
+      "uri": "skill://release-fdroid-publish/bin/fdroid-publish-check"
+    },
+    {
+      "digest": "sha256:1345b0f72372bc7c6b02b030e8624f860957dfdc5d8e95ad952776b7efacfc69",
+      "size": 16543,
+      "uri": "skill://release-fdroid-publish/evals/evals.json"
+    },
+    {
+      "digest": "sha256:75c251dbf536b9a107a9dfe757480dddad21c39709880cd28da8139adfe8e3bb",
+      "size": 73,
+      "uri": "skill://release-fdroid-publish/evals/files/full-submission-check/repo/LICENSE"
+    },
+    {
+      "digest": "sha256:e504ab430931c9940155faa03f24c22d0070c4bb02d7ad1b86578a51706bedbb",
+      "size": 91,
+      "uri": "skill://release-fdroid-publish/evals/files/full-submission-check/repo/fastlane/metadata/android/en-US/changelogs/42.txt"
+    },
+    {
+      "digest": "sha256:12d3129d060521e60aed1f669af79e976b5489e15f541b38f6476cc56f908c58",
+      "size": 216,
+      "uri": "skill://release-fdroid-publish/evals/files/full-submission-check/repo/fastlane/metadata/android/en-US/full_description.txt"
+    },
+    {
+      "digest": "sha256:00c14a9f93737eef29af50b9082a8e12a965bf05ab5020907aabb2bfa868ecf9",
+      "size": 50,
+      "uri": "skill://release-fdroid-publish/evals/files/full-submission-check/repo/fastlane/metadata/android/en-US/short_description.txt"
+    },
+    {
+      "digest": "sha256:76d234973bffa1e101d69160b2c42f6d3aac273c34630094a126a3cfd326ea3d",
+      "size": 16,
+      "uri": "skill://release-fdroid-publish/evals/files/full-submission-check/repo/fastlane/metadata/android/en-US/title.txt"
+    },
+    {
+      "digest": "sha256:e387985e5c57be59ef49a61ac08d298b202e84722fc4371d3ef295732bbc9e4b",
+      "size": 271,
+      "uri": "skill://release-fdroid-publish/evals/files/full-submission-check/repo/notes.md"
+    },
+    {
+      "digest": "sha256:1b2f04bbe47e3d51e9548e72fefc147827e39d4bd647671f118a1ead5ca7a394",
+      "size": 111,
+      "uri": "skill://release-fdroid-publish/evals/files/gate4-artifact-verdict/badging.txt"
+    },
+    {
+      "digest": "sha256:f1edaf911e82d6943c355ce9eac6ddb7c2b1e802f4ef2c2c59019d3f7aeaecaf",
+      "size": 146,
+      "uri": "skill://release-fdroid-publish/evals/files/gate4-artifact-verdict/readelf.txt"
+    },
+    {
+      "digest": "sha256:9150d6b611be5930c53f2e6841b08936f3c506b19ef4509eb32a4ec5c59ef26a",
+      "size": 176,
+      "uri": "skill://release-fdroid-publish/evals/files/gate4-artifact-verdict/recipe-claim.md"
+    },
+    {
+      "digest": "sha256:a17e155ef0fe6db438232dcd5e9cab30d9cc964c70bc6c29c4eb6fde6a399673",
+      "size": 343,
+      "uri": "skill://release-fdroid-publish/evals/files/proprietary-dep-gate1/build-notes.md"
+    },
+    {
+      "digest": "sha256:56c8121601aa1e02f296e8ca4b55a95f6669cfc4f9012847ba8e7caf4d04aad3",
+      "size": 277,
+      "uri": "skill://release-fdroid-publish/evals/files/recipe-from-template/recipe-draft.yml"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://release-fdroid-publish/flake.lock"
+    },
+    {
+      "digest": "sha256:4a381d73d4795246efdf67b805ed735b77170422973df0631d51a93fe9a066e1",
+      "size": 1032,
+      "uri": "skill://release-fdroid-publish/flake.nix"
+    },
+    {
+      "digest": "sha256:8482ca9a7815caa7593e30c6a3957f1c271a5c34201805888bae3484bca19fba",
+      "size": 7849,
+      "uri": "skill://release-fdroid-publish/references/categories.md"
+    },
+    {
+      "digest": "sha256:374c230e513206b6475d3679dba4b53553269ebcad740b905c83d63951077623",
+      "size": 2525,
+      "uri": "skill://release-fdroid-publish/references/fastlane-tree.md"
+    },
+    {
+      "digest": "sha256:1f48e91cb73d25cd0cea05a1418d8955548758d0c82c90ad728805c3c11a4b4f",
+      "size": 5620,
+      "uri": "skill://release-fdroid-publish/references/metadata-fields.md"
+    },
+    {
+      "digest": "sha256:a884c8a355cb1c5125278c9220023acc3914d0195e4a6cb511c4209b6e35d97c",
+      "size": 2748,
+      "uri": "skill://release-fdroid-publish/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:ea59f5bc17a0fc9f4735eaf039d6d9d774ebea83debceea8551ae0a4bef57ac1",
+      "size": 501,
+      "uri": "skill://release-fdroid-publish/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Take an Android app from source repo to a merged F-Droid submission: eligibility, fastlane metadata, fdroiddata recipe, deterministic validation gates, and the GitLab MR. Use when the user asks to publish or submit an app to F-Droid, write fdroiddata metadata, or check F-Droid readiness.",
+    "name": "release-fdroid-publish"
+  },
+  "uri": "skill://release-fdroid-publish/SKILL.md"
+}

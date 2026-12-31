@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "49b35cf0d60dcee7b12920e65b18f657e70cef43ad20d51fb45543a8ef4ec966"
+  },
+  "files": [
+    {
+      "digest": "sha256:00bd393d98fdba9aadc9741832edc0445fb1325eefc07d012742502d10e75c12",
+      "size": 3595,
+      "uri": "skill://mojo-gpu-fundamentals/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:3340babe8ac7bc6ae294d93aa01c310a250d43d5b760e5c12954882d4e5c83c7",
+      "size": 15140,
+      "uri": "skill://mojo-gpu-fundamentals/LICENSE"
+    },
+    {
+      "digest": "sha256:49b35cf0d60dcee7b12920e65b18f657e70cef43ad20d51fb45543a8ef4ec966",
+      "size": 20247,
+      "uri": "skill://mojo-gpu-fundamentals/SKILL.md"
+    },
+    {
+      "digest": "sha256:cf1b9558b27a1e91336bddf1f80a520ad98870206199d17652cb29134036b317",
+      "size": 9845,
+      "uri": "skill://mojo-gpu-fundamentals/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f1ca601d4e858521944dc24cc25b43a21a5ae639770de2cda122e3a8d3484646",
+      "size": 1422,
+      "uri": "skill://mojo-gpu-fundamentals/references/architecture-detection.md"
+    },
+    {
+      "digest": "sha256:6ab756fcf832ab6899c1d3b21e0a2f9ea3711babdab8f9b0fd7f20ff2dff1a36",
+      "size": 3779,
+      "uri": "skill://mojo-gpu-fundamentals/references/complete-examples.md"
+    },
+    {
+      "digest": "sha256:2fdbd16fe5d17e387fd8f1deecf43f14c26b042a1f7da22eee7f3aed45b6cc98",
+      "size": 4952,
+      "uri": "skill://mojo-gpu-fundamentals/references/estate-intake-notes.md"
+    },
+    {
+      "digest": "sha256:b651b41b530f1b71fc7b180dd3cdf1a7502a2c7103023948215b5d58f19a716c",
+      "size": 981,
+      "uri": "skill://mojo-gpu-fundamentals/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:4d98a19f34121b636391203aa09f5b8871bc9d5013d5858c6bc9a6f2200da635",
+      "size": 4901,
+      "uri": "skill://mojo-gpu-fundamentals/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "The basics of how to program GPUs using Mojo. Use this skill in addition to mojo-syntax when writing Mojo code that targets GPUs or other accelerators. Use targeting code to NVIDIA, AMD, Apple silicon GPUs, or others. Use this skill to overcome misconceptions about how Mojo GPU code is written.",
+    "name": "mojo-gpu-fundamentals"
+  },
+  "uri": "skill://mojo-gpu-fundamentals/SKILL.md"
+}

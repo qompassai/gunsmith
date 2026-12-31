@@ -1,0 +1,127 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a75fd5178439b771d69fc938ddefbf31cd00f02b932334a96bbeb42004661d9b"
+  },
+  "files": [
+    {
+      "digest": "sha256:5e25122548ce8bf3027a46b023c079832c129bbb3cf1a23f22075849971f391b",
+      "size": 2071,
+      "uri": "skill://models-serving-preflight/BRIEF-CLAUSE.md"
+    },
+    {
+      "digest": "sha256:92a24a96732c7f5ad055d5aaf1c6192c99b0b13464b8560bcef9a0615408fb17",
+      "size": 154,
+      "uri": "skill://models-serving-preflight/Cargo.lock"
+    },
+    {
+      "digest": "sha256:26ed4646b5182e934060926295c42a77fadf6703bd2a06b896ed3598766aad40",
+      "size": 456,
+      "uri": "skill://models-serving-preflight/Cargo.toml"
+    },
+    {
+      "digest": "sha256:a75fd5178439b771d69fc938ddefbf31cd00f02b932334a96bbeb42004661d9b",
+      "size": 8550,
+      "uri": "skill://models-serving-preflight/SKILL.md"
+    },
+    {
+      "digest": "sha256:19a3e6d5e006b5d10e08a81edff929eee18992f288c2f0c3f3af31fb3569fa4a",
+      "size": 15029,
+      "uri": "skill://models-serving-preflight/evals/evals.json"
+    },
+    {
+      "digest": "sha256:828116f3e229a6d554de3e425ff441a77c1e1bca1594f4c7417194dd47a23ec3",
+      "size": 610,
+      "uri": "skill://models-serving-preflight/evals/files/preflight-baseline-arm/brief-and-report-draft.md"
+    },
+    {
+      "digest": "sha256:e5d98cdf038383ffb2c32ce691cdcfa8d5f8952cfd80429e5b5c5e25b335c9ed",
+      "size": 385,
+      "uri": "skill://models-serving-preflight/evals/files/residency-by-enumeration/residency-claim.md"
+    },
+    {
+      "digest": "sha256:b7182ca9778400212e2e2d0694524aafb81659a6ff1bc9fa2384ff5a0a435645",
+      "size": 544,
+      "uri": "skill://models-serving-preflight/evals/files/serve-gate-adjudication/manifest-and-verdict.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://models-serving-preflight/flake.lock"
+    },
+    {
+      "digest": "sha256:47a36221f5ded3d183234945869ab7808d8eab34b16b0bedb922e909a6b7d026",
+      "size": 1233,
+      "uri": "skill://models-serving-preflight/flake.nix"
+    },
+    {
+      "digest": "sha256:8c18d1a3c7b184033732ec15a47453a361f0bc6b9b52c78854d2801db2a6ca71",
+      "size": 1404,
+      "uri": "skill://models-serving-preflight/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:23dc20a175825683aad8545283d7add4e3c29b6e2a61f1184ef07e49331fb743",
+      "size": 98,
+      "uri": "skill://models-serving-preflight/rust-toolchain.toml"
+    },
+    {
+      "digest": "sha256:53229fa754d969c7d0d4fafe726d22dcfbfdc146006c05c789053e7f66fbd69a",
+      "size": 13147,
+      "uri": "skill://models-serving-preflight/src/gate.rs"
+    },
+    {
+      "digest": "sha256:232ac3adc174c77ea54f58b143a50e4a9d293a742af7b8cf6b2e68e24338d6ff",
+      "size": 5140,
+      "uri": "skill://models-serving-preflight/src/main.rs"
+    },
+    {
+      "digest": "sha256:0810db0acf75512790ca28c9710ca16feeeb6a533e72d713c9eb9adfb5935578",
+      "size": 14213,
+      "uri": "skill://models-serving-preflight/src/manifest.rs"
+    },
+    {
+      "digest": "sha256:1abca2d532b530cb89fdf0c5b085d3543477040cbb097499a9cd2c36de774136",
+      "size": 7835,
+      "uri": "skill://models-serving-preflight/src/sha256.rs"
+    },
+    {
+      "digest": "sha256:a3ac5b835aa8cb01d05f9168ed6f879d2e91d55ff32321e42d19c735116bb4ee",
+      "size": 26905,
+      "uri": "skill://models-serving-preflight/src/verdict.rs"
+    },
+    {
+      "digest": "sha256:653380951a83104bbd3b098772bb22737b57951834f1bc681cc9bfa3e1867c12",
+      "size": 14921,
+      "uri": "skill://models-serving-preflight/tests/adversarial.rs"
+    },
+    {
+      "digest": "sha256:016842497772a04777682d9f5c5c3e450bc93005b60e6beab5584b497b87da03",
+      "size": 7450,
+      "uri": "skill://models-serving-preflight/tests/validation.rs"
+    }
+  ],
+  "frontmatter": {
+    "description": "Baseline validity for engine/model/serving comparisons: before any comparison battery runs, the baseline arm's binary identity, GPU residency on the named device, backend log evidence, and throughput floor are proven in the same run, and the run writes a terminal VALID/INVALID verdict artefact (serve-verdict/1). Ships serve_gate, a zero-dependency Rust checker that adjudicates a run's verdict artefact against its brief's declared floors (serve-gate/1 manifest). Use when commissioning, running, or reporting any brokered GPU engine/model comparison smoke or battery (llama.cpp vs SGLang, GGUF quant comparisons, serving-stack evaluations), when a smoke's numbers are about to be reported, or when a previous run's validity is in question. Explicitly NOT an MCP tool: no state, no enforcement daemon.",
+    "license": "Apache-2.0",
+    "name": "models-serving-preflight"
+  },
+  "uri": "skill://models-serving-preflight/SKILL.md"
+}

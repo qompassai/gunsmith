@@ -1,0 +1,123 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "e86003d41eb17b22bdbe00e747599ac0076c6422b464369d378acf61a177ab25"
+    },
+    "files": [
+      {
+        "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0,
+        "uri": "skill://writing-owner-voice-draft/.write-lock"
+      },
+      {
+        "digest": "sha256:e86003d41eb17b22bdbe00e747599ac0076c6422b464369d378acf61a177ab25",
+        "size": 8267,
+        "uri": "skill://writing-owner-voice-draft/SKILL.md"
+      },
+      {
+        "digest": "sha256:84f3b5065874692985c802c2ea4a3c68deabffadcb4eed84ff2a14d5ae845575",
+        "size": 14894,
+        "uri": "skill://writing-owner-voice-draft/evals/evals.json"
+      },
+      {
+        "digest": "sha256:04ddaa5466e0579e91c7b5545d7eb877477d644fd7ac21a259f32e0249c8c3fd",
+        "size": 220,
+        "uri": "skill://writing-owner-voice-draft/evals/files/commentary-draft/brief.md"
+      },
+      {
+        "digest": "sha256:27adf7c3f6045687345cd50d0df5226f7f3cfa33f9cad778675fba6d6052c98f",
+        "size": 291,
+        "uri": "skill://writing-owner-voice-draft/evals/files/draft-cover-letter/brief.md"
+      },
+      {
+        "digest": "sha256:ab95fbc929a3c3c874d33612350239c1283e8d7d4ff7c1b685d8b56662cd2a39",
+        "size": 252,
+        "uri": "skill://writing-owner-voice-draft/evals/files/project-prose-doc/notes.md"
+      },
+      {
+        "digest": "sha256:fbfe6b60d7ed5239989b620f240891a27a4f950dfacebd3c6d4c37f68d89c3c1",
+        "size": 1203,
+        "uri": "skill://writing-owner-voice-draft/evals/files/revise-scholarly-article/draft.md"
+      },
+      {
+        "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+        "size": 916,
+        "uri": "skill://writing-owner-voice-draft/flake.lock"
+      },
+      {
+        "digest": "sha256:5144fec2f183e1dc598188a9b19bb3f821da2e8f01820cdcbeb5a81ca97cafa6",
+        "size": 986,
+        "uri": "skill://writing-owner-voice-draft/flake.nix"
+      },
+      {
+        "digest": "sha256:51159cff073797b59fa61dc0f6a45c69c1c3d626fa3e81aa23643f634024495b",
+        "size": 4329,
+        "uri": "skill://writing-owner-voice-draft/references/corpus-manifest.md"
+      },
+      {
+        "digest": "sha256:613945f2faec94a47adc98204af445010b8e837d1006ac621d278189b24f299c",
+        "size": 3767,
+        "uri": "skill://writing-owner-voice-draft/references/fingerprint.json"
+      },
+      {
+        "digest": "sha256:c774c68c589dad302882a6eb58ae21b104bd2ced958d1acea36c6b085854e08f",
+        "size": 27772,
+        "uri": "skill://writing-owner-voice-draft/references/stylometry-raw.json"
+      },
+      {
+        "digest": "sha256:d7ab185e2aa99a38c795fed6e61ccac1ecd658716bde5b3da0bb790398b5f711",
+        "size": 1826,
+        "uri": "skill://writing-owner-voice-draft/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:c05d74f99d9442b8131655e17adb21f5e05eac690d1524cf7487f49332bfee77",
+        "size": 8385,
+        "uri": "skill://writing-owner-voice-draft/references/voice-profile.md"
+      },
+      {
+        "digest": "sha256:8186e4e39dee72e5674b19481eb17bbf5841f6c4a4d97e6d6cb8c645d2c51646",
+        "size": 9810,
+        "uri": "skill://writing-owner-voice-draft/scripts/__pycache__/stylometry.cpython-312.pyc"
+      },
+      {
+        "digest": "sha256:97a08870c11a0e3d23562efcd2c000b0b77d16a348cdcfa96a748fb0a39e7d4c",
+        "size": 2929,
+        "uri": "skill://writing-owner-voice-draft/scripts/check_voice.py"
+      },
+      {
+        "digest": "sha256:56745bdc8ed32277f8b315cc6eb2302ac261a3e1fc54d507df06628499584295",
+        "size": 4857,
+        "uri": "skill://writing-owner-voice-draft/scripts/stylometry.py"
+      },
+      {
+        "digest": "sha256:4fd5f5e74d0b426debb6690c17bbffb20149e4069a44c59b9ddfae31df5913ce",
+        "size": 1814,
+        "uri": "skill://writing-owner-voice-draft/skill.yaml"
+      }
+    ],
+    "frontmatter": {
+      "description": "Draft or substantially revise written prose that will be read as the Owner's: cover letters, manuscripts, peer reviews, grant and report prose, public posts, and project documentation in his name, checked against his measured stylometric fingerprint. \"Voice\" here is writing style on the page \u2014 word choice, cadence, register \u2014 and no audio is recorded, spoken, or synthesized.",
+      "name": "writing-owner-voice-draft"
+    },
+    "uri": "skill://writing-owner-voice-draft/SKILL.md"
+  }
+}

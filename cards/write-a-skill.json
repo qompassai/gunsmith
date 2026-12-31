@@ -1,0 +1,68 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "0f80682d22ef266924e53c966e0aa781c9c0c03ea6be2b25d76088ad36229ff4"
+    },
+    "files": [
+      {
+        "digest": "sha256:ba4fe501f55200ab77682e04fda34047226e621cd7d0d9ad205b2c0a83b4d905",
+        "size": 3579,
+        "uri": "skill://write-a-skill/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+        "size": 1068,
+        "uri": "skill://write-a-skill/LICENSE"
+      },
+      {
+        "digest": "sha256:0f80682d22ef266924e53c966e0aa781c9c0c03ea6be2b25d76088ad36229ff4",
+        "size": 5480,
+        "uri": "skill://write-a-skill/SKILL.md"
+      },
+      {
+        "digest": "sha256:76e6d98e5548f8684a0cb5de290797fb5b7cc2766d836d246a940ca520c15250",
+        "size": 10013,
+        "uri": "skill://write-a-skill/evals/evals.json"
+      },
+      {
+        "digest": "sha256:e4f6036907d6c59b3339af913dd18763622d7970ee4455e7f76c515717a468a3",
+        "size": 4343,
+        "uri": "skill://write-a-skill/references/estate-intake-notes.md"
+      },
+      {
+        "digest": "sha256:b93365118a7bcded7905589a3d01d160eaf91654bc07c5de2a53fa559b0fe475",
+        "size": 1222,
+        "uri": "skill://write-a-skill/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:7b0cffe4af9d9ba6967a4f8bb13de9eb5478e2c5ff7f8be8528abca7a91df909",
+        "size": 5698,
+        "uri": "skill://write-a-skill/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Create a new agent skill with proper structure, progressive disclosure, and bundled resources.",
+      "name": "write-a-skill"
+    },
+    "uri": "skill://write-a-skill/SKILL.md"
+  }
+}

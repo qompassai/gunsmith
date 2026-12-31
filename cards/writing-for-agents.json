@@ -1,0 +1,78 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "9397254f7d892228bd1f8009e7ab204e9990a58844ed6a252456af2feefa4a72"
+    },
+    "files": [
+      {
+        "digest": "sha256:efe9041217bafa56be3fa69bd7f83c8f8385d972cd405aa16b2ece198c933ca2",
+        "size": 3589,
+        "uri": "skill://writing-for-agents/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:5b68e98c71ede595c5f24e76ed94d1f3f66ec80451ba615ccf575f7d11e4ed7c",
+        "size": 19485,
+        "uri": "skill://writing-for-agents/GLOSSARY.md"
+      },
+      {
+        "digest": "sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+        "size": 1068,
+        "uri": "skill://writing-for-agents/LICENSE"
+      },
+      {
+        "digest": "sha256:9397254f7d892228bd1f8009e7ab204e9990a58844ed6a252456af2feefa4a72",
+        "size": 14159,
+        "uri": "skill://writing-for-agents/SKILL.md"
+      },
+      {
+        "digest": "sha256:b3c555d2654ec61aed78f8435f583c6a0cd6bf980d71317724682ad20075c33d",
+        "size": 150,
+        "uri": "skill://writing-for-agents/agents/openai.yaml"
+      },
+      {
+        "digest": "sha256:feb2ad6a8e4894bb21d725074a01ccfacbcd2fb7aac66e256dcf6d016a99ee41",
+        "size": 17055,
+        "uri": "skill://writing-for-agents/evals/evals.json"
+      },
+      {
+        "digest": "sha256:9adef0ef8e59926df74a30dae4080d10e51484473f3961e04b006b23e544db18",
+        "size": 8262,
+        "uri": "skill://writing-for-agents/references/estate-intake-notes.md"
+      },
+      {
+        "digest": "sha256:68211094c536792be9e65740b9b0625b5a63f6d1ada8809bfe4178c00edffd79",
+        "size": 1372,
+        "uri": "skill://writing-for-agents/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:9580129f8ef31ee4100f1fe4d3553285e8269326164b51d2f663223fabad7ae7",
+        "size": 8977,
+        "uri": "skill://writing-for-agents/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Reference for writing and editing agent-consumed documents well \u2014 skills, AGENTS.md / CLAUDE.md, and documents reached by a pointer \u2014 the vocabulary and principles that make a document predictable.",
+      "name": "writing-for-agents"
+    },
+    "uri": "skill://writing-for-agents/SKILL.md"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7c95ad907ad656cba4d248a5a224e33712169fb75038c43d95ff7bbf24358f26"
+  },
+  "files": [
+    {
+      "digest": "sha256:0b205ab00c4c774cd03c572b8ee27b509733c6273a7a67a5daeb28800ad20c01",
+      "size": 3609,
+      "uri": "skill://dev-rust-testing-write-tests/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:fcd4e6c03a6f1a134f3895ceee28cc9c1916ef427bb13b70bfd10b895b20ae22",
+      "size": 834,
+      "uri": "skill://dev-rust-testing-write-tests/PROVENANCE.md"
+    },
+    {
+      "digest": "sha256:7c95ad907ad656cba4d248a5a224e33712169fb75038c43d95ff7bbf24358f26",
+      "size": 7355,
+      "uri": "skill://dev-rust-testing-write-tests/SKILL.md"
+    },
+    {
+      "digest": "sha256:93efe07179270b5dffd2ac2ef63a49f46abd228e89efe9a714dc08dedcb10e1b",
+      "size": 11833,
+      "uri": "skill://dev-rust-testing-write-tests/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e52356080cb54e28b561060050f60d258e21524b1cb28969336ac727742d121d",
+      "size": 111,
+      "uri": "skill://dev-rust-testing-write-tests/evals/files/async-cancellation-tests/code/Cargo.toml"
+    },
+    {
+      "digest": "sha256:420260330db33769ad2ae9ff3544adc02072e62993b069d9c4feadcefcbcd28f",
+      "size": 209,
+      "uri": "skill://dev-rust-testing-write-tests/evals/files/async-cancellation-tests/code/src/lib.rs"
+    },
+    {
+      "digest": "sha256:dfe73c15470f8fba6820459d5256c2a308a0a8b87f4c85e84e8449664ccdce0e",
+      "size": 88,
+      "uri": "skill://dev-rust-testing-write-tests/evals/files/parser-contract-tests/code/Cargo.toml"
+    },
+    {
+      "digest": "sha256:9df7d5629656f8afac8ced5201db76bc0d9bb62067ed8d6ba5823b695cd163ea",
+      "size": 975,
+      "uri": "skill://dev-rust-testing-write-tests/evals/files/parser-contract-tests/code/src/lib.rs"
+    },
+    {
+      "digest": "sha256:cf0a3d5ef1a58616daf435cda849ce4eef190e3a9b5d16b4106736fee10f35b4",
+      "size": 56,
+      "uri": "skill://dev-rust-testing-write-tests/evals/files/public-surface-integration/code/Cargo.toml"
+    },
+    {
+      "digest": "sha256:7e6e150f546626525247296c0b5d716d156c503ee15a62e6d664711cac496e49",
+      "size": 239,
+      "uri": "skill://dev-rust-testing-write-tests/evals/files/public-surface-integration/code/src/lib.rs"
+    },
+    {
+      "digest": "sha256:63f9586bf2d031ba8284c6ff13c10d1af6dd17c6f6f605498846c56f961773aa",
+      "size": 1661,
+      "uri": "skill://dev-rust-testing-write-tests/references/REFERENCES.md"
+    },
+    {
+      "digest": "sha256:bd2b685a51457554b2de877594f2f8356ea24eda2ee6c39c41a67237d2b8f5a8",
+      "size": 1261,
+      "uri": "skill://dev-rust-testing-write-tests/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:5d422406503c465e9954b3817b80056e889b73cffd6d3ec7a9762b3beed0f56b",
+      "size": 5863,
+      "uri": "skill://dev-rust-testing-write-tests/skill-card.md"
+    },
+    {
+      "digest": "sha256:ab55d46bf68375ce2fb336953b7bae840e31fa4a70b426570430e8a2a598534a",
+      "size": 661,
+      "uri": "skill://dev-rust-testing-write-tests/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Rust testing in the estate shape: unit tests beside the code, integration tests against the public surface only, async tests on a real runtime, property-based tests for input validation and round-trips, snapshot tests only where the snapshot is the contract, and benchmarks measured \u2014 never asserted \u2014 in tests. Every suite is split half validation / half adversarial (the Owner's standing 50/50 rule): happy paths and the attacks, boundary values, and corrupt inputs that try to break them. Use when writing or reviewing Rust tests, adding coverage to a crate, choosing a test kind, or setting up property-based or async testing. Trigger keywords: cargo test, unit test, integration test, proptest, property-based, mock, async test, coverage, TDD, benchmark, adversarial test.",
+    "name": "dev-rust-testing-write-tests"
+  },
+  "uri": "skill://dev-rust-testing-write-tests/SKILL.md"
+}

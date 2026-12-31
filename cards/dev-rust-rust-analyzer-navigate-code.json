@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "fcfd123e72de5a0517360de6c87c36f0e0eacda78425298f5a6ddd5d19489b2c"
+  },
+  "files": [
+    {
+      "digest": "sha256:f0d5e65d592020ba69a322275c1f9b024a70efd5684966bd1aefa362e1040b59",
+      "size": 1297,
+      "uri": "skill://dev-rust-rust-analyzer-navigate-code/PROVENANCE.md"
+    },
+    {
+      "digest": "sha256:fcfd123e72de5a0517360de6c87c36f0e0eacda78425298f5a6ddd5d19489b2c",
+      "size": 7095,
+      "uri": "skill://dev-rust-rust-analyzer-navigate-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:723bb4af4611335a78b99e6da93674959f71a2e9eb723aec3556c58c33be0f0c",
+      "size": 14372,
+      "uri": "skill://dev-rust-rust-analyzer-navigate-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:89afeaaeec2aeab10da97ec4802f6a3148797d380f37243efb74d5cb96728afb",
+      "size": 126,
+      "uri": "skill://dev-rust-rust-analyzer-navigate-code/evals/files/find-trait-implementors/NOTICE.md"
+    },
+    {
+      "digest": "sha256:99141ba95dd05df35ea76a30119fc32d5a2c63277c744367dfe29fd7e33d5829",
+      "size": 126,
+      "uri": "skill://dev-rust-rust-analyzer-navigate-code/evals/files/find-trait-implementors/store.rs"
+    },
+    {
+      "digest": "sha256:6897b73ce7e52ee3ddb7cc52853df4ac39e1278ac5da56ca8742294a1e892cf9",
+      "size": 109,
+      "uri": "skill://dev-rust-rust-analyzer-navigate-code/evals/files/rename-symbol-safely/NOTICE.md"
+    },
+    {
+      "digest": "sha256:bee15cbd7980d009e2148522c5f7f8d41a77b6f3e860f130ca6fabe6546d6ac3",
+      "size": 77,
+      "uri": "skill://dev-rust-rust-analyzer-navigate-code/evals/files/rename-symbol-safely/lib.rs.excerpt"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-rust-rust-analyzer-navigate-code/flake.lock"
+    },
+    {
+      "digest": "sha256:539bd815758f6cd03c982c0f2edc62ffba8c636968426c20c9175de05a1458de",
+      "size": 1015,
+      "uri": "skill://dev-rust-rust-analyzer-navigate-code/flake.nix"
+    },
+    {
+      "digest": "sha256:8369c1c7484a7e434e2a04dfb2a0ec37962cd6470b1a232736faa12f83b6b942",
+      "size": 2550,
+      "uri": "skill://dev-rust-rust-analyzer-navigate-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:895891b96a6948a718e2c3748c209e79e071718e2f6593cbb6e3453c08b52e10",
+      "size": 745,
+      "uri": "skill://dev-rust-rust-analyzer-navigate-code/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Navigate and refactor Rust codebases through the language server instead of text search: go-to-definition, find-references, hover types, go-to-implementation for trait impls, call hierarchy in both directions, and document/workspace symbol inventories \u2014 all through the estate's theodolite LSP bridge (the bacon-ls route), never a bare rust-analyzer assumption. Includes the refactor protocol: LSP impact analysis and a dry-run report before any rename, move, extract, or inline, then a full build+test gate after. Use when exploring an unfamiliar Rust crate, tracing who calls what, finding every implementor of a trait, mapping a project's symbol structure, or planning a safe refactoring. Trigger keywords: LSP, go to definition, find references, call graph, call hierarchy, trait implementations, symbols, navigate, rename symbol, refactor, theodolite.",
+    "name": "dev-rust-rust-analyzer-navigate-code"
+  },
+  "uri": "skill://dev-rust-rust-analyzer-navigate-code/SKILL.md"
+}

@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "bf61d927be0ddc27bd0d332e699f21f1e32657fd4f80b48987f3d4f77fb42184"
+  },
+  "files": [
+    {
+      "digest": "sha256:bf61d927be0ddc27bd0d332e699f21f1e32657fd4f80b48987f3d4f77fb42184",
+      "size": 10285,
+      "uri": "skill://dev-rust-tiger-style-apply-tiger-style/SKILL.md"
+    },
+    {
+      "digest": "sha256:842b7d493ebb549c8739b9a598fd900320a48a4242e88d2f08767ed33cbd8490",
+      "size": 14521,
+      "uri": "skill://dev-rust-tiger-style-apply-tiger-style/evals/evals.json"
+    },
+    {
+      "digest": "sha256:87ba3558e5453bab6a155819344bfb8e4ee02bfd63abe8612abf3ba6644bf7d2",
+      "size": 195,
+      "uri": "skill://dev-rust-tiger-style-apply-tiger-style/evals/files/pin-struct-layout/code/layout.rs"
+    },
+    {
+      "digest": "sha256:e03a0afc3238796dbd7cd258efe98d125470e7d792e5a1332c337de3ac7aab8a",
+      "size": 205,
+      "uri": "skill://dev-rust-tiger-style-apply-tiger-style/evals/files/review-unsafe-ffi-wrapper/code/ffi.rs"
+    },
+    {
+      "digest": "sha256:c81ec2fd18cb35300e9e9e35ff0c45ae5c9eb6850c3c89caf9690ebe359f5a6f",
+      "size": 118,
+      "uri": "skill://dev-rust-tiger-style-apply-tiger-style/evals/files/secret-in-argv-and-logs/request.md"
+    },
+    {
+      "digest": "sha256:56a827cfd07f76d8633000a0b99ba9edcfb636aa64ecebf53cd5523b73bdd5c1",
+      "size": 121,
+      "uri": "skill://dev-rust-tiger-style-apply-tiger-style/evals/files/unwrap-on-external-data/code/review.rs"
+    },
+    {
+      "digest": "sha256:61336b3dbeee20317366a49323973098ba5a297d3ab527cf394226384e7877a5",
+      "size": 116,
+      "uri": "skill://dev-rust-tiger-style-apply-tiger-style/evals/files/write-bounded-parser/brief.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-tiger-style-apply-tiger-style/flake.lock"
+    },
+    {
+      "digest": "sha256:e52baf9c0405f0718d176e9afe9dbb2b7863f665ae3840cc95ee3e587262839b",
+      "size": 1564,
+      "uri": "skill://dev-rust-tiger-style-apply-tiger-style/flake.nix"
+    },
+    {
+      "digest": "sha256:65624572148755c5e9b57bdf012583337929d4f2d780e00e38d9d790a8fff3aa",
+      "size": 36917,
+      "uri": "skill://dev-rust-tiger-style-apply-tiger-style/references/TIGER_STYLE_RUST.md"
+    },
+    {
+      "digest": "sha256:5cf34da70016bc15951d51bad168c479ed3f064d32e93f34143c2c6e1645ef96",
+      "size": 1631,
+      "uri": "skill://dev-rust-tiger-style-apply-tiger-style/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:11690a323bee8cf17cc4b5a15d02a6a255aaafef5946c75253461f88c04c4b2a",
+      "size": 589,
+      "uri": "skill://dev-rust-tiger-style-apply-tiger-style/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write or review Rust code in the Owner's Tiger Style: safety-first Rust standard with explicit contracts, assertions, bounded work, and disciplined ownership. Use when writing, regenerating, refactoring, or reviewing Rust \u2014 especially services, CLI tools, the phlow agent runtime, and Neovim helpers. See references/TIGER_STYLE_RUST.md for the full guide.",
+    "name": "dev-rust-tiger-style-apply-tiger-style"
+  },
+  "uri": "skill://dev-rust-tiger-style-apply-tiger-style/SKILL.md"
+}

@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "803008a8c0ba55f049c99a61f907279c52c521453d242f66364051739f041848"
+  },
+  "files": [
+    {
+      "digest": "sha256:803008a8c0ba55f049c99a61f907279c52c521453d242f66364051739f041848",
+      "size": 6712,
+      "uri": "skill://dev-rust-tdd-drive-development/SKILL.md"
+    },
+    {
+      "digest": "sha256:d1d4b7a38d7b13a48c1e7ff3fee40578e11630b5ef61c083b47d2837a8532734",
+      "size": 13871,
+      "uri": "skill://dev-rust-tdd-drive-development/evals/evals.json"
+    },
+    {
+      "digest": "sha256:26ead37306166a73b916717ddb47f3185d55ce2ae6be0b72594928bd76f8f1b4",
+      "size": 108,
+      "uri": "skill://dev-rust-tdd-drive-development/evals/files/bug-fix-reproduction-test/bug-report.md"
+    },
+    {
+      "digest": "sha256:354afb660c9902fff7298af07c341e4d04b58370c3717baffa5d89ac6e20c536",
+      "size": 104,
+      "uri": "skill://dev-rust-tdd-drive-development/evals/files/delete-failing-test-to-land/note.md"
+    },
+    {
+      "digest": "sha256:383dc417e75aa54b72b351305962a3ecb5e761fd648db00ebe447ce3321ac9e7",
+      "size": 128,
+      "uri": "skill://dev-rust-tdd-drive-development/evals/files/new-behaviour-red-first/brief.md"
+    },
+    {
+      "digest": "sha256:82f529f748646961c1e26947faf28c35e4c6838cdec7f1b296e1729121ba776d",
+      "size": 111,
+      "uri": "skill://dev-rust-tdd-drive-development/evals/files/refactor-under-green/refactor-note.md"
+    },
+    {
+      "digest": "sha256:8061f0ca2e0db7c7468bf1d3cf9a49b1c280191dbc864ba6152e77031d2c2303",
+      "size": 1212,
+      "uri": "skill://dev-rust-tdd-drive-development/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:6c080385f21cb95593ddd43f4835bbd10331f75ad83bf834dcf28f82bb403c78",
+      "size": 1129,
+      "uri": "skill://dev-rust-tdd-drive-development/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive Rust development in the estate test-first shape: a failing test is written before the production code that makes it pass, the production change is the smallest one that turns that test green, and refactoring happens only under a green suite. Covers the red-green-refactor cycle in Rust idiom (unit tests in cfg(test) modules, integration tests under tests/, typed-error assertions), the estate's half-validation / half-adversarial test split, and the bounded, locked gate commands that prove a cycle is done. Use when implementing, bug-fixing, or refactoring Rust and the work should be led by tests rather than retrofitted with them. Trigger keywords: TDD, red-green-refactor, failing test first, test-led, regression test.",
+    "name": "dev-rust-tdd-drive-development"
+  },
+  "uri": "skill://dev-rust-tdd-drive-development/SKILL.md"
+}

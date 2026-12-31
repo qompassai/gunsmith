@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a7229073f164fbfb6573d430153fb200777195dec47ced3a0223d6cdd89d3d88"
+  },
+  "files": [
+    {
+      "digest": "sha256:a7229073f164fbfb6573d430153fb200777195dec47ced3a0223d6cdd89d3d88",
+      "size": 13141,
+      "uri": "skill://dev-rust-tauri-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:2ee3e5456f2e0d54681f0861d3fde2133390deff1c93364a99161946f9b539ac",
+      "size": 7444,
+      "uri": "skill://dev-rust-tauri-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:03bdbd91f44dace6734d35dd567d774073cbe8bc1da1d211df80bea75eb35a49",
+      "size": 409,
+      "uri": "skill://dev-rust-tauri-build-apps/evals/files/add-android-target/spec.md"
+    },
+    {
+      "digest": "sha256:864114594d71c20ac525fd7fda6a1bce96f6477947627e59cac78dd334363e0e",
+      "size": 246,
+      "uri": "skill://dev-rust-tauri-build-apps/evals/files/scaffold-desktop-app/brief.md"
+    },
+    {
+      "digest": "sha256:4ca0efc1d1bab16e05dc24acb6a38cd21c3c33b8511585024568f1dea5ae908d",
+      "size": 108,
+      "uri": "skill://dev-rust-tauri-build-apps/evals/files/ship-unsigned-android/brief.md"
+    },
+    {
+      "digest": "sha256:17c9da64a2f5490a4dfd161632144d13893c46bd5cd9eefeabcd1fb869451a4d",
+      "size": 3754,
+      "uri": "skill://dev-rust-tauri-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:d87a3ce3e64cb8c4040510e01b13b08512d67c4bd4b45e03a20c3b0c7c37b150",
+      "size": 1579,
+      "uri": "skill://dev-rust-tauri-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:c1187017fa8603d5b57acafc29de3ace32d229e737930b9a00eb878ad91d5c04",
+      "size": 1073,
+      "uri": "skill://dev-rust-tauri-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a Tauri 2 application in Rust: native Rust core, system-WebView user interface, desktop installers for Windows and Linux x86_64 and aarch64, and a real signed Android APK/AAB where mobile is a first-class target. Covers scaffold with create-tauri-app and the Tauri CLI, commands and capabilities, cross-compilation, Android SDK/NDK setup, bundling and signing. Use when scaffolding, extending, packaging or cross-compiling a Tauri app. Trigger keywords: Tauri, tauri-apps, create-tauri-app, cargo tauri, WebView app, Rust desktop app, Tauri Android.",
+    "license": "MIT",
+    "name": "dev-rust-tauri-build-apps"
+  },
+  "uri": "skill://dev-rust-tauri-build-apps/SKILL.md"
+}

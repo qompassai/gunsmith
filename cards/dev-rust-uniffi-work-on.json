@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "33506bb876c73b467d7b1576b0bd6f40f03d0ac52d3cfa6d99278fad36bd0cb1"
+  },
+  "files": [
+    {
+      "digest": "sha256:33506bb876c73b467d7b1576b0bd6f40f03d0ac52d3cfa6d99278fad36bd0cb1",
+      "size": 12692,
+      "uri": "skill://dev-rust-uniffi-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:bb4537f190c40491cae88956a0ae20536a49e5e43489ec2ea95a0c057d3a302a",
+      "size": 14693,
+      "uri": "skill://dev-rust-uniffi-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8ba290f7f939c2f06fdd30868f0603a97b7293c16dbba8227897c8afbde21bb7",
+      "size": 123,
+      "uri": "skill://dev-rust-uniffi-work-on/evals/files/add-exported-unit/unit-request.md"
+    },
+    {
+      "digest": "sha256:b922ef4075ba351b412667f8b908367f43ae78b57412c80da93b6e0791857f54",
+      "size": 137,
+      "uri": "skill://dev-rust-uniffi-work-on/evals/files/both-scaffolding-macros/code/lib.rs"
+    },
+    {
+      "digest": "sha256:0cb4facab9b0b6e6547c6955c188d9a6f64fa06ee285c8b8558af81fb7581224",
+      "size": 112,
+      "uri": "skill://dev-rust-uniffi-work-on/evals/files/create-bindings-crate/brief.md"
+    },
+    {
+      "digest": "sha256:3c5c8636924a9af1879c4a4933ee852012a9c9286f297ad75ae0a070e4325222",
+      "size": 103,
+      "uri": "skill://dev-rust-uniffi-work-on/evals/files/generate-python-binding/bindgen-request.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-uniffi-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:0b533cbe57c2580eb0a9520601837ebbdfd0d17a2828335efb743bdf7e45af9c",
+      "size": 1212,
+      "uri": "skill://dev-rust-uniffi-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:934e36b65b5b465dab6187e47ab5a8a1c4e4028f25f6373425cb8e30b30b9f32",
+      "size": 9360,
+      "uri": "skill://dev-rust-uniffi-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:0cc48e9cfb8fc81062c3ed6ad2115e8f7cebe22cf8dffcb23b28d494940b982a",
+      "size": 1588,
+      "uri": "skill://dev-rust-uniffi-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:f8bbdb971a937d5f2840aa3e752e3dfed805e807979a546e8fb2aecad9b114dc",
+      "size": 910,
+      "uri": "skill://dev-rust-uniffi-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on UniFFI 0.33.0 bindings in the estate shape: a framework-free core crate holding the domain store, and a surface crate that alone pins uniffi at =0.33.0, owns the proc-macro FFI surface (setup_scaffolding!, #[uniffi::export], Record/Error/Object derives), builds as a cdylib, and generates foreign-language bindings with the documented uniffi-bindgen library-mode route (Python is the language of record). Covers the proc-macro model, the feature graph (default features + cli only for bindgen), the error model, and checked procedures for creating a bindings crate from the ardor scaffold / wannier cell, adding an exported unit, and upgrading the pinned version. Use when writing or reviewing a UniFFI surface, an exported function/object, or a generated binding. Trigger keywords: uniffi, setup_scaffolding, uniffi::export, uniffi-bindgen, FFI bindings, cdylib, bindings.",
+    "name": "dev-rust-uniffi-work-on"
+  },
+  "uri": "skill://dev-rust-uniffi-work-on/SKILL.md"
+}

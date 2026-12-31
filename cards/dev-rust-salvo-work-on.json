@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "ff10742a42ce97578d5ff1eb7c3bc3d136ad467b1d8661fea1b8706ae594a0d7"
+  },
+  "files": [
+    {
+      "digest": "sha256:ff10742a42ce97578d5ff1eb7c3bc3d136ad467b1d8661fea1b8706ae594a0d7",
+      "size": 10949,
+      "uri": "skill://dev-rust-salvo-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:34ae9002704438c5314c61c443a298b3d5a4f65755064ca32e7f1b1018073c57",
+      "size": 14245,
+      "uri": "skill://dev-rust-salvo-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:53a765e90a3209cb2d8ed34808d991749f9c5c5c59d81a2ab5889150b25e357a",
+      "size": 110,
+      "uri": "skill://dev-rust-salvo-work-on/evals/files/add-endpoint-with-status-mapping/NOTICE.md"
+    },
+    {
+      "digest": "sha256:542e3c76ddb91117c4a2cdfeb584a5e98ad64ca49eaa45882ee90a7820c773cb",
+      "size": 104,
+      "uri": "skill://dev-rust-salvo-work-on/evals/files/add-endpoint-with-status-mapping/lib.rs.excerpt"
+    },
+    {
+      "digest": "sha256:5a24be9999cfbfdfe895b8c241e371d81b498b26de2f2d1f33ccdfeaeb905fd5",
+      "size": 166,
+      "uri": "skill://dev-rust-salvo-work-on/evals/files/create-service-from-scaffold/NOTICE.md"
+    },
+    {
+      "digest": "sha256:c9321510f71e55223baeaa38a9aac066ea911449758d6aa9a6d4232b0ec037ba",
+      "size": 86,
+      "uri": "skill://dev-rust-salvo-work-on/evals/files/create-service-from-scaffold/items-core.Cargo.toml"
+    },
+    {
+      "digest": "sha256:0892680c28a361cc69d31c7cf2b6b0efa45b5d9cdcccfd6fe70245ea98a2effd",
+      "size": 148,
+      "uri": "skill://dev-rust-salvo-work-on/evals/files/diagnose-405-vs-404/NOTICE.md"
+    },
+    {
+      "digest": "sha256:f9d46d8e3b5a4b8ff4d6188c3ae03cb08fc0a5bb547b9e162320e0b9c154064b",
+      "size": 130,
+      "uri": "skill://dev-rust-salvo-work-on/evals/files/diagnose-405-vs-404/router.excerpt"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-salvo-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:3d832c19e5df90694d5497cd1dbe40656c034b1c44ee8eeff180cfd841cdd2db",
+      "size": 1209,
+      "uri": "skill://dev-rust-salvo-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:5168551fdde2ce2dcea96b7c94717ee22d5e874caf8b509ae98dfd99cb95ac0c",
+      "size": 8714,
+      "uri": "skill://dev-rust-salvo-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:d6343df024b16732bcb20e524259fafc3d517384b2f89e315c4bdf6b68882902",
+      "size": 1362,
+      "uri": "skill://dev-rust-salvo-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:639ab473aaac28bebbb55162152ca14488195fae0681d75475597ca89e560cbf",
+      "size": 885,
+      "uri": "skill://dev-rust-salvo-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Salvo 1.3.0 web services in the estate shape: every Salvo service follows the core/surface split \u2014 a framework-free core crate holding the domain state, validation, and bounds, and a surface crate that alone depends on Salvo, pins salvo at =1.3.0, owns the Router tree and the handlers, maps core outcomes to StatusErrors, and is exercised headlessly through salvo::test::TestClient. Covers the handler model (#[handler] functions and stateful Handler structs), routing with {param} and {id:num} wisps, the StatusError error model, the Tokio bootstrap, and checked procedures for creating a web service from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing a Salvo service, a Router, a #[handler] endpoint, or a web-service template. Trigger keywords: salvo, Router, #[handler], StatusError, TestClient, web service, hoop, Depot.",
+    "name": "dev-rust-salvo-work-on"
+  },
+  "uri": "skill://dev-rust-salvo-work-on/SKILL.md"
+}

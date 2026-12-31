@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "81dd8c6d299026ad360cca9a3cef4b824d149650027e1e5d0a4826ab6206896d"
+  },
+  "files": [
+    {
+      "digest": "sha256:81dd8c6d299026ad360cca9a3cef4b824d149650027e1e5d0a4826ab6206896d",
+      "size": 14759,
+      "uri": "skill://dev-rust-tauri-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:454f8e541cef3743903658a8b9c31185120931a8692bea7bec920a03177e3429",
+      "size": 14416,
+      "uri": "skill://dev-rust-tauri-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:761e419d3ba4d43821c0202467e93bc46badd27e65976ccb1df757f344628fd2",
+      "size": 108,
+      "uri": "skill://dev-rust-tauri-work-on/evals/files/add-command/unit-request.md"
+    },
+    {
+      "digest": "sha256:c136a7d0450380a4fcb6a7e64a51ad336a38cd8dde7e60ea4e0fb96116e54c5d",
+      "size": 204,
+      "uri": "skill://dev-rust-tauri-work-on/evals/files/crate-root-command-e0255/code/lib.rs"
+    },
+    {
+      "digest": "sha256:b989a491908dbe1cbac4c20cdcc76e0ca03098f3a9df6cb8c186d8b509651754",
+      "size": 105,
+      "uri": "skill://dev-rust-tauri-work-on/evals/files/create-desktop-app/brief.md"
+    },
+    {
+      "digest": "sha256:cf060baf447780eb64354acaa7ede1fee1d972712fbd2508f08a27e52150321f",
+      "size": 93,
+      "uri": "skill://dev-rust-tauri-work-on/evals/files/tray-icon-by-habit/request-note.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-rust-tauri-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:ee2982b318b43115a41a48302e188b8fd9af9dd907f919b4fd4e73eae27833fa",
+      "size": 971,
+      "uri": "skill://dev-rust-tauri-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:7d34174896a3c37793d817f8f2da466954d51cd22e5be877d0fdeb50bad0670b",
+      "size": 16721,
+      "uri": "skill://dev-rust-tauri-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:67e47c93e7b935304533eb43314e3013f808010367b7ba49b1b4adfc16dc20ef",
+      "size": 1606,
+      "uri": "skill://dev-rust-tauri-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:34f2cc477e410a24833198e2cd6b5dcb5f135fa7fe6509e54f2ebc223ac5a909",
+      "size": 1042,
+      "uri": "skill://dev-rust-tauri-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Tauri 2.13.1 desktop apps in the estate shape: a framework-free core crate owning domain logic/typed errors, and a surface crate that alone depends on Tauri, pins tauri at =2.13.1 and tauri-build at =2.8.1, follows the documented src-tauri app shape (build.rs, tauri.conf.json, capabilities/), exposes the core through #[tauri::command] handlers over managed state, and is tested headlessly through the tauri::test mock-runtime route. Covers the command/IPC model, managed-state model, command error model, the feature graph the scaffold's feature set is chosen against, the idiomatic bootstrap, and procedures for creating a desktop app from the ardor scaffold / wannier cell, adding a command, and upgrading the pinned version. Use when writing/reviewing a Tauri app, tauri commands, tauri.conf.json, capabilities, or a Rust desktop frontend/backend. Trigger keywords: tauri, command, invoke, generate_handler, generate_context, capabilities, MockRuntime, tauri::test, desktop app, src-tauri.",
+    "name": "dev-rust-tauri-work-on"
+  },
+  "uri": "skill://dev-rust-tauri-work-on/SKILL.md"
+}

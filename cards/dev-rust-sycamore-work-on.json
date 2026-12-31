@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "19f8e88913b07fbc8f07436ad20346b02a202e3272c80646d5df4046ee1a1a4c"
+  },
+  "files": [
+    {
+      "digest": "sha256:19f8e88913b07fbc8f07436ad20346b02a202e3272c80646d5df4046ee1a1a4c",
+      "size": 10464,
+      "uri": "skill://dev-rust-sycamore-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:251101109e13bdb8bb79813740ff40922a3d052eaf74ad561a2f1f52ae122a5d",
+      "size": 14007,
+      "uri": "skill://dev-rust-sycamore-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:84fa1126b26cf9623724745b2e91594efe111f379016486105490123b6bd5179",
+      "size": 158,
+      "uri": "skill://dev-rust-sycamore-work-on/evals/files/add-surface-unit/unit-request.md"
+    },
+    {
+      "digest": "sha256:a72a4b35505c3e803e015a59fe882c0208b2750bac2426f2174a9e494b4bcf3f",
+      "size": 123,
+      "uri": "skill://dev-rust-sycamore-work-on/evals/files/create-web-app/brief.md"
+    },
+    {
+      "digest": "sha256:edf2edf9b015f91bd82850f4bd4afd2c9a44f8e9be338eb026274516f57b0a37",
+      "size": 164,
+      "uri": "skill://dev-rust-sycamore-work-on/evals/files/dynamic-list-whole-closure/code/list.rs"
+    },
+    {
+      "digest": "sha256:f9607fe8f24227c29c7057b2bfcc7d4488139ebdec7031adbe9e93d788cc5f63",
+      "size": 144,
+      "uri": "skill://dev-rust-sycamore-work-on/evals/files/signal-get-non-copy/code/signal.rs"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-sycamore-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:8e53122eeefea57ed15284959c00dc9e92f0e2fbee0d07675862ad08da8745a1",
+      "size": 1212,
+      "uri": "skill://dev-rust-sycamore-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:2d4bb24a6efc62ce6409a4f7a5008c87b1067ad125efca78d70d4a99aeedd61d",
+      "size": 10423,
+      "uri": "skill://dev-rust-sycamore-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:c87f6335fb4ad0a861e2ab0d97d8d2478d44f1f39b6b0a4fa2385c16cdd9a28d",
+      "size": 1756,
+      "uri": "skill://dev-rust-sycamore-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:0e69b63ee5106b63ce5e62f9cac2132c9d5be3efa6814947a280a6f47b46f9fc",
+      "size": 787,
+      "uri": "skill://dev-rust-sycamore-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Sycamore 0.9.4 web frontends in the estate shape: a framework-free core crate holding the domain store, and a surface crate that alone pins sycamore at =0.9.4, owns the #[component] tree and view! markup, and is exercised headlessly through Sycamore's documented render_to_string SSR route in native tests (the web backend selects SSR on non-wasm targets). Covers the Reactivity v3 signal model, the component/render model, the feature graph (default features only), and checked procedures for creating a web app from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing a Sycamore app, a view! tree, a signal, or an SSR render. Trigger keywords: sycamore, view!, create_signal, render_to_string, SSR, web-app, fine-grained reactivity.",
+    "name": "dev-rust-sycamore-work-on"
+  },
+  "uri": "skill://dev-rust-sycamore-work-on/SKILL.md"
+}

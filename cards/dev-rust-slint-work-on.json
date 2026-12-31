@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4cb82963a8f83a8df8b71fc24b9a25ff39c850b075ac86f6fa036ae3df1149ea"
+  },
+  "files": [
+    {
+      "digest": "sha256:4cb82963a8f83a8df8b71fc24b9a25ff39c850b075ac86f6fa036ae3df1149ea",
+      "size": 11028,
+      "uri": "skill://dev-rust-slint-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:96afd72de3a9eb19ec9095d587b1b0431cb007fc3f8fd474782e75792e64e326",
+      "size": 14857,
+      "uri": "skill://dev-rust-slint-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:89fc41e045a24b60889cd29875302b6412d1c3ad7a2658602374760c0d9d81f8",
+      "size": 153,
+      "uri": "skill://dev-rust-slint-work-on/evals/files/add-shown-value-and-intent/NOTICE.md"
+    },
+    {
+      "digest": "sha256:038e15b30c3a3a9d2e39b2f7a0d77a00f45120f615a2936b20a171404e166686",
+      "size": 114,
+      "uri": "skill://dev-rust-slint-work-on/evals/files/add-shown-value-and-intent/app-window.slint"
+    },
+    {
+      "digest": "sha256:51aff39f269442855ab074279bd8287ea88ee919b9aa44b4df90fd0fd3e9c940",
+      "size": 178,
+      "uri": "skill://dev-rust-slint-work-on/evals/files/add-shown-value-and-intent/main.rs.excerpt"
+    },
+    {
+      "digest": "sha256:064731ad3a1637b8a01dd669812185eaa5500912c2d20ae26c10554a1faff92a",
+      "size": 181,
+      "uri": "skill://dev-rust-slint-work-on/evals/files/create-game-shell/NOTICE.md"
+    },
+    {
+      "digest": "sha256:f599072f474f04fd93655a6d3d74f097e33f1076914ff0d3de6425ae00a4ef1e",
+      "size": 88,
+      "uri": "skill://dev-rust-slint-work-on/evals/files/create-game-shell/app-window.slint"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-slint-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:89f9e22c21c0d134c66fb1ef5de101d2f1cb1ee877bc081666d2a8d443ddaa68",
+      "size": 1206,
+      "uri": "skill://dev-rust-slint-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:85806dacf051201951623c3f418ef8840ab69dee0214d6ca2a46f7ab30220c13",
+      "size": 9146,
+      "uri": "skill://dev-rust-slint-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:9884c67524432693a8f8d0acb7b5ad0a0a7a053e731154df55defc6b9b89813e",
+      "size": 1394,
+      "uri": "skill://dev-rust-slint-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:6502f5b2158c11645ddbc7c38056227bb1b48aaa457d99f3ea8c536f0a7ff07e",
+      "size": 871,
+      "uri": "skill://dev-rust-slint-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Slint 1.19.1 user interfaces in the estate shape: Slint is the estate's one game face, and every Slint surface follows the core/surface split \u2014 a framework-free deterministic core crate, and a surface crate that alone depends on Slint, pins slint and slint-build at =1.19.1, compiles its .slint window through build.rs, and binds core state to the generated component through properties (core to surface) and callbacks (surface to core). Covers the .slint language essentials, the generated-code Rust API, the build integration, the Royalty-free-2.0 licence duties, and the checked procedures for creating a game shell from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing a Slint UI, a .slint file, a build.rs using slint-build, or a game shell for torogao, lumen, or any estate title. Trigger keywords: slint, .slint, slint-build, game shell, game face, include_modules, AboutSlint, royalty-free.",
+    "name": "dev-rust-slint-work-on"
+  },
+  "uri": "skill://dev-rust-slint-work-on/SKILL.md"
+}

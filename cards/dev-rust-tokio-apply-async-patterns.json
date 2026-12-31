@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f632bf403c509628b98d06ae42923c0bfd4bcf441bc4b43e540a5a66601ab4f7"
+  },
+  "files": [
+    {
+      "digest": "sha256:1bd85154419cbe653df08d03b0d53bd36e1532c3e38312a28e70ca3656d17b74",
+      "size": 915,
+      "uri": "skill://dev-rust-tokio-apply-async-patterns/PROVENANCE.md"
+    },
+    {
+      "digest": "sha256:f632bf403c509628b98d06ae42923c0bfd4bcf441bc4b43e540a5a66601ab4f7",
+      "size": 7894,
+      "uri": "skill://dev-rust-tokio-apply-async-patterns/SKILL.md"
+    },
+    {
+      "digest": "sha256:b2989c26823e87a599baa02b58846578e1a553636103940b63ba8070a88d2e1a",
+      "size": 14320,
+      "uri": "skill://dev-rust-tokio-apply-async-patterns/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e4e55a5996558612cbe661be1bb593e6147428fb57175dea648e4ad125cf2037",
+      "size": 102,
+      "uri": "skill://dev-rust-tokio-apply-async-patterns/evals/files/bounded-joinset-pipeline/brief.md"
+    },
+    {
+      "digest": "sha256:c60e00a8a4e8e5f10c3c65ee9eb9800407789c99d3d3e7f01325e386b4c77307",
+      "size": 125,
+      "uri": "skill://dev-rust-tokio-apply-async-patterns/evals/files/graceful-shutdown-token/shutdown-request.md"
+    },
+    {
+      "digest": "sha256:0a3ca6420ea76c90748d9b99ecd8403cb25c62fb110f2cdb53c455a7709884f5",
+      "size": 173,
+      "uri": "skill://dev-rust-tokio-apply-async-patterns/evals/files/lock-held-across-await/code/worker.rs"
+    },
+    {
+      "digest": "sha256:50e1318d5ef4178bd9374ea63572f0aa8165c8100a81c6add638f78cf12da1de",
+      "size": 121,
+      "uri": "skill://dev-rust-tokio-apply-async-patterns/evals/files/unbounded-spawn-loop/code/spawn.rs"
+    },
+    {
+      "digest": "sha256:7bdef8630cade983faa7a18e6e11443de28df5d3c442b3867e8ec023d5a7b2ef",
+      "size": 1188,
+      "uri": "skill://dev-rust-tokio-apply-async-patterns/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:88317c7589ef5bc3ef0f69c688022469b7dbce78f379c0bbfeb8c4bc3627c3c7",
+      "size": 754,
+      "uri": "skill://dev-rust-tokio-apply-async-patterns/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Async Rust with Tokio in the estate shape: bounded task spawning with JoinSet and owned handles, channel selection (mpsc, broadcast, oneshot, watch) with explicit capacities and full-queue policy, graceful shutdown via CancellationToken with a total deadline, structured concurrency, streams, semaphores for concurrency limits, and the async pitfalls the estate has already paid for \u2014 never hold a blocking lock across an await, never spawn an unbounded task, never block the runtime. Builds on dev-rust-tiger-style-apply-tiger-style, which governs; this skill is the Tokio pattern layer beneath it. Use when writing or debugging async Rust, Tokio services, concurrent task pipelines, or shutdown/cancellation logic. Trigger keywords: tokio, async, JoinSet, select!, mpsc, broadcast, watch, CancellationToken, spawn, stream, semaphore, graceful shutdown.",
+    "name": "dev-rust-tokio-apply-async-patterns"
+  },
+  "uri": "skill://dev-rust-tokio-apply-async-patterns/SKILL.md"
+}

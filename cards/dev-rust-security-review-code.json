@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "87b2dc16e619e1d92a4a70b17f2cb13f4d6f2de37e1295a480f5a3d8eed5bffc"
+  },
+  "files": [
+    {
+      "digest": "sha256:5c33dc2dd7970c7c234d51e65b7373ea42d6e3c06a5250150140d5bf8ce20ac5",
+      "size": 1049,
+      "uri": "skill://dev-rust-security-review-code/PROVENANCE.md"
+    },
+    {
+      "digest": "sha256:87b2dc16e619e1d92a4a70b17f2cb13f4d6f2de37e1295a480f5a3d8eed5bffc",
+      "size": 6336,
+      "uri": "skill://dev-rust-security-review-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:f8e5c62f199cc536d918dbabb049b8ce7936db9b5799cc36b0ba1974f5fcd527",
+      "size": 14453,
+      "uri": "skill://dev-rust-security-review-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c57ea84609ba7e144127830bfb277eadd86d59ee1c73f9e48c700c2b012d96c5",
+      "size": 99,
+      "uri": "skill://dev-rust-security-review-code/evals/files/review-crate-with-unsafe/NOTICE.md"
+    },
+    {
+      "digest": "sha256:4ed3c089ab07324016a0cb3fa6474db5b35a07b91548da1039dc330779078606",
+      "size": 105,
+      "uri": "skill://dev-rust-security-review-code/evals/files/review-crate-with-unsafe/lib.rs.excerpt"
+    },
+    {
+      "digest": "sha256:470c5c5705e071cf03a3a6d072399415aba5f44a4573f9cba7b69249204f766b",
+      "size": 96,
+      "uri": "skill://dev-rust-security-review-code/evals/files/review-ffi-boundary/NOTICE.md"
+    },
+    {
+      "digest": "sha256:78cdf53433dfd7d1407c3d4ba7c0de062f2e580bdd2a00304e158b34636a7c24",
+      "size": 166,
+      "uri": "skill://dev-rust-security-review-code/evals/files/review-ffi-boundary/ffi.rs.excerpt"
+    },
+    {
+      "digest": "sha256:6777b18d6109d9198b435b3b1373ff279ba69e0219397c4302e6b8c1d965b882",
+      "size": 99,
+      "uri": "skill://dev-rust-security-review-code/evals/files/review-server-panic-surface/NOTICE.md"
+    },
+    {
+      "digest": "sha256:b901c614bf47d48b70a86c5bec10adbec76e2f8ef1cf26e0121e62b6b868c35e",
+      "size": 160,
+      "uri": "skill://dev-rust-security-review-code/evals/files/review-server-panic-surface/handler.rs.excerpt"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-rust-security-review-code/flake.lock"
+    },
+    {
+      "digest": "sha256:3a1a78be6cdc3926a1b7a0abe5e0519fc929dbf0a6e6100b5b234abdb86201a5",
+      "size": 993,
+      "uri": "skill://dev-rust-security-review-code/flake.nix"
+    },
+    {
+      "digest": "sha256:5a825b842b29bd00d66ea9e19cc1185f227b17a956c49a99d9de5526c0386adb",
+      "size": 1119,
+      "uri": "skill://dev-rust-security-review-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:82e2b9285eec9f67ac60064053ad6a410bafc651ef59e8128da6081aa258ed0d",
+      "size": 1298,
+      "uri": "skill://dev-rust-security-review-code/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Perform a security review of estate Rust code focused on the places Rust's guarantees stop: the safe/unsafe boundary, memory safety inside unsafe blocks, FFI safety, concurrency hazards, panic-induced denial of service in servers, and async-runtime mistakes. Produces a prioritised findings report where each finding names the broken invariant and a concrete fix; the review reports, it does not rewrite. Use when auditing a Rust crate, service, or library \u2014 particularly one with unsafe, FFI, or concurrent code. Complements security-asvs-commission-review (application-level OWASP review planning) and dev-rust-tiger-style-apply-tiger-style (style and contract discipline). Trigger keywords: rust security review, unsafe audit, FFI safety, panic DoS, safe/unsafe boundary.",
+    "name": "dev-rust-security-review-code"
+  },
+  "uri": "skill://dev-rust-security-review-code/SKILL.md"
+}

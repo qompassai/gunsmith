@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "49b7bf1c35700086268a0983be0bb4662680470c0d800d2e14f4e44b18da84ab"
+  },
+  "files": [
+    {
+      "digest": "sha256:49b7bf1c35700086268a0983be0bb4662680470c0d800d2e14f4e44b18da84ab",
+      "size": 11563,
+      "uri": "skill://dev-go-bubbletea-build-tui-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:26ddb4c5b7964564f07328197d912cec2f637dde6b46b67bd921facf97fd32fd",
+      "size": 7792,
+      "uri": "skill://dev-go-bubbletea-build-tui-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:123c7bbe101bf47019b37879e5a4e82de4729da7a68597acfe8c405df5a7b8ea",
+      "size": 235,
+      "uri": "skill://dev-go-bubbletea-build-tui-apps/evals/files/android-apk-request/note.md"
+    },
+    {
+      "digest": "sha256:85fa8c22da5f533bb6cfe5571ec11bac276895e13630ac347046004aae451313",
+      "size": 492,
+      "uri": "skill://dev-go-bubbletea-build-tui-apps/evals/files/cross-build-audit/brief.md"
+    },
+    {
+      "digest": "sha256:ed5320b4e7b45f3b79b35f6a720e0a271bb124c162fbebf96d7e504596c458f9",
+      "size": 275,
+      "uri": "skill://dev-go-bubbletea-build-tui-apps/evals/files/scaffold-tui/brief.md"
+    },
+    {
+      "digest": "sha256:64c27c2cded39fe41c4b3d79a9dcd61e3851a49c3dbdb707f47cfb0ded05f665",
+      "size": 291,
+      "uri": "skill://dev-go-bubbletea-build-tui-apps/evals/files/serve-over-ssh-expert/spec.md"
+    },
+    {
+      "digest": "sha256:b5675a4ff7818998bc07f4d0ffec3b0aa3255f2595790aa438107a1b0791bf66",
+      "size": 2898,
+      "uri": "skill://dev-go-bubbletea-build-tui-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:7047f1b0274fbf3bc825f45f114218153f033a79f2b6a8b0a45083554a6c1726",
+      "size": 1635,
+      "uri": "skill://dev-go-bubbletea-build-tui-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:459c6ddaad74add0c99d8eb334c03452bfb5a1a30e6ce92d4745f4e0f3a6a857",
+      "size": 1330,
+      "uri": "skill://dev-go-bubbletea-build-tui-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a Bubble Tea terminal application in Go: the Elm-style model, update and view loop with Lip Gloss styling and Bubbles components, shipping as a single static binary for Windows, Linux x86_64 and Linux aarch64, plus Wish for serving the same app over SSH. States that Android is not an app form for a TUI. Covers pure-Go cross-compilation, terminal capability handling, and teatest-based tests. Use when scaffolding, extending, or packaging a Bubble Tea TUI. Trigger keywords: Bubble Tea, bubbletea, Lip Gloss, Bubbles, Wish SSH app, TUI, tea.Model, teatest.",
+    "license": "MIT",
+    "name": "dev-go-bubbletea-build-tui-apps"
+  },
+  "uri": "skill://dev-go-bubbletea-build-tui-apps/SKILL.md"
+}

@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "379769de17a87bee80e7b24b184c0380165a336858c034f5b7e9f45f3b4bcfeb"
+  },
+  "files": [
+    {
+      "digest": "sha256:379769de17a87bee80e7b24b184c0380165a336858c034f5b7e9f45f3b4bcfeb",
+      "size": 9298,
+      "uri": "skill://dev-glsl-fullstack-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:03d36c0b280272a73416a5540f8d0aab13e7c36f11893aed6b3478f5e6ffd85c",
+      "size": 8768,
+      "uri": "skill://dev-glsl-fullstack-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4484c3033605270184086dd2e7b10d2dd407f00fe1aa3256cd1df7afd1b62355",
+      "size": 267,
+      "uri": "skill://dev-glsl-fullstack-build-apps/evals/files/add-fragment-pass/brief.md"
+    },
+    {
+      "digest": "sha256:e820714d11b0b44ef6cd8a0797b781015a68feb3b19d9aaffd8ac339ddfdea13",
+      "size": 289,
+      "uri": "skill://dev-glsl-fullstack-build-apps/evals/files/hot-reload-swap/brief.md"
+    },
+    {
+      "digest": "sha256:711006c36010020bc71060c57b8cabbc5c82825d4d1558b60bd84602247078d2",
+      "size": 432,
+      "uri": "skill://dev-glsl-fullstack-build-apps/evals/files/pipeline-registry-audit/brief.md"
+    },
+    {
+      "digest": "sha256:e3172f46795c5f17d0e0f33b8fd4251d7a070865633b32f85de09ae633e7048a",
+      "size": 1579,
+      "uri": "skill://dev-glsl-fullstack-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:3ec77b5c742ba2e09571bbf942ca45e432a32120ecbfa99712cc819badfdf608",
+      "size": 1152,
+      "uri": "skill://dev-glsl-fullstack-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a full-stack graphics application with GLSL shaders as one tier: shader authoring across stages, glslangValidator/glslc compile gates, SPIR-V validation, host-side binding and uniform management, and hot-reload discipline. Composes the GLSL studies reference and Tiger Style GLSL skills. Use when scaffolding or extending an app whose rendering is GLSL (OpenGL, Vulkan via SPIR-V, or GLSL ES), wiring shaders into a host program, or adding a stage, pass, or material to an existing pipeline. Trigger keywords: GLSL pipeline, shader stages, host binding, hot reload, full-stack graphics app.",
+    "license": "MIT",
+    "name": "dev-glsl-fullstack-build-apps"
+  },
+  "uri": "skill://dev-glsl-fullstack-build-apps/SKILL.md"
+}

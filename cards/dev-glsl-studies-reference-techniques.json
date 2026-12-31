@@ -1,0 +1,92 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "cff1714206661f2aa6cfb7befc4a10fef3e631100b7c5534a097d64b30d6fcce"
+  },
+  "files": [
+    {
+      "digest": "sha256:cff1714206661f2aa6cfb7befc4a10fef3e631100b7c5534a097d64b30d6fcce",
+      "size": 12727,
+      "uri": "skill://dev-glsl-studies-reference-techniques/SKILL.md"
+    },
+    {
+      "digest": "sha256:dffe806f5df0aff8ce6e18236a9ebc880dbb0859549640be6116430e60e687c9",
+      "size": 16581,
+      "uri": "skill://dev-glsl-studies-reference-techniques/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b69ae1d3e4befe78ba1d22ebc89b689e42c89634b21762dbd43f72d021f757a5",
+      "size": 313,
+      "uri": "skill://dev-glsl-studies-reference-techniques/evals/files/author-estate-study/study-brief.md"
+    },
+    {
+      "digest": "sha256:492755134b3ab46c9e7ed121f63b484b85e80dbb17e6f1c524f480cd998e7e81",
+      "size": 323,
+      "uri": "skill://dev-glsl-studies-reference-techniques/evals/files/find-fur-technique/need-brief.md"
+    },
+    {
+      "digest": "sha256:d899ff209f8181a6aea88e04bb3c33f86680e8bf56811a9d255ba2d8f3c155b6",
+      "size": 448,
+      "uri": "skill://dev-glsl-studies-reference-techniques/evals/files/translate-volume-study-to-vulkan/study-notes.md"
+    },
+    {
+      "digest": "sha256:8ab8fd69300a82314253271e3611d0697d2fb74ae7a6d1f80fa7a5a7285d5525",
+      "size": 378,
+      "uri": "skill://dev-glsl-studies-reference-techniques/evals/files/wgsl-webgpu-port/port-notes.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-glsl-studies-reference-techniques/flake.lock"
+    },
+    {
+      "digest": "sha256:367cde53c9bde13aedc6697016a76e330608423d5f127ec63920f19ed29273a9",
+      "size": 1185,
+      "uri": "skill://dev-glsl-studies-reference-techniques/flake.nix"
+    },
+    {
+      "digest": "sha256:7f668c52b6d12bf7f8856ff18332601416be6fcd8e5d49cf8857e97fd935e2d7",
+      "size": 7691,
+      "uri": "skill://dev-glsl-studies-reference-techniques/references/COLLECTIONS.md"
+    },
+    {
+      "digest": "sha256:fab38719d3f1977e9425fdb568a233ea761a5cbc6c732cdcfdc617bd1ea1c837",
+      "size": 8360,
+      "uri": "skill://dev-glsl-studies-reference-techniques/references/TECHNIQUES.md"
+    },
+    {
+      "digest": "sha256:2dc05e5312fbc13ff8ac56f9817c1858c90cd37cad0e77761deae7b1f21f98af",
+      "size": 5665,
+      "uri": "skill://dev-glsl-studies-reference-techniques/references/TRANSLATION.md"
+    },
+    {
+      "digest": "sha256:405b516a7c02a8f2fca26e48eaeec147bb2f77712fc510f2e03e77ad3455fc07",
+      "size": 1584,
+      "uri": "skill://dev-glsl-studies-reference-techniques/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "glsl-studies corpus (gokayfem/glsl-studies, MIT), estate shader study library: 1,000 animated GLSL ES 3.00 studies (653 numbered, 44 collections; 347 Shader Skills showcases) as technique references. Use when a lumen/torogao shader needs a material/surface/volume/optics/fur/fibre/terrain/water/game-VFX technique with proven procedural reference; re-authoring a study's mechanism for WebGL fallback (GLSL ES 3.00, near-native), WebGPU/WGSL, or torogao's Vulkan GLSL 460/SPIR-V surface; or authoring new estate studies in corpus idiom (single self-contained fragment, procedural only, fixed uniform contract, preview-first review). Companion: dev-glsl-tiger-style-apply-tiger-style governs shipped shaders (contract headers, layout discipline, compile gates decide shipping); this skill finds/translates the technique. Trigger keywords: glsl-studies, shader study, shader corpus, procedural material study, raymarch study, SDF showcase, fur shader reference, volume fog study, thin film, terrain shader study.",
+    "license": "Apache-2.0",
+    "name": "dev-glsl-studies-reference-techniques"
+  },
+  "uri": "skill://dev-glsl-studies-reference-techniques/SKILL.md"
+}

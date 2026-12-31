@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7d7cd40b9a8797e5ad2c88f6a5d7137de7009b1878e2a6130b92301bd00fa348"
+  },
+  "files": [
+    {
+      "digest": "sha256:7d7cd40b9a8797e5ad2c88f6a5d7137de7009b1878e2a6130b92301bd00fa348",
+      "size": 7754,
+      "uri": "skill://dev-go-tdd-drive-development/SKILL.md"
+    },
+    {
+      "digest": "sha256:d73fa1a1e887cc8172c17bcc6280299418621836342919cd2b0b0452b62b3fe3",
+      "size": 8825,
+      "uri": "skill://dev-go-tdd-drive-development/evals/evals.json"
+    },
+    {
+      "digest": "sha256:929282c851beda045ee99ed28f492d43f307fc60aacebda7f5ddc730d48833fb",
+      "size": 317,
+      "uri": "skill://dev-go-tdd-drive-development/evals/files/bug-fix-reproduction-test/bug-report.md"
+    },
+    {
+      "digest": "sha256:5fec787620fbdefd5997f4a5fa8f90a92ed6bddd95cf56c30e0b6c4fc6c15adb",
+      "size": 328,
+      "uri": "skill://dev-go-tdd-drive-development/evals/files/new-behaviour-red-first/brief.md"
+    },
+    {
+      "digest": "sha256:fd7fbc8f0683c950a2ea07ecb262db3fb02220c0d39002a8b4fb45006e7a3376",
+      "size": 465,
+      "uri": "skill://dev-go-tdd-drive-development/evals/files/red-record-audit/brief.md"
+    },
+    {
+      "digest": "sha256:d8231240b62224377565466069af8c6037faed97047902f2fb124ca5c820a29e",
+      "size": 1235,
+      "uri": "skill://dev-go-tdd-drive-development/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:a09fe26b8da9308228591090faa1824e340cfed820a3b6a2e69ecb6d00c2c89d",
+      "size": 1159,
+      "uri": "skill://dev-go-tdd-drive-development/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive Go development test-first in the go test idiom: one failing table case or test function written before the code that passes it, the RED observed via go test -run, the minimum GREEN change, and refactoring only under a green suite. Adapts the estate dev-tdd-run loop \u2014 vertical tracer-bullet slices, seams agreed in the brief, half validation / half adversarial \u2014 to Go: subtests, errors.Is assertions, httptest seams, fuzz seeds grown from adversarial cases. Use when implementing, bug-fixing, or refactoring Go and the work should be led by tests rather than retrofitted with them. Trigger keywords: Go TDD, red-green-refactor Go, failing test first, go test -run, test-led Go.",
+    "license": "MIT",
+    "name": "dev-go-tdd-drive-development"
+  },
+  "uri": "skill://dev-go-tdd-drive-development/SKILL.md"
+}

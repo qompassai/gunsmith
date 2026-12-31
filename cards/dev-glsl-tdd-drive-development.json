@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "ebf2849222a9c1c26e0ebe50953e50f65897124de4ae3a889d5aacc2b0ebb970"
+  },
+  "files": [
+    {
+      "digest": "sha256:ebf2849222a9c1c26e0ebe50953e50f65897124de4ae3a889d5aacc2b0ebb970",
+      "size": 8643,
+      "uri": "skill://dev-glsl-tdd-drive-development/SKILL.md"
+    },
+    {
+      "digest": "sha256:accab456df36265ee40e7699420e6b729a55936fcc7d55f1ac34b606949c5530",
+      "size": 8820,
+      "uri": "skill://dev-glsl-tdd-drive-development/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f6000df84881d081f9e325f11b7d9b97c50b940ac8ce5b8ef5d88e31ad998c7b",
+      "size": 347,
+      "uri": "skill://dev-glsl-tdd-drive-development/evals/files/new-lighting-term-red-first/brief.md"
+    },
+    {
+      "digest": "sha256:78fd1eac75b002985ce11a0c660ce367c6482a0f2d5200ae981bda84ace4c78b",
+      "size": 476,
+      "uri": "skill://dev-glsl-tdd-drive-development/evals/files/red-record-audit/brief.md"
+    },
+    {
+      "digest": "sha256:f439d78b27d06829f23693a2d74814c6e51b63d322c93e9a0c81fea45e0a3966",
+      "size": 304,
+      "uri": "skill://dev-glsl-tdd-drive-development/evals/files/render-bug-failing-golden/bug-report.md"
+    },
+    {
+      "digest": "sha256:1d2911725be517990bc27b16632a8ae2e1d403199c4ebe8da8e449621caae742",
+      "size": 1530,
+      "uri": "skill://dev-glsl-tdd-drive-development/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d54c94cfa0769763c404ff68f7c8e37013018f4ba8ff3ee64b36f57c250b4d10",
+      "size": 1195,
+      "uri": "skill://dev-glsl-tdd-drive-development/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive GLSL shader development test-first: a failing compile gate or golden-image/render-diff test is written before the shader change that passes it, the RED is observed, the shader change is the minimum that turns it GREEN, and refactoring happens only under green renders. Adapts the estate TDD loop (dev-tdd-run) to shader seams \u2014 the compile matrix, goldens with named tolerances, and host-binding tests. Use when implementing, bug-fixing, or refactoring a GLSL shader or pass test-first, or reproducing a rendering bug as a failing golden first. Trigger keywords: shader TDD, red-green-render, golden first, failing compile test.",
+    "license": "MIT",
+    "name": "dev-glsl-tdd-drive-development"
+  },
+  "uri": "skill://dev-glsl-tdd-drive-development/SKILL.md"
+}

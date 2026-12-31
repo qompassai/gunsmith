@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "01ad19664ad9a3f5abb5e820445fd2b2dec82c8f92b4401cb75e56df98f1932b"
+  },
+  "files": [
+    {
+      "digest": "sha256:01ad19664ad9a3f5abb5e820445fd2b2dec82c8f92b4401cb75e56df98f1932b",
+      "size": 8965,
+      "uri": "skill://dev-go-redteam-attack-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:98d1279baa7255e6538f9accbcb6cb527be569d81bb6be388eef14d1400e0e4f",
+      "size": 9010,
+      "uri": "skill://dev-go-redteam-attack-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:67432fed146f142597ded6e2667638dec765a32896ad2e77a74e1705670a2237",
+      "size": 352,
+      "uri": "skill://dev-go-redteam-attack-code/evals/files/race-and-exhaustion-pass/brief.md"
+    },
+    {
+      "digest": "sha256:c543b2bf626fc79319cb79e221b714d881b3f3dab431d55c8340b7abf3898853",
+      "size": 469,
+      "uri": "skill://dev-go-redteam-attack-code/evals/files/reproducer-audit/brief.md"
+    },
+    {
+      "digest": "sha256:4b7855afd29486e2d58931c46d1107276a69b47cce413d02a2988707e2daffba",
+      "size": 413,
+      "uri": "skill://dev-go-redteam-attack-code/evals/files/ssrf-template-review/spec.md"
+    },
+    {
+      "digest": "sha256:07e81cffe57fbce386a556aa5b73df87e5b26f22aef57fd62b19ce1bf8404b89",
+      "size": 1985,
+      "uri": "skill://dev-go-redteam-attack-code/references/threat-model.md"
+    },
+    {
+      "digest": "sha256:3dc92e990404a16cb70c13abc3e688d2be6c0d1b4b88d4a61d2790dd45e2c83a",
+      "size": 1653,
+      "uri": "skill://dev-go-redteam-attack-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:4ba9627633652d1013c2db78501ac570a2cd8bdc257b70de20caff642a25efe8",
+      "size": 1301,
+      "uri": "skill://dev-go-redteam-attack-code/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Red-team the owner's own Go code: adversarial testing of Go services, CLIs, and libraries against the Go threat model \u2014 data races and goroutine/resource exhaustion, SSRF through http.Client, template injection in text/template and html/template misuse, unsafe and cgo memory surfaces, archive and path traversal, and unbounded-input denial of service. Builds a small attack harness per surface, runs it under the race detector and bounded fuzzing, and records evidence the engagement way. Use when attacking, hardening-reviewing, or building an adversarial test pass over Go code the owner owns. Trigger keywords: Go red team, race condition exploit, SSRF Go, template injection, unsafe package, cgo, goroutine exhaustion, zip slip.",
+    "license": "MIT",
+    "name": "dev-go-redteam-attack-code"
+  },
+  "uri": "skill://dev-go-redteam-attack-code/SKILL.md"
+}

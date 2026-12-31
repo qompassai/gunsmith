@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "af12830f4920b868f1d8804111ba8f22b50c19aa5e4dbdb7232af6661911da61"
+  },
+  "files": [
+    {
+      "digest": "sha256:af12830f4920b868f1d8804111ba8f22b50c19aa5e4dbdb7232af6661911da61",
+      "size": 8177,
+      "uri": "skill://dev-go-fullstack-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:ec36e604d592ea21da0a7ce359e4c75b5a24c4b540adadd9a9f299757c6a0a69",
+      "size": 8445,
+      "uri": "skill://dev-go-fullstack-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e6b9d353d46ef43595057209cea0cf3223660d8e38a12fdfeb33ddd616ae676b",
+      "size": 332,
+      "uri": "skill://dev-go-fullstack-build-apps/evals/files/add-data-layer/spec.md"
+    },
+    {
+      "digest": "sha256:38179e36a84645c6c521c1b08e7d413b97a2481f9f1fcfbc8626f305cc669db8",
+      "size": 402,
+      "uri": "skill://dev-go-fullstack-build-apps/evals/files/gate-evidence-audit/brief.md"
+    },
+    {
+      "digest": "sha256:de4f4437843891b6d8c17c807308e0f1cdbe4af88d2b52e83e26d5901d00cef0",
+      "size": 344,
+      "uri": "skill://dev-go-fullstack-build-apps/evals/files/scaffold-http-service/brief.md"
+    },
+    {
+      "digest": "sha256:1534fd1b3791954e8a5166753f4a6eaf1e7dc9276ebc38b0056d827e734025dc",
+      "size": 1372,
+      "uri": "skill://dev-go-fullstack-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:c2adb92eed87ee36a7862007762714bbe38f2a8e159842c30adfde47af6f1342",
+      "size": 1153,
+      "uri": "skill://dev-go-fullstack-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a complete Go application end to end: HTTP services with net/http, command-line tools, the domain layer between them, and the data layer (database/sql with explicit queries, bounded connections, migrations as plain files), with tests wired from day one and bounded worker patterns for background work. Use when scaffolding, extending, or restructuring a Go service, CLI, or full-stack app, or when a Go project needs its layers, entry points, or build/test gates put in estate shape. Trigger keywords: Go service, net/http handler, Go CLI, database/sql, go.mod layout, worker pool, graceful shutdown.",
+    "license": "MIT",
+    "name": "dev-go-fullstack-build-apps"
+  },
+  "uri": "skill://dev-go-fullstack-build-apps/SKILL.md"
+}

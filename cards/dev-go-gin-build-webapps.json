@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "cb3398d6c3a481da0f8508d3e95c899dcb68513a9ddc8df8b40a1f070d49cdc7"
+  },
+  "files": [
+    {
+      "digest": "sha256:cb3398d6c3a481da0f8508d3e95c899dcb68513a9ddc8df8b40a1f070d49cdc7",
+      "size": 10821,
+      "uri": "skill://dev-go-gin-build-webapps/SKILL.md"
+    },
+    {
+      "digest": "sha256:f4d6f03c9a5f9c812df1385208e50ba4aecb3a5753e5c80d801a5fae293af66c",
+      "size": 7503,
+      "uri": "skill://dev-go-gin-build-webapps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:64c27c2cded39fe41c4b3d79a9dcd61e3851a49c3dbdb707f47cfb0ded05f665",
+      "size": 291,
+      "uri": "skill://dev-go-gin-build-webapps/evals/files/add-templ-htmx-expert/spec.md"
+    },
+    {
+      "digest": "sha256:c65a8d2cfa4bdab826bb5f2a0627345ab1a4871d06814332f8549ed42eba801b",
+      "size": 464,
+      "uri": "skill://dev-go-gin-build-webapps/evals/files/artefact-and-smoke-audit/brief.md"
+    },
+    {
+      "digest": "sha256:123c7bbe101bf47019b37879e5a4e82de4729da7a68597acfe8c405df5a7b8ea",
+      "size": 235,
+      "uri": "skill://dev-go-gin-build-webapps/evals/files/run-on-android/note.md"
+    },
+    {
+      "digest": "sha256:ed5320b4e7b45f3b79b35f6a720e0a271bb124c162fbebf96d7e504596c458f9",
+      "size": 275,
+      "uri": "skill://dev-go-gin-build-webapps/evals/files/scaffold-api/brief.md"
+    },
+    {
+      "digest": "sha256:6f560c6ad43a2996ef694f9b517120b1d04e3d846205150695c651b3f26f315c",
+      "size": 2406,
+      "uri": "skill://dev-go-gin-build-webapps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:68493b4e06b581fdeba82072acc703e75c4414cf5532c3af8a8bcfdf456527ca",
+      "size": 1648,
+      "uri": "skill://dev-go-gin-build-webapps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:7c01bc5a76c1dd0c6a862b45e82cbc77fd9e9df6e315eb5340ab18001653d4f5",
+      "size": 1303,
+      "uri": "skill://dev-go-gin-build-webapps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a Gin web application or API in Go: thin handlers over a framework-free domain layer, bounded parameterised data access, templ-generated HTML with htmx for server-rendered pages, and one static binary published for Windows and Linux x86_64 and aarch64 servers. States that Android is not a Gin target. Covers middleware order, graceful shutdown, timeouts on every server and client, and the build-and-smoke gate. Use when scaffolding, extending, or packaging a Gin webapp or API. Trigger keywords: Gin, gin-gonic, templ, htmx, Go web API, go:embed, static binary.",
+    "license": "MIT",
+    "name": "dev-go-gin-build-webapps"
+  },
+  "uri": "skill://dev-go-gin-build-webapps/SKILL.md"
+}

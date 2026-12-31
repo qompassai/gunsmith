@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "14cf52add7bf1a487c4a7828975124c48e1ab1666dc617f8bca63de3ba6ca56e"
+  },
+  "files": [
+    {
+      "digest": "sha256:14cf52add7bf1a487c4a7828975124c48e1ab1666dc617f8bca63de3ba6ca56e",
+      "size": 8845,
+      "uri": "skill://dev-glsl-testing-write-tests/SKILL.md"
+    },
+    {
+      "digest": "sha256:1885025c7df1c57912330743cb79d5319089f24cb613aa76fe4f5fad83fc0de2",
+      "size": 8752,
+      "uri": "skill://dev-glsl-testing-write-tests/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0e6b0b70d24b7c142706a47de1b4eb3053e189c52c16d61bc139f8d1be091cd4",
+      "size": 292,
+      "uri": "skill://dev-glsl-testing-write-tests/evals/files/binding-offset-tests/brief.md"
+    },
+    {
+      "digest": "sha256:d8af9869cb299ed2f2e2e9eb6d5e02b3d07b7e809c35fbde7bcef8b976302e22",
+      "size": 280,
+      "uri": "skill://dev-glsl-testing-write-tests/evals/files/golden-harness-for-pass/brief.md"
+    },
+    {
+      "digest": "sha256:297ee35b57c9b4468680a2326dfa4ee09618307fdf63152db8872a5d6e86b47f",
+      "size": 434,
+      "uri": "skill://dev-glsl-testing-write-tests/evals/files/split-and-tolerance-audit/brief.md"
+    },
+    {
+      "digest": "sha256:4ca6360043c76888050a5d7d61571e5a67f6f3b09551fd85850218d0f889f815",
+      "size": 1590,
+      "uri": "skill://dev-glsl-testing-write-tests/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:f4af91d6b4750afb61aecba2cbdea647a7c95ed022a972734a77dcd1f78bf9e1",
+      "size": 1163,
+      "uri": "skill://dev-glsl-testing-write-tests/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write GLSL shader tests in the estate split, half validation and half adversarial: compile gates across the declared target matrix with glslangValidator and glslc, spirv-val on shipped SPIR-V, golden-image and render-diff tests with named tolerances, and adversarial inputs \u2014 hostile uniforms, NaN and Inf values, out-of-range data, malformed shader text, and negative shaders that must fail to compile. Use when adding tests for a shader, pass, or pipeline, building a golden-image harness, or completing a test set that only covers happy paths. Trigger keywords: shader tests, golden image, render diff, compile matrix, negative shader.",
+    "license": "MIT",
+    "name": "dev-glsl-testing-write-tests"
+  },
+  "uri": "skill://dev-glsl-testing-write-tests/SKILL.md"
+}

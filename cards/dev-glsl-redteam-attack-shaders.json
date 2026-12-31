@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "afbaee10e8307fcc99256cfce1a9e8efebc9e1c10e3d6580ea7c7276ee6956fd"
+  },
+  "files": [
+    {
+      "digest": "sha256:afbaee10e8307fcc99256cfce1a9e8efebc9e1c10e3d6580ea7c7276ee6956fd",
+      "size": 8789,
+      "uri": "skill://dev-glsl-redteam-attack-shaders/SKILL.md"
+    },
+    {
+      "digest": "sha256:5bd3404b57d4577769734e7b12e15dea88d33ab16cc9f8786f1e2f724724cc08",
+      "size": 8680,
+      "uri": "skill://dev-glsl-redteam-attack-shaders/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8c68da204fc4b3505366688de4c2cf1dfe40e485b7fccc8b47efdd062b597646",
+      "size": 446,
+      "uri": "skill://dev-glsl-redteam-attack-shaders/evals/files/coverage-and-retest-audit/brief.md"
+    },
+    {
+      "digest": "sha256:c13e466333c242f7c5f6c39d5b4745944da5b7dadb7791524f9b85d7a9bda276",
+      "size": 297,
+      "uri": "skill://dev-glsl-redteam-attack-shaders/evals/files/driver-divergence-matrix/brief.md"
+    },
+    {
+      "digest": "sha256:2590b5a03a183d41eda7d16f715ae9df4bee6cee9eafacd9867bd449441f2e3e",
+      "size": 303,
+      "uri": "skill://dev-glsl-redteam-attack-shaders/evals/files/nan-propagation-hunt/brief.md"
+    },
+    {
+      "digest": "sha256:dcbcf4eafa690d8df87174039c254ff1e4c8a055a7306af24e79ee80c7d2683a",
+      "size": 1747,
+      "uri": "skill://dev-glsl-redteam-attack-shaders/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8df860c661f5cbf8869637d1c1fd7fda2a09ab97737d70dce58a4b464d2b24a0",
+      "size": 1263,
+      "uri": "skill://dev-glsl-redteam-attack-shaders/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Red-team the Owner's own GLSL shaders: adversarial testing with hostile uniforms and inputs, NaN and Inf propagation, precision and driver-divergence abuse, unbounded loops and oversized dispatches, and divergent-flow derivative attacks \u2014 under authorised-work bounds, with evidence discipline (reproduction, driver and tool versions, minimal failing case). Composes the security engagement family. Use when attacking an estate shader, pass, or pipeline before it ships, or hardening one after a hang, black-frame, or cross-driver divergence report. Trigger keywords: shader red team, hostile uniforms, NaN propagation, driver divergence, GPU hang.",
+    "license": "MIT",
+    "name": "dev-glsl-redteam-attack-shaders"
+  },
+  "uri": "skill://dev-glsl-redteam-attack-shaders/SKILL.md"
+}

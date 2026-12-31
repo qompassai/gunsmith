@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "268364b7215e9e1a099c7ab39a6035cfb58712a6bb6b3def297bb88eb93b64fc"
+  },
+  "files": [
+    {
+      "digest": "sha256:268364b7215e9e1a099c7ab39a6035cfb58712a6bb6b3def297bb88eb93b64fc",
+      "size": 12157,
+      "uri": "skill://dev-go-fyne-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:a8ab650a1cb7ae9d7ea44e6857cd101d99952e4224d7cb74e236191b47d64cba",
+      "size": 7761,
+      "uri": "skill://dev-go-fyne-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:3d45b2b5e4f2de8da4160eb294a158ab50e6d25690ac056727be076aa3cc9e65",
+      "size": 484,
+      "uri": "skill://dev-go-fyne-build-apps/evals/files/cgo-route-audit/brief.md"
+    },
+    {
+      "digest": "sha256:64c27c2cded39fe41c4b3d79a9dcd61e3851a49c3dbdb707f47cfb0ded05f665",
+      "size": 291,
+      "uri": "skill://dev-go-fyne-build-apps/evals/files/package-android-expert/spec.md"
+    },
+    {
+      "digest": "sha256:123c7bbe101bf47019b37879e5a4e82de4729da7a68597acfe8c405df5a7b8ea",
+      "size": 235,
+      "uri": "skill://dev-go-fyne-build-apps/evals/files/pure-go-cross-compile/note.md"
+    },
+    {
+      "digest": "sha256:ed5320b4e7b45f3b79b35f6a720e0a271bb124c162fbebf96d7e504596c458f9",
+      "size": 275,
+      "uri": "skill://dev-go-fyne-build-apps/evals/files/scaffold-desktop-app/brief.md"
+    },
+    {
+      "digest": "sha256:525964c188af65d44a7964345baf0de3a1763b2b83737741ba3a5d355c05d172",
+      "size": 2210,
+      "uri": "skill://dev-go-fyne-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:e19d792d3667fb1b4f4b5444be677b9abe68258dd93bce2f7e9e3283588c665c",
+      "size": 1645,
+      "uri": "skill://dev-go-fyne-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8ae32e8c7fbd3c503402c2e1378350ebe1a527c0874b8e57189f105ab165f903",
+      "size": 1232,
+      "uri": "skill://dev-go-fyne-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a Fyne application in Go: one codebase with native OpenGL-rendered widgets shipping on Windows, Linux x86_64, Linux aarch64 and Android. Covers the fyne CLI and fyne-cross packaging route, FyneApp.toml metadata, Android signing, and the real trap \u2014 Fyne needs CGO with a target C toolchain, so plain GOOS cross-compiles fail. Use when scaffolding, extending, or packaging a Fyne desktop or phone app. Trigger keywords: Fyne, fyne-cross, fyne package, FyneApp.toml, CGO, GOOS GOARCH, Android APK.",
+    "license": "MIT",
+    "name": "dev-go-fyne-build-apps"
+  },
+  "uri": "skill://dev-go-fyne-build-apps/SKILL.md"
+}

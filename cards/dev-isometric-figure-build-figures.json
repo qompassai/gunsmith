@@ -1,0 +1,81 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "77938900bb42d7b434a72adf38bbf6472dc376a066ad2c883eef6f7a3e7b1f09"
+ },
+ "files": [
+  {
+   "digest": "sha256:0dddf3552a04b8d36e14ea4a807d3486f87582123e2be978afa3567790e4f177",
+   "size": 6712,
+   "uri": "skill://dev-isometric-figure-build-figures/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:77938900bb42d7b434a72adf38bbf6472dc376a066ad2c883eef6f7a3e7b1f09",
+   "size": 11351,
+   "uri": "skill://dev-isometric-figure-build-figures/SKILL.md"
+  },
+  {
+   "digest": "sha256:36af41797be0e97b40cb609f442fce2abcdcb3a59183008bf04fc0bc9047833f",
+   "size": 14876,
+   "uri": "skill://dev-isometric-figure-build-figures/evals/evals.json"
+  },
+  {
+   "digest": "sha256:e34f6b91eeb22880998200c5bda28ef620a71b81e6cc29149d5f8a810a908225",
+   "size": 5304,
+   "uri": "skill://dev-isometric-figure-build-figures/references/method.md"
+  },
+  {
+   "digest": "sha256:0d6b1537dfd492556602dbaa404ab4fc6ccd508d96563757ca172eaefeb5a8db",
+   "size": 3008,
+   "uri": "skill://dev-isometric-figure-build-figures/references/motion-and-3d.md"
+  },
+  {
+   "digest": "sha256:2276ae41f06cf4aa00aa346af500f8bdedb46d5554d77d007240568dc0a21edc",
+   "size": 4055,
+   "uri": "skill://dev-isometric-figure-build-figures/references/provenance-and-divergences.md"
+  },
+  {
+   "digest": "sha256:6d2ccca169b8285dc5f2282bc9d57bc648ad8c13713b0d4faf0284350adf360a",
+   "size": 2045,
+   "uri": "skill://dev-isometric-figure-build-figures/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:3c7922466ab6f11c048d05ef920b4e54f91ebb7c45ed9e5488d093d847be8c90",
+   "size": 2212,
+   "uri": "skill://dev-isometric-figure-build-figures/references/verification.md"
+  },
+  {
+   "digest": "sha256:6afc588df35e1de4c273166e492304065cd2695e3e516b9a562882c1c05a3e6e",
+   "size": 2926,
+   "uri": "skill://dev-isometric-figure-build-figures/references/webgl-effects.md"
+  },
+  {
+   "digest": "sha256:6a7928d35ab9035a24371031c02b1047205e418855ca87a057fa300c4c163b21",
+   "size": 5214,
+   "uri": "skill://dev-isometric-figure-build-figures/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Build interactive isometric SVG technical illustrations \u2014 explain a technical idea by constructing it as a real physical object (a test rig, a dial gauge, a pump, an engine cutaway), with working controls, honest readouts, light and dark themes from one drawing, an optional WebGL effect layer with full SVG fallback, a turning-parts 3D mode, and a print route. The discipline: read the real thing first and work from its dimensions and figures; lay the object out as joined geometry (parts meet, mount and are supported \u2014 nothing floats, nothing clips); depth order derived from the geometry, not tuned by eye; every line end landing on a stroke, a dot or an outline; a geometric audit and visual verification with a planted control before any figure is called done. Use when asked for a technical illustration, explainer figure, interactive diagram, cutaway, or a \"show me how it works\" visual. Trigger keywords: isometric figure, technical illustration, cutaway, interactive diagram, anatomy of a machine.",
+  "name": "dev-isometric-figure-build-figures"
+ },
+ "uri": "skill://dev-isometric-figure-build-figures/SKILL.md"
+}

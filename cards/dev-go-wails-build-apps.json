@@ -1,0 +1,77 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "cbcf1e7af9ee7e45b080ddcdce90c436d9e6d42833e3d00fa71b40e3ccb6f5d4"
+ },
+ "files": [
+  {
+   "digest": "sha256:cbcf1e7af9ee7e45b080ddcdce90c436d9e6d42833e3d00fa71b40e3ccb6f5d4",
+   "size": 11882,
+   "uri": "skill://dev-go-wails-build-apps/SKILL.md"
+  },
+  {
+   "digest": "sha256:d49a91d4568604fbfd2d3f2bdf1328dd6fe4cf756e9659e6715aea63fcc11a21",
+   "size": 7828,
+   "uri": "skill://dev-go-wails-build-apps/evals/evals.json"
+  },
+  {
+   "digest": "sha256:64c27c2cded39fe41c4b3d79a9dcd61e3851a49c3dbdb707f47cfb0ded05f665",
+   "size": 291,
+   "uri": "skill://dev-go-wails-build-apps/evals/files/build-linux-arm64-expert/spec.md"
+  },
+  {
+   "digest": "sha256:9dfc8baa1d42e1679e8264f90bc51ece192f32f7255894573ce4691c533b310c",
+   "size": 536,
+   "uri": "skill://dev-go-wails-build-apps/evals/files/doctor-and-artefact-audit/brief.md"
+  },
+  {
+   "digest": "sha256:ed5320b4e7b45f3b79b35f6a720e0a271bb124c162fbebf96d7e504596c458f9",
+   "size": 275,
+   "uri": "skill://dev-go-wails-build-apps/evals/files/scaffold-desktop-app/brief.md"
+  },
+  {
+   "digest": "sha256:123c7bbe101bf47019b37879e5a4e82de4729da7a68597acfe8c405df5a7b8ea",
+   "size": 235,
+   "uri": "skill://dev-go-wails-build-apps/evals/files/ship-android-supported/note.md"
+  },
+  {
+   "digest": "sha256:cad810ade666d759f036c670cc62c460a21f4b93a8a100c2168e4d4ee8e56fe5",
+   "size": 3076,
+   "uri": "skill://dev-go-wails-build-apps/references/framework-docs.md"
+  },
+  {
+   "digest": "sha256:9343f770e28ec80061e3e29fa930720b9757ee549aa64b4e3f3d9d4bedfbd6b9",
+   "size": 1786,
+   "uri": "skill://dev-go-wails-build-apps/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:85b12557d313971ea5d9bba146e92517b9552bb34390b2afcc0bfa0d46cb3864",
+   "size": 1382,
+   "uri": "skill://dev-go-wails-build-apps/skill.yaml"
+  }
+ ],
+ "frontmatter": {
+  "description": "Build a Wails application: a Go backend with a web frontend rendered in the operating system's own WebView \u2014 WebView2 on Windows, WebKitGTK on Linux \u2014 shipping desktop artefacts for Windows and Linux x86_64 and aarch64. States the labels plainly: the UI is a system WebView, and Wails v3 mobile is experimental and outside its stability promise, so Android is not a supported cell. Covers wails build, bindings, CGO and WebKitGTK dependencies. Trigger keywords: Wails, wails3, wails build, WebView2, WebKitGTK, Go desktop frontend.",
+  "license": "MIT",
+  "name": "dev-go-wails-build-apps"
+ },
+ "uri": "skill://dev-go-wails-build-apps/SKILL.md"
+}

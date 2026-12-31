@@ -1,0 +1,82 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "e91603e094e5aa66f87b8bf3f6efcb6ca1bf921b2be7279d68c5afe790d753e9"
+ },
+ "files": [
+  {
+   "digest": "sha256:e91603e094e5aa66f87b8bf3f6efcb6ca1bf921b2be7279d68c5afe790d753e9",
+   "size": 15156,
+   "uri": "skill://dev-hlsl-tiger-style-apply-tiger-style/SKILL.md"
+  },
+  {
+   "digest": "sha256:e3b7a3c60599049133c953ce989b63585404040f77e5c8aa8093f97e72eb8867",
+   "size": 12577,
+   "uri": "skill://dev-hlsl-tiger-style-apply-tiger-style/evals/evals.json"
+  },
+  {
+   "digest": "sha256:95b6f21043fe96fe4b492253940f8a2108e7e061477bf68a354950ba9ac5ea35",
+   "size": 234,
+   "uri": "skill://dev-hlsl-tiger-style-apply-tiger-style/evals/files/author-toon-shader/brief.md"
+  },
+  {
+   "digest": "sha256:627e92d436d86ff404960610df00c3e47a3f8ee039cdab0c87d1c843cfd6893f",
+   "size": 621,
+   "uri": "skill://dev-hlsl-tiger-style-apply-tiger-style/evals/files/fix-precision-and-bounds/ToonLighting.hlsl"
+  },
+  {
+   "digest": "sha256:8f3da3c1e81dce49d335488a3e42356c0800411f37b6e5499f4217987621ba23",
+   "size": 1332,
+   "uri": "skill://dev-hlsl-tiger-style-apply-tiger-style/evals/files/fix-srp-batcher-drift/Toon.shader"
+  },
+  {
+   "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+   "size": 916,
+   "uri": "skill://dev-hlsl-tiger-style-apply-tiger-style/flake.lock"
+  },
+  {
+   "digest": "sha256:73eb613cf6de29b36d2d75e98a5533ba07fe3f9973c95e52732cacf6cd68369c",
+   "size": 1019,
+   "uri": "skill://dev-hlsl-tiger-style-apply-tiger-style/flake.nix"
+  },
+  {
+   "digest": "sha256:d82eeb772fbd0aeb6bae1dead4e9d5631535280370a46014881f5a7003b01d64",
+   "size": 30607,
+   "uri": "skill://dev-hlsl-tiger-style-apply-tiger-style/references/TIGER_STYLE_HLSL.md"
+  },
+  {
+   "digest": "sha256:7887475498ba20b227665855fe447eaabe7cb5dfed9ebb7e4291275b0677a86f",
+   "size": 1340,
+   "uri": "skill://dev-hlsl-tiger-style-apply-tiger-style/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:0a15f0116dcbef31ee6356713177743d42d8ad0a4c50d9c929d5b60fa2fe4881",
+   "size": 897,
+   "uri": "skill://dev-hlsl-tiger-style-apply-tiger-style/skill.yaml"
+  }
+ ],
+ "frontmatter": {
+  "description": "Write or review HLSL and ShaderLab for Unity URP in the Owner's Tiger Style: safety-first shader authoring with the Properties block as the public contract, SRP Batcher compatibility as a compile-checked contract, bounded GPU work, and half/float precision discipline for toon ramps. Use when writing, regenerating, refactoring, reviewing, or debugging .shader / .hlsl / .cginc files, URP custom lighting or toon shaders, Shader Graph HLSL, or when reading studied Unity-game shaders (Live3D class) under static-only RE rules. This skill is shader authoring only: the Unity CLI and Editor batchmode belong to dev-csharp-unity-apply-tiger-style, which this skill cross-references and never duplicates. Toolchain pairing: HLSL compiles through Unity itself; clang-format for hlsl, but HLSL has no live LSP in Diver (shader-ls config disabled as outdated); RenderDoc is Diver's DAP module for the hlsl filetype. Trigger keywords: ShaderLab, HLSL, URP, SRP Batcher, UnityPerMaterial, CBUFFER, Shader Graph, toon ramp.",
+  "license": "Apache-2.0",
+  "name": "dev-hlsl-tiger-style-apply-tiger-style"
+ },
+ "uri": "skill://dev-hlsl-tiger-style-apply-tiger-style/SKILL.md"
+}

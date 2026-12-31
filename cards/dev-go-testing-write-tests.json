@@ -1,0 +1,67 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "8d3259221e3ee7f78a650dbe7beaa24f3bd5ffa3f6e01a1a69a455e0af172cac"
+ },
+ "files": [
+  {
+   "digest": "sha256:8d3259221e3ee7f78a650dbe7beaa24f3bd5ffa3f6e01a1a69a455e0af172cac",
+   "size": 8528,
+   "uri": "skill://dev-go-testing-write-tests/SKILL.md"
+  },
+  {
+   "digest": "sha256:c2b8e9a51a866c50a304a268f37e56a9d44b1f5f40f643d58910b35a736e249f",
+   "size": 8495,
+   "uri": "skill://dev-go-testing-write-tests/evals/evals.json"
+  },
+  {
+   "digest": "sha256:020ee6a55c896e04223008e719c78654efe44dfee117874716ace83a0af9f35a",
+   "size": 404,
+   "uri": "skill://dev-go-testing-write-tests/evals/files/complete-adversarial-half/brief.md"
+  },
+  {
+   "digest": "sha256:9b9aa0cbae4bbc46952b09ddc287fec606f96146913c58f995c5e762965bef79",
+   "size": 465,
+   "uri": "skill://dev-go-testing-write-tests/evals/files/gate-and-split-audit/brief.md"
+  },
+  {
+   "digest": "sha256:af5e605489f66b66d2ca7e15f3d2929f4c7f1e438777947cdcf06af3985bec16",
+   "size": 331,
+   "uri": "skill://dev-go-testing-write-tests/evals/files/handler-tests/spec.md"
+  },
+  {
+   "digest": "sha256:9ce4bc2584bca2e1eb4d484d8b9628fa7c6fac233c246123390eddbc07dfd4a1",
+   "size": 1203,
+   "uri": "skill://dev-go-testing-write-tests/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:06d63fcebdbaeafebd5de9c56309de6671900bff3f999ed69a90d3016d56e706",
+   "size": 1206,
+   "uri": "skill://dev-go-testing-write-tests/skill.yaml"
+  }
+ ],
+ "frontmatter": {
+  "description": "Write Go tests in the go test idiom: table-driven tests, subtests, httptest handler tests, benchmarks with b.Loop, native fuzzing with testing.F, example tests, and the race detector as a routine gate. Carries the estate split \u2014 half validation, half adversarial \u2014 expressed in Go: boundary and malformed inputs, error-path and context-cancellation cases, fuzz corpora grown from adversarial seeds. Use when writing, completing, or reviewing tests for Go code, or when a Go suite is all happy-path and needs its adversarial half. Trigger keywords: go test, table test, benchmark, fuzzing, testing.F, httptest, -race, test coverage.",
+  "license": "MIT",
+  "name": "dev-go-testing-write-tests"
+ },
+ "uri": "skill://dev-go-testing-write-tests/SKILL.md"
+}

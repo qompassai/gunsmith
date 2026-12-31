@@ -1,0 +1,41 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "57d6b7d02e865de5eed72b7b3b7d14fb6893434721121de81e1d84deecf0e6c1"
+  },
+  "files": [
+    {
+      "digest": "sha256:57d6b7d02e865de5eed72b7b3b7d14fb6893434721121de81e1d84deecf0e6c1",
+      "size": 4935,
+      "uri": "skill://game-mechanism-curse-depth-ladder/SKILL.md"
+    },
+    {
+      "digest": "sha256:404696f30735637643f369e5deca0ffbfbc5f734a72bcfa08f2cbac586914514",
+      "size": 7803,
+      "uri": "skill://game-mechanism-curse-depth-ladder/evals/evals.json"
+    }
+  ],
+  "frontmatter": {
+    "description": "Adapt a tiered persistent curse-depth mechanism with a non-consumable dispel-stone ladder and per-zone gauge triples, as measured in RPG Maker MZ data (states / skills / items / System.json variables). Use when a holding's data layer shows a small tiered status family with removeAtBattleEnd disabled, single-target state-add application skills with no damage formula, tier-named key items with price 0 and consumable=false, and gauge/exp/level variable triples with a stored next-level threshold variable.",
+    "name": "game-mechanism-curse-depth-ladder"
+  },
+  "uri": "skill://game-mechanism-curse-depth-ladder/SKILL.md"
+}

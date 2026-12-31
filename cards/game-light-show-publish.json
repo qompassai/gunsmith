@@ -1,0 +1,106 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "9987915b735c9e68ef9d58cf8667d40afbd78520e860655de4b19da895d66faf"
+  },
+  "files": [
+    {
+      "digest": "sha256:c82709786e3287648fd89eef938e4493c3bbbcd3ffb5401321ed4832b2fe890d",
+      "size": 1172,
+      "uri": "skill://game-light-show-publish/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:9987915b735c9e68ef9d58cf8667d40afbd78520e860655de4b19da895d66faf",
+      "size": 16063,
+      "uri": "skill://game-light-show-publish/SKILL.md"
+    },
+    {
+      "digest": "sha256:a67bde236a76667e36cabdbd51768a288b217bdbd7c3f3d402a28c928adb03be",
+      "size": 15920,
+      "uri": "skill://game-light-show-publish/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e85678e7bfcefef4b423eefce156f9c16e10650bfb29a106656f3c2aec223c61",
+      "size": 207,
+      "uri": "skill://game-light-show-publish/evals/files/fdroid-recipe-validate/NOTICE.md"
+    },
+    {
+      "digest": "sha256:c8645d0391869886ba23ced8133a8711219e611ab86716810a827d8b63d94bb2",
+      "size": 322,
+      "uri": "skill://game-light-show-publish/evals/files/fdroid-recipe-validate/ai.qompass.lightshow.yml"
+    },
+    {
+      "digest": "sha256:52da1e3638a0af2d8edb9efbbbe16d46bd911c43e0dc4c63e36365ce28f029bb",
+      "size": 196,
+      "uri": "skill://game-light-show-publish/evals/files/freeze-verify-aab/NOTICE.md"
+    },
+    {
+      "digest": "sha256:97c8c5dd10fbb5553681b9afc018df51065f8d03c12e7ecffaefd1d346b341dc",
+      "size": 231,
+      "uri": "skill://game-light-show-publish/evals/files/freeze-verify-aab/bundletool-dump.txt"
+    },
+    {
+      "digest": "sha256:8417cc08a0618e78c2074edd2767b4b607370d2afa17c8acde70228b58a23080",
+      "size": 283,
+      "uri": "skill://game-light-show-publish/evals/files/listing-images-alpha/NOTICE.md"
+    },
+    {
+      "digest": "sha256:1284b3c3991161f10af007e4b890476cf4f356e3021ea927b037c2f01b24952f",
+      "size": 75,
+      "uri": "skill://game-light-show-publish/evals/files/listing-images-alpha/phone-screenshot-1.png"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://game-light-show-publish/flake.lock"
+    },
+    {
+      "digest": "sha256:189afb0b97f0824c525a7b26f59a21e892dc3cc8e6b6136f821894e8f344414c",
+      "size": 1105,
+      "uri": "skill://game-light-show-publish/flake.nix"
+    },
+    {
+      "digest": "sha256:ca809be083c4e61519dd48c2e0073cbd1a900cf18494e23522a74cf2ec4596bf",
+      "size": 7964,
+      "uri": "skill://game-light-show-publish/references/gates.md"
+    },
+    {
+      "digest": "sha256:e0b80f72455f8e563608724470c26bbf31dd05753e5614dc6e98632807539063",
+      "size": 1425,
+      "uri": "skill://game-light-show-publish/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:9201efa9a13db7db79bc480e631b6a8be9245b82608721b3ea7e1bf48510752c",
+      "size": 4705,
+      "uri": "skill://game-light-show-publish/skill-card.md"
+    },
+    {
+      "digest": "sha256:0c59d6489d2e42c9fc107212c468f40856b174893b462be511ad09fda1fba528",
+      "size": 537,
+      "uri": "skill://game-light-show-publish/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Publish the Owner's Light Show game (ai.qompass.lightshow) to Google Play, F-Droid, and Windows: the release build, artifact-level verification, signing split, and the F-Droid channel split. Use when asked to publish, release, ship, or check the release readiness of light-show / the game on any of the three channels.",
+    "name": "game-light-show-publish"
+  },
+  "uri": "skill://game-light-show-publish/SKILL.md"
+}

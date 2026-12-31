@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c6e0f58adf999957fee71f4c4267547cbd75168cd9540383c3d37160f19a7e15"
+  },
+  "files": [
+    {
+      "digest": "sha256:c6e0f58adf999957fee71f4c4267547cbd75168cd9540383c3d37160f19a7e15",
+      "size": 18210,
+      "uri": "skill://game-env-build-weather-systems/SKILL.md"
+    },
+    {
+      "digest": "sha256:ada1082e92c9eb82838cb82d7b0c94044d7f05ff208cd6eb5bda28c55cd2e2e4",
+      "size": 16660,
+      "uri": "skill://game-env-build-weather-systems/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e0134225e1ccbaf1c4c9396ce296184bcf6b23286918945bb0a8d62fc5d9f2fe",
+      "size": 306,
+      "uri": "skill://game-env-build-weather-systems/evals/files/author-weather-record/scene-path.md"
+    },
+    {
+      "digest": "sha256:0cef13ceec2669a72f3dd3cce1815ebba60e3ffda4dfc76bf4e97f64840bd190",
+      "size": 325,
+      "uri": "skill://game-env-build-weather-systems/evals/files/transition-walk-check/transition-log.md"
+    },
+    {
+      "digest": "sha256:525c60207e077a82e1109f607b0f4c09e90c239965b41562922fff050fd27080",
+      "size": 1088,
+      "uri": "skill://game-env-build-weather-systems/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:a28eb0252555b83b4d53fa782dc9a2200da4ee8f19ac0290c73021834d07216e",
+      "size": 761,
+      "uri": "skill://game-env-build-weather-systems/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Treat weather as a deterministic state system, not a pile of effects: a frustum-anchored rain volume, a storm that is the same rain leaned and driven harder, lightning on its own light with thunder scheduled by distance, snow that blows into blizzards and settles into ground cover, wet ground as a ground-state consequence, and seamless looping ambience. Trigger when a scene needs clear, rain, storm, or snow as a named state a viewer or a title can turn \u2014 or when weather is being added as separate one-off effects that share nothing.",
+    "name": "game-env-build-weather-systems"
+  },
+  "uri": "skill://game-env-build-weather-systems/SKILL.md"
+}

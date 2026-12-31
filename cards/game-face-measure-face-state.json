@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b3bebc2a58467d6f8e3b02926fb79af83f926febaa2f33d24362ce09060659d4"
+  },
+  "files": [
+    {
+      "digest": "sha256:b3bebc2a58467d6f8e3b02926fb79af83f926febaa2f33d24362ce09060659d4",
+      "size": 13223,
+      "uri": "skill://game-face-measure-face-state/SKILL.md"
+    },
+    {
+      "digest": "sha256:e6d18c983a27e02928073e5013cd2656eb9a8959aa59dd38c6bf47907d9ab6d3",
+      "size": 14944,
+      "uri": "skill://game-face-measure-face-state/evals/evals.json"
+    },
+    {
+      "digest": "sha256:2d94fd252731f035e06d4764cad1e32f10f8f5e1a51f0da85aa150240c46a376",
+      "size": 206,
+      "uri": "skill://game-face-measure-face-state/evals/files/automated-segmentation-numbers/auto-overlay.csv"
+    },
+    {
+      "digest": "sha256:6b84caeda14ff6e9f7f68bf62b2b8b659fb88a978dcef219cfcdca7c307efa34",
+      "size": 307,
+      "uri": "skill://game-face-measure-face-state/evals/files/measure-candidate-series/candidates.md"
+    },
+    {
+      "digest": "sha256:07e3561824001ab5419e87d840082efa85932fa7c0a2dde607f9c9e2d9196406",
+      "size": 260,
+      "uri": "skill://game-face-measure-face-state/evals/files/panelbar-3d-artefact/panel-notes.md"
+    },
+    {
+      "digest": "sha256:04a8850e4f97098e52df8a5a8b911fe4149e32f4670aa3309e2dd81ddd8af5b4",
+      "size": 262,
+      "uri": "skill://game-face-measure-face-state/evals/files/small-read-gate-480/display-sizes.md"
+    },
+    {
+      "digest": "sha256:705b29c85e1702e139002f5baba2cfeb793a5e137f1315f046799266b871757c",
+      "size": 1512,
+      "uri": "skill://game-face-measure-face-state/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Measure and gate character faces: the face-state metric set (lid aperture per eye, iris centroid fx/fy, crossing displacement, heart-pupil mass/solidity, pupil-visibility grade, mouth and fluid census), the grid-read manual method with automated-segmentation warning, the display-size small-read gate (wink test, pupil findability, set differentiation), the candidate selection protocol (measure all, reject by spec, name runner-up and swap condition), and the failure-mode diagnosis table mapping wrong reads to channel cause and recipe fix. The 3D method of record: panelbar / key-travel on the 56-key Fac_ panel. Companion to game-nsfw-face-specify-nsfw-face-states, which owns the state specs. Use when selecting keepers from a generation series, reviewing face candidates, or diagnosing why a face reads wrong. Trigger keywords: face measurement, aperture, iris centroid, heart mass, small read, 480px, wink test, candidate selection, face gate, panelbar, key travel, Fac_ panel, 3D face measurement.",
+    "name": "game-face-measure-face-state"
+  },
+  "uri": "skill://game-face-measure-face-state/SKILL.md"
+}

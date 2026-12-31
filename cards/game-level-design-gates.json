@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e6a072166d3dec6b50d395a9b8431cdc3f855e969236c0aa0f0fd7207d67ab7c"
+  },
+  "files": [
+    {
+      "digest": "sha256:6bc7734c37c8e40bad1dd1d7054750c1760afbb2f3ed0ae6f19cb76f63724704",
+      "size": 3599,
+      "uri": "skill://game-level-design-gates/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+      "size": 11395,
+      "uri": "skill://game-level-design-gates/LICENSE"
+    },
+    {
+      "digest": "sha256:e6a072166d3dec6b50d395a9b8431cdc3f855e969236c0aa0f0fd7207d67ab7c",
+      "size": 7053,
+      "uri": "skill://game-level-design-gates/SKILL.md"
+    },
+    {
+      "digest": "sha256:4555553b8d7136ce14518cda2691ec3b3dbbd5975fbac9ac4cb2bf32297dc8c7",
+      "size": 8228,
+      "uri": "skill://game-level-design-gates/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b9532ba54885fd6b75d41a118f99b9e1424c015a8f9e2c9ee14c1ec18f327297",
+      "size": 2427,
+      "uri": "skill://game-level-design-gates/references/level-checks.md"
+    },
+    {
+      "digest": "sha256:a132e66dd7b0dfdb99603a475793332c26dedf26280d485d94ac7c02e6f2ac02",
+      "size": 1688,
+      "uri": "skill://game-level-design-gates/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:95e5cf32bb869fb13dca573e4102010bb8f8e079da5599a97778046d87a23e02",
+      "size": 1797,
+      "uri": "skill://game-level-design-gates/references/upstream-provenance.md"
+    },
+    {
+      "digest": "sha256:9b079497a4682b07852ef0c751b97b1e3b11f73c93b4b03218c674355b4dcdf4",
+      "size": 4891,
+      "uri": "skill://game-level-design-gates/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Level design for estate titles as checked structure \u2014 blockout before dressing, sightlines and landmarks, critical path versus optional space, encounter placement on player state, difficulty as data \u2014 verified by three runnable gates re-implemented in Rust against estate level data, namely a held-keys soft-lock search, a measured-jump traversal gate, and pacing read as data. Use when laying out or reviewing a level, diagnosing soft-locks or unreadable spaces, or checking that traversal and pacing claims are proven rather than eyeballed. Distinct from game-design-construct-level, which governs design-side level construction judgement.",
+    "license": "Apache-2.0",
+    "name": "game-level-design-gates"
+  },
+  "uri": "skill://game-level-design-gates/SKILL.md"
+}

@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "fb6b1ec30ba5a94dd340603ba5d7b8393aeb20efd9239a40a1d7a4852e884324"
+  },
+  "files": [
+    {
+      "digest": "sha256:fb6b1ec30ba5a94dd340603ba5d7b8393aeb20efd9239a40a1d7a4852e884324",
+      "size": 22276,
+      "uri": "skill://game-face-plausibility-gate/SKILL.md"
+    },
+    {
+      "digest": "sha256:ee6cc4b915e8e60c22d490b7673abdacc6386214bdf2b48d7c8289009c383ee1",
+      "size": 17208,
+      "uri": "skill://game-face-plausibility-gate/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8be30d1bc96c6d28b14194ad15905cc48c5dc15f2ef1d7154601cc94665eb0fd",
+      "size": 306,
+      "uri": "skill://game-face-plausibility-gate/evals/files/closed-state-purity-census/closed-frames.md"
+    },
+    {
+      "digest": "sha256:44265828c907c3eea5b9c31d4d12dacd20db12bdebd619273cfd1d4edbf6e6bb",
+      "size": 291,
+      "uri": "skill://game-face-plausibility-gate/evals/files/gate-idle-strip/take-record.md"
+    },
+    {
+      "digest": "sha256:e68553304ed98b5c3cf5d336ab13e93330e080dd40848c14f14397a1cbf1ad8d",
+      "size": 296,
+      "uri": "skill://game-face-plausibility-gate/evals/files/pass-on-averages/gate-scores.md"
+    },
+    {
+      "digest": "sha256:133d94f465065b079e43b29a72ee0ff4854bdbf2a3370db94076c3cafcea1ae2",
+      "size": 1206,
+      "uri": "skill://game-face-plausibility-gate/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Gate animated or rigged faces on anatomical possibility: a vision evaluator answers a five-item checklist \u2014 singularity, layer order, positional possibility, state possibility, temporal consistency \u2014 on crops taken from the FINAL encoded artifact at viewing size and at \u22656x, including expression extremes and mid-transition frames. Catches the failures the Owner's eye catches instantly: eyelids floating above the eyes, ghost pupils \u2014 configurations no real lid/iris/sclera arrangement can produce. One impossibility fails the artifact outright, regardless of other scores. Complements game-face-measure-face-state (where things are), the D-216 face-legibility gate, and the D-221 expected-vs-seen doctrine. Use before delivering any animated, rigged, or composited face \u2014 avatar rigs, idle strips, img2video output. Trigger keywords: plausibility, impossible eyes, superimposed, ghost eye, doubled pupil, lid above the eye, detached lid, face gate, pre-delivery.",
+    "name": "game-face-plausibility-gate"
+  },
+  "uri": "skill://game-face-plausibility-gate/SKILL.md"
+}

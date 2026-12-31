@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "ffca2088ff8c7d7b1def786642bc7da714787f611fb64848570b2a92b35082f9"
+  },
+  "files": [
+    {
+      "digest": "sha256:ffca2088ff8c7d7b1def786642bc7da714787f611fb64848570b2a92b35082f9",
+      "size": 8875,
+      "uri": "skill://game-env-author-underwater-god-rays/SKILL.md"
+    },
+    {
+      "digest": "sha256:a99df54e8d97e57a183d329d9cb3797e90b7019dd4e98ab50d03048d1d2a55bb",
+      "size": 13979,
+      "uri": "skill://game-env-author-underwater-god-rays/evals/evals.json"
+    },
+    {
+      "digest": "sha256:066afc41c5ae3773105fd788e3a72576b12815b62f93653ab515999e146a0b19",
+      "size": 104,
+      "uri": "skill://game-env-author-underwater-god-rays/evals/files/caustic-web-inside-march/NOTICE.md"
+    },
+    {
+      "digest": "sha256:3a0aa0e9be83968c052034db015e96ffe0b1be5b23361fc5f4a9671c760774b1",
+      "size": 146,
+      "uri": "skill://game-env-author-underwater-god-rays/evals/files/caustic-web-inside-march/defect.txt"
+    },
+    {
+      "digest": "sha256:6f2215dba27ad839365f28ac7af228b3e8bd92e823ddc7dcf4af166a33613aee",
+      "size": 124,
+      "uri": "skill://game-env-author-underwater-god-rays/evals/files/surface-underside-sun-angle/NOTICE.md"
+    },
+    {
+      "digest": "sha256:ad910555f8f61dea464f519b781d3bcd7499dee80e78f527d05146276696ad42",
+      "size": 109,
+      "uri": "skill://game-env-author-underwater-god-rays/evals/files/surface-underside-sun-angle/notes.txt"
+    },
+    {
+      "digest": "sha256:9aff5982ba6ea6527fbc28bb9fc5a65e850fc274dd672b91b8beb5f018817d04",
+      "size": 93,
+      "uri": "skill://game-env-author-underwater-god-rays/evals/files/swell-field-ray-march/NOTICE.md"
+    },
+    {
+      "digest": "sha256:73273307e681f6ba57ab49a0eba8b4a9761abf211e8acafdf7835fedb130c6ea",
+      "size": 172,
+      "uri": "skill://game-env-author-underwater-god-rays/evals/files/swell-field-ray-march/scene-notes.txt"
+    },
+    {
+      "digest": "sha256:8941636198d6120f71bc35a8671ab7e633bb763533df058bb24ff81f20cb67ca",
+      "size": 1154,
+      "uri": "skill://game-env-author-underwater-god-rays/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Volumetric underwater light shafts for estate 3D scenes: one drifting swell field sampled across the sun direction and integrated along every view ray at half resolution, so shafts are parallel columns in the world that converge on the sun, parallax against swimmers, and carry caustic streaks \u2014 plus the rippled surface underside and the same shaft light dappling bodies that cross the beams. Use for underwater scenes, oceans seen from below, reefs, wrecks, aquariums, schools of fish, or any scene where light must come down through water. Trigger keywords: underwater god rays, light shafts, caustics, sun through water, volumetric beams, dapple.",
+    "name": "game-env-author-underwater-god-rays"
+  },
+  "uri": "skill://game-env-author-underwater-god-rays/SKILL.md"
+}

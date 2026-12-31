@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a395011f6fca248e955d58a41cf00f78b558067094684fe62962cb0dee318700"
+  },
+  "files": [
+    {
+      "digest": "sha256:a395011f6fca248e955d58a41cf00f78b558067094684fe62962cb0dee318700",
+      "size": 12681,
+      "uri": "skill://game-env-build-environments/SKILL.md"
+    },
+    {
+      "digest": "sha256:93d0a5e8d41e37aa4f366de2dfb03ddaf90063378b1017848485f68672279150",
+      "size": 16677,
+      "uri": "skill://game-env-build-environments/evals/evals.json"
+    },
+    {
+      "digest": "sha256:696be40d81bc489fed31fa3a9de010b96b645bb308e3d8932bfc10c0447b0adb",
+      "size": 141,
+      "uri": "skill://game-env-build-environments/evals/files/extraction-handoff-gaps/NOTICE.md"
+    },
+    {
+      "digest": "sha256:197c1f220577cc150cd04c6fce1bacd48bf837df5a16dd9d6c1b337a54e0acb0",
+      "size": 181,
+      "uri": "skill://game-env-build-environments/evals/files/extraction-handoff-gaps/packet.txt"
+    },
+    {
+      "digest": "sha256:b882dd5a5813d73af619fde2080e6f910353818d38b8ea5ac4be1c1179126a71",
+      "size": 129,
+      "uri": "skill://game-env-build-environments/evals/files/five-bands-unify-gate/NOTICE.md"
+    },
+    {
+      "digest": "sha256:309b9c950e495bb6a09a9256e73f9d38e25fd03b0fb1d9e8272b4f8f33fe64ed",
+      "size": 153,
+      "uri": "skill://game-env-build-environments/evals/files/five-bands-unify-gate/composite-notes.txt"
+    },
+    {
+      "digest": "sha256:a98844e9377f6f3a674b0335e15aae104ebfa3806627a9df9e8e1c2cf94391c0",
+      "size": 106,
+      "uri": "skill://game-env-build-environments/evals/files/freeze-package-determinism/NOTICE.md"
+    },
+    {
+      "digest": "sha256:e6e8a61d1f170088bb1de43a7282afd92fb082497a9730126a856a82b374638e",
+      "size": 154,
+      "uri": "skill://game-env-build-environments/evals/files/freeze-package-determinism/package-notes.txt"
+    },
+    {
+      "digest": "sha256:23217c9f7f9d3367b67b7339da4d088114396d08f12909208efd4bfd0a79221e",
+      "size": 97,
+      "uri": "skill://game-env-build-environments/evals/files/lock-first-env-lock/NOTICE.md"
+    },
+    {
+      "digest": "sha256:b8f6ebb9490eb9dd6aee819ea5ef6f07f3bd5e7418b90236228f427385edffce",
+      "size": 151,
+      "uri": "skill://game-env-build-environments/evals/files/lock-first-env-lock/lock-draft.txt"
+    },
+    {
+      "digest": "sha256:6a876dacb83d4960012d2541da369c1dcef633ba3f430c3ecacd0479b600b1b9",
+      "size": 1347,
+      "uri": "skill://game-env-build-environments/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build game backgrounds/environments through Route E (env-plate/1): lock a palette + light + framing record first (env-lock/1), build the place as five scroll-factored depth bands, gate it hard on BG-UNIFY-1 (one palette and one light field over room, characters, and UI together, so the scene reads as one volume), add a deterministic ambient layer, freeze it as an environment-package/1 with a sha256 manifest, and hand it to a game shell under a fail-closed playback contract. Plate/band route only \u2014 no 3D set profile exists yet. Use when authoring, reviewing, or integrating a background, room, vista, world plate, or living backdrop for any estate game (MoonDeep, Niflheim, torogao, lumen). Trigger keywords: environment route, Route E, background plate, env-lock, environment package, unified light, BG-UNIFY-1, parallax bands, living backdrop.",
+    "name": "game-env-build-environments"
+  },
+  "uri": "skill://game-env-build-environments/SKILL.md"
+}

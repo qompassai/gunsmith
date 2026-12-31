@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "dde2fd9ccdb8bd740a967fa27fcaaa4704624a2aa303ae6dced902c34d323824"
+  },
+  "files": [
+    {
+      "digest": "sha256:dde2fd9ccdb8bd740a967fa27fcaaa4704624a2aa303ae6dced902c34d323824",
+      "size": 8075,
+      "uri": "skill://game-env-build-weather-system/SKILL.md"
+    },
+    {
+      "digest": "sha256:762b0a4cbe6879533d8a7dd5eb46d0d49614825c39c33f73606a830892be2010",
+      "size": 14779,
+      "uri": "skill://game-env-build-weather-system/evals/evals.json"
+    },
+    {
+      "digest": "sha256:99ec6a30d0ca64428d9c706847cc54b9dbab71332d7955eb061a3d1e848002a0",
+      "size": 264,
+      "uri": "skill://game-env-build-weather-system/evals/files/build-rain-storm-states/weather-brief.md"
+    },
+    {
+      "digest": "sha256:43384264fe9ef706191a3238d814a1062e799a7f40cba1e04da26da3d28d0b80",
+      "size": 268,
+      "uri": "skill://game-env-build-weather-system/evals/files/seamless-ambience-loop/ambience-notes.md"
+    },
+    {
+      "digest": "sha256:57446609c9c5c16878c085619df40f42a9e1004adeb27c803334429640a26075",
+      "size": 312,
+      "uri": "skill://game-env-build-weather-system/evals/files/snow-settling-and-blizzard/snow-scene-notes.md"
+    },
+    {
+      "digest": "sha256:7908049f6bc686da4d625208574cd826b5c056ed4bcbdf81a6ba4205c436de3d",
+      "size": 1361,
+      "uri": "skill://game-env-build-weather-system/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8d7d6325e0bac8c8f7d3d80da05b9871f69525f9a3e131710024fb7a96531085",
+      "size": 544,
+      "uri": "skill://game-env-build-weather-system/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Weather as a state system for ambient-life and environments, not a pile of effects: rain anchored inside the frustum, a storm that is the same rain leaned on rather than a second system, lightning on its own light with thunder scheduled by distance, a blizzard as a slow envelope, falling snow and settled snow as two separate variables, wet ground, and ambience that loops with no seam. Trigger when a scene needs clear/rain/storm/snow as states a viewer or timeline can turn.",
+    "name": "game-env-build-weather-system"
+  },
+  "uri": "skill://game-env-build-weather-system/SKILL.md"
+}

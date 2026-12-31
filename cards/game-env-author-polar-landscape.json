@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "dcc4c71f90740a0926b5deb7b11cece715592114f5125401fb3400969c4ff932"
+  },
+  "files": [
+    {
+      "digest": "sha256:dcc4c71f90740a0926b5deb7b11cece715592114f5125401fb3400969c4ff932",
+      "size": 7766,
+      "uri": "skill://game-env-author-polar-landscape/SKILL.md"
+    },
+    {
+      "digest": "sha256:c3b8df05307bacf8e1d9842ae7d597102c2855951474c440bbe6a28023210234",
+      "size": 14367,
+      "uri": "skill://game-env-author-polar-landscape/evals/evals.json"
+    },
+    {
+      "digest": "sha256:254ba0e37e18c0df33120ae3c07702e700910c170d30088d7b8666440b8d6a40",
+      "size": 116,
+      "uri": "skill://game-env-author-polar-landscape/evals/files/colour-by-slope-and-moisture/NOTICE.md"
+    },
+    {
+      "digest": "sha256:648af9db7e203c59b498b028ba67e9b4dd746ef17829cc2c1eb433853bec4a71",
+      "size": 122,
+      "uri": "skill://game-env-author-polar-landscape/evals/files/colour-by-slope-and-moisture/proposal.txt"
+    },
+    {
+      "digest": "sha256:f2bdc695da84fd660b94eb779293f2c8c2045594f1c89ee3be2cfe3ff1c3b5ec",
+      "size": 93,
+      "uri": "skill://game-env-author-polar-landscape/evals/files/polar-grid-heightfield/NOTICE.md"
+    },
+    {
+      "digest": "sha256:7e28c5066929aa60bfcc70a6b56f23eac9e0a54295df076b718a48fd9503793c",
+      "size": 159,
+      "uri": "skill://game-env-author-polar-landscape/evals/files/polar-grid-heightfield/scene-notes.txt"
+    },
+    {
+      "digest": "sha256:7b52ecaba863ba45f62e15ad271b32033c87ceb1e682dca5807fc96d126f9520",
+      "size": 116,
+      "uri": "skill://game-env-author-polar-landscape/evals/files/time-of-day-interpolation/NOTICE.md"
+    },
+    {
+      "digest": "sha256:6121eba5e26e31834c0210e20bbd5068d9a7734d8d734526560f0e6b54cac9af",
+      "size": 219,
+      "uri": "skill://game-env-author-polar-landscape/evals/files/time-of-day-interpolation/states.txt"
+    },
+    {
+      "digest": "sha256:696f1c0433057ae2dc74eb98d9f98ca6cb14742b1f3f42825bd54abf2df4e6eb",
+      "size": 1366,
+      "uri": "skill://game-env-author-polar-landscape/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:040a4454cf45f6a3e5829d02a0bbc3f981a7e30f22fff0dcea4ba49c70620cb4",
+      "size": 608,
+      "uri": "skill://game-env-author-polar-landscape/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Environment craft for 3D scene authoring: a landscape that stays quiet behind a subject \u2014 a noise heightfield on a polar grid so resolution follows the lens, ground coloured by slope and moisture rather than texture, instanced grass whose wind costs nothing on the CPU, scattered stones from the same height function, a six-stop sky, a star field confined to the reachable band, and time of day as interpolation between full states. Trigger when a scene needs terrain that makes a subject look like it is somewhere.",
+    "name": "game-env-author-polar-landscape"
+  },
+  "uri": "skill://game-env-author-polar-landscape/SKILL.md"
+}

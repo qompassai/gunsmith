@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "ba42b6b53502c14defa18afbf6b5c21814d66bcac5d34fd265f401c4e9770104"
+  },
+  "files": [
+    {
+      "digest": "sha256:46f4d3897f585b38973f033e7c056835cebce1d0559d565245f2b03f6de480d9",
+      "size": 3615,
+      "uri": "skill://game-motion-add-game-feel-juice/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:ba42b6b53502c14defa18afbf6b5c21814d66bcac5d34fd265f401c4e9770104",
+      "size": 7812,
+      "uri": "skill://game-motion-add-game-feel-juice/SKILL.md"
+    },
+    {
+      "digest": "sha256:38f0f26ee5324503965d23ebc44d84ca1aac81be4862740d7b2d4e4656e3407d",
+      "size": 12983,
+      "uri": "skill://game-motion-add-game-feel-juice/evals/evals.json"
+    },
+    {
+      "digest": "sha256:93d59f3cbddda4e963712402436716b741337fe64c1f9d1a6311c334be1d6a6b",
+      "size": 209,
+      "uri": "skill://game-motion-add-game-feel-juice/evals/files/fanfare-stack/NOTICE.md"
+    },
+    {
+      "digest": "sha256:ff24427c50bb3eacacedf928eedf833814fc1a899f61261dd94f92765f012521",
+      "size": 248,
+      "uri": "skill://game-motion-add-game-feel-juice/evals/files/fanfare-stack/event-spec.md"
+    },
+    {
+      "digest": "sha256:24ddb2990c2ca69999fca4d56ce3bba119893de8691749a406f1ec6937e0c4dd",
+      "size": 152,
+      "uri": "skill://game-motion-add-game-feel-juice/evals/files/hit-stop-trauma/NOTICE.md"
+    },
+    {
+      "digest": "sha256:24ca5934ef129ecdcd03ef6c7366ea1ada2d95ae5a064d1b40aaa92429a278be",
+      "size": 289,
+      "uri": "skill://game-motion-add-game-feel-juice/evals/files/hit-stop-trauma/impact-spec.md"
+    },
+    {
+      "digest": "sha256:7e5e160ea6899ca3afb2e621087422fb99814420cf2d0d34427d581346ce2ae5",
+      "size": 6761,
+      "uri": "skill://game-motion-add-game-feel-juice/references/bevy-notes.md"
+    },
+    {
+      "digest": "sha256:818f415b36377d774df0acf06d47bb1f9c9e4bfb359a71d772240a8c4b0c0434",
+      "size": 10507,
+      "uri": "skill://game-motion-add-game-feel-juice/references/techniques.md"
+    },
+    {
+      "digest": "sha256:4bcf93d49f6507e5c5edbcb1dffe214c10d6d1574984f232ba63069e50f7b2fa",
+      "size": 1097,
+      "uri": "skill://game-motion-add-game-feel-juice/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:1eea29fba76d9c53e80466ebd9b8b73656aac761d8d7619ae50a0e5baa1eb47e",
+      "size": 8299,
+      "uri": "skill://game-motion-add-game-feel-juice/skill-card.md"
+    },
+    {
+      "digest": "sha256:e81caae0bc7533d6b594cdc1e18fa349c9c4d0bfb2bd52ce580d3ac6bd938f0f",
+      "size": 636,
+      "uri": "skill://game-motion-add-game-feel-juice/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Add game-feel juice that makes 2D animation feel detailed and alive: the eight cheap techniques \u2014 anticipation, overshoot, particles, flash, shake, tumbling debris, hit-stop, warp streaks \u2014 layered over existing sprites in the 200 milliseconds around an event. None of them needs new art; they are motion, timing, and particles.",
+    "name": "game-motion-add-game-feel-juice"
+  },
+  "uri": "skill://game-motion-add-game-feel-juice/SKILL.md"
+}

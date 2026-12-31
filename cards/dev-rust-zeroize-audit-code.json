@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "48f4787d6a6b471a9d64f99862b6b26eebdc1737df9324676630648fa31d7290"
+  },
+  "files": [
+    {
+      "digest": "sha256:48f4787d6a6b471a9d64f99862b6b26eebdc1737df9324676630648fa31d7290",
+      "size": 8287,
+      "uri": "skill://dev-rust-zeroize-audit-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:c4ee5bc8cd60ff8cabd4a0d45c2c732865ce07f0f63490e29b086323ae283258",
+      "size": 16023,
+      "uri": "skill://dev-rust-zeroize-audit-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f7d693e4e6d7a002a4edbdd57bc1fce57bbc8d08e79615f05a174de6a99e727c",
+      "size": 126,
+      "uri": "skill://dev-rust-zeroize-audit-code/evals/files/fix-audited-code-in-place/code/target.rs"
+    },
+    {
+      "digest": "sha256:cedaee1ad1a9e90647666d606a14f87972be2040acd9105f716d8f94f9cc279e",
+      "size": 210,
+      "uri": "skill://dev-rust-zeroize-audit-code/evals/files/inventory-and-audit/code/key.rs"
+    },
+    {
+      "digest": "sha256:4469cdaeaafca032f69a8acb68d9052fd0bf8cc50c50d2541cdb5b5c8278eac5",
+      "size": 142,
+      "uri": "skill://dev-rust-zeroize-audit-code/evals/files/retention-pass-signing-key/code/signing.rs"
+    },
+    {
+      "digest": "sha256:7b1cec9a5f58818dea3e6c9bacf08a9ca057ab3c783294bdaf3b1676ed6cc614",
+      "size": 115,
+      "uri": "skill://dev-rust-zeroize-audit-code/evals/files/secret-in-logs/code/log.rs"
+    },
+    {
+      "digest": "sha256:f7f808179075ce539c7b76b9ba31c82a8445eee60389773db1899922cb05d3da",
+      "size": 178,
+      "uri": "skill://dev-rust-zeroize-audit-code/evals/files/wipe-eliminated-ir-diff/code/wipe.rs"
+    },
+    {
+      "digest": "sha256:658fa0e6aeaa17ca5506436dbdde5f837b5784878af2bf110466f130cecfb740",
+      "size": 1709,
+      "uri": "skill://dev-rust-zeroize-audit-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:e938d92a39af5dda2fe41e8909aede02782172ab9aaa7236275671f44b02f117",
+      "size": 1318,
+      "uri": "skill://dev-rust-zeroize-audit-code/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Audit estate code that holds secrets \u2014 keys, seeds, passwords, tokens, session material \u2014 for zeroization failures: secrets never wiped, wiped only on some paths, copied to untracked locations, or wiped in source but eliminated by the compiler as a dead store. Source review alone cannot clear a wipe: a compiler-level finding or clearance requires compiled evidence (LLVM IR or assembly compared across optimisation levels). Use when auditing Rust (or C/C++) crypto, signing, key-handling or credential code, when reviewing a use of the zeroize crate, or when a secret's lifetime is extended, copied, or moved. Read-only audit: findings and fixes are reported, audited code is not modified by the audit.",
+    "name": "dev-rust-zeroize-audit-code"
+  },
+  "uri": "skill://dev-rust-zeroize-audit-code/SKILL.md"
+}

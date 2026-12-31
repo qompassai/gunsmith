@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "584498cd2724d146371f2fdc96b0c966bca99def72c373e7b7db89661b85e38d"
+  },
+  "files": [
+    {
+      "digest": "sha256:584498cd2724d146371f2fdc96b0c966bca99def72c373e7b7db89661b85e38d",
+      "size": 7508,
+      "uri": "skill://dev-sql-fullstack-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:03c7326d16572b4da6ba3ce77c42138639e7df3a99a89fa850ea74d2be1c944b",
+      "size": 8215,
+      "uri": "skill://dev-sql-fullstack-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b020c35a1fd12e2f6580d05b42db5ff6c6ea971fca2a89b208e9c97969809450",
+      "size": 224,
+      "uri": "skill://dev-sql-fullstack-build-apps/evals/files/app-data-layer-build/brief.md"
+    },
+    {
+      "digest": "sha256:b287d1359014612b709e693dc7fed9bb28c52ec14dd13003eff4a03c148e2aa3",
+      "size": 244,
+      "uri": "skill://dev-sql-fullstack-build-apps/evals/files/reader-role-provision/spec.md"
+    },
+    {
+      "digest": "sha256:ca7e5559c05579a249756d9459973c20278cfc472d55b56b0f1b75cbbd2a2688",
+      "size": 1413,
+      "uri": "skill://dev-sql-fullstack-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bf8e1fb507957a29a4c2ffca24686c149929a4a59c7afc5a11e66f2023e8b268",
+      "size": 1179,
+      "uri": "skill://dev-sql-fullstack-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build the data tier of a full-stack app in PostgreSQL: schema design from invariants, safe live migrations, least-privilege access roles, and contract-first queries. Composes data-postgresql-operate, data-postgresql-provision-read-role, and dev-sql-tiger-style-apply-tiger-style. Use when creating or extending an app database, designing a schema, writing migrations, provisioning app or reader roles, or adding named queries. Trigger keywords: schema design, migration, PostgreSQL, access role, grants, row security, EXPLAIN.",
+    "license": "MIT",
+    "name": "dev-sql-fullstack-build-apps"
+  },
+  "uri": "skill://dev-sql-fullstack-build-apps/SKILL.md"
+}

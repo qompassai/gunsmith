@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c35e49f54c76d0abe575414c3cc21a50ea687dfb10e1da88ef8986d9013e49ad"
+  },
+  "files": [
+    {
+      "digest": "sha256:c35e49f54c76d0abe575414c3cc21a50ea687dfb10e1da88ef8986d9013e49ad",
+      "size": 11716,
+      "uri": "skill://dev-rust-warp-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:09dae70d88b1e29e2bd433154bb6545ab590a08fbce6a4727438a20954e3fefd",
+      "size": 13875,
+      "uri": "skill://dev-rust-warp-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:5139b0eedf2919f10581f9d3718deae4d3b6c4a65e7fd9ad3545a5fc92c454ef",
+      "size": 142,
+      "uri": "skill://dev-rust-warp-work-on/evals/files/add-route/route-request.md"
+    },
+    {
+      "digest": "sha256:1067c271f15e1ae7c5b31a16a2911e441a827cf477325a6f766a5516491a32a9",
+      "size": 149,
+      "uri": "skill://dev-rust-warp-work-on/evals/files/core-leaks-warp/code/core-Cargo.toml"
+    },
+    {
+      "digest": "sha256:69645a7638b7b69d6a37717f73325b108e18f74c976aefe9a27742c03eaae93d",
+      "size": 176,
+      "uri": "skill://dev-rust-warp-work-on/evals/files/create-web-service/brief.md"
+    },
+    {
+      "digest": "sha256:1bb1d6639774dd0a717302eff305f40224afb416186223de8eedac8237568ed9",
+      "size": 228,
+      "uri": "skill://dev-rust-warp-work-on/evals/files/map-where-rejection-needed/code/handler.rs"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-warp-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:524d6e4c2d8b35c7cf598c5908b7606734b81aaebc1762edb3fbe0a4bf0bfe04",
+      "size": 1203,
+      "uri": "skill://dev-rust-warp-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:10b6c33fac87f848445ba1e6a7c487d6cb81cab9f3a3ccc3e79b40f796cf12f6",
+      "size": 8973,
+      "uri": "skill://dev-rust-warp-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:12bfba0961376658bbbec561678487f4cc360021106821e58652505106601b42",
+      "size": 1427,
+      "uri": "skill://dev-rust-warp-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:856d6c27e0df03123cee0972011a5f9228c2e8e8cc8a4adcb93a9dff9dee1d19",
+      "size": 851,
+      "uri": "skill://dev-rust-warp-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Warp 0.4.4 web services in the estate shape: every Warp surface follows the core/surface split \u2014 a framework-free core crate holding the domain logic (validated, bounded, in-memory), and a surface crate that alone depends on Warp, pins warp at =0.4.4 with the server and test features enabled, composes its routes as Filters, maps core errors to rejections/status codes at the boundary, and is exercised headlessly through warp::test (no server is started in tests). Covers the Filter composition model, the rejection error model, the idiomatic bootstrap on tokio, and the checked procedures for creating a web service from the ardor scaffold / wannier cell, adding a route, and upgrading the pinned version. Use when writing or reviewing a warp service, a Filter chain, a rejection handler, or a warp::test test. Trigger keywords: warp, Filter, rejection, warp::test, web service, hyper.",
+    "name": "dev-rust-warp-work-on"
+  },
+  "uri": "skill://dev-rust-warp-work-on/SKILL.md"
+}

@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f64bd83b861cdd4e39fd1e8d8aebf18cc3dff8f9165f3cf20de95cbcbdf7d23c"
+  },
+  "files": [
+    {
+      "digest": "sha256:f64bd83b861cdd4e39fd1e8d8aebf18cc3dff8f9165f3cf20de95cbcbdf7d23c",
+      "size": 6488,
+      "uri": "skill://dev-sql-testing-write-tests/SKILL.md"
+    },
+    {
+      "digest": "sha256:785153511ba0fed4299e17aa9043a527169d8b46e6ab92e339bb3b78bcbe4d16",
+      "size": 8078,
+      "uri": "skill://dev-sql-testing-write-tests/evals/evals.json"
+    },
+    {
+      "digest": "sha256:1729bfe97902ded2705eb08517377e91fd63749a3225ef44b0e1e653dda01fdb",
+      "size": 244,
+      "uri": "skill://dev-sql-testing-write-tests/evals/files/constraint-and-query-tests/brief.md"
+    },
+    {
+      "digest": "sha256:f70fde19895990163d75e87dbbed1ad53c7f66a83b889c2447a53716cdf8151b",
+      "size": 217,
+      "uri": "skill://dev-sql-testing-write-tests/evals/files/migration-up-down-verification/spec.md"
+    },
+    {
+      "digest": "sha256:a1439451e1c09d81a3009db2a739db14aca0a2fbf8abc111df3b92f27abb1d0f",
+      "size": 1204,
+      "uri": "skill://dev-sql-testing-write-tests/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:503ae5cc9b4167f9c45d435cbed67e9d67c8c2d364f449b4c32e714361268b24",
+      "size": 972,
+      "uri": "skill://dev-sql-testing-write-tests/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write and run pgTAP-class tests for PostgreSQL schemas and queries: constraint behaviour, query contracts, migration up/down verification, and role and row-security probes, split half validation and half adversarial. Use when testing a schema, a migration, a named query, or a grant matrix, or when a database test suite is all happy-path. Trigger keywords: pgTAP, pg_prove, schema test, migration test, up/down, constraint test, throws_ok.",
+    "license": "MIT",
+    "name": "dev-sql-testing-write-tests"
+  },
+  "uri": "skill://dev-sql-testing-write-tests/SKILL.md"
+}

@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e969638194fde64f29ab02824d3d0a5647b54195e403657bdfd59c4dcabbce19"
+  },
+  "files": [
+    {
+      "digest": "sha256:e969638194fde64f29ab02824d3d0a5647b54195e403657bdfd59c4dcabbce19",
+      "size": 7728,
+      "uri": "skill://dev-sql-redteam-attack-data/SKILL.md"
+    },
+    {
+      "digest": "sha256:6b979738d18a90d6422750bee5c6ef35ad8892bb70d396104367886dc862b38b",
+      "size": 8210,
+      "uri": "skill://dev-sql-redteam-attack-data/evals/evals.json"
+    },
+    {
+      "digest": "sha256:46ed75b5582f46a69dd23c413440eb8d00a12e5897fbd96a22c76d2e0ed5b1c5",
+      "size": 274,
+      "uri": "skill://dev-sql-redteam-attack-data/evals/files/injection-through-app-layer/spec.md"
+    },
+    {
+      "digest": "sha256:6c5792524e980882ffa6af5bcc48e7e898985259f7c1f8602e0e634692bda82d",
+      "size": 306,
+      "uri": "skill://dev-sql-redteam-attack-data/evals/files/rls-and-role-audit/brief.md"
+    },
+    {
+      "digest": "sha256:adac346a288a696b2b79c9db2ebecac775f1f676810c912a8065371f6f833cdb",
+      "size": 2373,
+      "uri": "skill://dev-sql-redteam-attack-data/references/threat-model.md"
+    },
+    {
+      "digest": "sha256:edc2b01d6f6e9f9d2202f374be0128dccf942d9d999355165b52ddc6cbd27595",
+      "size": 1364,
+      "uri": "skill://dev-sql-redteam-attack-data/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:05dfd77a55991ed07925c79fbca566d9bb0872d33dc3c69dff399b37daf96e14",
+      "size": 1221,
+      "uri": "skill://dev-sql-redteam-attack-data/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Adversarially test the Owner's own PostgreSQL databases: injection paths through app layers, privilege escalation between roles, row-security bypass, and dangerous-function surfaces, under authorised bounds with strict evidence discipline. Use when red-teaming an estate database or app data layer, auditing a grant matrix or RLS policies, or probing SECURITY DEFINER and search_path surfaces. Trigger keywords: red team, injection, privilege escalation, row security, RLS bypass, SECURITY DEFINER, search_path, grant audit.",
+    "license": "MIT",
+    "name": "dev-sql-redteam-attack-data"
+  },
+  "uri": "skill://dev-sql-redteam-attack-data/SKILL.md"
+}

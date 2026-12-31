@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "38f94a9fa8ae622404842b84cd6c9be20d2a585773d84b79b4cf580bdcd0b4de"
+  },
+  "files": [
+    {
+      "digest": "sha256:38f94a9fa8ae622404842b84cd6c9be20d2a585773d84b79b4cf580bdcd0b4de",
+      "size": 8216,
+      "uri": "skill://dev-rust-yew-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:73a03425c26420adb9ab430e344f00190e1eaa64d00ec601ed689765ad5a1c2b",
+      "size": 13957,
+      "uri": "skill://dev-rust-yew-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e9d7c13aa1ec833e6039109ab05f4e2216209382aa1f9d3e9f7f2bca02824c05",
+      "size": 151,
+      "uri": "skill://dev-rust-yew-work-on/evals/files/add-surface-unit/unit-request.md"
+    },
+    {
+      "digest": "sha256:7178cfd6c6de2caf700db728eb8fbc158959cbcdbb08439fbcb20e04e805f696",
+      "size": 139,
+      "uri": "skill://dev-rust-yew-work-on/evals/files/create-web-app/brief.md"
+    },
+    {
+      "digest": "sha256:c46ee39a76c1ae983f2058ef252d867ac17665585e376af999f5053b77f34e5c",
+      "size": 152,
+      "uri": "skill://dev-rust-yew-work-on/evals/files/csr-renderer-on-ssr-only/request-note.md"
+    },
+    {
+      "digest": "sha256:afcc57570051e4aaace2f48493e297112f3283c29c8470c4f8ee93f4481beae5",
+      "size": 118,
+      "uri": "skill://dev-rust-yew-work-on/evals/files/old-function-component-name/code/component.rs"
+    },
+    {
+      "digest": "sha256:f5973dd63104de115799a838c8042df004091d18a2a44f3341fe13bd288b804b",
+      "size": 183,
+      "uri": "skill://dev-rust-yew-work-on/evals/files/web-api-in-ssr-render/code/render.rs"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-yew-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:60c1047b5e4b8239a4362d8da2cbced1844260917d9c0ee75dd8a03a78d71831",
+      "size": 1200,
+      "uri": "skill://dev-rust-yew-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:7e095d5e2c86297674afe23f4fbad11ad7abe77829a5c4e210c9b93bd9e5cc3e",
+      "size": 9298,
+      "uri": "skill://dev-rust-yew-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:7c20c346df0b1b504b8682a25512cc7f8f522157ba4d89eaaf3b774a82e872a4",
+      "size": 1297,
+      "uri": "skill://dev-rust-yew-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:ac52311ae54b11f5f89f8e5b5d0d1750b44c168209532a0068d2f29a6fb84039",
+      "size": 897,
+      "uri": "skill://dev-rust-yew-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Yew 0.23.0 web frontends in the estate shape: a framework-free core crate owning a validated in-memory item store and its typed error, and a surface crate that alone pins yew at =0.23.0 with the ssr feature, renders the store through #[component] function components and the html! macro, and is tested headlessly via the documented ServerRenderer SSR route. Covers the component/render model, the feature graph (csr/ssr/hydration), the idiomatic bootstrap, and checked procedures for creating a web app from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing a Yew app, a function component, html! markup, or an SSR render. Trigger keywords: yew, function component, html!, ServerRenderer, SSR, hydration, wasm frontend.",
+    "name": "dev-rust-yew-work-on"
+  },
+  "uri": "skill://dev-rust-yew-work-on/SKILL.md"
+}

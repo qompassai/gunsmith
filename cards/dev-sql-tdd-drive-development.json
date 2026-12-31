@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "3c6e1524b37000354de4a734d864415779bc8ad1b6c722ecb47ecfac0131c3c0"
+  },
+  "files": [
+    {
+      "digest": "sha256:3c6e1524b37000354de4a734d864415779bc8ad1b6c722ecb47ecfac0131c3c0",
+      "size": 6310,
+      "uri": "skill://dev-sql-tdd-drive-development/SKILL.md"
+    },
+    {
+      "digest": "sha256:b4f3597e837097a2191021825553b38943aaa9c47db501313a96dbc331bcd9ce",
+      "size": 8297,
+      "uri": "skill://dev-sql-tdd-drive-development/evals/evals.json"
+    },
+    {
+      "digest": "sha256:06089b11dda6e9dcf06f9d4d0ede697302149027d9a68520f6f45e129c0567b8",
+      "size": 185,
+      "uri": "skill://dev-sql-tdd-drive-development/evals/files/new-constraint-red-first/brief.md"
+    },
+    {
+      "digest": "sha256:cf4502d42a6553460c0130323248d24a1220485861d1b19fb503f13d264b4548",
+      "size": 183,
+      "uri": "skill://dev-sql-tdd-drive-development/evals/files/schema-bug-reproduction/bug-report.md"
+    },
+    {
+      "digest": "sha256:f3c6fbea81e330d573496def65942e4abd0e76641ff1679e90951f574bd7bd38",
+      "size": 1210,
+      "uri": "skill://dev-sql-tdd-drive-development/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:46d40783baf26d0fd1d2210f198d551fcdee30d8a196b9423f257147d54b12fe",
+      "size": 1001,
+      "uri": "skill://dev-sql-tdd-drive-development/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive PostgreSQL schema change test-first: a failing pgTAP test specifies the contract increment, the migration is the minimum GREEN that passes it, and schema refactoring happens only under a green suite. Use when adding a column, constraint, table, or query contract, fixing a schema defect, or refactoring a schema, and the work should be led by tests. Trigger keywords: TDD, red-green-refactor, failing test first, pgTAP, migration, schema-first.",
+    "license": "MIT",
+    "name": "dev-sql-tdd-drive-development"
+  },
+  "uri": "skill://dev-sql-tdd-drive-development/SKILL.md"
+}

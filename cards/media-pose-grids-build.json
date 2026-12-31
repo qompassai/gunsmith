@@ -1,0 +1,92 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "1473c749af267ae0fca065fa7078c7ca1df9813ea44ba0b584485d472f9885cf"
+  },
+  "files": [
+    {
+      "digest": "sha256:1473c749af267ae0fca065fa7078c7ca1df9813ea44ba0b584485d472f9885cf",
+      "size": 6509,
+      "uri": "skill://media-pose-grids-build/SKILL.md"
+    },
+    {
+      "digest": "sha256:1eb3ed62f800e382a32dc1476d6b7f76e25234cffdc097c15adb49564c19ca52",
+      "size": 13449,
+      "uri": "skill://media-pose-grids-build/evals/evals.json"
+    },
+    {
+      "digest": "sha256:cd6074a92a769f8039dcf75e2bc775b01afe2fd23205371e231e7b5cbdd276ba",
+      "size": 79,
+      "uri": "skill://media-pose-grids-build/evals/files/auto-patch-fallback/request.md"
+    },
+    {
+      "digest": "sha256:ab975f3f93541402b07452375c334202c084cc3c2ef74708f7f40af1d6fb0a9f",
+      "size": 183,
+      "uri": "skill://media-pose-grids-build/evals/files/build-grid-from-keyframes/NOTICE.md"
+    },
+    {
+      "digest": "sha256:990711cb23d148b6ca3282ba27d82ce587cb5f9d83b030a5121a4db9f459a8bf",
+      "size": 147,
+      "uri": "skill://media-pose-grids-build/evals/files/explicit-head-region/head-region.md"
+    },
+    {
+      "digest": "sha256:e0f607d3205ee326073d9d64f9e56e79baca63e75088ea390dbe8a0130c7d9a9",
+      "size": 140,
+      "uri": "skill://media-pose-grids-build/evals/files/rerun-fixture-gate/gate-run.md"
+    },
+    {
+      "digest": "sha256:d30c920e84e3b6539705885d4a34a6e6b14856cebff3b1e99edee8b7c5fc697b",
+      "size": 2763,
+      "uri": "skill://media-pose-grids-build/fixtures/make_fixture.py"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://media-pose-grids-build/flake.lock"
+    },
+    {
+      "digest": "sha256:6e626e09863e6f44eb823dff710cbce65184878aff7c5974fa7e18c8f0546cc8",
+      "size": 987,
+      "uri": "skill://media-pose-grids-build/flake.nix"
+    },
+    {
+      "digest": "sha256:85c92c16c4d742b9fae2412e9e3cccc5fe732ef7a26c0d131a6226dcf1cabca2",
+      "size": 3531,
+      "uri": "skill://media-pose-grids-build/references/cursor-rig-technique.md"
+    },
+    {
+      "digest": "sha256:b97e0e7e4eb07375576a1fa28aea1b4b2ed3611955cdc4878a24d496a57403d6",
+      "size": 2191,
+      "uri": "skill://media-pose-grids-build/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:77d57fabda330826f18a9e3bf654c541f7ebb38515576b189b00cd08c04af9c5",
+      "size": 11838,
+      "uri": "skill://media-pose-grids-build/scripts/pose_grid.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Builds a measured-position pose grid from keyframe PNGs: registers keyframes to the first frame by FFT phase correlation on the body, measures each frame's head position by normalised cross-correlation template matching, picks grid columns by measured head position rather than time, blends the selected frames onto one median plate with a feathered mask, and emits a debug contact sheet with a sidecar annotation JSON. Use when building a pose grid, a cursor rig, or a 2D companion rig or portrait rig whose keyframe grid must be spaced by measured head position, or when keyframes for a pose grid need body registration before compositing.",
+    "license": "MIT",
+    "name": "media-pose-grids-build"
+  },
+  "uri": "skill://media-pose-grids-build/SKILL.md"
+}

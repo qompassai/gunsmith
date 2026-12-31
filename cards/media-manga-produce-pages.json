@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0cee99e47dc2e603d9573cda4b42adcd44976745d5719e9d7e416c2d1fb80ef3"
+  },
+  "files": [
+    {
+      "digest": "sha256:0cee99e47dc2e603d9573cda4b42adcd44976745d5719e9d7e416c2d1fb80ef3",
+      "size": 17936,
+      "uri": "skill://media-manga-produce-pages/SKILL.md"
+    },
+    {
+      "digest": "sha256:f1d8e98b9a6bdb0606df4f85f640ff1d6d3ecb439fa680d93ae7f6c1889c3472",
+      "size": 13217,
+      "uri": "skill://media-manga-produce-pages/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4f88390cd1a4f800ef1077446c9eaee24b4593ab437dd6a3e127365dd1ee0a15",
+      "size": 157,
+      "uri": "skill://media-manga-produce-pages/evals/files/author-page-spec/brief.md"
+    },
+    {
+      "digest": "sha256:bde32ea15aa2e89d86015977402237f4242b75da2e5e9857429a25dfbc0ff172",
+      "size": 130,
+      "uri": "skill://media-manga-produce-pages/evals/files/closeup-identity-lock/brief.md"
+    },
+    {
+      "digest": "sha256:8f2309d80bc799418b45b226554efc446a11466aa3d63988e3daea5bbd9def1b",
+      "size": 124,
+      "uri": "skill://media-manga-produce-pages/evals/files/compose-determinism-check/spec-note.md"
+    },
+    {
+      "digest": "sha256:722ede260907e1b917753b7c634c8a610a047b8dace7ef6f90a0398c45ed87e1",
+      "size": 99,
+      "uri": "skill://media-manga-produce-pages/evals/files/ip-adapter-readopt/request.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://media-manga-produce-pages/flake.lock"
+    },
+    {
+      "digest": "sha256:d20bf5f2acde41d1b6c2b286da8cf27454e7255614884d0d5ca7e7487ca080d4",
+      "size": 986,
+      "uri": "skill://media-manga-produce-pages/flake.nix"
+    },
+    {
+      "digest": "sha256:3d8d92a251a7e2c000d369489d962da9fdc8b2e06c6dcdfd7e8b392ac85a9658",
+      "size": 11515,
+      "uri": "skill://media-manga-produce-pages/pipeline/README.md"
+    },
+    {
+      "digest": "sha256:3a1636a0d671e53d9dc7c18a9c3fad0a5c51f72c6df281398c50a842eb240d8a",
+      "size": 9318,
+      "uri": "skill://media-manga-produce-pages/pipeline/generate_panels.py"
+    },
+    {
+      "digest": "sha256:47962a3f8beb7f5019e1bd9488123241b5d0a2862e717aab70bece77baf64ede",
+      "size": 39687,
+      "uri": "skill://media-manga-produce-pages/pipeline/manga_page.py"
+    },
+    {
+      "digest": "sha256:221d724462105e1c5370d6c16318541460bf78314123fac6fb4bafd93a54c59d",
+      "size": 5772,
+      "uri": "skill://media-manga-produce-pages/references/dialogue-devices.md"
+    },
+    {
+      "digest": "sha256:2ce187ca4cba766f6e29580feaf5bc25be8ee7314b630226ac527434994e526f",
+      "size": 1864,
+      "uri": "skill://media-manga-produce-pages/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Produce manga/doujin pages with the estate's deterministic page pipeline \u2014 a structured page spec (JSON) drives panel-art generation (wai on primo; identity anchored on the admitted keeper \u2014 img2img from keeper crops for close-ups, identity-prompt + fixed seeds for wides) and a PIL composition engine (RTL/LTR layout, focal cover-crops, procedural screentone, balloons + lettering) that renders a finished page with no hand steps and byte-identical re-runs. Trigger when the Owner asks for a manga page, doujin page, comic page, or a paginated sequence for an estate character.",
+    "name": "media-manga-produce-pages"
+  },
+  "uri": "skill://media-manga-produce-pages/SKILL.md"
+}

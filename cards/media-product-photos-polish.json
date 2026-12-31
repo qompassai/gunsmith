@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "53252060c4558efc9ccff5bda4caf9433ce70559405da93a7eb60519401a12a6"
+  },
+  "files": [
+    {
+      "digest": "sha256:53252060c4558efc9ccff5bda4caf9433ce70559405da93a7eb60519401a12a6",
+      "size": 10635,
+      "uri": "skill://media-product-photos-polish/SKILL.md"
+    },
+    {
+      "digest": "sha256:b1369c0ba995b577594200bc918a8d9093c1a53f174a026b7f529f4e2cba49f4",
+      "size": 13243,
+      "uri": "skill://media-product-photos-polish/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8344a97c18ca6b8eac5759e8d3fe376df0b6efbb18ab42e0be895d9dd8eacf4b",
+      "size": 79,
+      "uri": "skill://media-product-photos-polish/evals/files/build-website-pack/pack.md"
+    },
+    {
+      "digest": "sha256:03c2f67ec89357d07be6ab0281c2408d5b2632064ba1d316ae3e9fea84f85850",
+      "size": 159,
+      "uri": "skill://media-product-photos-polish/evals/files/captions-and-destination/facts.md"
+    },
+    {
+      "digest": "sha256:6e054d57e6714c0259589ce7cf47c8e9b8d57b3d52e92793c72daea47fece7a9",
+      "size": 118,
+      "uri": "skill://media-product-photos-polish/evals/files/marketplace-cover-route/listing.md"
+    },
+    {
+      "digest": "sha256:338a6da9cdb7b79d520ed07433157e27a7f93ec6b1bf8306a05762b0e9fc8594",
+      "size": 138,
+      "uri": "skill://media-product-photos-polish/evals/files/polish-product-photo/brief.md"
+    },
+    {
+      "digest": "sha256:34b0971a047cc8dbadc94663bde439407d1e10b4a0a347c84c170aa091c60448",
+      "size": 152,
+      "uri": "skill://media-product-photos-polish/evals/files/unfaithful-version-reject/attempts.md"
+    },
+    {
+      "digest": "sha256:8529011cefdecfa834c605415746ef187a43b995d7b6f6ce3853f8b30d76c6a0",
+      "size": 1804,
+      "uri": "skill://media-product-photos-polish/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Polish, caption and share photos of items a small business sells: offer touch-ups, verify each edit keeps the item faithful, let the user pick, then caption and publish or package the chosen photos for a social account, a marketplace listing, or the seller's own website. Not for selfies or photos whose subject is a person, a pet or another animal, unless a person is wearing or holding an item to sell.",
+    "name": "media-product-photos-polish"
+  },
+  "uri": "skill://media-product-photos-polish/SKILL.md"
+}

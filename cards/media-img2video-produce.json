@@ -1,0 +1,186 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0a2be9f8843ab458931a417eed63f56bfd78db57842541adab404d4593d2cd25"
+  },
+  "files": [
+    {
+      "digest": "sha256:9e3a60f1e6ec4ae60215c11d54b171392745ec25e9dded433d5bd921363af316",
+      "size": 35,
+      "uri": "skill://media-img2video-produce/.ruff_cache/.gitignore"
+    },
+    {
+      "digest": "sha256:83b6e0a2807d2bea662318e52b70a20b0826487dd0de88561b533538587b36b6",
+      "size": 524,
+      "uri": "skill://media-img2video-produce/.ruff_cache/0.16.8/2806258658592002281"
+    },
+    {
+      "digest": "sha256:5953156d7e0c564a427251316eaf26f8870e6483ae2197f916b630e4f93e31ae",
+      "size": 43,
+      "uri": "skill://media-img2video-produce/.ruff_cache/CACHEDIR.TAG"
+    },
+    {
+      "digest": "sha256:0a2be9f8843ab458931a417eed63f56bfd78db57842541adab404d4593d2cd25",
+      "size": 18548,
+      "uri": "skill://media-img2video-produce/SKILL.md"
+    },
+    {
+      "digest": "sha256:2df34cf440f77566e3aec4a62b07481d576f00bd91fba0f5368f05ae1aba5958",
+      "size": 7484,
+      "uri": "skill://media-img2video-produce/bin/assemble_clips.py"
+    },
+    {
+      "digest": "sha256:de5eab25f1566391a20ade99fbce0efd32a8db083421e5aca83aa765cdefcbf5",
+      "size": 6213,
+      "uri": "skill://media-img2video-produce/bin/fal_img2video.py"
+    },
+    {
+      "digest": "sha256:64b244eeab23b995065ae51ec4959f8424257c13008d6bd134691588299e6b81",
+      "size": 10065,
+      "uri": "skill://media-img2video-produce/bin/i2v_common.py"
+    },
+    {
+      "digest": "sha256:fd761d91a3b41f01277722cc74fef1d14cfd6fdef90dcf063806ee3802611291",
+      "size": 55655,
+      "uri": "skill://media-img2video-produce/bin/local_i2v_ltx25.py"
+    },
+    {
+      "digest": "sha256:4065bddc576f2ff348b9ea2df0acec6498c80120db7af19f11d29599b56459b4",
+      "size": 5801,
+      "uri": "skill://media-img2video-produce/bin/minimax_img2video.py"
+    },
+    {
+      "digest": "sha256:deb7aa97e4dbcb2fd4343fbff092f6f21a072a8acd5d551d3c2f006947a7ca08",
+      "size": 2995,
+      "uri": "skill://media-img2video-produce/bin/pollinations_still.py"
+    },
+    {
+      "digest": "sha256:e0f7150067d33ff751789d213abe178256429b0d819651baeeec6ab05e01980a",
+      "size": 4883,
+      "uri": "skill://media-img2video-produce/bin/runway_img2video.py"
+    },
+    {
+      "digest": "sha256:c79ae693236212a4d5e19023c747f0e1071faca6289fc35b1eddc3c4982b8cfc",
+      "size": 8145,
+      "uri": "skill://media-img2video-produce/bin/xai_imagine.py"
+    },
+    {
+      "digest": "sha256:2e3479744dbcddefd6c471a5cdf8a06ad3dd6cd518be828a2653a0bbd32d4a09",
+      "size": 17702,
+      "uri": "skill://media-img2video-produce/evals/evals.json"
+    },
+    {
+      "digest": "sha256:825980b6852ad940f47e14c6b5a9454f0358328c9040403a712435b32b320f8d",
+      "size": 190,
+      "uri": "skill://media-img2video-produce/evals/files/draft-take-review/brief.md"
+    },
+    {
+      "digest": "sha256:ef16f90a95bdf08650547bf85c78168dc48b7dcb64c2296ebcb7998f9e8c6828",
+      "size": 133,
+      "uri": "skill://media-img2video-produce/evals/files/finish-and-contact-sheet/brief.md"
+    },
+    {
+      "digest": "sha256:f8b21283f90e757201ea03127828db99885a4ce331f88cbf6106c63f4ef35c7b",
+      "size": 128,
+      "uri": "skill://media-img2video-produce/evals/files/local-route-gpu-probe/brief.md"
+    },
+    {
+      "digest": "sha256:fdb1f3c6ad57f26a1d3619e70be1729346937288111488db4494deaac9258eac",
+      "size": 139,
+      "uri": "skill://media-img2video-produce/evals/files/reference-pack-multi-shot/brief.md"
+    },
+    {
+      "digest": "sha256:86e599e3b53e810b62656fda0c9cca4cddfdb2e7cb1a6d33c1e088b0c1756494",
+      "size": 137,
+      "uri": "skill://media-img2video-produce/evals/files/refine-loop-batch/brief.md"
+    },
+    {
+      "digest": "sha256:503eb2478c3c11285af79f5a2dc034903b64460c9d40ae93aeff47aa2531349a",
+      "size": 153,
+      "uri": "skill://media-img2video-produce/evals/files/single-shot-clip/brief.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://media-img2video-produce/flake.lock"
+    },
+    {
+      "digest": "sha256:f2195290c08138c39f19ce032fd5069ab9d2dc2a2099de1e3e3765b1ceddd056",
+      "size": 974,
+      "uri": "skill://media-img2video-produce/flake.nix"
+    },
+    {
+      "digest": "sha256:711fa1e3854119225d3a1790fe6ba6c9e92a05ba785c70f21437c76173994dc3",
+      "size": 252,
+      "uri": "skill://media-img2video-produce/pyproject.toml"
+    },
+    {
+      "digest": "sha256:45e9ffb9fa9eb4aa19bebc83fe0d9eb98aeb60554ca7a75268ac303d6f1c6489",
+      "size": 1371,
+      "uri": "skill://media-img2video-produce/references/backlog.md"
+    },
+    {
+      "digest": "sha256:1917e52d0869d7aa73a223da2a2236c5d210300ad900d62a295a859a5f4a0b79",
+      "size": 5835,
+      "uri": "skill://media-img2video-produce/references/cost-ledger.md"
+    },
+    {
+      "digest": "sha256:881c1ed62b0334ca613d21c5bcdff0931db902a9b358fc2f5a6ecdd5a008b6d3",
+      "size": 3361,
+      "uri": "skill://media-img2video-produce/references/draft-take-review.md"
+    },
+    {
+      "digest": "sha256:e17ab9b4848b834e4da3140a4651307cce796f6fbf0fb1d9ec12bac2b1695730",
+      "size": 13165,
+      "uri": "skill://media-img2video-produce/references/local-models.md"
+    },
+    {
+      "digest": "sha256:fae6fbbdc9333109e360ccc26a7b17b7e60b67e601e52ef00d35c9fd4dbaf542",
+      "size": 6290,
+      "uri": "skill://media-img2video-produce/references/prompt-style-library.md"
+    },
+    {
+      "digest": "sha256:0da670ba4de1915834a13d5147bc6f8fc67a695d552e645e1133cb7675e745cb",
+      "size": 5019,
+      "uri": "skill://media-img2video-produce/references/provider-matrix.md"
+    },
+    {
+      "digest": "sha256:42f793101a261db39727b8978b24923c78c8df44238f0c2c87cc21e4a51f7126",
+      "size": 3976,
+      "uri": "skill://media-img2video-produce/references/refine-loop.md"
+    },
+    {
+      "digest": "sha256:2d19fe1ee5efa709a9ba9992ae8139b19906f6d1c4aa217a1d6450fce17ae215",
+      "size": 2328,
+      "uri": "skill://media-img2video-produce/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d7f291ecd2a576c96c3eb996aead9fee997e72899eeb1983b35bd293b6887a23",
+      "size": 1028,
+      "uri": "skill://media-img2video-produce/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Produce short anime-style clips the way Sky's \"Zucker Wars\" was made: styled stills first, image-to-video second, disciplined finishing third, across paid APIs, free tiers, and local models, with the provider chosen per shot instead of by habit.",
+    "name": "media-img2video-produce"
+  },
+  "uri": "skill://media-img2video-produce/SKILL.md"
+}

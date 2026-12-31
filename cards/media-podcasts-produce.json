@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "32ad6416340c7376343223f4adb30b622e682748115edb735e979f36b6cd2bbd"
+  },
+  "files": [
+    {
+      "digest": "sha256:32ad6416340c7376343223f4adb30b622e682748115edb735e979f36b6cd2bbd",
+      "size": 20274,
+      "uri": "skill://media-podcasts-produce/SKILL.md"
+    },
+    {
+      "digest": "sha256:98460f1c4d5b73b12916cdb6cb6d2ebd9c0751e3f505531165ab513cbc92156c",
+      "size": 13362,
+      "uri": "skill://media-podcasts-produce/evals/evals.json"
+    },
+    {
+      "digest": "sha256:653187af1566b605fed1bd43a30d5e433b11bad541cc05e3822486c9259298a7",
+      "size": 164,
+      "uri": "skill://media-podcasts-produce/evals/files/cast-established-series/casting-note.md"
+    },
+    {
+      "digest": "sha256:340eccef386650b757d676c231fbe59b3fc7ef2542074a8887633cc04cd593b8",
+      "size": 185,
+      "uri": "skill://media-podcasts-produce/evals/files/change-target-length/script-note.md"
+    },
+    {
+      "digest": "sha256:6fe38258dc1c99e77d854363942fe25a5c8dd8be36b63b5811a15729bc3b2fb4",
+      "size": 146,
+      "uri": "skill://media-podcasts-produce/evals/files/plan-new-episode/brief.md"
+    },
+    {
+      "digest": "sha256:e3141f97465b2efd6e2cdfdad455aa35757c03e7e80dd98c8ee0c589527ba787",
+      "size": 2008,
+      "uri": "skill://media-podcasts-produce/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Produce a finished podcast episode as a publishable programme: research the topic, write a script for one or more named speakers, synthesize the script into episode audio, generate cover art, and enter the episode in the episode catalogue, then deliver it, publish it to a syndication feed, or schedule a recurring series, within the scope the user authorised. Input is a topic or brief; output is a complete episode audio file with its duration and catalogue entry. Not a one-off spoken rendering of text already written, and not converting an existing recording into text.",
+    "name": "media-podcasts-produce"
+  },
+  "uri": "skill://media-podcasts-produce/SKILL.md"
+}

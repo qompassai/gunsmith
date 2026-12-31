@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a7fa3bbada16e974651551b0453bcf8e1182394a9e99cbe1ba1d81eb5ae44910"
+  },
+  "files": [
+    {
+      "digest": "sha256:a7fa3bbada16e974651551b0453bcf8e1182394a9e99cbe1ba1d81eb5ae44910",
+      "size": 11034,
+      "uri": "skill://media-openverse-source/SKILL.md"
+    },
+    {
+      "digest": "sha256:ae9dacee3ee176ec38c9d95fe4dd844b657d68ab08969be741ce16fadd1a0c20",
+      "size": 12820,
+      "uri": "skill://media-openverse-source/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a9a7af2eae179d415c6a4255c5a76b2c3a64929cefa3fa0a2b363959e5fa056e",
+      "size": 240,
+      "uri": "skill://media-openverse-source/evals/files/refused-contradiction-lead/leads.json"
+    },
+    {
+      "digest": "sha256:fa45627c612e09a5b9292b53a0d78bbc78a3fab2640f9a588355db264d0ab3e6",
+      "size": 179,
+      "uri": "skill://media-openverse-source/evals/files/search-texture-leads/request.md"
+    },
+    {
+      "digest": "sha256:99ef48c40a7f8a8c5b3a90a975ef6c790932e28a0288324489237931e0b61b18",
+      "size": 243,
+      "uri": "skill://media-openverse-source/evals/files/verify-lead-at-source/leads.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://media-openverse-source/flake.lock"
+    },
+    {
+      "digest": "sha256:02aa9d2069c3ad9091773767b89e1a03c036ad77e2278742f8a5e188ad67faa4",
+      "size": 977,
+      "uri": "skill://media-openverse-source/flake.nix"
+    },
+    {
+      "digest": "sha256:0c684126d08f16a1c33777368e4ffde2af9290189b0047c4c6f2cfeae2143e8b",
+      "size": 1347,
+      "uri": "skill://media-openverse-source/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:752172d30b48a5e2eb343387357798f984219d34a9172e88f56d69e6e5b89867",
+      "size": 5506,
+      "uri": "skill://media-openverse-source/scripts/openverse_search.py"
+    },
+    {
+      "digest": "sha256:b072161de45deaaa03ff4d40f99d2190b2b75125bf063ef7dd2e219824ac7006",
+      "size": 7526,
+      "uri": "skill://media-openverse-source/scripts/openverse_verify.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Source openly licensed media (images and audio) through Openverse with a mandatory verification gate: search results are UNVERIFIED licence claims (leads), and an item becomes usable only when openverse_verify.py confirms the licence on the work's own page at the source provider and writes a per-item terms ledger entry. Use when the Owner wants reference photos, textures, trailer stills, or affirmatively licensed SFX/music discovered beside torori. Openverse does NOT verify licensing itself \u2014 never ship, download into a title tree, or catalogue anything on an Openverse claim alone. No video exists in Openverse; audio is thin (Wikimedia Commons, Jamendo, Freesound only).",
+    "name": "media-openverse-source"
+  },
+  "uri": "skill://media-openverse-source/SKILL.md"
+}

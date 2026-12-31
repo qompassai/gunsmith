@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "672d9004b4328570cbefbf104bf89df1e9a0dc9b7a80156067b5d90bd659ab49"
+  },
+  "files": [
+    {
+      "digest": "sha256:672d9004b4328570cbefbf104bf89df1e9a0dc9b7a80156067b5d90bd659ab49",
+      "size": 9272,
+      "uri": "skill://media-photos-search/SKILL.md"
+    },
+    {
+      "digest": "sha256:c6e20db2603801b1e6d29e5002564f78195c8e2d38df65be09e6c426c6a47dc7",
+      "size": 12542,
+      "uri": "skill://media-photos-search/evals/evals.json"
+    },
+    {
+      "digest": "sha256:2150216bfc1e4bb8c93728152162158182453e40a60dbfcddc794c466d66b28a",
+      "size": 149,
+      "uri": "skill://media-photos-search/evals/files/find-photo-in-library/request.md"
+    },
+    {
+      "digest": "sha256:6c4cc29c124bf0a0457dfb1349563748907b90d176f76d55e8a5e5655989b7b8",
+      "size": 218,
+      "uri": "skill://media-photos-search/evals/files/generated-folder-as-photos/note.md"
+    },
+    {
+      "digest": "sha256:a6a16337a3c036749b10fb6725d87fdcb379c086fd35db81cff24312f0a343d6",
+      "size": 154,
+      "uri": "skill://media-photos-search/evals/files/search-connected-gallery/request.md"
+    },
+    {
+      "digest": "sha256:ce8b33cb44737979f7a2eee97cf85a0c992ae653b7260527602607d33577ec74",
+      "size": 1939,
+      "uri": "skill://media-photos-search/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Search and inspect the user's photo library, including connected device galleries. Use for photo requests \u2014 finding, showing, dating, or locating a photo \u2014 and whenever a photo could ground or personalise a response. Uploaded-library lookups are cheap, so probe opportunistically and move on if nothing fits.",
+    "name": "media-photos-search"
+  },
+  "uri": "skill://media-photos-search/SKILL.md"
+}

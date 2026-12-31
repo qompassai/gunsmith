@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "317e8ff51a014880e83e44e3e5783d50c0fa50a60a8924941c887279d4af3b8e"
+  },
+  "files": [
+    {
+      "digest": "sha256:317e8ff51a014880e83e44e3e5783d50c0fa50a60a8924941c887279d4af3b8e",
+      "size": 5212,
+      "uri": "skill://media-panel-video-produce/SKILL.md"
+    },
+    {
+      "digest": "sha256:c86f6bde8b1abc55064e5f670c2f1240ead6322cbd018347a0ed0b06036ccd4e",
+      "size": 11186,
+      "uri": "skill://media-panel-video-produce/evals/evals.json"
+    },
+    {
+      "digest": "sha256:223be0c9410188862aefcb6b66432aa9cd7c4d1fa768adfc546245a1c5ff0feb",
+      "size": 137,
+      "uri": "skill://media-panel-video-produce/evals/files/compile-chapter/brief.md"
+    },
+    {
+      "digest": "sha256:21f1135531dd6fa3c2d0623cec4dd84efccf4cbf75f72b9a930f990959ebf11c",
+      "size": 155,
+      "uri": "skill://media-panel-video-produce/evals/files/director-edit/brief.md"
+    },
+    {
+      "digest": "sha256:3a67a07b1d0d24ce9ea968d84b938bac4556211de5f72588e18e091c96c7fbcc",
+      "size": 187,
+      "uri": "skill://media-panel-video-produce/evals/files/intake-chapter/brief.md"
+    },
+    {
+      "digest": "sha256:7d965f79eeecda62bb117cb6c1091dcf5aaa2d8b8c425dccb9b4b5cd98ad5831",
+      "size": 184,
+      "uri": "skill://media-panel-video-produce/evals/files/narration-cache/brief.md"
+    },
+    {
+      "digest": "sha256:2b75667dd3b910a6eda84de27ba722a7982f3e22085332b23c9931089e27bd8b",
+      "size": 547,
+      "uri": "skill://media-panel-video-produce/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Turn a finished, flattened manga chapter (PNG/JPG/PDF/ZIP) into a narrated, captioned vertical panel video, locally and deterministically: intake detects panels, reading order, OCR text units, and speaker attribution into an editable panel-video/1 spec; a constrained director edits the spec through named reversible operations; narration is synthesised once per line+voice+settings and cached forever; a structure stage derives beat/cue sheets and trailer/recap variants; a local ffmpeg compiler renders the MP4 from the spec with a byte-identical render plan. Use when the Owner wants a chapter trailer, narrated chapter cut, or recap from existing pages. Never regenerates panel art; not the LTX route.",
+    "name": "media-panel-video-produce"
+  },
+  "uri": "skill://media-panel-video-produce/SKILL.md"
+}

@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "577384b9ddf6e6b0db9b9b16965166703f69de9fd6119488ec381a5c9f7fe961"
+  },
+  "files": [
+    {
+      "digest": "sha256:577384b9ddf6e6b0db9b9b16965166703f69de9fd6119488ec381a5c9f7fe961",
+      "size": 7564,
+      "uri": "skill://media-particles-dissolve/SKILL.md"
+    },
+    {
+      "digest": "sha256:a2656a0f53726aab394f8c607b168568818c770e13814c3ab538a247a5541649",
+      "size": 12883,
+      "uri": "skill://media-particles-dissolve/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0e503a556f006f57b785b1207f64c80edcc77fd3a923e819a6a8e312b14154ee",
+      "size": 218,
+      "uri": "skill://media-particles-dissolve/evals/files/design-dissolve-surface/brief.md"
+    },
+    {
+      "digest": "sha256:63203421d1c5405d276738ae8ccc7ab0410f9de393f1766334c177135b100622",
+      "size": 203,
+      "uri": "skill://media-particles-dissolve/evals/files/validation-gate-for-dissolve/surface-note.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://media-particles-dissolve/flake.lock"
+    },
+    {
+      "digest": "sha256:22725b6f9c4a70eaa843f200f5f53c6cef69afb1f18ee63f392457dd0d000ff7",
+      "size": 820,
+      "uri": "skill://media-particles-dissolve/flake.nix"
+    },
+    {
+      "digest": "sha256:662e34e0aab878537aaa0a41f4de07bfb4c822cc4a3ebf6dd68905f07b60315e",
+      "size": 1604,
+      "uri": "skill://media-particles-dissolve/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "A surface breaks into grains around a brush point and reassembles when the brush leaves: area-weighted surface sampling (cumulative area table, barycentric placement, stable per-grain seeds) and ONE erosion function evaluated at rest positions, shared by the solid pass and the point pass, so the solid clips and the grains fade over the same threshold; picking always against the intact mesh. Estate form replaces the pointer with the engine's picking (cursor, gaze, timeline driver) and the live loop with a frozen exposure parameter. Use for inspect/specimen surfaces in 3D scene authoring, reveal and examination interactions, or any surface that should shed and regrow material. Trigger keywords: particle dissolve, surface sampling, erosion function, grains, specimen inspect, brush dissolve.",
+    "name": "media-particles-dissolve"
+  },
+  "uri": "skill://media-particles-dissolve/SKILL.md"
+}

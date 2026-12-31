@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "fc7239a62e220a1bff9c742c381f75920070cdc2b2acebb828ac92a5849e5756"
+  },
+  "files": [
+    {
+      "digest": "sha256:fc7239a62e220a1bff9c742c381f75920070cdc2b2acebb828ac92a5849e5756",
+      "size": 9912,
+      "uri": "skill://media-polyhaven-source/SKILL.md"
+    },
+    {
+      "digest": "sha256:fdfeab1fb11fe82cc7d802617872f310d1c2870e5ba094e14557d58a1b7997be",
+      "size": 12838,
+      "uri": "skill://media-polyhaven-source/evals/evals.json"
+    },
+    {
+      "digest": "sha256:56e76de8fc818c3a07354ad46dfdd61b8769eca739e6cab6d09a4bd147704924",
+      "size": 174,
+      "uri": "skill://media-polyhaven-source/evals/files/fetch-one-verified-asset/selection.md"
+    },
+    {
+      "digest": "sha256:60407806a7d16328c36cd61537a376c3e4ff1f29b7ad3482b88fc8cedcaa61c3",
+      "size": 167,
+      "uri": "skill://media-polyhaven-source/evals/files/held-unreachable-page/lead-note.md"
+    },
+    {
+      "digest": "sha256:ecf98f10f58c095219ad4088a26222e1dfe231d493651a60fbc4837bfa1eda23",
+      "size": 155,
+      "uri": "skill://media-polyhaven-source/evals/files/search-texture-leads/request.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://media-polyhaven-source/flake.lock"
+    },
+    {
+      "digest": "sha256:8be554a77ab7509228df62e1e71bc56972459ef28cc2c93b64132d7eb3c05cdc",
+      "size": 977,
+      "uri": "skill://media-polyhaven-source/flake.nix"
+    },
+    {
+      "digest": "sha256:ef0cb8b62a00911f9e0353b6a2767cf25f651305449d29666ac0a8a152619a52",
+      "size": 1563,
+      "uri": "skill://media-polyhaven-source/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:fb7ccd6351fa741c0ce131ce967747e5a2e266f3f4db48f5af341f4a83b80969",
+      "size": 9685,
+      "uri": "skill://media-polyhaven-source/scripts/polyhaven_fetch.py"
+    },
+    {
+      "digest": "sha256:ed2d916f1dff1bd1767e19cef1c80cf0149142e3d7db5aa2f24f98fa9c15f6b8",
+      "size": 3838,
+      "uri": "skill://media-polyhaven-source/scripts/polyhaven_search.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Source CC0 HDRIs, PBR textures, and 3D models from Poly Haven by per-asset ingest through the official API: search the catalogue for a named need (results are UNVERIFIED-CLAIM leads), then fetch ONE selected asset through a fail-closed gate that confirms the CC0 assertion on the asset's own page, downloads via dl.polyhaven.org, checks MD5 against the API and records SHA-256 in a per-item terms ledger. Use when the Owner or a lane needs environment lighting, ground/surface textures, or prop models for torogao/lumen environments or trial titles. NEVER bulk-download or mirror the catalogue \u2014 Poly Haven's site terms bar scraping/data-mining even though the assets are CC0; per-asset ingest is the only shape this skill offers.",
+    "name": "media-polyhaven-source"
+  },
+  "uri": "skill://media-polyhaven-source/SKILL.md"
+}

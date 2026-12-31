@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "99deb3a8c2671afd1126bb5a34733e32126563f9dd65321183b0f52f31a2df31"
+  },
+  "files": [
+    {
+      "digest": "sha256:99deb3a8c2671afd1126bb5a34733e32126563f9dd65321183b0f52f31a2df31",
+      "size": 6426,
+      "uri": "skill://media-music-discover/SKILL.md"
+    },
+    {
+      "digest": "sha256:0662c1dad1a40f6f3d864dfdc0289b0c9eb321520c2f4aace68862995469e84c",
+      "size": 12393,
+      "uri": "skill://media-music-discover/evals/evals.json"
+    },
+    {
+      "digest": "sha256:80fbe2b1ed89dae88a3787a335929f95e9cf91a0d3ae5af1b1dfbf9499c9594c",
+      "size": 213,
+      "uri": "skill://media-music-discover/evals/files/build-playlist-no-duplicates/playlist-note.md"
+    },
+    {
+      "digest": "sha256:24d009a83ec9a897df4e12d02ad6e68e9e7b5022d495511621b0bd07a89c4bbe",
+      "size": 229,
+      "uri": "skill://media-music-discover/evals/files/find-exact-recording/request.md"
+    },
+    {
+      "digest": "sha256:a075860d49a3f21360a1025e0b020744afc72e0de4045a032a4b1852f08313b1",
+      "size": 1532,
+      "uri": "skill://media-music-discover/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Find the exact recording, recommend music, build or update a playlist and start playback on the listening endpoint the user wants. Use when the user asks for a song, an artist, recommendations, a playlist, or to play something.",
+    "name": "media-music-discover"
+  },
+  "uri": "skill://media-music-discover/SKILL.md"
+}

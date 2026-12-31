@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "17e18b6c5b4052d34936515ef6bd739e8d4eac20c337bd017bfd753f6564564a"
+  },
+  "files": [
+    {
+      "digest": "sha256:17e18b6c5b4052d34936515ef6bd739e8d4eac20c337bd017bfd753f6564564a",
+      "size": 6377,
+      "uri": "skill://dev-wgsl-fullstack-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:e4fc4a35dc9a9e47a3cd7872d05cfbbbc68e219d05a2a79ea8d3cd01c48af148",
+      "size": 8457,
+      "uri": "skill://dev-wgsl-fullstack-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:9f96f4234db9d9a2eca6c4e819919b3a4d00b73dd5d67957c0873e981f54c3a2",
+      "size": 395,
+      "uri": "skill://dev-wgsl-fullstack-build-apps/evals/files/new-webgpu-shader-tier/brief.md"
+    },
+    {
+      "digest": "sha256:9920cbaf7957dcb02f489a439e0ac6578015bacec9c23d6d64a4d8eb5e7989bf",
+      "size": 351,
+      "uri": "skill://dev-wgsl-fullstack-build-apps/evals/files/plain-wgpu-compute-pipeline/spec.md"
+    },
+    {
+      "digest": "sha256:1caa29126fee082cbb8369a85f71cc394f3271b2fbf687249fc97d1176bd5a7e",
+      "size": 1256,
+      "uri": "skill://dev-wgsl-fullstack-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bba7402bdf2bff3ac9c5dde2c3e6545d8033bbefcd61e3c152f730b81ac58e40",
+      "size": 1190,
+      "uri": "skill://dev-wgsl-fullstack-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a full-stack application whose shader tier is WGSL on the estate WebGPU release target: author the WGSL, gate it with naga parse and validation, bind it from the host (Rust/wgpu or Bevy), and wire golden-image and portability tests from day one. Composes the Bevy shader skill and WGSL Tiger Style into one pipeline: shader contract, uniform and storage layout, bind groups, host binding, fallback material, and backend coverage. Use when adding a WGSL shader tier to an app, wiring a new render or compute pipeline, or porting a shader effect to the WebGPU target. Trigger keywords: WGSL, WebGPU, full-stack shader, naga validation, wgpu pipeline, bind group, golden image.",
+    "license": "MIT",
+    "name": "dev-wgsl-fullstack-build-apps"
+  },
+  "uri": "skill://dev-wgsl-fullstack-build-apps/SKILL.md"
+}

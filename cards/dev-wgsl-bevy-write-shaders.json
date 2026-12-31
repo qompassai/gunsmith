@@ -1,0 +1,106 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "00a1ef5c03c898bc464b788cb8aa72c34db8ae8d9b03d70d5e8898ac09ca3351"
+  },
+  "files": [
+    {
+      "digest": "sha256:00a1ef5c03c898bc464b788cb8aa72c34db8ae8d9b03d70d5e8898ac09ca3351",
+      "size": 4521,
+      "uri": "skill://dev-wgsl-bevy-write-shaders/SKILL.md"
+    },
+    {
+      "digest": "sha256:00700839eeba4428fe84c02483e02ee44fb91fc245a9e4e722cce6e69a8258b9",
+      "size": 17668,
+      "uri": "skill://dev-wgsl-bevy-write-shaders/evals/evals.json"
+    },
+    {
+      "digest": "sha256:58020e91dd73aa4aef987c8b0fc378f131c37f64f284bc3f8932bdb1e5678145",
+      "size": 89,
+      "uri": "skill://dev-wgsl-bevy-write-shaders/evals/files/new-pulse-material/game/Cargo.toml"
+    },
+    {
+      "digest": "sha256:bfeb7c5b88631b8f53389a46df02c1ae2267a6aa19d92b94b20546a4c7296f42",
+      "size": 262,
+      "uri": "skill://dev-wgsl-bevy-write-shaders/evals/files/new-pulse-material/game/src/shaders.rs"
+    },
+    {
+      "digest": "sha256:d912bd5075d96f9e30da7180580e9d2de52cd2174c65798cb1ae1d480329fb6a",
+      "size": 399,
+      "uri": "skill://dev-wgsl-bevy-write-shaders/evals/files/nonportable-construct-branch/game/assets/shaders/blur.wgsl"
+    },
+    {
+      "digest": "sha256:d550b7b3dd08d4b83f06cf2ef8ab1761dcb701f41574d64b25c08b12a932fd4d",
+      "size": 210,
+      "uri": "skill://dev-wgsl-bevy-write-shaders/evals/files/portability-test-add/game/assets/shaders/wave.wgsl"
+    },
+    {
+      "digest": "sha256:927cadebb1fbf879db8af6d46a97e8c43354e950ca3e46a732b4e4e3b5c38f2e",
+      "size": 390,
+      "uri": "skill://dev-wgsl-bevy-write-shaders/evals/files/portability-test-add/tests/shader_render.rs"
+    },
+    {
+      "digest": "sha256:58020e91dd73aa4aef987c8b0fc378f131c37f64f284bc3f8932bdb1e5678145",
+      "size": 89,
+      "uri": "skill://dev-wgsl-bevy-write-shaders/evals/files/ui-glow-material/game/Cargo.toml"
+    },
+    {
+      "digest": "sha256:6a9aed23f3f6f45511cb4adcd047ce71616436b9377a7c424a8fcaa0e8166e58",
+      "size": 95,
+      "uri": "skill://dev-wgsl-bevy-write-shaders/evals/files/ui-glow-material/game/src/shaders.rs"
+    },
+    {
+      "digest": "sha256:c68cf4f42eb6e1a81195d58a49e2e034d81130cf727fbb633614d1930ca45f07",
+      "size": 413,
+      "uri": "skill://dev-wgsl-bevy-write-shaders/evals/files/uniform-alignment-fix/game/assets/shaders/pulse.wgsl"
+    },
+    {
+      "digest": "sha256:69ed1f7970ce421668bf04e68c64cb2163a45e1139185a66ab2f7aaedecc5cea",
+      "size": 264,
+      "uri": "skill://dev-wgsl-bevy-write-shaders/evals/files/uniform-alignment-fix/game/src/shaders.rs"
+    },
+    {
+      "digest": "sha256:39e65fa10b3fb5b89ee09d3584103bc23124b52d1add16a75a0dc9ebe14e5985",
+      "size": 1264,
+      "uri": "skill://dev-wgsl-bevy-write-shaders/flake.lock"
+    },
+    {
+      "digest": "sha256:ef1edaa0d4837d24456791b05a7b3863f58639f25c9a746ba687944429d50c1f",
+      "size": 1158,
+      "uri": "skill://dev-wgsl-bevy-write-shaders/flake.nix"
+    },
+    {
+      "digest": "sha256:90ff5cd74bc46222dc37aa97b8612fef94ed700469944a5f45038588ec55d410",
+      "size": 2466,
+      "uri": "skill://dev-wgsl-bevy-write-shaders/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d76c6514b9434c2c7327dd5ab0a51eda36ff61ecb464cac8cd7a67f449ed90a6",
+      "size": 446,
+      "uri": "skill://dev-wgsl-bevy-write-shaders/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Develop a Bevy WGSL shader end-to-end: write the WGSL, validate with naga, wire the Rust material, run portability tests, and verify visually. Use when creating a new custom shader for a Bevy game or modifying an existing one.",
+    "name": "dev-wgsl-bevy-write-shaders"
+  },
+  "uri": "skill://dev-wgsl-bevy-write-shaders/SKILL.md"
+}

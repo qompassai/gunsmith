@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "5ee15992d77bcc7a45e60155cbf3b0f36d05b0dbda0689c65f891e8b49f4d843"
+  },
+  "files": [
+    {
+      "digest": "sha256:bda951b4010827391b601f259d3185bcb6165a4e4d1bf5ec0f3708a339a61b80",
+      "size": 5542,
+      "uri": "skill://diver-docs-query/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:5ee15992d77bcc7a45e60155cbf3b0f36d05b0dbda0689c65f891e8b49f4d843",
+      "size": 3531,
+      "uri": "skill://diver-docs-query/SKILL.md"
+    },
+    {
+      "digest": "sha256:5a9c5786cabb3b4fb75f901c71d4a9a9b7b04ffb19db72a09da6c6eeb6f2f385",
+      "size": 12210,
+      "uri": "skill://diver-docs-query/evals/evals.json"
+    },
+    {
+      "digest": "sha256:def2adf67956f600ddcd12459826ce25335be75f3d45e0922ab1162ea16c1aab",
+      "size": 102,
+      "uri": "skill://diver-docs-query/evals/files/lookup-list/queries.txt"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://diver-docs-query/flake.lock"
+    },
+    {
+      "digest": "sha256:8afe3d15c55c1699590923f948d7b2b0ef8af63b27f87d7ac12debfb2b211f8b",
+      "size": 955,
+      "uri": "skill://diver-docs-query/flake.nix"
+    },
+    {
+      "digest": "sha256:69a46a68c160255ac4a5757fe95603b625683dac5ca07340b81cdaae0277af19",
+      "size": 2168,
+      "uri": "skill://diver-docs-query/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:76eb2fe1b30bd80373024047c18a7a7c80c0476ca530a22e8b99c893f01a18a0",
+      "size": 413,
+      "uri": "skill://diver-docs-query/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Query versioned language-reference metadata instead of curling docs. Use before fetching any language documentation, stdlib reference, or syntax guide \u2014 the local store is version-accurate and costs no network.",
+    "name": "diver-docs-query"
+  },
+  "uri": "skill://diver-docs-query/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "180a06a07b90ea5d594989b78ca62af5b17e6fea1a1b3e065caf887a82dbe76b"
+  },
+  "files": [
+    {
+      "digest": "sha256:180a06a07b90ea5d594989b78ca62af5b17e6fea1a1b3e065caf887a82dbe76b",
+      "size": 6640,
+      "uri": "skill://dev-webgpu-capability-build/SKILL.md"
+    },
+    {
+      "digest": "sha256:eebc8f91bdf689e8e675c99314cabb0fbebaab773be0dea8af98edba845c68ce",
+      "size": 7010,
+      "uri": "skill://dev-webgpu-capability-build/evals/evals.json"
+    },
+    {
+      "digest": "sha256:44f342607fc729edfce53626e103f62308e50f5c094053d8363e96006c27c942",
+      "size": 4231,
+      "uri": "skill://dev-webgpu-capability-build/references/contracts.md"
+    },
+    {
+      "digest": "sha256:bfcebab29b00fb473c1c316918aec25732135970236bd8ced8f505bad7f79912",
+      "size": 2847,
+      "uri": "skill://dev-webgpu-capability-build/references/estate-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build or review WebGPU capability for the estate: browser-delivered animation previews, zero-install game playtest surfaces, and portable in-browser compute (including inference primitives) \u2014 built beside the native Vulkan/GLSL engines, never instead of them. Use when a feature needs WebGPU rendering or compute in a browser context, a WGSL kernel for a web surface, a WebGPU proof run, or a ruling on whether a surface belongs on WebGPU at all. Covers the minimal zero-dependency stack shape (raw WebGPU + WGSL, no scene runtime, no bundler), dispatch and determinism contracts, CPU-twin proof, and the CDP headless proof harness. Trigger keywords: WebGPU, WGSL, navigator.gpu, compute shader web, browser GPU, playtest build, in-browser inference.",
+    "license": "MIT",
+    "name": "dev-webgpu-capability-build"
+  },
+  "uri": "skill://dev-webgpu-capability-build/SKILL.md"
+}

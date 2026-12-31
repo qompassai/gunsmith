@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d90cf60fe480df53d5d8aff5b5d4ff2f0c53c9fa50c63dc7e66f55aa3532fc90"
+  },
+  "files": [
+    {
+      "digest": "sha256:d90cf60fe480df53d5d8aff5b5d4ff2f0c53c9fa50c63dc7e66f55aa3532fc90",
+      "size": 5599,
+      "uri": "skill://dev-wgsl-tdd-drive-development/SKILL.md"
+    },
+    {
+      "digest": "sha256:239e6232a6a37d690861670c6f17a95bc0daa8f39448be10097b523d02fd8232",
+      "size": 8417,
+      "uri": "skill://dev-wgsl-tdd-drive-development/evals/evals.json"
+    },
+    {
+      "digest": "sha256:80441fa5aa9afb487c733426f938fdf8e9d0b3744b796ea0bf41192befd4f97c",
+      "size": 247,
+      "uri": "skill://dev-wgsl-tdd-drive-development/evals/files/bug-fix-reproduction-golden/bug-report.md"
+    },
+    {
+      "digest": "sha256:cf291f94f5a970d5ff0ba863bd85c5fbbf24cdbaa8dfcbd61706cbd95a6ffea8",
+      "size": 301,
+      "uri": "skill://dev-wgsl-tdd-drive-development/evals/files/new-effect-pixel-red-first/brief.md"
+    },
+    {
+      "digest": "sha256:288b5c6848741fd8e8b7c8e25f32a877bbac031af266db9557b9fd1ef90af2d8",
+      "size": 1013,
+      "uri": "skill://dev-wgsl-tdd-drive-development/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:f049a00fc20b30bbf31e5943ad8669708be2840e34ee7c02b561d585fe00b18e",
+      "size": 1062,
+      "uri": "skill://dev-wgsl-tdd-drive-development/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive WGSL development test-first: a failing naga validation gate or golden-image test is written and observed red before the shader change that makes it pass, the change is the minimum that turns it green, and refactoring happens only under a green suite. Adapts the estate TDD loop (dev-tdd-run) to shader seams \u2014 validation, layout, portability, and pixels. Use when implementing or fixing a WGSL effect test-first, or when a shader bug needs a reproduction test before its fix. Trigger keywords: WGSL TDD, test-first shader, failing golden first, red-green shader, regression shader test.",
+    "license": "MIT",
+    "name": "dev-wgsl-tdd-drive-development"
+  },
+  "uri": "skill://dev-wgsl-tdd-drive-development/SKILL.md"
+}

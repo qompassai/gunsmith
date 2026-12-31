@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "91141be01e73dc130670e912f79b9ed9b3ae9635420d405055e9a6d8bd011708"
+  },
+  "files": [
+    {
+      "digest": "sha256:91141be01e73dc130670e912f79b9ed9b3ae9635420d405055e9a6d8bd011708",
+      "size": 5944,
+      "uri": "skill://dev-wgsl-redteam-attack-shaders/SKILL.md"
+    },
+    {
+      "digest": "sha256:c97ff8d12205d58fbc91692a1cd1d934a3c9b35547cd5c958debcc57972c9abf",
+      "size": 8375,
+      "uri": "skill://dev-wgsl-redteam-attack-shaders/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8fb3bd7c6901240143339fb1991593e439b31a894fab58615260fe37d5d14f4d",
+      "size": 321,
+      "uri": "skill://dev-wgsl-redteam-attack-shaders/evals/files/hostile-uniform-pass/brief.md"
+    },
+    {
+      "digest": "sha256:0463ea86946fa19ae91a7329e95cdbdf04b5c7daefb95e51c425e9f02b023002",
+      "size": 378,
+      "uri": "skill://dev-wgsl-redteam-attack-shaders/evals/files/validator-driver-divergence/spec.md"
+    },
+    {
+      "digest": "sha256:2e64a9e772841e135856f27a228785d9ab77afb79671ae59fad3605d15f05f97",
+      "size": 1089,
+      "uri": "skill://dev-wgsl-redteam-attack-shaders/references/threat-model.md"
+    },
+    {
+      "digest": "sha256:09ce6659b3547528a4c6f45aeade4e6a9deda5275b038ea727cd73fce65c982e",
+      "size": 1231,
+      "uri": "skill://dev-wgsl-redteam-attack-shaders/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:4e2770b4d70c1daff70692c616a394f2b319cf7da824efae8c693da601c5b1db",
+      "size": 1190,
+      "uri": "skill://dev-wgsl-redteam-attack-shaders/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Red-team the Owner's own WGSL shaders: adversarial testing of shader inputs and execution \u2014 hostile uniforms and storage buffers, NaN and Inf propagation, out-of-bounds and race-prone access, workgroup and resource exhaustion, and validator-versus- driver divergence across backends. Produces an evidence-backed finding per attack: input, backend, observed behaviour, contract violated. Use when attacking your own shader tier before release, fuzzing shader inputs, or checking a shader that trusts host or user data. Trigger keywords: WGSL red team, shader fuzzing, hostile uniforms, NaN propagation, driver divergence, workgroup exhaustion.",
+    "license": "MIT",
+    "name": "dev-wgsl-redteam-attack-shaders"
+  },
+  "uri": "skill://dev-wgsl-redteam-attack-shaders/SKILL.md"
+}

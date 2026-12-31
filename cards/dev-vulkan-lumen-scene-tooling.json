@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "9a57a63e5fe3510b21ad1272f3e27dae15186a3040d4e4fc8595a0d7fa9e6f52"
+  },
+  "files": [
+    {
+      "digest": "sha256:9a57a63e5fe3510b21ad1272f3e27dae15186a3040d4e4fc8595a0d7fa9e6f52",
+      "size": 8849,
+      "uri": "skill://dev-vulkan-lumen-scene-tooling/SKILL.md"
+    },
+    {
+      "digest": "sha256:f07fe7e721fa6a4d7a81bae9d3f06f25886e9812b0d8caeb516a3a95b0c15b8d",
+      "size": 9574,
+      "uri": "skill://dev-vulkan-lumen-scene-tooling/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d7e646173901a1ae82d8d709b7ca9c79827e1ca942b3e9c9d6d56eb14b43a721",
+      "size": 10162,
+      "uri": "skill://dev-vulkan-lumen-scene-tooling/references/SCENE_TOOLING_GUIDE.md"
+    },
+    {
+      "digest": "sha256:48879c4be253e86f11b04e67e8a2b9470b00a5781e0de544657e9bae215704af",
+      "size": 1703,
+      "uri": "skill://dev-vulkan-lumen-scene-tooling/references/estate-map.md"
+    },
+    {
+      "digest": "sha256:2b37f91db0394cfd94021b1ea5cf1030f3ea9d47292af746e929c35f45fa32a9",
+      "size": 2729,
+      "uri": "skill://dev-vulkan-lumen-scene-tooling/skill-card.md"
+    },
+    {
+      "digest": "sha256:23d916fd8ce841fafe4dc78020386d17977ebcf4462ecd539ecf34ebd4f0f47a",
+      "size": 793,
+      "uri": "skill://dev-vulkan-lumen-scene-tooling/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build or review Vulkan scene tooling for lumen, the estate's game engine: render-graph construction, descriptor strategy, pipeline acquisition, GPU-driven submission, streaming, and renderer-side asset conditioning. Use when lumen work needs a render graph or pass structure, a binding-model decision (descriptor sets, push descriptors, descriptor buffers, descriptor heap), indirect draws or GPU culling, mesh shaders, texture or geometry streaming, lightmap UV conditioning for bakes, offline frame rendering, or renderer profiling with timestamps or RenderDoc. Covers the descriptor ladder on Vulkan 1.4-era facts, graph-derived barriers, and determinism-safe pipeline strategy. Trigger keywords: lumen render graph, descriptor heap, push descriptors, descriptor buffer, indirect draw, mesh shader, host image copy, streaming, lightmap UV, RenderDoc, vkCmdDrawIndirect.",
+    "license": "Apache-2.0",
+    "name": "dev-vulkan-lumen-scene-tooling"
+  },
+  "uri": "skill://dev-vulkan-lumen-scene-tooling/SKILL.md"
+}

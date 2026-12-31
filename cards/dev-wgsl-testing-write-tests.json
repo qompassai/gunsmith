@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "56dc0d2806e9c3df96f3cac410e9cf9d7222db81c9e2dd9d9c9f3859302cc086"
+  },
+  "files": [
+    {
+      "digest": "sha256:56dc0d2806e9c3df96f3cac410e9cf9d7222db81c9e2dd9d9c9f3859302cc086",
+      "size": 5917,
+      "uri": "skill://dev-wgsl-testing-write-tests/SKILL.md"
+    },
+    {
+      "digest": "sha256:a7961b228ebe0419f52519f47c64a0771327a99757f416a4f787534a495a8ed1",
+      "size": 8581,
+      "uri": "skill://dev-wgsl-testing-write-tests/evals/evals.json"
+    },
+    {
+      "digest": "sha256:dff5ffd28600e4a7b3a15ae38b9dcc5c2572c7f5e324f7c99185a546f3676c7f",
+      "size": 310,
+      "uri": "skill://dev-wgsl-testing-write-tests/evals/files/compiles-but-renders-wrong/spec.md"
+    },
+    {
+      "digest": "sha256:fd9d4ba685e7f9ca13091cf8a49485f0a2074a052c8e1448acbf79fd21fe0c91",
+      "size": 308,
+      "uri": "skill://dev-wgsl-testing-write-tests/evals/files/suite-for-new-effect/brief.md"
+    },
+    {
+      "digest": "sha256:4b4b0cf1a4533a50c43b1f497576a3229bb2ccd8ff1bbc4017962384b6cd622b",
+      "size": 1044,
+      "uri": "skill://dev-wgsl-testing-write-tests/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:5eb462cefa159d4470d3e49f0fb237aa2e57c2204fa0145ad65ff03adddd68e5",
+      "size": 1183,
+      "uri": "skill://dev-wgsl-testing-write-tests/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write tests for WGSL shaders in the estate shape: naga parse and validation gates, host-layout match checks, portability checks, and golden-image or render-diff tests, split half validation and half adversarial. Covers hostile uniform values, NaN and Inf inputs, out-of-range indices, oversized workgroups, and shaders that validate but render wrong. Use when testing a WGSL shader, adding a shader test suite to an app, or reviewing shader tests that only check compilation. Trigger keywords: WGSL tests, naga gate, golden image, render diff, shader portability test, adversarial uniforms.",
+    "license": "MIT",
+    "name": "dev-wgsl-testing-write-tests"
+  },
+  "uri": "skill://dev-wgsl-testing-write-tests/SKILL.md"
+}

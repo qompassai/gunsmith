@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b93d4d803c622ae8e4165b6138ad194778e08022881a96ef429fbd63bb58a99e"
+  },
+  "files": [
+    {
+      "digest": "sha256:b93d4d803c622ae8e4165b6138ad194778e08022881a96ef429fbd63bb58a99e",
+      "size": 4968,
+      "uri": "skill://dev-wgsl-tiger-style-apply-tiger-style/SKILL.md"
+    },
+    {
+      "digest": "sha256:5251b85b72e9b7632dca34ca9e8d779fb57e0dd21922c9dd26cc14fc11b39740",
+      "size": 14536,
+      "uri": "skill://dev-wgsl-tiger-style-apply-tiger-style/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d550b7b3dd08d4b83f06cf2ef8ab1761dcb701f41574d64b25c08b12a932fd4d",
+      "size": 210,
+      "uri": "skill://dev-wgsl-tiger-style-apply-tiger-style/evals/files/bevy-import-handling/shaders/wave.wgsl"
+    },
+    {
+      "digest": "sha256:baac36e86af4ec93d96b71ba0c1ac4bde0f015e50c94ce284633d0a093a8bb16",
+      "size": 390,
+      "uri": "skill://dev-wgsl-tiger-style-apply-tiger-style/evals/files/derivative-uniformity-branch/shaders/fade.wgsl"
+    },
+    {
+      "digest": "sha256:75876c096c5a74ec42ae85599c36355002d90d599cf2ed65ca343618d1a7bf29",
+      "size": 174,
+      "uri": "skill://dev-wgsl-tiger-style-apply-tiger-style/evals/files/new-shader-contract/shaders/pulse.wgsl"
+    },
+    {
+      "digest": "sha256:ff8586b586f493167b945df2254b6cc309b46e9e8b8628a839376e7482cf9802",
+      "size": 481,
+      "uri": "skill://dev-wgsl-tiger-style-apply-tiger-style/evals/files/portability-review-fix/shaders/blur.wgsl"
+    },
+    {
+      "digest": "sha256:39e65fa10b3fb5b89ee09d3584103bc23124b52d1add16a75a0dc9ebe14e5985",
+      "size": 1264,
+      "uri": "skill://dev-wgsl-tiger-style-apply-tiger-style/flake.lock"
+    },
+    {
+      "digest": "sha256:506cb9add401ae6c3e065da942e707ac0c06d176d81d52d27db56057e884a05e",
+      "size": 1191,
+      "uri": "skill://dev-wgsl-tiger-style-apply-tiger-style/flake.nix"
+    },
+    {
+      "digest": "sha256:622358e6af59026738e8db37710345f25b6e1424bde87a4cd325b24c59563ceb",
+      "size": 17385,
+      "uri": "skill://dev-wgsl-tiger-style-apply-tiger-style/references/TIGER_STYLE_WGSL.md"
+    },
+    {
+      "digest": "sha256:fd2b1f9fdaaf4e7364b05caa72333d937ab237f63c397f396ce8183213f542a8",
+      "size": 2508,
+      "uri": "skill://dev-wgsl-tiger-style-apply-tiger-style/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:f5792a6013a7da8c8d1252bc6d009f4cbcbb1b4c73a5678766d8f45c3f900810",
+      "size": 643,
+      "uri": "skill://dev-wgsl-tiger-style-apply-tiger-style/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write or review WGSL shaders in the Owner's Tiger Style: safety-first shader standard with explicit contracts, backend portability (Vulkan/Metal/D3D12/GLES3), uniform alignment discipline, and Bevy integration. Use when writing, regenerating, refactoring, or reviewing WGSL \u2014 especially Bevy custom materials, visual effects, and shader portability work. See references/TIGER_STYLE_WGSL.md for the full guide.",
+    "name": "dev-wgsl-tiger-style-apply-tiger-style"
+  },
+  "uri": "skill://dev-wgsl-tiger-style-apply-tiger-style/SKILL.md"
+}

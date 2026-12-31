@@ -1,0 +1,126 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "977822beeb78e2f7f61d8474a2d913c53692f460f8f34fc1a50602bdaf929c8f"
+  },
+  "files": [
+    {
+      "digest": "sha256:977822beeb78e2f7f61d8474a2d913c53692f460f8f34fc1a50602bdaf929c8f",
+      "size": 7835,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/SKILL.md"
+    },
+    {
+      "digest": "sha256:a3d3e1a40c7df9592657bacfca81425e0b270530e49ea1e4aac1787fc5b06b8b",
+      "size": 14480,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/evals/evals.json"
+    },
+    {
+      "digest": "sha256:69c593b5dd87418b6865c3fbe327c1435f8d1273969b47446bfc9f7615b878f6",
+      "size": 248,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/evals/files/concurrency-race-timeout/gate_device.verse"
+    },
+    {
+      "digest": "sha256:c3ae4c2bdce32ac68745eee3b9108ed4f5574cb5f7fcb3fe08bb63a4df848804",
+      "size": 366,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/evals/files/fix-failure-context/shop_device.verse"
+    },
+    {
+      "digest": "sha256:69c593b5dd87418b6865c3fbe327c1435f8d1273969b47446bfc9f7615b878f6",
+      "size": 248,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/evals/files/head-only-feature-design/gate_device.verse"
+    },
+    {
+      "digest": "sha256:e3d79921fdf1d11790bfc5f55d5a1c8ff6b6932f7d97f534de5bf2ea54f5b91f",
+      "size": 210,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/evals/files/persistence-shape/profile.verse"
+    },
+    {
+      "digest": "sha256:cf5605f9358178eef3ef727fdc21b184d819bdd3c13c664aa54a291194b6b6d6",
+      "size": 384,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/evals/files/write-creative-device/wave_spawner_device.verse"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/flake.lock"
+    },
+    {
+      "digest": "sha256:c33dd690d2b93783f0a61e0bcf7962c0bf32742133097ddcc0bb1d885280ed0b",
+      "size": 850,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/flake.nix"
+    },
+    {
+      "digest": "sha256:6d9a84f14b24597f7f874b0a173ee923973fa20ad21a84cd5bffa388be789fe3",
+      "size": 5846,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/references/FAILURE_AND_CHOICE.md"
+    },
+    {
+      "digest": "sha256:04b5f8aa13fc7aa895254c383ef13166314469f636f9377949f1c6b5dda1d92f",
+      "size": 5866,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/references/NAMING_AND_FORMATTING.md"
+    },
+    {
+      "digest": "sha256:f5492e05954738fc87323ae2a7c75890823d3dec394b2ed33cb89529c3c5191d",
+      "size": 4328,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/references/REFERENCE_DEVICE.md"
+    },
+    {
+      "digest": "sha256:1f59d18fc5dec5115d4f0939bfe7bb938e2f0c73a60e943ba291b7e5a41b2cb4",
+      "size": 6215,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/references/STATE_AND_CONCURRENCY.md"
+    },
+    {
+      "digest": "sha256:8defb7c0b0efac5ddae47d05df66de65870a7e2a488f70a33e53674bbabb1efe",
+      "size": 2228,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/references/TESTING.md"
+    },
+    {
+      "digest": "sha256:c589d7814ef6225b3ebb241ac6fe6ae1e911afc1382ff19779c0a68ea9fb1344",
+      "size": 19897,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/references/TIGER_STYLE_VERSE.md"
+    },
+    {
+      "digest": "sha256:c3d002e2ee300d08a7f3323f90a3436cff70003874d1b9f7f54870e60d7b6e64",
+      "size": 5994,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/references/TOOLCHAIN_AND_DIVER.md"
+    },
+    {
+      "digest": "sha256:d964f14538bf720d3461458886f8cea63fc39adcf9ffb68ab9f20fb17f35ef3c",
+      "size": 4567,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/references/TYPES_SECURITY_PERFORMANCE.md"
+    },
+    {
+      "digest": "sha256:28f6afac9d9b6cdbff79d0df2495898721d94c957236c7f9a802e768ba594c9c",
+      "size": 1843,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:f185de098956da5b19022a9fe01d9187aeae78da21cccd7196cbc0a455824a76",
+      "size": 623,
+      "uri": "skill://dev-verse-tiger-style-apply-tiger-style/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write or review Verse code in the Owner's Tiger Style: safety-first Verse standard with explicit contracts, honest effect specifiers, transactional failure discipline, bounded work, and structured concurrency. Use when writing, regenerating, refactoring, or reviewing Verse \u2014 especially UEFN creative devices and UE6 gameplay code. See references/TIGER_STYLE_VERSE.md for the full guide.",
+    "name": "dev-verse-tiger-style-apply-tiger-style"
+  },
+  "uri": "skill://dev-verse-tiger-style-apply-tiger-style/SKILL.md"
+}

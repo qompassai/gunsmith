@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e0d8cec3438ee8a93d6b290d3947491e11c5dd7b4a393b6ab3f77a25fe8e4e3b"
+  },
+  "files": [
+    {
+      "digest": "sha256:e0d8cec3438ee8a93d6b290d3947491e11c5dd7b4a393b6ab3f77a25fe8e4e3b",
+      "size": 12283,
+      "uri": "skill://dev-typescript-nextjs-build-webapps/SKILL.md"
+    },
+    {
+      "digest": "sha256:3a0d858adfec4b26d224ed8001d816f5b1dcf1180cc570240b3714f5ca739740",
+      "size": 8743,
+      "uri": "skill://dev-typescript-nextjs-build-webapps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:5645c9311981ff5a6ddb1606376ffcf40580bc87da8ec34d144e20935e3c5945",
+      "size": 184,
+      "uri": "skill://dev-typescript-nextjs-build-webapps/evals/files/claim-native-android-app/note.md"
+    },
+    {
+      "digest": "sha256:d3459bd61eb2d371f6732ef055b378a5c95572a575f9dd7a1458735c46200747",
+      "size": 220,
+      "uri": "skill://dev-typescript-nextjs-build-webapps/evals/files/scaffold-webapp/brief.md"
+    },
+    {
+      "digest": "sha256:ae95088f0474962b50c3878822d273191649dd6f6244d4288dff15bbbf38ad02",
+      "size": 268,
+      "uri": "skill://dev-typescript-nextjs-build-webapps/evals/files/standalone-and-pwa-expert/spec.md"
+    },
+    {
+      "digest": "sha256:e185dbd7c0b1e7b3df0380f49a8e85dee503e69b49b964324f98d9e6ecdf3fc6",
+      "size": 3524,
+      "uri": "skill://dev-typescript-nextjs-build-webapps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:096dad0381e92eaaca55d30f4d5b329d9b6c8b8598e1c459ed5e496d3b85b2d3",
+      "size": 1574,
+      "uri": "skill://dev-typescript-nextjs-build-webapps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:9c8a4feb6271381d882a8a062e61f83e250114e470cf786279bde33ce4c4bc57",
+      "size": 1343,
+      "uri": "skill://dev-typescript-nextjs-build-webapps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a web application with Next.js and TypeScript using the App Router: Server Components by default, route handlers and Server Actions with runtime validation at every boundary, vitest and Playwright tests from day one, and a production build that runs as a Node server on Windows and on Linux x86_64 and Linux aarch64 hosts, or as a static export where the app honestly fits one. Next.js produces no native Android app; on Android the webapp is reached in a browser or as an installable PWA. Use when scaffolding, extending, or deploying a Next.js webapp. Trigger keywords: Next.js, App Router, Server Components, route handler, Server Action, standalone output, static export, PWA, webapp.",
+    "license": "MIT",
+    "name": "dev-typescript-nextjs-build-webapps"
+  },
+  "uri": "skill://dev-typescript-nextjs-build-webapps/SKILL.md"
+}

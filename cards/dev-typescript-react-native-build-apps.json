@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6ab52087978d38ded89535b6071b676a0de953b9277a72ffafa8dc10c9474d80"
+  },
+  "files": [
+    {
+      "digest": "sha256:6ab52087978d38ded89535b6071b676a0de953b9277a72ffafa8dc10c9474d80",
+      "size": 11387,
+      "uri": "skill://dev-typescript-react-native-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:07b26e11616af1d4d1bf86db7eafd218bc4762d0089bbffe3fbd1ace5bfb7c88",
+      "size": 8981,
+      "uri": "skill://dev-typescript-react-native-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ddf125f1feee5751adab4e85b58426749c6b0b166db4c08761bebf4cd7e7e8c9",
+      "size": 280,
+      "uri": "skill://dev-typescript-react-native-build-apps/evals/files/add-native-feature-expert/spec.md"
+    },
+    {
+      "digest": "sha256:f050652fe812d4d7665e46391bf11ba1f8eab08f2f218f2698abc406e92652e9",
+      "size": 237,
+      "uri": "skill://dev-typescript-react-native-build-apps/evals/files/scaffold-phone-app/brief.md"
+    },
+    {
+      "digest": "sha256:cf9335ff9ea85e30defd13bbed962385f1928ace77a5d56009c46465515c31d7",
+      "size": 156,
+      "uri": "skill://dev-typescript-react-native-build-apps/evals/files/ship-unsigned-or-linux-app/note.md"
+    },
+    {
+      "digest": "sha256:d56af41553d559111a8c1c5b8fe7ca4b0c434e741b81584accd366dddec65f1e",
+      "size": 3859,
+      "uri": "skill://dev-typescript-react-native-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:f60c3ecd379ad4c7737c039f5d3cae8bb61725f8686e28503696f927078f0d38",
+      "size": 1694,
+      "uri": "skill://dev-typescript-react-native-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:c0d10c3d1a2c8df6c2516b795d15a7e8ec0cad7c0c3ba523795a6e4f59b4ed03",
+      "size": 1479,
+      "uri": "skill://dev-typescript-react-native-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a real native phone app with React Native and Expo in TypeScript: create-expo-app scaffold, file-based routing, native modules through the Expo SDK and config plugins, Jest and React Native Testing Library tests from day one, and signed Android APK/AAB builds through EAS Build or the local Gradle route. Linux and Windows appear only as development and build hosts, never as app targets. Use when scaffolding, extending, or releasing a React Native or Expo phone app. Trigger keywords: React Native, Expo, EAS Build, Android APK, AAB, native module, config plugin, phone app.",
+    "license": "MIT",
+    "name": "dev-typescript-react-native-build-apps"
+  },
+  "uri": "skill://dev-typescript-react-native-build-apps/SKILL.md"
+}

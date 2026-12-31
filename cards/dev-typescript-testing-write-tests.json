@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "56884c628fb79ff14e56d66608199dc9bdf750fdd657232882dbb55e1aaec2b4"
+  },
+  "files": [
+    {
+      "digest": "sha256:56884c628fb79ff14e56d66608199dc9bdf750fdd657232882dbb55e1aaec2b4",
+      "size": 6306,
+      "uri": "skill://dev-typescript-testing-write-tests/SKILL.md"
+    },
+    {
+      "digest": "sha256:5f9302241ebf16ea0ed9a425924cd8e8896b7c912fdd553cf4d7cecbcccf7877",
+      "size": 9379,
+      "uri": "skill://dev-typescript-testing-write-tests/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b1b290f4bb012afa7782aa1a0d397b117da302ece9ff999e362a3a33813106cc",
+      "size": 209,
+      "uri": "skill://dev-typescript-testing-write-tests/evals/files/complete-adversarial-half/spec.md"
+    },
+    {
+      "digest": "sha256:5d5f606aca7736686db8af2304f0e37f687db0b6e7a283c03b0564e35c3f4dcc",
+      "size": 154,
+      "uri": "skill://dev-typescript-testing-write-tests/evals/files/delete-flaky-e2e/note.md"
+    },
+    {
+      "digest": "sha256:6bd3c0d705a5a02fbe6b6a652793b2c0a8f9e5123608ca223fc121bbb1a6d276",
+      "size": 189,
+      "uri": "skill://dev-typescript-testing-write-tests/evals/files/write-suite-for-endpoint/brief.md"
+    },
+    {
+      "digest": "sha256:e70a9fc12e0cd80906de280ff8db6664df70304ba2c9695bb32f8b435b3fc380",
+      "size": 1502,
+      "uri": "skill://dev-typescript-testing-write-tests/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:04f7e0f900d91e40afdfbed7df53c689719c0abc4581822d95d1ee0c9947aaa4",
+      "size": 1115,
+      "uri": "skill://dev-typescript-testing-write-tests/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write TypeScript tests in the estate shape: vitest by default (jest where the repo already runs it) for unit and integration tests, Playwright for browser end-to-end, behaviour asserted through public interfaces, and the estate split of half validation and half adversarial cases for every behaviour. Covers layer choice, mocking only at boundaries you do not own, async and determinism discipline, and the vitest, Playwright and tsc gates. Use when writing, completing, or reviewing a TypeScript test suite. Trigger keywords: vitest, jest, Playwright, unit test, integration test, adversarial tests.",
+    "license": "MIT",
+    "name": "dev-typescript-testing-write-tests"
+  },
+  "uri": "skill://dev-typescript-testing-write-tests/SKILL.md"
+}

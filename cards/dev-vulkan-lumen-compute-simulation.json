@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "fe2429797cff5121e6f36ff6279009996bfbd0664b509d27c5fb5cdd591e265b"
+  },
+  "files": [
+    {
+      "digest": "sha256:fe2429797cff5121e6f36ff6279009996bfbd0664b509d27c5fb5cdd591e265b",
+      "size": 9387,
+      "uri": "skill://dev-vulkan-lumen-compute-simulation/SKILL.md"
+    },
+    {
+      "digest": "sha256:0c4691e2da02fe3d388693798befa91c8c0a49380edb3e34d8ad0b4cacf6667a",
+      "size": 9835,
+      "uri": "skill://dev-vulkan-lumen-compute-simulation/evals/evals.json"
+    },
+    {
+      "digest": "sha256:3ffbdc2b87f221a9ec96183f1eb7c8bf0b7031d91e9871af931ead94dd12bb08",
+      "size": 12477,
+      "uri": "skill://dev-vulkan-lumen-compute-simulation/references/COMPUTE_SIMULATION_GUIDE.md"
+    },
+    {
+      "digest": "sha256:fd0a6fda7cac93adc2006b48d0157f6acf38d323617805a2bd21cc7c6beaa007",
+      "size": 2338,
+      "uri": "skill://dev-vulkan-lumen-compute-simulation/references/estate-map.md"
+    },
+    {
+      "digest": "sha256:a3eea840b211dd1a0f8219d076a032c6ad157af2d7422fc50a6d7f1872148234",
+      "size": 2898,
+      "uri": "skill://dev-vulkan-lumen-compute-simulation/skill-card.md"
+    },
+    {
+      "digest": "sha256:1e35063d04220d1d922d8e6fca52510f68b647d6d28a53b47198d57894e641ef",
+      "size": 704,
+      "uri": "skill://dev-vulkan-lumen-compute-simulation/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build or review Vulkan compute and simulation pipelines for lumen, the estate's game engine: GPGPU work that is not drawing \u2014 particle systems, spring and cloth secondary motion, fluid-style effects, compute bakes for the cel pipeline, texture synthesis. Use when a lumen feature needs a compute shader, a simulation step, an async compute or transfer queue, a deterministic GPU reduction, subgroup operations, or a fragment-vs-compute-vs-CPU placement decision. Covers dispatch and workgroup contracts on Vulkan 1.4-era limits, scalar block layout, timeline-semaphore double buffering, fixed-timestep simulation under the frozen-spec determinism law, and CPU-reference twin gates. Trigger keywords: lumen compute, vkCmdDispatch, workgroup, simulation, particles, async compute, timeline semaphore, subgroup, SPIR-V compute.",
+    "license": "Apache-2.0",
+    "name": "dev-vulkan-lumen-compute-simulation"
+  },
+  "uri": "skill://dev-vulkan-lumen-compute-simulation/SKILL.md"
+}

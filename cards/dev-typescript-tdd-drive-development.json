@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0a76a31147e98d364254d67f6334d0bc807044d56347a49075066ca98032e93a"
+  },
+  "files": [
+    {
+      "digest": "sha256:0a76a31147e98d364254d67f6334d0bc807044d56347a49075066ca98032e93a",
+      "size": 6507,
+      "uri": "skill://dev-typescript-tdd-drive-development/SKILL.md"
+    },
+    {
+      "digest": "sha256:60647411aa0b2a6e35ca67ba6e034050ed1aba6c7ed392a729f217dd699c6920",
+      "size": 9545,
+      "uri": "skill://dev-typescript-tdd-drive-development/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8492d6e745c6b0a0fe8f9bb9c3943fb56bdfb69c9b6080120871e3bac938a4c9",
+      "size": 145,
+      "uri": "skill://dev-typescript-tdd-drive-development/evals/files/bug-fix-reproduction-test/bug-report.md"
+    },
+    {
+      "digest": "sha256:6a7736b381fe915b4b47bc7847a3cbfd6bd2390f0ff51eb9099e1203f6c98fa3",
+      "size": 153,
+      "uri": "skill://dev-typescript-tdd-drive-development/evals/files/new-behaviour-red-first/brief.md"
+    },
+    {
+      "digest": "sha256:874634f8108afb1b02a9f55e046e7c9cb69e1796c6af79ded9e6ea4a3f263607",
+      "size": 1436,
+      "uri": "skill://dev-typescript-tdd-drive-development/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:6f0848628d4d38b3a46e10df55207de9ce5c88ceae8e6594e329d68e14be4700",
+      "size": 1055,
+      "uri": "skill://dev-typescript-tdd-drive-development/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive TypeScript development test-first: dev-tdd-run's loop in TypeScript idiom \u2014 one failing vitest test written before the production code, its RED failure observed, the minimum change that turns it green, and refactoring only under a green suite, with strict tsc and biome in every gate and the estate half-validation / half-adversarial split. Covers vitest and jest placement, typed assertions, async discipline, and bug-fix-as-reproduction-first. Use when implementing, bug-fixing, or refactoring TypeScript test-first. Trigger keywords: TDD, red-green-refactor, failing test first, vitest, test-led, regression test.",
+    "license": "MIT",
+    "name": "dev-typescript-tdd-drive-development"
+  },
+  "uri": "skill://dev-typescript-tdd-drive-development/SKILL.md"
+}

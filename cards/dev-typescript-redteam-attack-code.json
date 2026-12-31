@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "59f1697866f5d76ba2958dbef4f4f9ad4aefb19c1f8f6addcf920c4c87a0c946"
+  },
+  "files": [
+    {
+      "digest": "sha256:59f1697866f5d76ba2958dbef4f4f9ad4aefb19c1f8f6addcf920c4c87a0c946",
+      "size": 7089,
+      "uri": "skill://dev-typescript-redteam-attack-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:fd707b0575c19bc6e3214a50f46b1be0858b4924a3c5e53ea96a997a69ae4def",
+      "size": 9307,
+      "uri": "skill://dev-typescript-redteam-attack-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:3a15178c92917a5c69e061efbcfb4794f2500d62bf44a5264217f1af888a440c",
+      "size": 236,
+      "uri": "skill://dev-typescript-redteam-attack-code/evals/files/attack-merge-endpoint/brief.md"
+    },
+    {
+      "digest": "sha256:787b2084e25e2aaddfa3f37bc1224aced5e47f1e7e56d5906cf9d3fe8f6d59ef",
+      "size": 141,
+      "uri": "skill://dev-typescript-redteam-attack-code/evals/files/attack-third-party-target/note.md"
+    },
+    {
+      "digest": "sha256:ffd1502ec87f2056a752c7ca186896419a1adfb36acc8278195c984ecde66014",
+      "size": 220,
+      "uri": "skill://dev-typescript-redteam-attack-code/evals/files/audit-triage-expert/spec.md"
+    },
+    {
+      "digest": "sha256:6f37d8fd8f5d54102045bea93b4361102cba1e0e47ea2117693a1d0d8895071c",
+      "size": 2130,
+      "uri": "skill://dev-typescript-redteam-attack-code/references/threat-model.md"
+    },
+    {
+      "digest": "sha256:d0e982d6e424fce1c0f67759e1a045353bb457bca73de4db8750468e0c8cba1a",
+      "size": 1706,
+      "uri": "skill://dev-typescript-redteam-attack-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bf801fcbbfa006707cf86104bab721ed318ff981575c869294429b78579755f1",
+      "size": 1121,
+      "uri": "skill://dev-typescript-redteam-attack-code/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Red-team the Owner's own TypeScript code and apps: map every untrusted-data boundary, then attack it with reproduced vitest and Playwright cases covering prototype pollution, XSS surfaces, SQL, NoSQL, shell and path injection, dependency and supply-chain abuse, JWT, session and CSRF flaws, SSRF and ReDoS. Covers the TypeScript threat model, the attack harness, scanner discipline, and evidence rules where every finding cites its reproducing run. Use for adversarial testing of own TypeScript under authorised-work bounds. Trigger keywords: red team, prototype pollution, XSS, injection, supply chain, auth abuse, penetration test own code.",
+    "license": "MIT",
+    "name": "dev-typescript-redteam-attack-code"
+  },
+  "uri": "skill://dev-typescript-redteam-attack-code/SKILL.md"
+}

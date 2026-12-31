@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "ff5ab5c3087a58ffcb4e991e0dbb5841ae5a68e735cfafe04fe6c150e447943a"
+  },
+  "files": [
+    {
+      "digest": "sha256:ff5ab5c3087a58ffcb4e991e0dbb5841ae5a68e735cfafe04fe6c150e447943a",
+      "size": 9510,
+      "uri": "skill://dev-gdscript-godot-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:46a1b27c9c5449dce9a3b8f43eb174e46d0759dac9fbbfe522225ae9cab57451",
+      "size": 7477,
+      "uri": "skill://dev-gdscript-godot-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:72acb580d665ff1033ff558f5bf233c25527fff5613f603459649c8f6a43d791",
+      "size": 171,
+      "uri": "skill://dev-gdscript-godot-build-apps/evals/files/android-signed-aab/spec.md"
+    },
+    {
+      "digest": "sha256:2f74120b8bd4da6dc0eaa842bab87eb17781bc46f51c368e02f75be71e9fe3de",
+      "size": 424,
+      "uri": "skill://dev-gdscript-godot-build-apps/evals/files/export-matrix-audit/brief.md"
+    },
+    {
+      "digest": "sha256:e1c0b745d6084e6be3ac89d7cdc8bf6ac51b6150f0a763e17ccaebdf0c3fd51c",
+      "size": 154,
+      "uri": "skill://dev-gdscript-godot-build-apps/evals/files/presets-and-linux-export/brief.md"
+    },
+    {
+      "digest": "sha256:1ecd172943bdd09470e33d825fd2c0cc2331160e6ff68f9e30bb44a9fa645f28",
+      "size": 92,
+      "uri": "skill://dev-gdscript-godot-build-apps/evals/files/unsigned-or-webview-android/note.md"
+    },
+    {
+      "digest": "sha256:ff2ecd49c8b7d755ec69919d29a014a8e91f29516ef73429ce4807d42909673e",
+      "size": 2593,
+      "uri": "skill://dev-gdscript-godot-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:73518321a0f34b093f507ca66a7f96a29f1ac1c7b5e44b56411331504d6a6cfd",
+      "size": 1565,
+      "uri": "skill://dev-gdscript-godot-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:66e5fc4638bf7adaeb5b5972a0ae08256100dcd14dba191592868d0a4a9798b0",
+      "size": 1144,
+      "uri": "skill://dev-gdscript-godot-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a Godot 4 GDScript application and export it cross-platform: export templates matched to the editor version, one reviewed preset per platform in export_presets.cfg, headless --export-release builds for Windows, Linux x86_64 and Linux arm64, and Android signed APK plus Gradle-build AAB with a release keystore. Composes the estate Godot scene-building skill for scenes and covers export, signing and template traps only. Use when setting up Godot export presets, packaging or cross-exporting a GDScript app. Trigger keywords: Godot export, export_presets.cfg, export templates, GDScript app, Android AAB Godot, headless export.",
+    "license": "MIT",
+    "name": "dev-gdscript-godot-build-apps"
+  },
+  "uri": "skill://dev-gdscript-godot-build-apps/SKILL.md"
+}

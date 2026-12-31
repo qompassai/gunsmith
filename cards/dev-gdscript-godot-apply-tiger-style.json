@@ -1,0 +1,122 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "00afaff508d21bf89437a536df4edb9fed6b8e8c43c99a95ae1da1dbeca2941a"
+  },
+  "files": [
+    {
+      "digest": "sha256:00afaff508d21bf89437a536df4edb9fed6b8e8c43c99a95ae1da1dbeca2941a",
+      "size": 15102,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/SKILL.md"
+    },
+    {
+      "digest": "sha256:06e9c8a1d757f0fa4c0108afd00ed52ba4203a6d5df1601d7b0fa154e717ad9c",
+      "size": 16325,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e6ab27dc7f5fd919d5b7ae0d162573eefbe14f06aa116d90fe51ae614b3784fe",
+      "size": 366,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/evals/files/blend-shape-face-mesh/face-mesh-notes.md"
+    },
+    {
+      "digest": "sha256:0ec656e72e7d57e893684d6e2384c39961a773eeb1607e1ffe80395e28ae8d6d",
+      "size": 323,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/evals/files/census-project-headless/project-notes.md"
+    },
+    {
+      "digest": "sha256:dbfaa572d147abac677901ba91d71ee69a7be18b6c78974947cb6f9bf20bfc97",
+      "size": 310,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/evals/files/export-pack-vs-release/export-notes.md"
+    },
+    {
+      "digest": "sha256:b744ca9efd4849103d26509134b44952c45d9b0befbb2eb4a9de2601c6a4ece4",
+      "size": 390,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/evals/files/tool-script-census-converter/tool-script-spec.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/flake.lock"
+    },
+    {
+      "digest": "sha256:bd9cf3ca872f439474e382fe76ca5db6704b511d404ff7f5c614a17024d20f50",
+      "size": 1044,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/flake.nix"
+    },
+    {
+      "digest": "sha256:2772cfa6e6a871276fabc0e2f8063fb910802acf68b6176c8d90e8abdf4287bf",
+      "size": 20069,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/references/TIGER_STYLE_GODOT.md"
+    },
+    {
+      "digest": "sha256:aa594750ae7d28b5bab39b35b6af016ac5facdefaf34c950896f4ab689c509e7",
+      "size": 6785,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/references/godot-census.md"
+    },
+    {
+      "digest": "sha256:f631a6b000f80ac3f974883a1c299d4ff922aa703823eb2d5fbebad6b3657327",
+      "size": 21059,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/references/godot-cli.md"
+    },
+    {
+      "digest": "sha256:5164dc38dc83f18eba918bd1c25d74c42f2bf69b066833c6b52360d3c8e17b9b",
+      "size": 5906,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/references/godot-facial-rigging.md"
+    },
+    {
+      "digest": "sha256:398a38c413376b31ec1da3635c648d314a5d66fe4501dd5b73776f35235b5eea",
+      "size": 17121,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/references/godot-gdscript-api.md"
+    },
+    {
+      "digest": "sha256:29ec99cbfe969a156aa7edc7664f203b2d66dfd43446e29c3178c4c2a2ce2365",
+      "size": 3069,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/references/godot-golden-tests.md"
+    },
+    {
+      "digest": "sha256:e2d6bedf0d8ec69e11d154f8a5f0cb9d6187dfed5fd3704166764e5b972944f6",
+      "size": 5602,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/references/godot-owner-use.md"
+    },
+    {
+      "digest": "sha256:89d93a5f0ca01e2dd0be65d0c1311ab6d441d10244c9f1426d4074b63c5f268c",
+      "size": 4824,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/references/godot-re-alignment.md"
+    },
+    {
+      "digest": "sha256:4c05150574083b2f8be758570102fced69976411954cce778cfe90d882d3be7c",
+      "size": 2343,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:2760d8318a168a2f2e3d929d38388b68dda29ae12e9c9d8285f675e23d30049f",
+      "size": 912,
+      "uri": "skill://dev-gdscript-godot-apply-tiger-style/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive Godot from the CLI and GDScript in the Owner's Tiger Style: headless imports, exports and tool scripts with explicit contracts, exact exit-code discipline (runtime errors can hang, not fail), named deterministic converters, blend-shape/skeleton discipline measured against FACIAL-RIGGING.md, static-only RE rules for studied Godot games, and version guards. Use when working with Godot projects, project.godot, .tscn/.tres files, GDScript tool scripts, .pck packs, studied-game Godot assets, or the diver Godot LSP/DAP wiring. See references/TIGER_STYLE_GODOT.md for the full guide and references/godot-cli.md and references/godot-gdscript-api.md for the flag and API tables.",
+    "license": "Apache-2.0",
+    "name": "dev-gdscript-godot-apply-tiger-style"
+  },
+  "uri": "skill://dev-gdscript-godot-apply-tiger-style/SKILL.md"
+}

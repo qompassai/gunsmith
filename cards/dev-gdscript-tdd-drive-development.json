@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "9159b83cdbadf261a16874656694e5fa556e327879cf235903044c04793e8f41"
+  },
+  "files": [
+    {
+      "digest": "sha256:9159b83cdbadf261a16874656694e5fa556e327879cf235903044c04793e8f41",
+      "size": 8676,
+      "uri": "skill://dev-gdscript-tdd-drive-development/SKILL.md"
+    },
+    {
+      "digest": "sha256:a11d79b2465316bf80376b29d18c9d95d0ab7e032d1e5045459d766fdace04aa",
+      "size": 9109,
+      "uri": "skill://dev-gdscript-tdd-drive-development/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0b13bd69e294c91e77fd29f1e1816838aaeaca29b84633af4a6608fb29fcd2d3",
+      "size": 315,
+      "uri": "skill://dev-gdscript-tdd-drive-development/evals/files/bug-fix-reproduction/bug-report.md"
+    },
+    {
+      "digest": "sha256:5e65dd01e75e881f894638605aeeeebb142a1e51461da1495ec7e84bb1d072b9",
+      "size": 368,
+      "uri": "skill://dev-gdscript-tdd-drive-development/evals/files/new-behaviour-red-first/brief.md"
+    },
+    {
+      "digest": "sha256:06980d0b251ba4eab932f3ba2519b4f63139feecbf166be38381deaececdb62e",
+      "size": 466,
+      "uri": "skill://dev-gdscript-tdd-drive-development/evals/files/split-and-red-record-audit/brief.md"
+    },
+    {
+      "digest": "sha256:8fa31c114daa18785e76e033e4164ec13c7492eaa70bb8f8965d63a666d6473f",
+      "size": 1654,
+      "uri": "skill://dev-gdscript-tdd-drive-development/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d532fa2b526cbf5d9e8a0bfb7f316f966df41683b6fe6a857efad3aad1e527ee",
+      "size": 1247,
+      "uri": "skill://dev-gdscript-tdd-drive-development/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive GDScript and Godot 4 development test-first, in GUT idiom: a failing GUT test or test scene is written before the script or scene that makes it pass, the RED failure is observed in a headless GUT run, the production change is the minimum that turns it green, and refactoring happens only under a green suite. Adapts the estate TDD loop (dev-tdd-run) to Godot: GutTest unit tests, instanced scene tests as tracer bullets, signal-based assertions, and the half-validation / half-adversarial split. Use when implementing, bug-fixing, or refactoring GDScript and the work should be led by tests. Trigger keywords: TDD Godot, red-green-refactor, failing test first, GUT test-first, tracer bullet, regression test scene.",
+    "license": "MIT",
+    "name": "dev-gdscript-tdd-drive-development"
+  },
+  "uri": "skill://dev-gdscript-tdd-drive-development/SKILL.md"
+}

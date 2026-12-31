@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "57d48c140a086b77896d155855b25489982f2e22c9ad057214a0e8ea8b698839"
+  },
+  "files": [
+    {
+      "digest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358,
+      "uri": "skill://dev-firestore-rules-firebase-audit-rules/LICENSE"
+    },
+    {
+      "digest": "sha256:57d48c140a086b77896d155855b25489982f2e22c9ad057214a0e8ea8b698839",
+      "size": 6728,
+      "uri": "skill://dev-firestore-rules-firebase-audit-rules/SKILL.md"
+    },
+    {
+      "digest": "sha256:5b4b75c31787fb5a110e5b66354293b533ab795a9a28175aaa694ac617ebfe11",
+      "size": 14514,
+      "uri": "skill://dev-firestore-rules-firebase-audit-rules/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ebb2fac85d1f94ff670a6b7341955392c760ec03326c9e64ff000d4e92280858",
+      "size": 207,
+      "uri": "skill://dev-firestore-rules-firebase-audit-rules/evals/files/audit-hasonly-without-ownership/firestore.rules"
+    },
+    {
+      "digest": "sha256:5684ff452dadaba8e0e8ea88dba04d9299bb40e970d948503f733f56f293689e",
+      "size": 164,
+      "uri": "skill://dev-firestore-rules-firebase-audit-rules/evals/files/audit-size-and-type-limits/firestore.rules"
+    },
+    {
+      "digest": "sha256:37cfc83fdd2a8c42528f879f60800b54e4df113c506d12e7b903626e6ccf00cf",
+      "size": 240,
+      "uri": "skill://dev-firestore-rules-firebase-audit-rules/evals/files/audit-update-bypass-role/firestore.rules"
+    },
+    {
+      "digest": "sha256:b464958d250814d70d9835d69cf1b2924668e712bd0bbc176e7fa6a73f85031b",
+      "size": 190,
+      "uri": "skill://dev-firestore-rules-firebase-audit-rules/evals/files/score-hardcoded-admin-bootstrap/firestore.rules"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-firestore-rules-firebase-audit-rules/flake.lock"
+    },
+    {
+      "digest": "sha256:ba39804b6977b10d5ac5819b28413f420a621995fa50697eb47f657aa72dd5d4",
+      "size": 876,
+      "uri": "skill://dev-firestore-rules-firebase-audit-rules/flake.nix"
+    },
+    {
+      "digest": "sha256:f249cd870c9103840b8a5d4fb4735d3c8a704eb878deeedea9508d52af0f9eac",
+      "size": 1536,
+      "uri": "skill://dev-firestore-rules-firebase-audit-rules/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Audits Firebase (Firestore, Cloud Storage) security rules for vulnerabilities, privilege escalation, role bypasses, create vs update inconsistencies, resource exhaustion, type safety, size limits, and hasOnly ownership checks. Use when auditing/reviewing rules, running red-team rule assessments, or scoring against auditor checklists. Don't use for Firebase CLI (login, deploy), Auth, Crashlytics, Remote Config, or database queries.",
+    "name": "dev-firestore-rules-firebase-audit-rules"
+  },
+  "uri": "skill://dev-firestore-rules-firebase-audit-rules/SKILL.md"
+}

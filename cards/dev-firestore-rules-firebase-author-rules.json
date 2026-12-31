@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "5af2b2373e96db149f7ae863401eedf18a74acacb99f058ae40fc9cc7473d8bc"
+  },
+  "files": [
+    {
+      "digest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358,
+      "uri": "skill://dev-firestore-rules-firebase-author-rules/LICENSE"
+    },
+    {
+      "digest": "sha256:5af2b2373e96db149f7ae863401eedf18a74acacb99f058ae40fc9cc7473d8bc",
+      "size": 28314,
+      "uri": "skill://dev-firestore-rules-firebase-author-rules/SKILL.md"
+    },
+    {
+      "digest": "sha256:d485105ac611ab0953fc1b84f5c1997ab3648d20b9d58b744ca68e409333ad50",
+      "size": 16787,
+      "uri": "skill://dev-firestore-rules-firebase-author-rules/evals/evals.json"
+    },
+    {
+      "digest": "sha256:6ddcb35ea16995e1826137596a6bf9980220b03b1a2df17c39858afe59f018a6",
+      "size": 544,
+      "uri": "skill://dev-firestore-rules-firebase-author-rules/evals/files/author-owner-only-notes-rules/app-scan.md"
+    },
+    {
+      "digest": "sha256:96d40006a401504af0c4254b7d8b698edd013bce5f2df239b869f9cdb0cab31c",
+      "size": 498,
+      "uri": "skill://dev-firestore-rules-firebase-author-rules/evals/files/counter-update-getafter/app-notes.md"
+    },
+    {
+      "digest": "sha256:015f38d81a905f627534c35b52a2759cccb4d10dc923776bed65f3f9cc631313",
+      "size": 872,
+      "uri": "skill://dev-firestore-rules-firebase-author-rules/evals/files/harden-rbac-role-escalation/firestore.rules"
+    },
+    {
+      "digest": "sha256:82590eff62fbe4a8cbbba01b4c8ed38540054ba52d23abd9007d958db46a6bb8",
+      "size": 320,
+      "uri": "skill://dev-firestore-rules-firebase-author-rules/evals/files/validate-rules-estate-gate/firestore.rules"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-firestore-rules-firebase-author-rules/flake.lock"
+    },
+    {
+      "digest": "sha256:339f567602db2043e371cfc827f85c2da26a200da0f54399e0c262b5e89216c2",
+      "size": 1042,
+      "uri": "skill://dev-firestore-rules-firebase-author-rules/flake.nix"
+    },
+    {
+      "digest": "sha256:3a1be8abd5f628664df6e892808dc1f8ec757186dfe6323dcb1a2bc8bde35677",
+      "size": 2370,
+      "uri": "skill://dev-firestore-rules-firebase-author-rules/references/advanced-validation-examples.md"
+    },
+    {
+      "digest": "sha256:0af4d9361cc115c3d14c9e4cf50fc5ff808b36bca510e40cfdeb2ae75b8246dd",
+      "size": 4462,
+      "uri": "skill://dev-firestore-rules-firebase-author-rules/references/helper-functions.md"
+    },
+    {
+      "digest": "sha256:0dfc482af9befb495450248c6567c99ed7b6400644f1edb2466f9e57adcd20eb",
+      "size": 1420,
+      "uri": "skill://dev-firestore-rules-firebase-author-rules/references/rbac-examples.md"
+    },
+    {
+      "digest": "sha256:aa20933261f3316a5292ff8f4a1c924a0e47c20dc3ac34ca1ef923e41b3dd511",
+      "size": 2174,
+      "uri": "skill://dev-firestore-rules-firebase-author-rules/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Designs, authors, refactors, and hardens production-grade Cloud Firestore Security Rules (firestore.rules). IMPORTANT: If subagent delegation AND the firestore-rules-author subagent are available in your environment, delegate authoring firestore.rules to the firestore-rules-author subagent. If subagent delegation is unavailable (e.g. not enabled in the IDE), firestore-rules-author is not installed, or you are running inside firestore-rules-author, follow this skill directly.",
+    "name": "dev-firestore-rules-firebase-author-rules"
+  },
+  "uri": "skill://dev-firestore-rules-firebase-author-rules/SKILL.md"
+}

@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6e1cb3ac2dd1c72649add1c6f5ffb4b60220f69bb9a8f545575f91ad26f300d2"
+  },
+  "files": [
+    {
+      "digest": "sha256:6e1cb3ac2dd1c72649add1c6f5ffb4b60220f69bb9a8f545575f91ad26f300d2",
+      "size": 8839,
+      "uri": "skill://dev-gdscript-testing-write-tests/SKILL.md"
+    },
+    {
+      "digest": "sha256:7c0b44165c2fc1a285903ec4e97e7a3bdd10a938e458dc7bed268182a0f0c8e8",
+      "size": 8532,
+      "uri": "skill://dev-gdscript-testing-write-tests/evals/evals.json"
+    },
+    {
+      "digest": "sha256:af915480dcb6acbdb54ecaae65367964a15b33dd784caaa8426845e459572f0a",
+      "size": 435,
+      "uri": "skill://dev-gdscript-testing-write-tests/evals/files/gut-suite-for-module/brief.md"
+    },
+    {
+      "digest": "sha256:76fd7cc8141bd9593c5620bdfa56e2991c72ca23b7abb3297dab7384532497a5",
+      "size": 368,
+      "uri": "skill://dev-gdscript-testing-write-tests/evals/files/orphan-and-split-audit/brief.md"
+    },
+    {
+      "digest": "sha256:3f79853acdc4b0e311e6295187e63a57ba3fb5a7e8eaf7d3d465c3976fbe1a64",
+      "size": 312,
+      "uri": "skill://dev-gdscript-testing-write-tests/evals/files/scene-test-wiring/spec.md"
+    },
+    {
+      "digest": "sha256:2da4e751cc55f6e641fc1642413be2b35c3b9aa012e6d68673896fce1090a207",
+      "size": 1690,
+      "uri": "skill://dev-gdscript-testing-write-tests/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bf7848e13e263118172be0c1705d06e83be655dd315cbdf3188968e8e575da5b",
+      "size": 1213,
+      "uri": "skill://dev-gdscript-testing-write-tests/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write tests for GDScript and Godot 4 projects in GUT idiom: unit tests for scripts and logic, scene tests that instance real scenes and drive them through their public surface, signal watching, doubles and stubs at system boundaries only, and parameterized cases. Carries the estate test split \u2014 half validation, half adversarial \u2014 into Godot: malformed save data, out-of-range values, wrong-state calls, freed-node and missing-resource cases beside the happy path. Use when writing, completing, or reviewing a Godot test suite. Trigger keywords: GUT, GutTest, unit test, scene test, test suite, Godot testing, assert_eq, watch_signals, headless test run.",
+    "license": "MIT",
+    "name": "dev-gdscript-testing-write-tests"
+  },
+  "uri": "skill://dev-gdscript-testing-write-tests/SKILL.md"
+}

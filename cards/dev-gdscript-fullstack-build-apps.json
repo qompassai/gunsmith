@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "df5afc32b4384ecbe56c6cf2eb363bd707e666b27e769e4be76cb4d5991f840e"
+  },
+  "files": [
+    {
+      "digest": "sha256:df5afc32b4384ecbe56c6cf2eb363bd707e666b27e769e4be76cb4d5991f840e",
+      "size": 9684,
+      "uri": "skill://dev-gdscript-fullstack-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:5220ebace4325e4c1b5c604157b8870fe5593cedc0f0e2ee3de736056a03c0b2",
+      "size": 9150,
+      "uri": "skill://dev-gdscript-fullstack-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d86e65356fd929e599f27cdca849ca0d205ca7ec16fbd1490fb6d5452ac73303",
+      "size": 334,
+      "uri": "skill://dev-gdscript-fullstack-build-apps/evals/files/new-project-full-stack/brief.md"
+    },
+    {
+      "digest": "sha256:3df2fc3d4d8ffc3ebc8218b1eabc9ad302ce63e996c2d0a8518d79d32c757d48",
+      "size": 390,
+      "uri": "skill://dev-gdscript-fullstack-build-apps/evals/files/spec-and-save-audit/brief.md"
+    },
+    {
+      "digest": "sha256:b8acea8a2c72323b8ebdff9b6e67b3ce8d0c0d70b5ccd4b215e61a49ec24eb9a",
+      "size": 402,
+      "uri": "skill://dev-gdscript-fullstack-build-apps/evals/files/versioned-save-system/spec.md"
+    },
+    {
+      "digest": "sha256:66cc0e3d353c0cc77550847c22f3e2e9b6742a151e8fa84685f71c1dfd604db7",
+      "size": 1851,
+      "uri": "skill://dev-gdscript-fullstack-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:e0afd714daf50385fe0e4235ac3d4192a7c87e7400eaa339fb0762e1f0304074",
+      "size": 1436,
+      "uri": "skill://dev-gdscript-fullstack-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a complete Godot 4 game or app in GDScript, full stack: project shape (project.godot, scene tree, autoloads), GDScript scripts under Tiger Style, data and resources (Resource classes, .tres data, config), save systems with versioned formats, and GUT tests wired in from day one. Composes the Godot Tiger Style pair and the estate Godot scene-builder: draft the node tree from a spec, create containers before contents, set required properties explicitly, verify with a headless run. Use when starting, extending, or restructuring a Godot project in GDScript. Trigger keywords: Godot project, full-stack Godot, scene tree, autoload, save system, Resource, project.godot, GUT, headless build.",
+    "license": "MIT",
+    "name": "dev-gdscript-fullstack-build-apps"
+  },
+  "uri": "skill://dev-gdscript-fullstack-build-apps/SKILL.md"
+}

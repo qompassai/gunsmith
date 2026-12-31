@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "453e993d2af74a2925011b29f36bd7d3a4b6744a4bfe303a4195453e22e2f625"
+  },
+  "files": [
+    {
+      "digest": "sha256:453e993d2af74a2925011b29f36bd7d3a4b6744a4bfe303a4195453e22e2f625",
+      "size": 9938,
+      "uri": "skill://dev-gdscript-redteam-attack-games/SKILL.md"
+    },
+    {
+      "digest": "sha256:2b7065cabab91399acc44f3b569499e836b579f54c904f3dab7b480234de19ee",
+      "size": 9336,
+      "uri": "skill://dev-gdscript-redteam-attack-games/evals/evals.json"
+    },
+    {
+      "digest": "sha256:5b030ec5a2d6ee0a4f1525ec2db3cd79b59da25c0ffce1ad78d9c2b38f618d71",
+      "size": 481,
+      "uri": "skill://dev-gdscript-redteam-attack-games/evals/files/coverage-count-audit/brief.md"
+    },
+    {
+      "digest": "sha256:c2cfd2c360309d3e838fbbbd9c98c9782c92d2ff21e42e534b572088f97c20d1",
+      "size": 444,
+      "uri": "skill://dev-gdscript-redteam-attack-games/evals/files/hostile-peer-rpc/spec.md"
+    },
+    {
+      "digest": "sha256:ed54b2d568d77c40aabe67089520deba699927974836a39df34082ffbba2af80",
+      "size": 444,
+      "uri": "skill://dev-gdscript-redteam-attack-games/evals/files/save-tampering-engagement/brief.md"
+    },
+    {
+      "digest": "sha256:67494d85a1993fbfa5c6fc4495faa989525e0f141770dbc5ff9a0fef071904f9",
+      "size": 4393,
+      "uri": "skill://dev-gdscript-redteam-attack-games/references/threat-model.md"
+    },
+    {
+      "digest": "sha256:63b27096f915a5119b27740032c7459542951b4c247e04df89b686372fb65275",
+      "size": 2171,
+      "uri": "skill://dev-gdscript-redteam-attack-games/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:e978ebbe832f1fb30b9fbe3f81906fae4a8acd1cfa824d367a69e3e2d3ac64e5",
+      "size": 1481,
+      "uri": "skill://dev-gdscript-redteam-attack-games/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Adversarially test the Owner's own Godot 4 games and apps: save and state tampering (edited user:// saves, replayed old versions, corrupted dictionaries), RPC and network abuse (unauthenticated any_peer calls, forged peer ids, replicated-state spoofing), and resource and script injection (untrusted .tres or pack loading, load() of user-controlled paths, Expression evaluation of external strings). Evidence discipline throughout: reproduce first on an isolated copy, record the exact steps and the build hash, rate the finding, hand back the fix surface. Own builds only. Trigger keywords: red team Godot, save tampering, RPC abuse, multiplayer security, resource injection, Godot penetration test, cheat resistance.",
+    "license": "MIT",
+    "name": "dev-gdscript-redteam-attack-games"
+  },
+  "uri": "skill://dev-gdscript-redteam-attack-games/SKILL.md"
+}

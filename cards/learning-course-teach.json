@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d2ecdd6fbc93cdf24c8589e97d3e907183768fc4abe5fea5aff80a590e5cf4d3"
+  },
+  "files": [
+    {
+      "digest": "sha256:3768c11dd05a3525097dab04d330a3d1c2939233007314cc58f1c1141339d2d2",
+      "size": 3595,
+      "uri": "skill://learning-course-teach/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+      "size": 1068,
+      "uri": "skill://learning-course-teach/LICENSE"
+    },
+    {
+      "digest": "sha256:d2ecdd6fbc93cdf24c8589e97d3e907183768fc4abe5fea5aff80a590e5cf4d3",
+      "size": 6694,
+      "uri": "skill://learning-course-teach/SKILL.md"
+    },
+    {
+      "digest": "sha256:9136fd1b257b7cddafcaea7dec49fdd8a3b858e989eb6f936399d27ee4375773",
+      "size": 7741,
+      "uri": "skill://learning-course-teach/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c8f64f59c0b44ee988680f432a3f6b91ca80bb95f131a732d38bd4aa2b94cff7",
+      "size": 1543,
+      "uri": "skill://learning-course-teach/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:20f18e15f2bf1b1b80baf0cdb2874dcadf93d4cb395abf0e2da26d58267ff611",
+      "size": 2937,
+      "uri": "skill://learning-course-teach/references/upstream-provenance.md"
+    },
+    {
+      "digest": "sha256:fa58370868abf6d475e5561822bd9f47d8e904f96c657021d22e88a16d054e61",
+      "size": 4733,
+      "uri": "skill://learning-course-teach/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Teach the user a topic as a multi-session course of study, estate style \u2014 hardest problem first, a plain-language opening followed by full mechanism depth with no depth rationed, lessons grounded in primary sources actually opened, and progress held in the estate goals system. Use when the user asks to learn a topic as a course of study, not a one-off question. The deliverable is taught lessons over sessions; no card decks or study apps are operated. Named learning-course-teach to sit distinctly beside learning-codebase-teach, which teaches a single codebase.",
+    "license": "MIT",
+    "name": "learning-course-teach"
+  },
+  "uri": "skill://learning-course-teach/SKILL.md"
+}

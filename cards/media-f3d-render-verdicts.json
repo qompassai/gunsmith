@@ -1,0 +1,101 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6b77d99d7d7083df215bf19f118abc0dfb5c60b9095f37fc3197bfa23d9c6c4e"
+  },
+  "files": [
+    {
+      "digest": "sha256:6b77d99d7d7083df215bf19f118abc0dfb5c60b9095f37fc3197bfa23d9c6c4e",
+      "size": 15570,
+      "uri": "skill://media-f3d-render-verdicts/SKILL.md"
+    },
+    {
+      "digest": "sha256:ba4437a1dfd3196f583356d88296547a654ee18094fc0b3f063dd01c74d1d300",
+      "size": 13022,
+      "uri": "skill://media-f3d-render-verdicts/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a312f0578a818d1b29e2ad15e2fc086671edbcbec74ecfc71576a5e4a91db1d2",
+      "size": 103,
+      "uri": "skill://media-f3d-render-verdicts/evals/files/flat-preset-readd/request.md"
+    },
+    {
+      "digest": "sha256:9db4ce92a516c8a04bdf46e88c167093dc137790acd9f6f130a8596945b2b6bb",
+      "size": 178,
+      "uri": "skill://media-f3d-render-verdicts/evals/files/normals-and-edges-debug/brief.md"
+    },
+    {
+      "digest": "sha256:3b1e5fe449ef8c9eb4d533e4de2d19fd58390ddb2ad8af2591a1af110774ae01",
+      "size": 199,
+      "uri": "skill://media-f3d-render-verdicts/evals/files/turntable-verdict-pack/brief.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://media-f3d-render-verdicts/flake.lock"
+    },
+    {
+      "digest": "sha256:5a79f4517cbc6140597d13018597d07b84a9005891dff91c5e4fc730e6921cc2",
+      "size": 986,
+      "uri": "skill://media-f3d-render-verdicts/flake.nix"
+    },
+    {
+      "digest": "sha256:45da4d3ff3590699d8a70c569e9f354871b0519438000d7f8360c7b0c139216a",
+      "size": 2263,
+      "uri": "skill://media-f3d-render-verdicts/references/MODEL-VIEWER-ATTRIBUTION.md"
+    },
+    {
+      "digest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358,
+      "uri": "skill://media-f3d-render-verdicts/references/MODEL-VIEWER-LICENCE.txt"
+    },
+    {
+      "digest": "sha256:8923739c8c1b4a02dd9c8cf66da5c2a448235cb5e49e439dd7bbba944ba4fbe1",
+      "size": 935194,
+      "uri": "skill://media-f3d-render-verdicts/references/model-viewer.min.js"
+    },
+    {
+      "digest": "sha256:bed4c7f53d554a1b4eb0a532ab64a0c53d658439403eef34061515e9204dc39a",
+      "size": 1906,
+      "uri": "skill://media-f3d-render-verdicts/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bbf820e58325f5da6f72e7996cd93e21ea30bf840acb287e97aa21acba6d3b8e",
+      "size": 6270,
+      "uri": "skill://media-f3d-render-verdicts/references/verdict-pack-template.html"
+    },
+    {
+      "digest": "sha256:8f874f024fb274cb6eb8441ac4417c2bcaa4cab02ee21cd256b3a9b5697d7e4e",
+      "size": 3923,
+      "uri": "skill://media-f3d-render-verdicts/scripts/f3d-verdict.sh"
+    },
+    {
+      "digest": "sha256:79763393939bf9f7f091e494acbaa12ecd3162b74d45a554e5420ba3996814e3",
+      "size": 5068,
+      "uri": "skill://media-f3d-render-verdicts/scripts/pngcheck.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Render cheap, deterministic verdict-pack stills of a mesh with F3D (BSD-3-Clause, upstream binary, hash-pinned via the seat flake): named content-free camera presets (front, three-quarter, profiles, back, top), an 8-frame turntable set, and debug views (edges, normals-as-colour, normal glyphs, depth, armature) \u2014 headlessly, with every output PNG pixel-verified before it counts, because raw f3d can exit 0 having written nothing. Use when a torogao/lumen/meister mesh or rig needs a look-check, a verdict pack needs stills, or the Owner wants a fast by-hand viewer for a GLB/glTF/FBX/OBJ/STL/USD asset. This is the cheap first-look rung only: it does NOT replace Blender or the A10.1/A10.2 gates, does no rig/weight/bend analysis, and edits or exports nothing.",
+    "name": "media-f3d-render-verdicts"
+  },
+  "uri": "skill://media-f3d-render-verdicts/SKILL.md"
+}

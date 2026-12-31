@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c7f7eb68a356dbe1fef0f2b496936f94ad5dd14e6f97050726320fe335dae4ae"
+  },
+  "files": [
+    {
+      "digest": "sha256:074d265651a13effcf91d3088cd9d3fdf7ea6b688647c5dfc9a69d2be0ac2313",
+      "size": 943,
+      "uri": "skill://lupin-revenue-run-pipeline/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:c7f7eb68a356dbe1fef0f2b496936f94ad5dd14e6f97050726320fe335dae4ae",
+      "size": 9718,
+      "uri": "skill://lupin-revenue-run-pipeline/SKILL.md"
+    },
+    {
+      "digest": "sha256:be7c25680adc73f752b6b83aed71e3bd908fadcf1b49a51d505288b6934fa18a",
+      "size": 14717,
+      "uri": "skill://lupin-revenue-run-pipeline/evals/evals.json"
+    },
+    {
+      "digest": "sha256:54539e5b84bb5dad0603306ee0a2e1eb335a15258cccf48e32f6c00e7625402b",
+      "size": 218,
+      "uri": "skill://lupin-revenue-run-pipeline/evals/files/draft-then-file-candidate/finding-note.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://lupin-revenue-run-pipeline/flake.lock"
+    },
+    {
+      "digest": "sha256:6a97608b597d653b77f1f2a145f0a418d0a77c5bc813c0952fdb74a091ea6e20",
+      "size": 984,
+      "uri": "skill://lupin-revenue-run-pipeline/flake.nix"
+    },
+    {
+      "digest": "sha256:c1a23a7de03c5f50ef9474caab561779dddf12c9475cef1b00c85538bf518a31",
+      "size": 5159,
+      "uri": "skill://lupin-revenue-run-pipeline/references/live-census-20261219.md"
+    },
+    {
+      "digest": "sha256:3134ccde60fe0082c6b6164701bae065cb58161f4206793376491e8ba5bef274",
+      "size": 2299,
+      "uri": "skill://lupin-revenue-run-pipeline/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:2c9d345a458c28a39d6bd06aa6d7725c9b8733569560cb015ca2e45919e78afb",
+      "size": 4106,
+      "uri": "skill://lupin-revenue-run-pipeline/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run the estate revenue pipeline pair: phaedrus (research feed \u2014 finding_list, finding_get, research_submit, query_status, watchlist_list, capability_context, revenue_candidate_draft, feed_summary) drafts revenue-shaped findings one-way into lupin (revenue ledger \u2014 opportunity_list, opportunity_get, opportunity_submit, capability_list, capability_match, pipeline_summary), both lane-scoped and write-narrow by design. Use when filing a research finding, filing or checking a research query, drafting a revenue candidate, checking the opportunity pipeline, or matching text against the capability registry. Trigger keywords: lupin, phaedrus, opportunity_submit, revenue_candidate_draft, query_status, pipeline_summary, capability_match, lane scope, research feed.",
+    "name": "lupin-revenue-run-pipeline"
+  },
+  "uri": "skill://lupin-revenue-run-pipeline/SKILL.md"
+}

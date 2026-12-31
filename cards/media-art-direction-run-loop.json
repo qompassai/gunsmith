@@ -1,0 +1,136 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "88a1aa78d1981596fe1c14b5f9b312fedf97a3d6d221b14c1e220310e554031d"
+  },
+  "files": [
+    {
+      "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "uri": "skill://media-art-direction-run-loop/.write-lock"
+    },
+    {
+      "digest": "sha256:88a1aa78d1981596fe1c14b5f9b312fedf97a3d6d221b14c1e220310e554031d",
+      "size": 16853,
+      "uri": "skill://media-art-direction-run-loop/SKILL.md"
+    },
+    {
+      "digest": "sha256:2614f12b1bfdc48d9bac5768538d67eaeb3d78bace9cd5fc918f6681f50e1956",
+      "size": 18191,
+      "uri": "skill://media-art-direction-run-loop/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8bde8f86537dabe664e5ac6e55c1a3d5fcae17ed8674b2bd75c7d4f57320711f",
+      "size": 185,
+      "uri": "skill://media-art-direction-run-loop/evals/files/establish-style-authority/refs-note.md"
+    },
+    {
+      "digest": "sha256:db185b0193b0872e8f33ca5c452fb0e81d4276909a3dd400cadb38af93717583",
+      "size": 273,
+      "uri": "skill://media-art-direction-run-loop/evals/files/iterate-one-focused-change/keeper-note.md"
+    },
+    {
+      "digest": "sha256:00ec1600ccb56789e9f26423999786c2a1b49793cc7e9bfa1b60dcd614b5dd41",
+      "size": 1564,
+      "uri": "skill://media-art-direction-run-loop/figure/BUILD.md"
+    },
+    {
+      "digest": "sha256:c3d8f566ae3ab04e08af754118375b223a7698f1a621983b9271dabe3e4ec306",
+      "size": 441,
+      "uri": "skill://media-art-direction-run-loop/figure/evidence/audit.json"
+    },
+    {
+      "digest": "sha256:47a651467869e1ffc886235ec7e0872829a783990ab8f974b7e700d30efc1486",
+      "size": 730,
+      "uri": "skill://media-art-direction-run-loop/figure/evidence/capture.json"
+    },
+    {
+      "digest": "sha256:d4622fe85e119ba2c093be1eeeb564084d9b79e210fc8061b2f32cda7ae46424",
+      "size": 165607,
+      "uri": "skill://media-art-direction-run-loop/figure/evidence/sk0469-btn0-Accept_as_keeper.png"
+    },
+    {
+      "digest": "sha256:c03eedee1f3dc933fd0a94d9ea260363e9b038b8fbf3eb9eb794c2cd49d5385d",
+      "size": 166250,
+      "uri": "skill://media-art-direction-run-loop/figure/evidence/sk0469-btn1-Reject.png"
+    },
+    {
+      "digest": "sha256:9ed0945f4646948f1edb957febc9889a64633e9023a7f098c581782c6addfd10",
+      "size": 168073,
+      "uri": "skill://media-art-direction-run-loop/figure/evidence/sk0469-btn2-Run_it_again.png"
+    },
+    {
+      "digest": "sha256:2ea0d4fe7ca0e7ac5aa8bd598c0096fa9c0047aaa49cb2d18ef6a9fc772b52c0",
+      "size": 172704,
+      "uri": "skill://media-art-direction-run-loop/figure/evidence/sk0469-rest-dark.png"
+    },
+    {
+      "digest": "sha256:9ed0945f4646948f1edb957febc9889a64633e9023a7f098c581782c6addfd10",
+      "size": 168073,
+      "uri": "skill://media-art-direction-run-loop/figure/evidence/sk0469-rest-light.png"
+    },
+    {
+      "digest": "sha256:49ff1295971fa5a5f35c7f4db5b115a03f462543ac4050a88220741752746efb",
+      "size": 96736,
+      "uri": "skill://media-art-direction-run-loop/figure/evidence/sk0469-zoom-left.png"
+    },
+    {
+      "digest": "sha256:3bf4c55cba4dac7c5ead6d2b3620196ca598cfc9894f022b43792d5ca406adcf",
+      "size": 97113,
+      "uri": "skill://media-art-direction-run-loop/figure/evidence/sk0469-zoom-right.png"
+    },
+    {
+      "digest": "sha256:0274b3d301a758ad208042a6b73e5764e8387a0b02747f3d79158fab146c290a",
+      "size": 34875,
+      "uri": "skill://media-art-direction-run-loop/figure/explainer.html"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://media-art-direction-run-loop/flake.lock"
+    },
+    {
+      "digest": "sha256:2c5dbc67f1939344b3d19d8ee4871f95b15c3ba1a240200dcddcd9c9258f7d89",
+      "size": 989,
+      "uri": "skill://media-art-direction-run-loop/flake.nix"
+    },
+    {
+      "digest": "sha256:77fcf2abe08938249756c69b71fd32eb7050d4d724766ecc9a4658b680132b5d",
+      "size": 5008,
+      "uri": "skill://media-art-direction-run-loop/references/local-route-rubric.md"
+    },
+    {
+      "digest": "sha256:2ed21b1a53cfde6657a66bab522ce455323a8cff883d8a5ce14b049c58074c95",
+      "size": 2315,
+      "uri": "skill://media-art-direction-run-loop/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:04a359a2002e2850373e05768a1dbbb9e65fc433a2964dc1c01baf9948846c4a",
+      "size": 3270,
+      "uri": "skill://media-art-direction-run-loop/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Iteratively art-direct AI-generated artwork to a keeper: establish style-authority references, chain focused edits from the last accepted version (primo-local Qwen edit route by default; media.generate_image snapshot resumption when the hosted route is used), keep a recorded keeper chain (path + snapshot ID + SHA-256), and present every version phone-readable with its provenance. Trigger when the Owner asks to create, refine, or iterate on title art, key art, or any generated image, including a portrait or restyle \"in the style of\" a named work, game, or artist.",
+    "name": "media-art-direction-run-loop"
+  },
+  "uri": "skill://media-art-direction-run-loop/SKILL.md"
+}

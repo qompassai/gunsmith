@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c14e396b9787b974e9e8d27289dfe2eccbda6cbcddfab6593ed8a59f2cf93c5d"
+  },
+  "files": [
+    {
+      "digest": "sha256:b67ca0057c255c76e55fa4ff3f4870a11fae69d1ec29aa07883d385403a7f2e8",
+      "size": 7068,
+      "uri": "skill://media-animation-author-expression-peaks/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:c14e396b9787b974e9e8d27289dfe2eccbda6cbcddfab6593ed8a59f2cf93c5d",
+      "size": 13023,
+      "uri": "skill://media-animation-author-expression-peaks/SKILL.md"
+    },
+    {
+      "digest": "sha256:72e6864b6012a1d013ebd7f70601a1536a370a67f020a17c25b4c9d3ddfae7e4",
+      "size": 14593,
+      "uri": "skill://media-animation-author-expression-peaks/evals/evals.json"
+    },
+    {
+      "digest": "sha256:af62b49e34b72c4564e892ca05cf0af04b7be97b970a136e1bd77ef5a18887d4",
+      "size": 5053,
+      "uri": "skill://media-animation-author-expression-peaks/references/eye-authoring.md"
+    },
+    {
+      "digest": "sha256:cce9ad49dcd44ceb07c9b9eb020a84a31e1503151d75336116dcc142952666ed",
+      "size": 6466,
+      "uri": "skill://media-animation-author-expression-peaks/references/melt-law.md"
+    },
+    {
+      "digest": "sha256:673d2eff6ec35efc11537ee0f4abd16604b5d14c8dd525eea965f0ae6274d4b0",
+      "size": 4151,
+      "uri": "skill://media-animation-author-expression-peaks/references/peak-authoring.md"
+    },
+    {
+      "digest": "sha256:334c17332b43e05e1ac23a607b69e100d2bd55f4aa046c46bb0d42d056599c63",
+      "size": 2878,
+      "uri": "skill://media-animation-author-expression-peaks/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:00185155b97bc3fb5120d899bf2628d72d92ee06be2c656490f3612f8a219fe5",
+      "size": 2258,
+      "uri": "skill://media-animation-author-expression-peaks/references/verification.md"
+    },
+    {
+      "digest": "sha256:727361dd24cf511b1c5bf50d65c3222d96630071b96d7c05aa5a7fddee14a217",
+      "size": 3122,
+      "uri": "skill://media-animation-author-expression-peaks/scripts/build_peak_code.py"
+    },
+    {
+      "digest": "sha256:3ea600a08a8de0a560535dfa1e2c2048dc03a46e50c8d77408298a9324ca6659",
+      "size": 4258,
+      "uri": "skill://media-animation-author-expression-peaks/scripts/cure_eyes.py"
+    },
+    {
+      "digest": "sha256:0e1627a24b2d3db44a44c83a5e02a60ee1f0977916762d5076c62079ea57e4e7",
+      "size": 3586,
+      "uri": "skill://media-animation-author-expression-peaks/scripts/cure_eyes_variants.py"
+    },
+    {
+      "digest": "sha256:0e1a2e171771094000c40fa45caff09017aff4537578d7c61fbc11959c7870b5",
+      "size": 747,
+      "uri": "skill://media-animation-author-expression-peaks/scripts/finish_gif.sh"
+    },
+    {
+      "digest": "sha256:99f106c129447ba5b2d628f739258d245d7cf9da8cb43eab855df4c3e667d141",
+      "size": 4692,
+      "uri": "skill://media-animation-author-expression-peaks/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Defeat the I2V face melt: image-to-video (LTX-Video proven) dissolves out-of-distribution expressions \u2014 the ahegao class: rolled eyes, open mouth, tongue \u2014 within ~4 frames: the denoiser corrects toward a canonical face, compounding with no anchor after frame 0. The cure is deterministic code animation (D-1397): author the segment on the pixel grid from keyframes at the beats, Bayer ordered-dissolve morphs and trembling holds \u2014 every output pixel is a keyframe pixel, so melting is impossible, out-moving every LTX variant on the face-MAD metric. Includes grid-level eye authoring for the rolled-up cross-eyed read, the four NOT ADAPTED routes with measured evidence, and the verification discipline (frame-step 0/2/4/8, hash-named versions, before/after sheets). Use when an I2V segment must carry an extreme expression, a face dissolves mid-segment, or an expression peak is authored for a GIF/clip. Trigger keywords: face melt, ahegao animation, expression peak, D-1397, ordered dissolve, LTX melt.",
+    "name": "media-animation-author-expression-peaks"
+  },
+  "uri": "skill://media-animation-author-expression-peaks/SKILL.md"
+}

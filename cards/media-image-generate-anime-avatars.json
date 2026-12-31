@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "5c20fef5a62be508663133f079da1fba234073589807fc8558f1c4ef64828c94"
+  },
+  "files": [
+    {
+      "digest": "sha256:5c20fef5a62be508663133f079da1fba234073589807fc8558f1c4ef64828c94",
+      "size": 9298,
+      "uri": "skill://media-image-generate-anime-avatars/SKILL.md"
+    },
+    {
+      "digest": "sha256:37c66684dd81c2fee61e2b1167f5930296304d292d31dfc653fdce811c3d2872",
+      "size": 8502,
+      "uri": "skill://media-image-generate-anime-avatars/evals/evals.json"
+    },
+    {
+      "digest": "sha256:bfd46aabaa9086c948e755a167b0e01b74d144a7347e71b656cc74effcc5307c",
+      "size": 1933,
+      "uri": "skill://media-image-generate-anime-avatars/references/avatar-procedure.md"
+    },
+    {
+      "digest": "sha256:a3651719b7401b2ba68a489ea9f110463b41496310d27f4d3d2475caf22bc02a",
+      "size": 1533,
+      "uri": "skill://media-image-generate-anime-avatars/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:9a99bd978003b291b9b6ef157945cc8eab96edda1cf7393d48dc10b698178b7e",
+      "size": 1806,
+      "uri": "skill://media-image-generate-anime-avatars/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Generate anime-style avatars and character portraits on estate-local generation only: photo-to-anime restyle, original anime avatars, style families (manga ink, cyberpunk neon, chibi/SD, soft watercolour storybook), profile-picture crops, full-body avatar designs, and multi-angle character sheets for identity reference. Origination is wai (txt2img only); face/eyes unification is iris; photo restyle runs through the primo-local Qwen edit route. No hosted generation API is a route in this skill. Use when an anime avatar, portrait, profile picture, or character sheet is wanted and no full character-art production (keeper governance, expression sets) is in scope \u2014 that is game-character-produce-character-art. Trigger keywords: anime avatar, photo to anime, anime portrait, profile picture, character sheet, chibi avatar, anime pfp.",
+    "name": "media-image-generate-anime-avatars"
+  },
+  "uri": "skill://media-image-generate-anime-avatars/SKILL.md"
+}

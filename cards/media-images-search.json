@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "cb54af5b9453224577aeefd031768a24f73873c61e4e702d9a601779152f4da8"
+  },
+  "files": [
+    {
+      "digest": "sha256:cb54af5b9453224577aeefd031768a24f73873c61e4e702d9a601779152f4da8",
+      "size": 9394,
+      "uri": "skill://media-images-search/SKILL.md"
+    },
+    {
+      "digest": "sha256:1ebbe532ee0d91549d717a56931eb9c74aa03d9b0878c85c246d7cad73c43a8a",
+      "size": 13249,
+      "uri": "skill://media-images-search/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0805fc4f7744e186b999599f81f280be671a26cda9f506bd7b6517b443be872b",
+      "size": 124,
+      "uri": "skill://media-images-search/evals/files/durable-document-image/brief.md"
+    },
+    {
+      "digest": "sha256:722c3a156e7c6a6586ad44e301ebd138c8b142f1ed31d52d04bcbebf62a1d26a",
+      "size": 129,
+      "uri": "skill://media-images-search/evals/files/find-reference-photo/brief.md"
+    },
+    {
+      "digest": "sha256:ce32fffe930fd40078108a4f4c8f1f3aad777ba87e1b9e478c99f23c83b6d82e",
+      "size": 121,
+      "uri": "skill://media-images-search/evals/files/preview-url-as-durable/request.md"
+    },
+    {
+      "digest": "sha256:5bd2c587453decbea9f95d2db8bb1ae66d3c5841f88c8eb604232465cee73156",
+      "size": 163,
+      "uri": "skill://media-images-search/evals/files/stage-generation-reference/brief.md"
+    },
+    {
+      "digest": "sha256:552a4c4e95e7bc543309fe71d3fa1888214b2705d852ebcb8925b0cf106fec4d",
+      "size": 1692,
+      "uri": "skill://media-images-search/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Search the web by text query for image URLs and source pages, for feeds, documents, presentations, and visual references for generation. Choose download-safe locators, preflight them before durable use, and stage reference photos with provenance intact. Use for image search, stock photo lookup, and reference photo requests. Never for identifying a person from a supplied photograph.",
+    "name": "media-images-search"
+  },
+  "uri": "skill://media-images-search/SKILL.md"
+}

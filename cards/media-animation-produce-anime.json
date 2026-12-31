@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "09105ebe6e17a1f729706671ab42b04da6148db02299affd711b352e22012274"
+  },
+  "files": [
+    {
+      "digest": "sha256:09105ebe6e17a1f729706671ab42b04da6148db02299affd711b352e22012274",
+      "size": 14115,
+      "uri": "skill://media-animation-produce-anime/SKILL.md"
+    },
+    {
+      "digest": "sha256:eba42ee2c814557a0d2992d1c9dccd1c60f1c4eb4f954cb45813bfb4081213cf",
+      "size": 9052,
+      "uri": "skill://media-animation-produce-anime/evals/evals.json"
+    },
+    {
+      "digest": "sha256:cd8183078bbe59ceab40cc75bedaabd7c068ddccb7119803ab9ab6d1400dd735",
+      "size": 2820,
+      "uri": "skill://media-animation-produce-anime/references/production-grammar.md"
+    },
+    {
+      "digest": "sha256:6a006fefba79d75a40c75827b4c34db3ba7b382923e45f9f0e84e0a0b5d57caa",
+      "size": 1561,
+      "uri": "skill://media-animation-produce-anime/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d3c4469560924fa05fac10677a1e48d464caa93a484e39bfacb28bfda399c996",
+      "size": 1957,
+      "uri": "skill://media-animation-produce-anime/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Produce anime and stylised 2D animation as a craft discipline on estate-local routes: the cel visual grammar (flat colour, hard-edged shadow, weighted line), limited animation and framerate modulation (on ones/twos/threes, enforced by frame stepping in post, not by prompt hope), sakuga/impact/smear vocabulary, prompting vocabulary for the look, model-sheet consistency workflow, anime shot grammar, and anime-specific QC. Generative output is candidate material only \u2014 what ships is frozen into a deterministic spec under game-authoring-author-animation. Generation is estate-local only (wai stills, local LTX video on primo, rose-served local models); no hosted video or image API is a route. Use when a deliverable should read as anime (cel-shaded, limited-animation, sakuga), not photoreal, 3D-CG or Western-cartoon. Trigger keywords: anime production, limited animation, on twos, on threes, sakuga, impact frame, cel look, framerate modulation, anime shot planning, model sheet consistency.",
+    "name": "media-animation-produce-anime"
+  },
+  "uri": "skill://media-animation-produce-anime/SKILL.md"
+}

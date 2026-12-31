@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c681f6e3031dfd301c3de6d52074e847504b55b47999e7c5ce2aa72915f9ad10"
+  },
+  "files": [
+    {
+      "digest": "sha256:c681f6e3031dfd301c3de6d52074e847504b55b47999e7c5ce2aa72915f9ad10",
+      "size": 5554,
+      "uri": "skill://learning-linkedin-study/SKILL.md"
+    },
+    {
+      "digest": "sha256:5af869baeff33ecf3c85c9d48dcd655fd8b83288982648de111935b995a5bc9c",
+      "size": 12441,
+      "uri": "skill://learning-linkedin-study/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d83c6a0d57e765daad5d54f13ca124dc70eb71bb913038420a2e0d1cd7599113",
+      "size": 278,
+      "uri": "skill://learning-linkedin-study/evals/files/drills-from-notes/notes-excerpt.md"
+    },
+    {
+      "digest": "sha256:7d53dd203f8ee9d25536e52d240ee593a265dd7ca4750c2e8b636c5f0f097688",
+      "size": 225,
+      "uri": "skill://learning-linkedin-study/evals/files/goal-to-shortlist/goal.md"
+    },
+    {
+      "digest": "sha256:335ca0999423301375ac403872673134fa6df743976b568ba14ce9f67e426edc",
+      "size": 321,
+      "uri": "skill://learning-linkedin-study/evals/files/resume-from-tracker/TRACKER.md"
+    },
+    {
+      "digest": "sha256:07825dd4290eea42507264389e28da9d0c878f7dbb56d83736495288bd8f12a2",
+      "size": 336,
+      "uri": "skill://learning-linkedin-study/evals/files/section-notes-from-syllabus/section-material.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://learning-linkedin-study/flake.lock"
+    },
+    {
+      "digest": "sha256:9e91f8b79c4c91410bd246eaba6923a84c21be4cea10ca11a7e8f4eafe15c9be",
+      "size": 823,
+      "uri": "skill://learning-linkedin-study/flake.nix"
+    },
+    {
+      "digest": "sha256:fe86a9ca45c18e77dc324706643a23f51bb380cdc9d4ed8e9405300ec97d73d1",
+      "size": 1775,
+      "uri": "skill://learning-linkedin-study/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:c93c82ed32309055d9615fcd347e1aff7b1e80758d7da6c95699130eb2286851",
+      "size": 831,
+      "uri": "skill://learning-linkedin-study/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Pick LinkedIn Learning courses for a stated goal and turn a chosen course into study notes: shortlist at most three candidate courses from the LinkedIn Learning catalogue by syllabus fit, level, and recency, convert the chosen course's syllabus and material into mechanism-level notes files with worked exercises, and track progress across sessions in a durable local tracker file. Use when the user asks to learn X with LinkedIn Learning, wants a course found on a topic, wants notes made from a course they are taking, or wants to resume a LinkedIn Learning track. Pairs with goal and certification workflows (e.g. Salesforce cert prep).",
+    "name": "learning-linkedin-study"
+  },
+  "uri": "skill://learning-linkedin-study/SKILL.md"
+}

@@ -1,0 +1,87 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e0a9c39a04795fcdf0fbc56e35f60692b979735ab94eb57b7a0e653cf5b8a4bd"
+  },
+  "files": [
+    {
+      "digest": "sha256:e0a9c39a04795fcdf0fbc56e35f60692b979735ab94eb57b7a0e653cf5b8a4bd",
+      "size": 11143,
+      "uri": "skill://media-capture-frame-exact/SKILL.md"
+    },
+    {
+      "digest": "sha256:e9662d6caaea1c4609868c246aaa393bba6bacd9dd2a5824027220498838f254",
+      "size": 14945,
+      "uri": "skill://media-capture-frame-exact/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f665d19ad297f1e3bb4e432c3c81358cf11bfdd6897bd214f880250c85704818",
+      "size": 205,
+      "uri": "skill://media-capture-frame-exact/evals/files/build-comparison-strip/NOTICE.md"
+    },
+    {
+      "digest": "sha256:099d7e6951866486102e65be262f75e190925b8ac381ebfb79542fe32e80d7f0",
+      "size": 456,
+      "uri": "skill://media-capture-frame-exact/evals/files/capture-fixture-sixty-frames/page.html"
+    },
+    {
+      "digest": "sha256:3a4f3fc9b846a52c61df1028f6136bae54482996b46b3ba3796fc8253874b8aa",
+      "size": 2473,
+      "uri": "skill://media-capture-frame-exact/fixtures/virtual-clock-fixture.html"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://media-capture-frame-exact/flake.lock"
+    },
+    {
+      "digest": "sha256:8d3655df0847bf76ba34e550b36ad5d73c96c1c0e21c317d9a471af0000152b6",
+      "size": 1000,
+      "uri": "skill://media-capture-frame-exact/flake.nix"
+    },
+    {
+      "digest": "sha256:353a5cb62de1aea4dd3efc9e489528bb7c7437d11d726dee0cc07a5286053cf1",
+      "size": 1964,
+      "uri": "skill://media-capture-frame-exact/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bdf709d64b3c62d013a84a93760c93b06f28ecfb04ad72a6407fcea0dabf134d",
+      "size": 8081,
+      "uri": "skill://media-capture-frame-exact/references/virtual-clock-frame-capture.md"
+    },
+    {
+      "digest": "sha256:f139334feaaffe5f05c24db33ffc9030d942d86718e2e0937ae4796271daff46",
+      "size": 3129,
+      "uri": "skill://media-capture-frame-exact/scripts/compare_sheet.py"
+    },
+    {
+      "digest": "sha256:1c9479fbbb6b7c73027d4cd9409da8c6e842eaf0b1b369adbbba30273bc8a086",
+      "size": 19163,
+      "uri": "skill://media-capture-frame-exact/scripts/frame_capture.mjs"
+    }
+  ],
+  "frontmatter": {
+    "description": "Use when capturing a web surface \u2014 a page, web view, or browser-rendered scene \u2014 as an exact frame sequence: frame-exact capture at a fixed rate (60 fps recording by construction, not by wall clock), driven by a virtual clock injected before page scripts run. Applies to verdict pack frames, clip export from web-adjacent surfaces, parity checks of browser-rendered material, and any capture whose frames must be gated against a frozen spec. Replaces wall-clock screen recording, which drops and duplicates frames silently.",
+    "license": "MIT",
+    "name": "media-capture-frame-exact"
+  },
+  "uri": "skill://media-capture-frame-exact/SKILL.md"
+}

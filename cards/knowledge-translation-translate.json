@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6fb6748794c925984125045c2c3691adb4bd09b0509721e211c08a81ab632734"
+  },
+  "files": [
+    {
+      "digest": "sha256:6fb6748794c925984125045c2c3691adb4bd09b0509721e211c08a81ab632734",
+      "size": 5744,
+      "uri": "skill://knowledge-translation-translate/SKILL.md"
+    },
+    {
+      "digest": "sha256:20000af63f1def0660b6d8e02d27328ed874dc55e14846d72d9c5325bfd11a22",
+      "size": 13643,
+      "uri": "skill://knowledge-translation-translate/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f77571f390fa3795cbf441c4fe2ec50288cfa4cc4c0100ef0ddb73d6e99698d4",
+      "size": 149,
+      "uri": "skill://knowledge-translation-translate/evals/files/ambiguous-technical-term/source.txt"
+    },
+    {
+      "digest": "sha256:09c58b1fb3434e689c275ac7254d61dd58330b907fd5de5afc4446011304fa58",
+      "size": 186,
+      "uri": "skill://knowledge-translation-translate/evals/files/regional-variant-deliverable/source.txt"
+    },
+    {
+      "digest": "sha256:37514646249167538adf45e9023aa1182a2e4490676503ea2a40457df801693f",
+      "size": 93,
+      "uri": "skill://knowledge-translation-translate/evals/files/short-passage-second-rendering/source.txt"
+    },
+    {
+      "digest": "sha256:ebd40213c03ef8641f685fbb9c74435cc1f096b5a1bcd43a61559c5a2179e6d0",
+      "size": 108,
+      "uri": "skill://knowledge-translation-translate/evals/files/translate-document-with-glossary/glossary.md"
+    },
+    {
+      "digest": "sha256:b33933cac754e51deae91e6b2e3787344c0a28e85b7e959e884224b8726f1ba0",
+      "size": 186,
+      "uri": "skill://knowledge-translation-translate/evals/files/translate-document-with-glossary/source.txt"
+    },
+    {
+      "digest": "sha256:b078ed8e66681953009c306d4adc54a3f9e39ce55bc602110672cce216826f10",
+      "size": 1407,
+      "uri": "skill://knowledge-translation-translate/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Translate text, documents, and transcripts for the intended reader while preserving meaning, terminology, and usable formatting. Use for translation, localization wording, glossaries, and regional variants.",
+    "name": "knowledge-translation-translate"
+  },
+  "uri": "skill://knowledge-translation-translate/SKILL.md"
+}

@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e86017d34b10f476f4064720dcd9df4782081d09ef9830dfbc1841eb8c5ac168"
+  },
+  "files": [
+    {
+      "digest": "sha256:a850f9fd7ccdf3476b9bb587792e5f149ac259501f70e5bc07696b96320c601b",
+      "size": 3599,
+      "uri": "skill://learning-codebase-teach/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+      "size": 1067,
+      "uri": "skill://learning-codebase-teach/LICENSE"
+    },
+    {
+      "digest": "sha256:e86017d34b10f476f4064720dcd9df4782081d09ef9830dfbc1841eb8c5ac168",
+      "size": 7678,
+      "uri": "skill://learning-codebase-teach/SKILL.md"
+    },
+    {
+      "digest": "sha256:df8267beea22988f407c5fc8a85aa1ea653d7ccc18829db6927f5731b0d8ca88",
+      "size": 7853,
+      "uri": "skill://learning-codebase-teach/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c3135f87d47a0d0e1ba7dd6b1de0570c3da8e70f8598f768af017553887cef6d",
+      "size": 2025,
+      "uri": "skill://learning-codebase-teach/references/investigation.md"
+    },
+    {
+      "digest": "sha256:bb150769c5c66dcb2a1150d5c6ff8aae4aaf03db2735ffb75b33b8bf84233205",
+      "size": 1338,
+      "uri": "skill://learning-codebase-teach/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8d843e58aba212e37e551dd53c0083e62f8af7af5edea8ef99468e52e718d0a9",
+      "size": 2021,
+      "uri": "skill://learning-codebase-teach/references/upstream-provenance.md"
+    },
+    {
+      "digest": "sha256:93e03d117faf4827fdd2b4ee7a65bc96c49bb1542df5523ec1a70d75f0264db6",
+      "size": 4690,
+      "uri": "skill://learning-codebase-teach/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Explain a body of work \u2014 a subsystem, a change, a codebase \u2014 so the user actually understands what it is, how it works, and why it is built that way, in one plain account. Use for teach me this, help me really understand X, or explain this change or subsystem to me. The how and the why are investigated directly in the work itself; the answer opens with the smallest complete statement, then gives the mechanism layer in the same reply.",
+    "license": "MIT",
+    "name": "learning-codebase-teach"
+  },
+  "uri": "skill://learning-codebase-teach/SKILL.md"
+}

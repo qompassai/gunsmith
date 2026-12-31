@@ -1,0 +1,92 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c4b131281b573ae6039d09614e7925eb27d8a6abeda3a0653cb5af52d72ee672"
+  },
+  "files": [
+    {
+      "digest": "sha256:98a287e1749d17042441d48f019e8e6a46f190b2e6c6a56c99ef0121180d7a17",
+      "size": 1801,
+      "uri": "skill://learn-srs-manage-cards/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:dab8afdce1806d4257e423c796485299ecc19f42f908b8a10ab8dbd5e8018d51",
+      "size": 1064,
+      "uri": "skill://learn-srs-manage-cards/LICENSE"
+    },
+    {
+      "digest": "sha256:c4b131281b573ae6039d09614e7925eb27d8a6abeda3a0653cb5af52d72ee672",
+      "size": 9847,
+      "uri": "skill://learn-srs-manage-cards/SKILL.md"
+    },
+    {
+      "digest": "sha256:b568240a39c9171e6517aca80c63b39b305f86fa6c18066d2841c25e843f18bc",
+      "size": 10514,
+      "uri": "skill://learn-srs-manage-cards/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://learn-srs-manage-cards/flake.lock"
+    },
+    {
+      "digest": "sha256:d4030475d630169b333e5e9e2f8aa01b7a000595302f083fab6d8a5d77f77c8b",
+      "size": 979,
+      "uri": "skill://learn-srs-manage-cards/flake.nix"
+    },
+    {
+      "digest": "sha256:d68960f3b8baef47bc54dad485ab9d6a760c2ec76a3e046f7ed2704f6bb1cc4a",
+      "size": 4072,
+      "uri": "skill://learn-srs-manage-cards/references/addon-dialect.md"
+    },
+    {
+      "digest": "sha256:de1b9e7d3d7ff07a095b161c67b97243e35dc3fa2be3f919ad6aa287f3187cf2",
+      "size": 2740,
+      "uri": "skill://learn-srs-manage-cards/references/ankiconnect-actions.md"
+    },
+    {
+      "digest": "sha256:2999c7ba91cb2dfa301e0befe4848c43fd835b6de9920c3e9f72b995af8762e0",
+      "size": 1997,
+      "uri": "skill://learn-srs-manage-cards/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:b87cd748ac53c34d334eed82c16252f001f1868bc94a567b815ace95c3530453",
+      "size": 4184,
+      "uri": "skill://learn-srs-manage-cards/references/upstream-provenance.md"
+    },
+    {
+      "digest": "sha256:a4b61b23df0cb73b4ed3334a4f27069118575efc98ecf322efac02f27ec41230",
+      "size": 7204,
+      "uri": "skill://learn-srs-manage-cards/scripts/anki.sh"
+    },
+    {
+      "digest": "sha256:1afc2782277486ba795172262dcc5ca17e2df1449f24d75881a6aa38641d02ac",
+      "size": 5663,
+      "uri": "skill://learn-srs-manage-cards/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate the user's Anki collection through AnkiConnect \u2014 the estate's spaced-repetition practice for keeping studied material recallable over the long term. Cards carry definitions, terms, and facts the user has studied; Anki's scheduler brings each card back for review at expanding intervals, timed to when recall of it is fading, and the grade recorded at each review sets the next interval \u2014 days, then weeks, then months \u2014 so material prepared for a test or a course is still recallable long after it was first learned. Create and edit notes and flashcards, list, search, update, or delete decks and notes, and work through the cards scheduled as due, recording a grade for each card reviewed. The artefact changed is the Anki database \u2014 decks, notes, and card scheduling state. Not tutoring or teaching a topic, not course study notes, and not any other app's saved lists: use when the ask names Anki, decks, notes, or due cards, or asks for this spaced-review practice itself.",
+    "license": "MIT",
+    "name": "learn-srs-manage-cards"
+  },
+  "uri": "skill://learn-srs-manage-cards/SKILL.md"
+}

@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7152fc0f8ac6d965d12696fa850b15d484d1fbe52998285d3e0d6339a6e45eba"
+  },
+  "files": [
+    {
+      "digest": "sha256:7152fc0f8ac6d965d12696fa850b15d484d1fbe52998285d3e0d6339a6e45eba",
+      "size": 9636,
+      "uri": "skill://knowledge-documents-manage/SKILL.md"
+    },
+    {
+      "digest": "sha256:1b7f54f5442a1df791d9f74ae5128351bb958422182d9a1a865d56a8fbb13013",
+      "size": 10710,
+      "uri": "skill://knowledge-documents-manage/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d21e9d8f0da8610d4c58face4ca5ca7471434aee7c365783877e89b6f63ed229",
+      "size": 160,
+      "uri": "skill://knowledge-documents-manage/evals/files/review-supplier-memo/code/extraction-manifest.md"
+    },
+    {
+      "digest": "sha256:5ccd394a9afec0ab11b233df63abc3427782841bbaef7459bec3a9778c4edc22",
+      "size": 226,
+      "uri": "skill://knowledge-documents-manage/evals/files/review-supplier-memo/code/memo.md"
+    },
+    {
+      "digest": "sha256:9a024c0c4a7f4dc9228863520870de5abec87b4214f66f5cd202a904ebd25811",
+      "size": 261,
+      "uri": "skill://knowledge-documents-manage/evals/files/tighten-project-update/code/update-draft.md"
+    },
+    {
+      "digest": "sha256:3ba783be1cf0156aafbeda3f1d4e173aaae7acb8dcf67eaf932a6af8755265ad",
+      "size": 95,
+      "uri": "skill://knowledge-documents-manage/evals/files/verify-budget-spreadsheet/code/budget.csv"
+    },
+    {
+      "digest": "sha256:a07a6e4454a306df07cdefbf4deb354e312072795c4ff1e710125fff4d1018aa",
+      "size": 1484,
+      "uri": "skill://knowledge-documents-manage/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Read, write and revise documents, PDFs, spreadsheets and presentations, with findings tied to their source and an editable source kept for later changes. Use for creating or editing a file, reviewing one or several files, extracting evidence, checking numbers, and exporting a finished file.",
+    "name": "knowledge-documents-manage"
+  },
+  "uri": "skill://knowledge-documents-manage/SKILL.md"
+}

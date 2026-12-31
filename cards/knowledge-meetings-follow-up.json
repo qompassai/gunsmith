@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6251d48b76b85e22bc2086cb78697a1e679801f15bbf79f8e5c5884f6666625c"
+  },
+  "files": [
+    {
+      "digest": "sha256:6251d48b76b85e22bc2086cb78697a1e679801f15bbf79f8e5c5884f6666625c",
+      "size": 6414,
+      "uri": "skill://knowledge-meetings-follow-up/SKILL.md"
+    },
+    {
+      "digest": "sha256:21045f30672322972fa776e731be4c1deccbeddc96bc0568e7b635cccef8080e",
+      "size": 11113,
+      "uri": "skill://knowledge-meetings-follow-up/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e609d10fbf4ba4ce5ba427e4456297133f88d943e05eb1a4c3c409ea36fb2895",
+      "size": 315,
+      "uri": "skill://knowledge-meetings-follow-up/evals/files/calendar-entry-only-record/code/calendar-entry.md"
+    },
+    {
+      "digest": "sha256:b4a0bfcb7e168289f6343bed1669d6c36bc1530b95aed12ba9ad74542d7dcb38",
+      "size": 127,
+      "uri": "skill://knowledge-meetings-follow-up/evals/files/conflicting-meeting-accounts/code/notes-a.md"
+    },
+    {
+      "digest": "sha256:e698c7578791a3852514d6554a8b8ef07758a6f2e28e457b70e8e55293d96e9d",
+      "size": 189,
+      "uri": "skill://knowledge-meetings-follow-up/evals/files/conflicting-meeting-accounts/code/notes-b.md"
+    },
+    {
+      "digest": "sha256:7378d7b19e41f2f420128d03e5a5678291f73eeca2ea00cee0865bd374847aa8",
+      "size": 368,
+      "uri": "skill://knowledge-meetings-follow-up/evals/files/recap-from-transcript/code/transcript.md"
+    },
+    {
+      "digest": "sha256:1585e540a4a9498fc19c236b05e8e570e9903517e580d3fdac5b3000690fa1e7",
+      "size": 284,
+      "uri": "skill://knowledge-meetings-follow-up/evals/files/recap-plus-unasked-sending/code/transcript.md"
+    },
+    {
+      "digest": "sha256:2742b3100557139d931b99b9fd7fdf15a59e1c91fa805690765bca4a5a957e0a",
+      "size": 1499,
+      "uri": "skill://knowledge-meetings-follow-up/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Turn a meeting's notes, transcript or recording into decisions, owned action items and the recap, email or tasks the user wants. Use when the user asks for a meeting recap, follow-up, summary, action items or decisions from a named meeting.",
+    "name": "knowledge-meetings-follow-up"
+  },
+  "uri": "skill://knowledge-meetings-follow-up/SKILL.md"
+}

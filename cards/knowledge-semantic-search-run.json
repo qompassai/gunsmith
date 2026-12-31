@@ -1,0 +1,126 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "81ff3db419d9b9dda8d040ecd203efcf2721743911230bbd24fae252a896dda6"
+  },
+  "files": [
+    {
+      "digest": "sha256:81ff3db419d9b9dda8d040ecd203efcf2721743911230bbd24fae252a896dda6",
+      "size": 11268,
+      "uri": "skill://knowledge-semantic-search-run/SKILL.md"
+    },
+    {
+      "digest": "sha256:ebed18bda8de26a19d2ba54090481493bc1e9ad51dc47a89bdc3eb10293c3a9a",
+      "size": 13765,
+      "uri": "skill://knowledge-semantic-search-run/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ef0162205963743f5863384d3e736f5a070a60e1c1d39c7703500868d0ca2095",
+      "size": 112,
+      "uri": "skill://knowledge-semantic-search-run/evals/files/paraphrase-query-skills-index/query.txt"
+    },
+    {
+      "digest": "sha256:0d782830e9b39f8623e3714396a81f256dd2d3deb81c630863e2184f3413ee26",
+      "size": 138,
+      "uri": "skill://knowledge-semantic-search-run/evals/files/rebuild-index-one-side/corpus/alpha-skill/SKILL.md"
+    },
+    {
+      "digest": "sha256:04bc14f2d5a453332b9e790be1c474513b6b5769077daafeba89c01068152dc9",
+      "size": 134,
+      "uri": "skill://knowledge-semantic-search-run/evals/files/rebuild-index-one-side/corpus/beta-skill/SKILL.md"
+    },
+    {
+      "digest": "sha256:687d41e2cff45ce6e8b6b5e81a814e762ccfa107b397cf04d9b37c1f49574fc1",
+      "size": 132,
+      "uri": "skill://knowledge-semantic-search-run/evals/files/revalidate-index-gate/NOTICE.md"
+    },
+    {
+      "digest": "sha256:6119ce708cd266e97658c3331bf9a3def25f3914a9e6d21cdbbf509df8f95a75",
+      "size": 3909,
+      "uri": "skill://knowledge-semantic-search-run/fixtures/questions.json"
+    },
+    {
+      "digest": "sha256:83a73ff4bd395f578c02ac8b38c3c7da53aa785c3ff1c1978198d7e21443567f",
+      "size": 571,
+      "uri": "skill://knowledge-semantic-search-run/fixtures/zqx-probe/SKILL.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://knowledge-semantic-search-run/flake.lock"
+    },
+    {
+      "digest": "sha256:22c0d96c9bf23778eb190ac9c77fb9a9a44b02ecea210f449279166552213f8c",
+      "size": 993,
+      "uri": "skill://knowledge-semantic-search-run/flake.nix"
+    },
+    {
+      "digest": "sha256:046103c33c2dd756a42493aa71168cc7030b261f62ae92b2c06a8dcf61aee4e3",
+      "size": 1834,
+      "uri": "skill://knowledge-semantic-search-run/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d8272fe37c1a69b0b5749e97d0e4fb18eece9ed4b818a819154d122c50a26bbb",
+      "size": 11399,
+      "uri": "skill://knowledge-semantic-search-run/scripts/__pycache__/build_index.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:698b2fbb799ce0a18547e1668cb5b4f3a9c7ec27519f0fcbfe7f9e1e1207bae0",
+      "size": 18735,
+      "uri": "skill://knowledge-semantic-search-run/scripts/__pycache__/embedder.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:1277ffa28760c775718f7dea7d0652fcfafa3cdb46966b39ecee539eb4c966c9",
+      "size": 7045,
+      "uri": "skill://knowledge-semantic-search-run/scripts/__pycache__/query_index.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:ffbf7aad6b6d8a18f8ec47b1a9c84644c691f957435247d5e7f46b8eec882927",
+      "size": 8276,
+      "uri": "skill://knowledge-semantic-search-run/scripts/build_index.py"
+    },
+    {
+      "digest": "sha256:fc4275a95feb1bbf32979f876efa2f23eccebffd2b5c8a4226de3be072dcdfed",
+      "size": 12040,
+      "uri": "skill://knowledge-semantic-search-run/scripts/embedder.py"
+    },
+    {
+      "digest": "sha256:b5ae369cc2775ca2c9125345c39983fc98c7b8c287dc09a65234081cdb83be80",
+      "size": 4716,
+      "uri": "skill://knowledge-semantic-search-run/scripts/query_index.py"
+    },
+    {
+      "digest": "sha256:62795ae9cd5e96842cde1ea90be4f8d3f2898592d0635ac7633ab7cc85720d3b",
+      "size": 33,
+      "uri": "skill://knowledge-semantic-search-run/scripts/requirements.txt"
+    },
+    {
+      "digest": "sha256:eb18a0efc8ede414ec884ae56a3a48e7207dc3c3c5b11ce258de9057e9f5b416",
+      "size": 7616,
+      "uri": "skill://knowledge-semantic-search-run/scripts/validate_index.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Estate-native semantic search over estate corpora: find the governing skill (or, later, record) when the asker's words are not the document's words. Per-side indexes under Bloch partitioning \u2014 an index is built from one side's corpus only, a query runs against exactly one index, indexes are never merged. Every hit carries a citation (source path + section location). This skill only locates the governing document; it never performs the task that document describes. Use when keyword search / muse.skill_search phrasing fails because the user describes the need instead of naming the thing \u2014 the paraphrase class, where this route scored 3/3 at rank 1 against rg's 0/3 in the founding spike. Reach for this when the vocabulary gap is the problem.",
+    "name": "knowledge-semantic-search-run"
+  },
+  "uri": "skill://knowledge-semantic-search-run/SKILL.md"
+}

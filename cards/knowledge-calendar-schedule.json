@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "aa6638a4c92e9a36f749b7bd4191dcc33ddb4275a541b94e2e035c8fc67dd006"
+  },
+  "files": [
+    {
+      "digest": "sha256:aa6638a4c92e9a36f749b7bd4191dcc33ddb4275a541b94e2e035c8fc67dd006",
+      "size": 7655,
+      "uri": "skill://knowledge-calendar-schedule/SKILL.md"
+    },
+    {
+      "digest": "sha256:af9b0846b00583a571d5d49ae6c9afc88d003ffa54846868a4c295e0d8165ef6",
+      "size": 11363,
+      "uri": "skill://knowledge-calendar-schedule/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d539d48c2c9e4c349d4ebd49f3bce460acbeef53937a406fd1373ea381ffafe1",
+      "size": 518,
+      "uri": "skill://knowledge-calendar-schedule/evals/files/medical-appointment-booking/code/visit.md"
+    },
+    {
+      "digest": "sha256:1cd733e57fad3158d805360a7182402eb8b7a360fd24c0575861336e08b8d647",
+      "size": 338,
+      "uri": "skill://knowledge-calendar-schedule/evals/files/move-recurring-standup/code/series.md"
+    },
+    {
+      "digest": "sha256:41ec61856114a221c5ec33190863fb1a2457eec36e1fc7cf9975e38a1c6b752b",
+      "size": 565,
+      "uri": "skill://knowledge-calendar-schedule/evals/files/three-way-timezone-call/code/constraints.md"
+    },
+    {
+      "digest": "sha256:7686d72148b1a5ddaaa3d58ca684c768189e52ffddcc9d938bae76b1c70a7119",
+      "size": 1597,
+      "uri": "skill://knowledge-calendar-schedule/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Find times that work across people, calendars and timezones, then place holds, send invitations, share booking links, or book appointments the user asked for. Use for scheduling, rescheduling, availability, reminders tied to a calendar, and medical appointment booking.",
+    "name": "knowledge-calendar-schedule"
+  },
+  "uri": "skill://knowledge-calendar-schedule/SKILL.md"
+}

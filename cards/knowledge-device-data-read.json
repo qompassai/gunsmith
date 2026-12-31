@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4a520115f9d6fd1a2f7f2c23f909a9826cb7bfce93bba03b7fbe24671745aecb"
+  },
+  "files": [
+    {
+      "digest": "sha256:4a520115f9d6fd1a2f7f2c23f909a9826cb7bfce93bba03b7fbe24671745aecb",
+      "size": 10726,
+      "uri": "skill://knowledge-device-data-read/SKILL.md"
+    },
+    {
+      "digest": "sha256:ef885ccd110035415598418ada1b069499ac10fe9cfbbc047d6f4c4627b6523b",
+      "size": 11339,
+      "uri": "skill://knowledge-device-data-read/evals/evals.json"
+    },
+    {
+      "digest": "sha256:01e0977fa8ecebe250fd4031c49829a2ac397b74cf4f63eeb55b5eca7433f0c2",
+      "size": 347,
+      "uri": "skill://knowledge-device-data-read/evals/files/contact-by-partial-number/code/search-note.md"
+    },
+    {
+      "digest": "sha256:eb4287ddc53729991df58153d2d2bf3aea972f63b0fe7f9573da85d56c8f39da",
+      "size": 341,
+      "uri": "skill://knowledge-device-data-read/evals/files/empty-calendar-coverage-check/code/cache-state.md"
+    },
+    {
+      "digest": "sha256:54e561dde15e79f1bcd383ad2aaf7b649a2dd8225cd5a778a1288baf268a199a",
+      "size": 340,
+      "uri": "skill://knowledge-device-data-read/evals/files/role-match-spoken-collision/code/role-query.md"
+    },
+    {
+      "digest": "sha256:73eebca2455de9829741229b527d5f9d3ae7d51017805ffee1c89b1239e045be",
+      "size": 1598,
+      "uri": "skill://knowledge-device-data-read/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Read cached contacts and calendar events from local storage without contacting a paired handheld or wearable, and delete that local copy on explicit request. Use when a live read is impossible, when checking sync coverage or freshness, or when the user asks to remove locally stored contacts or calendar data.",
+    "name": "knowledge-device-data-read"
+  },
+  "uri": "skill://knowledge-device-data-read/SKILL.md"
+}

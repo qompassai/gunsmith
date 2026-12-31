@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "af429f59443c8d0a3fc4a2f32e1888eebaa80a53bd795c973651d65b4d7909c8"
+  },
+  "files": [
+    {
+      "digest": "sha256:af429f59443c8d0a3fc4a2f32e1888eebaa80a53bd795c973651d65b4d7909c8",
+      "size": 6068,
+      "uri": "skill://knowledge-tasks-manage/SKILL.md"
+    },
+    {
+      "digest": "sha256:1611d507ecfd4855b3e90c1fe272c873173602708ecc6cab079d71ad1237857f",
+      "size": 12511,
+      "uri": "skill://knowledge-tasks-manage/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d0ae569fcd4fb25796ca0e562be9e3896fe5e0a2e66908f14739b40eec86d857",
+      "size": 180,
+      "uri": "skill://knowledge-tasks-manage/evals/files/capture-task-dedupe/current-tasks.md"
+    },
+    {
+      "digest": "sha256:282cecc5866722b552c0ed62d33714ff0cd64a086d39ffb2f531b274ecb7cbf8",
+      "size": 133,
+      "uri": "skill://knowledge-tasks-manage/evals/files/dates-priority-timezone/task-draft.md"
+    },
+    {
+      "digest": "sha256:5aab3a0389e84582b31e9a3b29aab5938f7739748fcb4cb86ab8258e0c83c493",
+      "size": 321,
+      "uri": "skill://knowledge-tasks-manage/evals/files/review-workload/task-list.md"
+    },
+    {
+      "digest": "sha256:18519b097f0165ea63eba76ee9a0819e92289e9452769d8bc7694bb76c1ed2f0",
+      "size": 1400,
+      "uri": "skill://knowledge-tasks-manage/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Capture, organize, update, and review a person's tasks in their own task store. Use for task management, capturing commitments, due dates, priorities, assignments, recurring work, and workload reviews.",
+    "name": "knowledge-tasks-manage"
+  },
+  "uri": "skill://knowledge-tasks-manage/SKILL.md"
+}

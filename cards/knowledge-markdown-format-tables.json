@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "769002533dab891875cfaeb9d7be7caadd6f960845590159e1cac72cd5b99c40"
+  },
+  "files": [
+    {
+      "digest": "sha256:769002533dab891875cfaeb9d7be7caadd6f960845590159e1cac72cd5b99c40",
+      "size": 3337,
+      "uri": "skill://knowledge-markdown-format-tables/SKILL.md"
+    },
+    {
+      "digest": "sha256:6f38dcb3aa3436cef2882d1cd4e9458df9e32df00ff0ce8c5a562fa983cb95ae",
+      "size": 11250,
+      "uri": "skill://knowledge-markdown-format-tables/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a7ae6d0fb232b1d9ef65fb8f106ec33853eb7f0ba99d4dbdc41b52a797f64a6c",
+      "size": 174,
+      "uri": "skill://knowledge-markdown-format-tables/evals/files/align-ragged-report-table/code/report.md"
+    },
+    {
+      "digest": "sha256:57a6155a50f9ce6e4c94d7c55bc5a9b2df804df56dc05a8eaeeda725722ab988",
+      "size": 115,
+      "uri": "skill://knowledge-markdown-format-tables/evals/files/invalid-table-passthrough/code/ragged.md"
+    },
+    {
+      "digest": "sha256:b9a8482eb8b99669c55ed2990a19022158606d58c95aa6ea3181618381450316",
+      "size": 134,
+      "uri": "skill://knowledge-markdown-format-tables/evals/files/wide-char-alignment-table/code/widths.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://knowledge-markdown-format-tables/flake.lock"
+    },
+    {
+      "digest": "sha256:e12b517bb605eacfc41c46d351927563c69904eb3110a7f97335b196cd33ee42",
+      "size": 1007,
+      "uri": "skill://knowledge-markdown-format-tables/flake.nix"
+    },
+    {
+      "digest": "sha256:18425d2021685f601ca508e83b3ba83c609efe2545afe2b92fa28e2d9e9dc991",
+      "size": 1585,
+      "uri": "skill://knowledge-markdown-format-tables/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:6d3b26e3d91c8f57f3bb292547bc1449772db23a4d09e6c7145f3212830e5c10",
+      "size": 9207,
+      "uri": "skill://knowledge-markdown-format-tables/scripts/__pycache__/md_table_format.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:70965042f9aed575c85e7ef336cf1607b023acf64e9dce6c7361450607697f8d",
+      "size": 5023,
+      "uri": "skill://knowledge-markdown-format-tables/scripts/md_table_format.py"
+    },
+    {
+      "digest": "sha256:01f7e25f9fc1fd8d01a43f95d1a28ae0265926582a4b964490e226e5758f6124",
+      "size": 424,
+      "uri": "skill://knowledge-markdown-format-tables/skill.yaml"
+    },
+    {
+      "digest": "sha256:a25331fa594fcaddfd48701bb04bfb415b9c5d84667553577649bb918a02deae",
+      "size": 3043,
+      "uri": "skill://knowledge-markdown-format-tables/tests/__pycache__/test_md_table_format.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:2d574617eae1813a28880100f444899cf6940c5f308d2c3f9cd26b10844c067d",
+      "size": 2033,
+      "uri": "skill://knowledge-markdown-format-tables/tests/test_md_table_format.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Align GitHub-flavoured markdown tables by display width in plain-text contexts: find table blocks, validate them, recompute column widths by display width (markup stripped, code-span contents kept, East-Asian wide characters counted double), and re-pad cells honouring the separator row's alignment. Stdlib-only Python, no state. Use when records or reports need aligned markdown tables, or a table renders ragged in a monospace context. Explicitly NOT an MCP tool: no state, no enforcement, no daemon.",
+    "name": "knowledge-markdown-format-tables"
+  },
+  "uri": "skill://knowledge-markdown-format-tables/SKILL.md"
+}

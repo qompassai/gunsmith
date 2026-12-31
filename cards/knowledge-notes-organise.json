@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7017f8935f235b8407f22af9d710b01412afafeb378948eed259dd977b0a548f"
+  },
+  "files": [
+    {
+      "digest": "sha256:7017f8935f235b8407f22af9d710b01412afafeb378948eed259dd977b0a548f",
+      "size": 7176,
+      "uri": "skill://knowledge-notes-organise/SKILL.md"
+    },
+    {
+      "digest": "sha256:472e2bb48c41917e7d29343051c2473a698c03ef2bbcbe69041cc4a6f555f70c",
+      "size": 12884,
+      "uri": "skill://knowledge-notes-organise/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a32387c1cb5f700eaf695485e5205084d2dad24804ab7323e516ec90c07e014e",
+      "size": 199,
+      "uri": "skill://knowledge-notes-organise/evals/files/append-to-existing-note/research-log.md"
+    },
+    {
+      "digest": "sha256:15a656788d1f39f2b4a99b95f2bafa72811a46eac3f7a4edba74d74b3b7b5fc9",
+      "size": 212,
+      "uri": "skill://knowledge-notes-organise/evals/files/find-note-before-creating/notes/project-atlas.md"
+    },
+    {
+      "digest": "sha256:bf2320bc520f4f98584dadbf1534ecb667f0d7d0cfcd3439444f1fd81542a952",
+      "size": 117,
+      "uri": "skill://knowledge-notes-organise/evals/files/find-note-before-creating/notes/reading-list.md"
+    },
+    {
+      "digest": "sha256:665fec11ae624cfb94f764170360901c32020637e9fda3647b00473024cdba6c",
+      "size": 99,
+      "uri": "skill://knowledge-notes-organise/evals/files/reorganise-collection-proposal/notes/board-decision.md"
+    },
+    {
+      "digest": "sha256:86ab4e9f2f4e06f34843a44f0165fd1bc74d52cd6f273a863a6bcc0429225b06",
+      "size": 105,
+      "uri": "skill://knowledge-notes-organise/evals/files/reorganise-collection-proposal/notes/old-policy-draft.md"
+    },
+    {
+      "digest": "sha256:a863e66cc1f3ee65463630cce65fbc8fd4651b50716107451c7c05a44ce7e684",
+      "size": 97,
+      "uri": "skill://knowledge-notes-organise/evals/files/reorganise-collection-proposal/notes/vendor-quote.md"
+    },
+    {
+      "digest": "sha256:ff48bbcf1b212efc1a00bdfbc43e02511731837f43180d5a104ca783eed0cc7a",
+      "size": 1636,
+      "uri": "skill://knowledge-notes-organise/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Find, add to, and organise the user's notes, notebooks, and documents across note apps, document stores, and local files, keeping the structure the user already uses. Use for note lookup, note capture, notebook organisation, tagging, indexing, and collection reorganisation requests.",
+    "name": "knowledge-notes-organise"
+  },
+  "uri": "skill://knowledge-notes-organise/SKILL.md"
+}

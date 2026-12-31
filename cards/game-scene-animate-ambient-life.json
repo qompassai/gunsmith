@@ -1,0 +1,118 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "de66597f06cafd68494a79e5e670d0a4fdc5c95f0bda6ce20621ba0523089bda"
+    },
+    "files": [
+      {
+        "digest": "sha256:de66597f06cafd68494a79e5e670d0a4fdc5c95f0bda6ce20621ba0523089bda",
+        "size": 5219,
+        "uri": "skill://game-scene-animate-ambient-life/SKILL.md"
+      },
+      {
+        "digest": "sha256:b0bebdf7cca3e2c3a964b9d66a1966849f9e24418e3ce4565711123b0963afee",
+        "size": 12599,
+        "uri": "skill://game-scene-animate-ambient-life/evals/evals.json"
+      },
+      {
+        "digest": "sha256:440b180a83cc8b42c56a3981b0a125766371e67c49b2294328baf291d0bf9915",
+        "size": 221,
+        "uri": "skill://game-scene-animate-ambient-life/evals/files/enliven-dead-scene/NOTICE.md"
+      },
+      {
+        "digest": "sha256:75f4276a1d28d09c8350686a3ca86807bcfa2f897a37e2cc6b64a7b6228a33a6",
+        "size": 364,
+        "uri": "skill://game-scene-animate-ambient-life/evals/files/enliven-dead-scene/scene-description.md"
+      },
+      {
+        "digest": "sha256:e6757f21a19c558fa9296cee291607a754171409d6b21b8390107914191d0293",
+        "size": 209,
+        "uri": "skill://game-scene-animate-ambient-life/evals/files/spec-attic-ambient-layer/NOTICE.md"
+      },
+      {
+        "digest": "sha256:6ee307eb4f50d0ffc8526105d99cd3f1baa38f10114068403c9b1a5aabbe39c7",
+        "size": 307,
+        "uri": "skill://game-scene-animate-ambient-life/evals/files/spec-attic-ambient-layer/scene-sketch.md"
+      },
+      {
+        "digest": "sha256:2350350640d94ef0e8c417d31b0e268ac361b8c7ab1a27a7337716ae3b3c0c7d",
+        "size": 3613,
+        "uri": "skill://game-scene-animate-ambient-life/references/background-procedures.md"
+      },
+      {
+        "digest": "sha256:4ecfeec5fbc1858ffa7b627b22e8a2156cd0fbbed458c1b0a018c7b40120e0cd",
+        "size": 5818,
+        "uri": "skill://game-scene-animate-ambient-life/references/bevy-notes.md"
+      },
+      {
+        "digest": "sha256:7f6a5b2096f4c06ba315b4bd426294370be5829015c841da26e0fa76e6b4cb92",
+        "size": 5148,
+        "uri": "skill://game-scene-animate-ambient-life/references/techniques.md"
+      },
+      {
+        "digest": "sha256:da1aad3c64f264aa676baa621781b4263ab36a381c146c020074701dea6f4aee",
+        "size": 1818,
+        "uri": "skill://game-scene-animate-ambient-life/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:bd5f320d66958164d0ea313be945d75289124ddea6750208961e1f39706ab019",
+        "size": 548,
+        "uri": "skill://game-scene-animate-ambient-life/skill.yaml"
+      }
+    ],
+    "frontmatter": {
+      "description": "Make every scene breathe: twinkling star/sparkle fields, drifting dust motes, flickering lights, floating debris, parallax drift, animated light beams, rotating rune rings, and day/night lighting grades. Trigger when the Owner says a scene feels dead, static, or empty — or wants that dense, lived-in 'Claude Dreaming' look.",
+      "name": "game-scene-animate-ambient-life"
+    },
+    "uri": "skill://game-scene-animate-ambient-life/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-scene-animate-ambient-life",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-scene-animate-ambient-life/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "game-scene-animate-ambient-life",
+  "unresolved_candidates": [
+    "twinkle_system"
+  ],
+  "verdict": "well-formed"
+}

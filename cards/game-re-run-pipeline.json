@@ -1,0 +1,132 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "87df8e6fccf5a8923441caed0e720bda3f14b981fcc5a11028cc43b3af90c6f9"
+    },
+    "files": [
+      {
+        "digest": "sha256:87df8e6fccf5a8923441caed0e720bda3f14b981fcc5a11028cc43b3af90c6f9",
+        "size": 12964,
+        "uri": "skill://game-re-run-pipeline/SKILL.md"
+      },
+      {
+        "digest": "sha256:cb4fe048411b297a1ec61f5a1cb7588b2f27f90e2c5579659ffc3ff0e13ab8a0",
+        "size": 14682,
+        "uri": "skill://game-re-run-pipeline/evals/evals.json"
+      },
+      {
+        "digest": "sha256:b4d6f37fb44fa9e27131a5e45fcae8b33b361d9d20488a36ca608842895175a7",
+        "size": 221,
+        "uri": "skill://game-re-run-pipeline/evals/files/hand-off-between-stages/NOTICE.md"
+      },
+      {
+        "digest": "sha256:d5f83e563dc7c5f24e41549f22afd7f8eb69d2dcb4f521d0781df5f04c8a41d0",
+        "size": 452,
+        "uri": "skill://game-re-run-pipeline/evals/files/hand-off-between-stages/census-lane-record.md"
+      },
+      {
+        "digest": "sha256:9b19b558dec90468ecb45263f78cd705bfdd215139f33d7f7a82adc70a44f024",
+        "size": 173,
+        "uri": "skill://game-re-run-pipeline/evals/files/start-re-on-new-title/NOTICE.md"
+      },
+      {
+        "digest": "sha256:0a815a8dff3282e797fb17a7a5e46729b275eff0f971382a237c3cf8c756aa98",
+        "size": 288,
+        "uri": "skill://game-re-run-pipeline/evals/files/start-re-on-new-title/intake-note.md"
+      },
+      {
+        "digest": "sha256:56cfc7056f62dc0da87f9eba96bccb40dbc81cf108ad1f966dc2339288f21d3b",
+        "size": 1386,
+        "uri": "skill://game-re-run-pipeline/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Take a studied game from intake to a landed clean-room rebuild: intake, census, extraction, measurement, behaviour specification, source-blind build, tiered verification, and landing, run on the estate's own surfaces (game-intake, fathom and its extract lane, the reader rungs, the clean-room split, verify tiers, the night-school tracker). Gates are evidence labels on every claim, population-complete decoders, parity evidence per slice, and a sealed record per stage. Trigger when the Owner asks to reverse engineer a game end-to-end, rebuild a title or system clean-room, start RE on a new title, or when the request is vague — \"study this game\", \"make this ours\", \"extract and rebuild it\".",
+      "name": "game-re-run-pipeline"
+    },
+    "uri": "skill://game-re-run-pipeline/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-run-pipeline",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-run-pipeline/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "definition"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "oracle"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "game-re-run-pipeline",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

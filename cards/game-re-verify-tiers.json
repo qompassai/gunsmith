@@ -1,0 +1,124 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "128cd3056a512b426aa8a4cd0c39e99d6110c21b1031dcdb0f4277f05aa4abcd"
+    },
+    "files": [
+      {
+        "digest": "sha256:128cd3056a512b426aa8a4cd0c39e99d6110c21b1031dcdb0f4277f05aa4abcd",
+        "size": 9708,
+        "uri": "skill://game-re-verify-tiers/SKILL.md"
+      },
+      {
+        "digest": "sha256:fbc31781239fdcaf4f1624551ebf75b9d8593c1ef0975bb85f27279191e8756d",
+        "size": 18095,
+        "uri": "skill://game-re-verify-tiers/evals/evals.json"
+      },
+      {
+        "digest": "sha256:1af8fbb5be13e96c7e0448925bf1558c197721265457ac4ea4174203f4b39dbc",
+        "size": 185,
+        "uri": "skill://game-re-verify-tiers/evals/files/bit-compare-rng-slice/NOTICE.md"
+      },
+      {
+        "digest": "sha256:758b2d73eff32f8dee9c799d48e2443b8fd6e26c99b93e12b19b8855bf09037a",
+        "size": 357,
+        "uri": "skill://game-re-verify-tiers/evals/files/bit-compare-rng-slice/ground-truth-note.md"
+      },
+      {
+        "digest": "sha256:e8c0116cdcbe340416dc692939c17c629a76151af5404cce6afb9b9511a22b1c",
+        "size": 218,
+        "uri": "skill://game-re-verify-tiers/evals/files/verify-rebuilt-reader/NOTICE.md"
+      },
+      {
+        "digest": "sha256:13c0012fc6fb7cc197867caba2f8d761a426b173eccab8b50101b745c30dd222",
+        "size": 452,
+        "uri": "skill://game-re-verify-tiers/evals/files/verify-rebuilt-reader/test-scaffold.md"
+      },
+      {
+        "digest": "sha256:f016d5e08429efbdaaa6327c8112a5ad781845d596556b7d3d96dfd63045cc80",
+        "size": 157,
+        "uri": "skill://game-re-verify-tiers/evals/files/zero-compared-pass/NOTICE.md"
+      },
+      {
+        "digest": "sha256:bc9af4c86ec93a596529f4e290ae2e664e8875897ceac1bc929327df146e3ba8",
+        "size": 294,
+        "uri": "skill://game-re-verify-tiers/evals/files/zero-compared-pass/run-log.md"
+      },
+      {
+        "digest": "sha256:4ba7697b8ae117791e7ccdf4a0003aa7a773ed48de0c65a439252f121c5214cb",
+        "size": 2115,
+        "uri": "skill://game-re-verify-tiers/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Verify a reimplementation against its original in risk-matched tiers: compared/excluded state lists written before comparing, bit-level comparison with ULP diagnosis, random draw-order diffing, checkpoint-digest determinism, fuzzing from real captured states, and real-save round trips — with compared-case counts so a test that checked nothing cannot pass. Use after any rebuilt slice (reader, mechanic, system) and before it lands. Trigger keywords: verify parity, bit-exact, bit exact, ULP, draw order, determinism check, fuzz from real states, save round trip, test tiers, compared cases.",
+      "name": "game-re-verify-tiers"
+    },
+    "uri": "skill://game-re-verify-tiers/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-verify-tiers",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-verify-tiers/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "game-re-verify-tiers",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

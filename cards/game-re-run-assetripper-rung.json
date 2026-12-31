@@ -1,0 +1,154 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "c910ad78fd1dbe8d50c16289b3250515a93aec8a785c06992c16ba5bc8924174"
+    },
+    "files": [
+      {
+        "digest": "sha256:c910ad78fd1dbe8d50c16289b3250515a93aec8a785c06992c16ba5bc8924174",
+        "size": 16209,
+        "uri": "skill://game-re-run-assetripper-rung/SKILL.md"
+      },
+      {
+        "digest": "sha256:5691746f857a3e7b3fa156b98f58f4d93d5cad318b7139dc45879d51b776ce22",
+        "size": 16077,
+        "uri": "skill://game-re-run-assetripper-rung/evals/evals.json"
+      },
+      {
+        "digest": "sha256:7975d3def826ca1abd5566f337c5e3a5817ae9f063cfe0a8fca91392f98c5bc7",
+        "size": 121,
+        "uri": "skill://game-re-run-assetripper-rung/evals/files/chunked-census-large-title/NOTICE.md"
+      },
+      {
+        "digest": "sha256:4852ec96e746aa6a6e80dcdbd3794ff281ff3750080182054a8857ff7d4ed2ed",
+        "size": 213,
+        "uri": "skill://game-re-run-assetripper-rung/evals/files/chunked-census-large-title/title-summary.txt"
+      },
+      {
+        "digest": "sha256:850e58cb9f4e9dadd6c173f3661b5abf9cd5b9d77fd0dbdce02a84fd015494c4",
+        "size": 135,
+        "uri": "skill://game-re-run-assetripper-rung/evals/files/hypnosis-card-tables/NOTICE.md"
+      },
+      {
+        "digest": "sha256:3d31962161450e38c0f3374493ad52b26e1ff7e9ce930b83741a1dc88089c806",
+        "size": 155,
+        "uri": "skill://game-re-run-assetripper-rung/evals/files/hypnosis-card-tables/run-brief.txt"
+      },
+      {
+        "digest": "sha256:8dce6809c317960e2e7ab74e452dcdbcf0341c3778a2473209548e6eb54e2831",
+        "size": 140,
+        "uri": "skill://game-re-run-assetripper-rung/evals/files/oracle-census-run/NOTICE.md"
+      },
+      {
+        "digest": "sha256:37093b9ba2c50ce7b05383c135f1fc8145bfa0e8fa1eaa707b122b94a2c3dff0",
+        "size": 245,
+        "uri": "skill://game-re-run-assetripper-rung/evals/files/oracle-census-run/run-brief.txt"
+      },
+      {
+        "digest": "sha256:e4ba40bb8d7799f6a74908b3176342ec5094cf42c0265745cb84459c885410ed",
+        "size": 1635,
+        "uri": "skill://game-re-run-assetripper-rung/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Extract and census a held Unity title for clean-room remake work. Since 2026-12-02, the default extraction and census path is the estate-native bundle-native crate on primo; the AssetRipper rung (AssetRipper 2.0.0 binary, headless, web-API driven) is retained as the differential oracle (payloads of record, texture-codec differential). The rung produces a deterministic census of every bundle/SerializedFile object (per-collection, per-class, script identities resolved), a UnityProject primary-content export, and the spec-registered payloads. The asset-side complement to the native IL2CPP rung (D-1202): this rung reads serialized data; that one reads native code. Gated batch job under the primo heavy-compute policy, not an MCP tool. AssetRipper is GPL-3.0: tool use against RE material only, never linked into or shipped with estate code. Trigger keywords: assetripper, bundle-native, unity bundle census, hypnosis card tables, gdbox xml tables, unity asset export rung.",
+      "name": "game-re-run-assetripper-rung"
+    },
+    "uri": "skill://game-re-run-assetripper-rung/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-run-assetripper-rung",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-run-assetripper-rung/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "completion"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "decode_unity_textures"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "definition"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "export"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "extract_unity_bundle"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "oracle"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "tx"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "game-re-run-assetripper-rung",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

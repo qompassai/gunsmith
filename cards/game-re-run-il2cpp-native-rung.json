@@ -1,0 +1,136 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "acf1f07be97a8f1e3b95667cc5761729c1f05310f29f9c8ad945027ae0d283df"
+    },
+    "files": [
+      {
+        "digest": "sha256:acf1f07be97a8f1e3b95667cc5761729c1f05310f29f9c8ad945027ae0d283df",
+        "size": 10681,
+        "uri": "skill://game-re-run-il2cpp-native-rung/SKILL.md"
+      },
+      {
+        "digest": "sha256:e46c9bc7afed9c6d6ab30f1f66a8b24f069f05e9416bff952681eb666a05c229",
+        "size": 14926,
+        "uri": "skill://game-re-run-il2cpp-native-rung/evals/evals.json"
+      },
+      {
+        "digest": "sha256:7b23fda463c86cb32b720ce98dd21e8bb5010b65ef108e70cc69cd10e2d88d72",
+        "size": 223,
+        "uri": "skill://game-re-run-il2cpp-native-rung/evals/files/decompile-one-method-for-s3/NOTICE.md"
+      },
+      {
+        "digest": "sha256:775fc321dd10633cc9cc0f6b3b44f8aef4f5d3f03c155a05dc0374bbc79361a9",
+        "size": 271,
+        "uri": "skill://game-re-run-il2cpp-native-rung/evals/files/decompile-one-method-for-s3/census-excerpt.txt"
+      },
+      {
+        "digest": "sha256:208fcbb6042b77020291d3443e1180bde13478d15933db69e386c76e35bf3a8e",
+        "size": 156,
+        "uri": "skill://game-re-run-il2cpp-native-rung/evals/files/mono-dll-as-gameassembly/NOTICE.md"
+      },
+      {
+        "digest": "sha256:0aac13b5cd5b0f163e52d0e45c10ec9d49f6cd673d12d9ab4d07038968198021",
+        "size": 361,
+        "uri": "skill://game-re-run-il2cpp-native-rung/evals/files/mono-dll-as-gameassembly/inputs.md"
+      },
+      {
+        "digest": "sha256:8c8975dcc12519f732307dcadce8e48e2793d6f9ab100c3484c531615ca715ab",
+        "size": 213,
+        "uri": "skill://game-re-run-il2cpp-native-rung/evals/files/run-native-rung-on-title/NOTICE.md"
+      },
+      {
+        "digest": "sha256:01864529a6beb40abef1406e63a2f161a9d0755fd7d69d26793d71f727292ab3",
+        "size": 488,
+        "uri": "skill://game-re-run-il2cpp-native-rung/evals/files/run-native-rung-on-title/inputs.md"
+      },
+      {
+        "digest": "sha256:ff78ca7c3185c0b1bd8399b730abf094513617d0d54cf8c2a131500fac541508",
+        "size": 1800,
+        "uri": "skill://game-re-run-il2cpp-native-rung/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Run the estate's Ghidra-class IL2CPP native rung on a held Unity IL2CPP title: from GameAssembly + global-metadata.dat to a metadata-named Ghidra project, a deterministic native census (functions, body sizes, call edges between named bodies), and on-demand decompilation of single methods — the native-code-level dynamics source for Lane D S3 specs. Sits on top of the il2cpp-index metadata slice (its front half) and under fathom's clean-room discipline: inputs parsed as data, no game binary executed, structure/dynamics/vocabulary only. Trigger keywords: il2cpp native, ghidra il2cpp, GameAssembly analysis, native rung, decompile il2cpp method, il2cpp dynamics, IHSA dynamics, undercity native, metadata census native.",
+      "name": "game-re-run-il2cpp-native-rung"
+    },
+    "uri": "skill://game-re-run-il2cpp-native-rung/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-run-il2cpp-native-rung",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-run-il2cpp-native-rung/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "completion"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "export"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "tx"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "game-re-run-il2cpp-native-rung",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

@@ -1,0 +1,174 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "9c2cd91063e437f5751ec930baade8626c718c76aa5320518a1842f0da1a51af"
+    },
+    "files": [
+      {
+        "digest": "sha256:9c2cd91063e437f5751ec930baade8626c718c76aa5320518a1842f0da1a51af",
+        "size": 19719,
+        "uri": "skill://game-re-read-bundle-native/SKILL.md"
+      },
+      {
+        "digest": "sha256:8d9c737861f6154dcfb43916fc16b29978cfd2754d22866722ea6ceadb298f48",
+        "size": 16460,
+        "uri": "skill://game-re-read-bundle-native/evals/evals.json"
+      },
+      {
+        "digest": "sha256:4eeecf3b87680c49e5571eb2003989083e87be32bfe2f7e5d89113659212baa9",
+        "size": 143,
+        "uri": "skill://game-re-read-bundle-native/evals/files/census-a-title/NOTICE.md"
+      },
+      {
+        "digest": "sha256:76c23e3f5a839e0189b0836679edffd3392de436379206498d06012e9daba268",
+        "size": 197,
+        "uri": "skill://game-re-read-bundle-native/evals/files/census-a-title/title-summary.txt"
+      },
+      {
+        "digest": "sha256:4490ad73b911775cdc84cb7e1260060d71fcd53ccd1844772b5c4a48b84437dc",
+        "size": 122,
+        "uri": "skill://game-re-read-bundle-native/evals/files/il2cpp-stripped-join/NOTICE.md"
+      },
+      {
+        "digest": "sha256:6fe1c765fdd201795124a6cbd56efbc583be907b722725d40de2d4ac91482101",
+        "size": 200,
+        "uri": "skill://game-re-read-bundle-native/evals/files/il2cpp-stripped-join/title-summary.txt"
+      },
+      {
+        "digest": "sha256:106717041deec39fa20ba486b5c8c5fb1211779569cd7566f12fb533b9927384",
+        "size": 142,
+        "uri": "skill://game-re-read-bundle-native/evals/files/mono-values-from-managed/NOTICE.md"
+      },
+      {
+        "digest": "sha256:f30905d49ce6b55d17c139488a38b6238696c4af64e4725e2fa9f7a52d9ddf97",
+        "size": 147,
+        "uri": "skill://game-re-read-bundle-native/evals/files/mono-values-from-managed/title-summary.txt"
+      },
+      {
+        "digest": "sha256:fb2020d587392bdc3c697b4fdabfd64dcedc551cf585a374b4c3de6c9667d557",
+        "size": 1779,
+        "uri": "skill://game-re-read-bundle-native/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Read Unity asset bundles with the estate's clean-room Rust reader (bundle-native, D-1220; rung 2 D-1222): UnityFS container parsing, SerializedFile parsing, a deterministic census, TextAsset extraction, MonoBehaviour values via type trees, IL2CPP stripped-tree recovery (MonoScript identity joined to il2cpp-index field layouts, values decoded), and Mono serialized-values recovery (rung 3: field layouts synthesized from the shipped Managed assemblies' ECMA-335 metadata, values decoded) — proven on held titles. Since 2026-12-02 this crate is the estate's default Unity extraction and census path: mesh vertex-geometry export, and Cubism clip-curve export are landed on the rung 1–4 surface. Use when a Lane D title's serialized values are needed, when a bundle census is wanted, or when extending the reader. Trigger keywords: bundle-native, unityfs reader, serializedfile, monobehaviour values, il2cpp stripped tree recovery, monoscript join, mono serialized values, ecma-335 metadata layout, clip-export.",
+      "name": "game-re-read-bundle-native"
+    },
+    "uri": "skill://game-re-read-bundle-native/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-read-bundle-native",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-read-bundle-native/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "census_unity_shaders"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "declaration"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "decode_unity_textures"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "diagnostics"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "disassemble_shader_bytecode"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "export"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "extract_unity_shaders"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "oracle"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "resolve_unity_shaders"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "game-re-read-bundle-native",
+  "unresolved_candidates": [
+    "lz4_flex"
+  ],
+  "verdict": "well-formed"
+}

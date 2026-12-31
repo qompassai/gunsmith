@@ -1,0 +1,146 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "72900838daf696a85d46858b45ffd850428e253da9ab800ec1b3d1f4744b43d7"
+    },
+    "files": [
+      {
+        "digest": "sha256:72900838daf696a85d46858b45ffd850428e253da9ab800ec1b3d1f4744b43d7",
+        "size": 12978,
+        "uri": "skill://game-re-read-iostore/SKILL.md"
+      },
+      {
+        "digest": "sha256:d3299032c865e63ed2dbcc51de9ad56464ebbbd73d9f6bad34e5dda47a385a2d",
+        "size": 15437,
+        "uri": "skill://game-re-read-iostore/evals/evals.json"
+      },
+      {
+        "digest": "sha256:f63629512ae32e1e601cadd975f931332105202c019d5d5d7c3e99c32c1f45e2",
+        "size": 126,
+        "uri": "skill://game-re-read-iostore/evals/files/extract-all-chunks/NOTICE.md"
+      },
+      {
+        "digest": "sha256:b3cc1115f3cbf0c83d068bb743b58a7c235784beae75cece23c53faf7c8f6f6f",
+        "size": 181,
+        "uri": "skill://game-re-read-iostore/evals/files/extract-all-chunks/container-summary.txt"
+      },
+      {
+        "digest": "sha256:fd1a9f1b1f69d648c8afe148c2618ec853aaf4e755728eda92615bc8e1ec7886",
+        "size": 104,
+        "uri": "skill://game-re-read-iostore/evals/files/inspect-utoc-container/NOTICE.md"
+      },
+      {
+        "digest": "sha256:653ac73ca54cc25f2b06aa5cf8ba5e81a23255352c4252dd024d0e2bd8ba1c42",
+        "size": 156,
+        "uri": "skill://game-re-read-iostore/evals/files/inspect-utoc-container/container-summary.txt"
+      },
+      {
+        "digest": "sha256:88e5befb92185223df64257ec7b23b68a4372398fea7c7319103059d88917964",
+        "size": 1035,
+        "uri": "skill://game-re-read-iostore/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Read and extract Unreal IoStore containers (TOC version 8, UE 5.x) with fathom: full .utoc parse (chunk directory, compression blocks, chunk metas) and .ucas chunk extraction with per-chunk BLAKE3 verify-before- write. Native decode for stored/Zlib/Gzip/LZ4 blocks; Oodle blocks decode through the pinned external ooz decoder behind the ooz_decoder config key — absent decoder means decoder_unavailable, never faked. Commissioned by D-1638 (2026-11-16) to close the IoStore UNKNOWNs in the D-1563 remake programme's disassembly rung. Trigger keywords: iostore, utoc, ucas, unreal container, TOC version 8, oodle, ooz, chunk extraction, iostore rung, extract_iostore_chunks, inspect_iostore_container.",
+      "name": "game-re-read-iostore"
+    },
+    "uri": "skill://game-re-read-iostore/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-read-iostore",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-read-iostore/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "diagnostics"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "export"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "extract_iostore_chunks"
+    },
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "inspect_iostore_container"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "session_status"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "game-re-read-iostore",
+  "unresolved_candidates": [
+    "chunk_ids",
+    "decoder_unavailable",
+    "not_started",
+    "ooz_decoder",
+    "possibly_incomplete"
+  ],
+  "verdict": "well-formed"
+}

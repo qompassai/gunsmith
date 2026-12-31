@@ -1,0 +1,164 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "9d1aceac748194779344de5022a97dd8666c1cb505379d776cd1381497545523"
+    },
+    "files": [
+      {
+        "digest": "sha256:9d1aceac748194779344de5022a97dd8666c1cb505379d776cd1381497545523",
+        "size": 18585,
+        "uri": "skill://game-re-read-mhy1-payload/SKILL.md"
+      },
+      {
+        "digest": "sha256:f285c34d98a4c7a7576ce98a262778be5dc77cd287ad1bbdfd9e86c1418c2844",
+        "size": 15865,
+        "uri": "skill://game-re-read-mhy1-payload/evals/evals.json"
+      },
+      {
+        "digest": "sha256:4f4435c57dcb6a53e8490bba5c1d07c7d4d26043da7d94a9d9a95f3b2d09c7e6",
+        "size": 117,
+        "uri": "skill://game-re-read-mhy1-payload/evals/files/decode-blk-payload/NOTICE.md"
+      },
+      {
+        "digest": "sha256:1975451ac54bfbb05fc076ea300a7f71ae295f91eb4dd45b4ce8f8f8c84fa181",
+        "size": 201,
+        "uri": "skill://game-re-read-mhy1-payload/evals/files/decode-blk-payload/container-summary.txt"
+      },
+      {
+        "digest": "sha256:6bb1474e4c9f32772821c98b24cae658988d731852a0bf9bef7b06caca57655c",
+        "size": 140,
+        "uri": "skill://game-re-read-mhy1-payload/evals/files/inspect-blk-container/NOTICE.md"
+      },
+      {
+        "digest": "sha256:6be7858875e136a340cd1a949619adaefbbf8eadc535dadc95b7ad750cc8d87f",
+        "size": 226,
+        "uri": "skill://game-re-read-mhy1-payload/evals/files/inspect-blk-container/container-summary.txt"
+      },
+      {
+        "digest": "sha256:bdd513c70457b753e5868b29935fe3d277f815317b4b8d29b4b84147dc9e9b02",
+        "size": 1509,
+        "uri": "skill://game-re-read-mhy1-payload/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Read miHoYo mhy1 .blk containers end-to-end via fathom tools: inspect_mhy1_container (index census, accounting verdicts), decode_mhy1_payload (payload stage: Oodle Kraken / Mermaid-Selkie / Leviathan decompressors in crates/fathom-native/src/kraken.rs, no oracle in the loop), and the seam handing decoded bundles to census_unityfs_clips as in-memory sources. Covers container anatomy (concatenated sub-containers, AES-128 + RC4-variant header transform, Oodle-coded index segment, entry tiling over uncompressed space, independent 128 KiB payload blocks with self-describing headers), per-block accounting, named-refusal discipline, and differential-gate method (ooz: oracle of record, never a dependency). Use when meeting a .blk / mhy0 / mhy1 artefact, needing bundle payloads from a container, or extending the mhy1 reader/codecs. Trigger keywords: mhy1, mhy0, blk container, decode_mhy1_payload, inspect_mhy1_container, kraken, mermaid, selkie, leviathan, oodle, mihoyo container, zzz blocks.",
+      "name": "game-re-read-mhy1-payload"
+    },
+    "uri": "skill://game-re-read-mhy1-payload/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-read-mhy1-payload",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-read-mhy1-payload/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "census_unityfs_clips"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "decode_mhy1_container"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "decode_mhy1_payload"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "inspect_mhy1_container"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "oracle"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "route_intake_artifact"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "game-re-read-mhy1-payload",
+  "unresolved_candidates": [
+    "all_entries_verified",
+    "blocks_match_entries",
+    "blocks_match_payload",
+    "census_sources",
+    "decode_oodle_block",
+    "entries_tiled",
+    "ooz_decoder",
+    "payload_accounting_note",
+    "payload_bytes",
+    "stored_block_bytes",
+    "uncompressed_bytes"
+  ],
+  "verdict": "well-formed"
+}

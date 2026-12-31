@@ -1,0 +1,110 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "e9c3bc99bf0e323c9c54ed35f4effda899b4beab92d9cb279b6645ca8fb6f323"
+    },
+    "files": [
+      {
+        "digest": "sha256:4add183f579618d90316ac4c5742ed940bb35645115e0bb5f4896ffb91b37053",
+        "size": 3599,
+        "uri": "skill://game-rpg-design-numbers/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+        "size": 11395,
+        "uri": "skill://game-rpg-design-numbers/LICENSE"
+      },
+      {
+        "digest": "sha256:e9c3bc99bf0e323c9c54ed35f4effda899b4beab92d9cb279b6645ca8fb6f323",
+        "size": 6295,
+        "uri": "skill://game-rpg-design-numbers/SKILL.md"
+      },
+      {
+        "digest": "sha256:4ec206679c1268cba81f63ea2f0a16652718a575661a000a74dacf600fd08855",
+        "size": 7776,
+        "uri": "skill://game-rpg-design-numbers/evals/evals.json"
+      },
+      {
+        "digest": "sha256:b0f832f232d02a380a794388dc6053e6c5c56adca0028ef41e9c3fc5b560530f",
+        "size": 1869,
+        "uri": "skill://game-rpg-design-numbers/references/rpg-data-shapes.md"
+      },
+      {
+        "digest": "sha256:b21d60706fc9ee2394f3440d16ecda7783d5864e7e5a524fec18e7a99b38ba03",
+        "size": 1805,
+        "uri": "skill://game-rpg-design-numbers/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:2d1cd382fb79b3c731f5591e0690dfcc13a5e92fb40a8c50f0869e9e8d8c082b",
+        "size": 1533,
+        "uri": "skill://game-rpg-design-numbers/references/upstream-provenance.md"
+      },
+      {
+        "digest": "sha256:786f4918349bb9c1136d4629e47b949959bfa3cfee7d445573669f7ab95a96d3",
+        "size": 4599,
+        "uri": "skill://game-rpg-design-numbers/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "RPG systems design for estate titles — stats and derived values, XP and level curves, damage formulas, economy sources and sinks, loot tables — expressed as data shapes bound to estate content formats and checked by a balance check implemented in Rust. Use when designing or auditing RPG numbers, when a curve or formula needs a stated shape, or when play balance is argued from impressions. Every default number is labelled an unmeasured starting point until estate play data replaces it.",
+      "license": "Apache-2.0",
+      "name": "game-rpg-design-numbers"
+    },
+    "uri": "skill://game-rpg-design-numbers/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-rpg-design-numbers",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-rpg-design-numbers/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "game-rpg-design-numbers",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

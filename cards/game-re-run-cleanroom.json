@@ -1,0 +1,120 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "a7d24fbc1f600d9088d124f45125fe74fec737bc1a187de88078dfe690c4a2f5"
+    },
+    "files": [
+      {
+        "digest": "sha256:a7d24fbc1f600d9088d124f45125fe74fec737bc1a187de88078dfe690c4a2f5",
+        "size": 7946,
+        "uri": "skill://game-re-run-cleanroom/SKILL.md"
+      },
+      {
+        "digest": "sha256:600de0618bbac2dfab2d252457d49a7c0e12dad3a44969c40fc4a31ad69c5714",
+        "size": 12647,
+        "uri": "skill://game-re-run-cleanroom/evals/evals.json"
+      },
+      {
+        "digest": "sha256:c0130fce277cc65f8a1b23e7dece5bbb44165a2f0e1e981c3be7fbd1a7f0edb2",
+        "size": 226,
+        "uri": "skill://game-re-run-cleanroom/evals/files/build-porter-packet/NOTICE.md"
+      },
+      {
+        "digest": "sha256:2a1a95c72501c6046f902154c756e14668bf1ea2740e7acd4528cb908ce8ce93",
+        "size": 558,
+        "uri": "skill://game-re-run-cleanroom/evals/files/build-porter-packet/contract-rev3.md"
+      },
+      {
+        "digest": "sha256:af9932fc4bc5c9bb955092ac52440de949eb92c2e3c39fa3afa573b70b174155",
+        "size": 254,
+        "uri": "skill://game-re-run-cleanroom/evals/files/specify-save-format-slice/NOTICE.md"
+      },
+      {
+        "digest": "sha256:74b68d9f7bd1edccca7dee088eb564d30cafbb47af5363aa5ae2b3b0f8c4db58",
+        "size": 777,
+        "uri": "skill://game-re-run-cleanroom/evals/files/specify-save-format-slice/study-notes.md"
+      },
+      {
+        "digest": "sha256:9fa802c1eb56f5453cc8aa43a9d3036cd8b7ccfeb069bdddbe98ddc26129b557",
+        "size": 2593,
+        "uri": "skill://game-re-run-cleanroom/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Run a clean-room rebuild as a specifier/porter split: a source-visible specifier writes a neutral behaviour contract and keeps its evidence in a separate ledger, and a source-blind porter implements from an allow-listed, hash-manifested packet in a fresh lane — so estate rebuilds of studied behaviour are independent implementations, not transcriptions. Use when clean-room building a game system, mechanic, format reader, or behaviour slice for the corpus end-state, or when a rebuild's independence is questioned. Trigger keywords: clean-room, clean room, specifier, porter, behaviour contract, behavior contract, source-blind, packet, independent reimplementation.",
+      "name": "game-re-run-cleanroom"
+    },
+    "uri": "skill://game-re-run-cleanroom/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-run-cleanroom",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-run-cleanroom/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "game-re-run-cleanroom",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

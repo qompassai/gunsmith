@@ -1,0 +1,128 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "5a597d67bd6f1b902e37acd66b06ef2c1e2c266fe3d229012a3062cbff7afe21"
+    },
+    "files": [
+      {
+        "digest": "sha256:941fda9b500147583d80d983bc73d5f477563df0cb84c1d1b218a99981e12209",
+        "size": 620,
+        "uri": "skill://game-re-recover-shader-effects/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:5a597d67bd6f1b902e37acd66b06ef2c1e2c266fe3d229012a3062cbff7afe21",
+        "size": 9968,
+        "uri": "skill://game-re-recover-shader-effects/SKILL.md"
+      },
+      {
+        "digest": "sha256:a2b39b6c1447feee2b7379ac1e0b903ec5961f6cea497acd922f7638b1b10b64",
+        "size": 7811,
+        "uri": "skill://game-re-recover-shader-effects/evals/evals.json"
+      },
+      {
+        "digest": "sha256:9340d19d831a665099bf03d55eaa48f41caef34386088da633a35f1a2f9450f7",
+        "size": 1416,
+        "uri": "skill://game-re-recover-shader-effects/references/ground-truth.md"
+      },
+      {
+        "digest": "sha256:77240448b64379f740e9674a40ca6235a65390bf6006a92f9a55bb8625843250",
+        "size": 2967,
+        "uri": "skill://game-re-recover-shader-effects/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Recover a shipped shader's effect from its artefacts and re-author it as a clean-room, frozen, deterministic effect specification: census the title's shaders and property contracts, resolve the compiled programs and decompile them to shader mathematics, disassemble the containers for signatures and reflection, then write the recovered effect as a specification (inputs, uniforms and their defaults, the mathematics per stage, keyword-variant behaviour) an engine author can implement without reading the original source, which does not survive shipping. Use when a title's shader effect must be understood, specified, or rebuilt in the fleet's engines (torogao / lumen / meister / ardor), when a closure census needs the shader class reconciled to a recovered specification, or when a shader-driven animation effect must be frozen into deterministic data. Trigger keywords: recover shader effect, shader reverse engineering, effect specification, shader RE, shader-driven animation.",
+      "name": "game-re-recover-shader-effects"
+    },
+    "uri": "skill://game-re-recover-shader-effects/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "game-re-recover-shader-effects",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/game-re-recover-shader-effects/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "census_unity_shaders"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "disassemble_shader_bytecode"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "extract_unity_shaders"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "oracle"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "resolve_unity_shaders"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "game-re-recover-shader-effects",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

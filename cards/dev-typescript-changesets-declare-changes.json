@@ -1,0 +1,197 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "828c012ef5a3f4aa2c87f4a1afc638a7078267f4ed41e38a189855b7d174032a"
+  },
+  "files": [
+    {
+      "digest": "sha256:bf59f1923362c36042e64f162539abcc0d1cfe8dc21d8be1f9831b8f4a264b57",
+      "size": 3635,
+      "uri": "skill://dev-typescript-changesets-declare-changes/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:828c012ef5a3f4aa2c87f4a1afc638a7078267f4ed41e38a189855b7d174032a",
+      "size": 23396,
+      "uri": "skill://dev-typescript-changesets-declare-changes/SKILL.md"
+    },
+    {
+      "digest": "sha256:e3532bbc7cee78898284799fccd2de3e3834374e106ae2c75edafc523b1d2ec9",
+      "size": 23333,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/evals.json"
+    },
+    {
+      "digest": "sha256:09a3b992764e73aada7aba895a37494cf365abd4cfb573732cbdb77c498e03d2",
+      "size": 160,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/amend-pending-entry/.changeset/add-connect-timeout.md"
+    },
+    {
+      "digest": "sha256:c5f3cd9ba4e40a627b8dcbd616ee73903cf16827ae67b43c5833698952f6527e",
+      "size": 233,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/amend-pending-entry/.changeset/config.json"
+    },
+    {
+      "digest": "sha256:e2366eeaa1e4a41d7e2bf714f1db25ec6baaf24c71a29b0ce97c668b150118cd",
+      "size": 100,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/amend-pending-entry/package.json"
+    },
+    {
+      "digest": "sha256:2c5ec26f858d6c40f5bc6e883f2f8f1585cf07a0f58dd74ee18feea11a69f14e",
+      "size": 550,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/amend-pending-entry/src/client.ts"
+    },
+    {
+      "digest": "sha256:426d778402c0deb8aedc9ac35d3b3baae124efc019ef7e2e0ad5280e2541fea5",
+      "size": 48,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/author-minor-feature-changeset/package.json"
+    },
+    {
+      "digest": "sha256:2c900d39a7da307da36f0250484172f7c668a0c26c3a42fc161961de740fbc61",
+      "size": 179,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/author-minor-feature-changeset/src/client.ts"
+    },
+    {
+      "digest": "sha256:6978f6ab54cef5699b20dfa39b3a74c90fccea1950bc0e5671bd12f2be4b3638",
+      "size": 271,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/author-patch-changeset/.changeset/config.json"
+    },
+    {
+      "digest": "sha256:514c5253c6231a719589b52e0c10643aa6aa057c008da04a49e8e6a669c82000",
+      "size": 71,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/author-patch-changeset/package.json"
+    },
+    {
+      "digest": "sha256:106d9ce9304429495b64604da7e8d715d7a92485c549c21effa547681b8ddf72",
+      "size": 159,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/author-patch-changeset/src/render.ts"
+    },
+    {
+      "digest": "sha256:7e23d03caf0231f9c6daa8c6bd26760b9654fda035bc754d4183d31244e92e5c",
+      "size": 128,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/ci-only-change/.github/workflows/ci.yml"
+    },
+    {
+      "digest": "sha256:6b823a077b1e7d03e06b5011ba229f681ae4082655dc57ed0eddf6fe5079e37e",
+      "size": 65,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/major-bump-on-0x-repo/NOTES.md"
+    },
+    {
+      "digest": "sha256:0e08df801630cdb155c6fcd805bf982e0f82a466f321efc7da223d9d66ae3a99",
+      "size": 51,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/major-bump-on-0x-repo/package.json"
+    },
+    {
+      "digest": "sha256:c5f3cd9ba4e40a627b8dcbd616ee73903cf16827ae67b43c5833698952f6527e",
+      "size": 233,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/missing-changeset-on-landing/.changeset/config.json"
+    },
+    {
+      "digest": "sha256:6853312144afe5ce39e8d6853e2d72a202a643e2a96ffb792c20c42a076e10bb",
+      "size": 257,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/missing-changeset-on-landing/NOTES.md"
+    },
+    {
+      "digest": "sha256:e2366eeaa1e4a41d7e2bf714f1db25ec6baaf24c71a29b0ce97c668b150118cd",
+      "size": 100,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/missing-changeset-on-landing/package.json"
+    },
+    {
+      "digest": "sha256:f634177292d1ab0c3268dc994135ad3370e958bc90bd70b2bf58099740fb6ded",
+      "size": 494,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/missing-changeset-on-landing/src/client.ts"
+    },
+    {
+      "digest": "sha256:c5f3cd9ba4e40a627b8dcbd616ee73903cf16827ae67b43c5833698952f6527e",
+      "size": 233,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/multi-package-two-bumps/.changeset/config.json"
+    },
+    {
+      "digest": "sha256:bfa94964e7e1c0626df392c1b2096999c65b05475364b9037bc7df83f12ede7f",
+      "size": 452,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/multi-package-two-bumps/NOTES.md"
+    },
+    {
+      "digest": "sha256:45eaaed08968a09d9a4212402090ac07456faeb2919d739687ccf299ec6537a4",
+      "size": 86,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/multi-package-two-bumps/package.json"
+    },
+    {
+      "digest": "sha256:5471731dabd12fb9bec926a0080524f6d7a98f0cc9bfb894a529fc9cededed19",
+      "size": 118,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/multi-package-two-bumps/packages/app/package.json"
+    },
+    {
+      "digest": "sha256:b0b582658aa7e3a9f285caaf86fd9f492d306224eed1a45390b38cf95420489a",
+      "size": 89,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/multi-package-two-bumps/packages/core/package.json"
+    },
+    {
+      "digest": "sha256:eb0a310b19966d25e793e6927ef4ed0bd40e87926471d976e2674327819fe3e7",
+      "size": 81,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/rust-ledger-changeset/Cargo.toml"
+    },
+    {
+      "digest": "sha256:8e88e845dce22205b5fc7b1a7e21e22a866106722a87f8eff172f9ab0d383832",
+      "size": 138,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/rust-ledger-changeset/src/lib.rs"
+    },
+    {
+      "digest": "sha256:7c5b3449a17d79fc9fa16b6f28b04b393ebe73d2c695bd70073c9046cbe8c179",
+      "size": 103,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/setup-changeset-config/package.json"
+    },
+    {
+      "digest": "sha256:9519b8dc63828e1a63e213fa285bea2de4385e99eb4adf34a47cbd7dde1f3093",
+      "size": 49,
+      "uri": "skill://dev-typescript-changesets-declare-changes/evals/files/setup-changeset-config/packages/core/package.json"
+    },
+    {
+      "digest": "sha256:61b01bb1a9ce73bbadc4dc5c4ab940fa785ebc7abbaabcd8fe2630c526d2fbd4",
+      "size": 4115,
+      "uri": "skill://dev-typescript-changesets-declare-changes/references/estate-practice.md"
+    },
+    {
+      "digest": "sha256:0bac84fa03b0896426b123e98620c6202df448828e75fc7ac834fbc9b2c289e0",
+      "size": 3943,
+      "uri": "skill://dev-typescript-changesets-declare-changes/references/pocock-practice.md"
+    },
+    {
+      "digest": "sha256:dcdd2659cfa588d7f9038c1e6f3a3ea17fab17763c8d26190529dbc10896cc39",
+      "size": 2260,
+      "uri": "skill://dev-typescript-changesets-declare-changes/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:94b6b500e739e8f444c600925875ab77cc081dbd0cdd7f663b5eae05eac1f561",
+      "size": 7842,
+      "uri": "skill://dev-typescript-changesets-declare-changes/skill-card.md"
+    },
+    {
+      "digest": "sha256:13c5b3dd41f74c9416b24deea5e81a52923323e148bfebc2cb02085e3639404e",
+      "size": 572,
+      "uri": "skill://dev-typescript-changesets-declare-changes/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Declare change intent the changesets way: one markdown file per change in .changeset/, naming the packages touched, the bump each deserves, and the user-facing CHANGELOG message. Covers authoring a changeset, bump semantics against the estate's versioning registers (dev SemVer 0.x, production SemVer \u22651.0, CalVer apps), the version-packages flow, and config anatomy \u2014 plus the honest split: @changesets/cli is the real release mechanism in JS/TS repos; in Rust repos the artefact is a change-intent ledger the fleet's release discipline reads. Also covers amending a pending entry versus adding a second, and the landing check: no user-visible change is complete without its entry. Use when a change needs a changeset, changelog entry or version bump, a pending changeset needs amending, a landing's release paperwork needs checking, or .changeset/ is being set up in a repo. Trigger keywords: changeset, .changeset, amend a changeset, changelog entry, version bump, version packages, @changesets/cli.",
+    "license": "MIT",
+    "name": "dev-typescript-changesets-declare-changes"
+  },
+  "uri": "skill://dev-typescript-changesets-declare-changes/SKILL.md"
+}

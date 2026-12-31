@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "32b58c5369c75109cc328e85042adfbcd311e60cc3379d8f503a90b66cbc11d0"
+  },
+  "files": [
+    {
+      "digest": "sha256:32b58c5369c75109cc328e85042adfbcd311e60cc3379d8f503a90b66cbc11d0",
+      "size": 10838,
+      "uri": "skill://dev-typescript-capacitor-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:4f096205649a7dd7672a9bedfefc05759ec0aac79d036547bb0417b73d41408a",
+      "size": 8578,
+      "uri": "skill://dev-typescript-capacitor-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b6725b91ded00e27e079f1c811aa51bc6015f5a65a5b7386cfeddde32085e505",
+      "size": 321,
+      "uri": "skill://dev-typescript-capacitor-build-apps/evals/files/add-native-plugin-expert/spec.md"
+    },
+    {
+      "digest": "sha256:a124cd2a8157eecbc47a7e0b82828749fe8ba315fa52ee23f604899ef5120f76",
+      "size": 260,
+      "uri": "skill://dev-typescript-capacitor-build-apps/evals/files/wrap-webapp/brief.md"
+    },
+    {
+      "digest": "sha256:460871aeb437602c0184280ed9a0bd4b76f5899795e4841d8a51d2a4c5c704e0",
+      "size": 250,
+      "uri": "skill://dev-typescript-capacitor-build-apps/evals/files/wrapper-as-native/note.md"
+    },
+    {
+      "digest": "sha256:37db9ed569aedfc3d5f130394ab826b8c37ff88d2b626a87f166ca01f6829c2e",
+      "size": 3336,
+      "uri": "skill://dev-typescript-capacitor-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:190760e33fd566019f27406cf5dbfb4ff93265012170995d80baaccc7c171cd8",
+      "size": 1635,
+      "uri": "skill://dev-typescript-capacitor-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d039efc37e07227fb6fb9689b6c2243a7afa85d0ffa659c6c0f8fa162d668dd4",
+      "size": 1555,
+      "uri": "skill://dev-typescript-capacitor-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a phone app with Capacitor and TypeScript by wrapping an existing web application in a native shell: the web UI runs in the system WebView, native device features are reached through Capacitor plugins with Kotlin or Swift code behind them, and the result ships as a signed Android APK or AAB from a real Gradle project. Capacitor is a WebView wrapper, not a native UI framework, and this skill teaches when not to use it. Use when deliberately wrapping a web app for Android, adding a Capacitor plugin, or judging whether Capacitor fits a brief. Trigger keywords: Capacitor, WebView wrapper, hybrid app, cap sync, native plugin, wrap web app, APK, AAB.",
+    "license": "MIT",
+    "name": "dev-typescript-capacitor-build-apps"
+  },
+  "uri": "skill://dev-typescript-capacitor-build-apps/SKILL.md"
+}

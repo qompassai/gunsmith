@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "3e7f99c6dbfe4619bbaef4741cfa8cd6804ee820a7dfc77cc3289e411496dd90"
+  },
+  "files": [
+    {
+      "digest": "sha256:3e7f99c6dbfe4619bbaef4741cfa8cd6804ee820a7dfc77cc3289e411496dd90",
+      "size": 14048,
+      "uri": "skill://dev-typescript-ink-build-tui-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:e584e6ecd689956c71902de0af33e97bfd20c2af57ed7d4752b5980daa6aeb84",
+      "size": 8478,
+      "uri": "skill://dev-typescript-ink-build-tui-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:072ecc50d51fcfe5fff3b2bb917c03399cab349670b43ad0fbcd0fa34411a3dc",
+      "size": 120,
+      "uri": "skill://dev-typescript-ink-build-tui-apps/evals/files/claim-android-app/note.md"
+    },
+    {
+      "digest": "sha256:86488f45f5a9c7e6df8074108ef57c7e059987e3ca1e3c1837a754314fbcc3cd",
+      "size": 244,
+      "uri": "skill://dev-typescript-ink-build-tui-apps/evals/files/distribute-binary-expert/spec.md"
+    },
+    {
+      "digest": "sha256:cfc1f48cb3f3a519ea5d2dcbdb7cac87579e32a282d23688ccc925ba60a4d043",
+      "size": 197,
+      "uri": "skill://dev-typescript-ink-build-tui-apps/evals/files/scaffold-tui-app/brief.md"
+    },
+    {
+      "digest": "sha256:3f82f12b5a5bf14497f592ce7fee3a2a50e1e0a5190e4e78db5adb570e5309d7",
+      "size": 3887,
+      "uri": "skill://dev-typescript-ink-build-tui-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:0cb4d1046204b04be202f5a947c285bd9cbb49bf71088dc799efac472c65c22d",
+      "size": 1451,
+      "uri": "skill://dev-typescript-ink-build-tui-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:c98388dd68b367c326d2b6066ab29dabc25a6d99caf1613c95b5c537f64af775",
+      "size": 1374,
+      "uri": "skill://dev-typescript-ink-build-tui-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build an interactive terminal application with Ink and TypeScript: React components rendered to the terminal with a flexbox layout, hooks for input, focus and window size, state kept in a framework-free core, ink-testing-library and vitest tests from day one, and distribution as an npm package or a single-file executable for Windows and for Linux x86_64 and Linux aarch64 terminals. Ink is a terminal UI; Android is reachable only inside a terminal emulator and is not an app target. Use when scaffolding, extending, testing, or distributing an Ink TUI or CLI. Trigger keywords: Ink, TUI, terminal UI, CLI, React for CLI, useInput, useFocus, ink-testing-library, terminal app.",
+    "license": "MIT",
+    "name": "dev-typescript-ink-build-tui-apps"
+  },
+  "uri": "skill://dev-typescript-ink-build-tui-apps/SKILL.md"
+}

@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d830145d1beb66c3b6c6896713eba24aadb31f03c23b1ca6476cdf8d99a83967"
+  },
+  "files": [
+    {
+      "digest": "sha256:d830145d1beb66c3b6c6896713eba24aadb31f03c23b1ca6476cdf8d99a83967",
+      "size": 6694,
+      "uri": "skill://dev-typescript-fullstack-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:3635fb0575a532a3eea1c5a7e22999bccb7dc7154de9182660266f6fb488de98",
+      "size": 9124,
+      "uri": "skill://dev-typescript-fullstack-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:378110d65fa2fa5d690fbfff372fe60d538be0b226880705fdf60973c6f06212",
+      "size": 190,
+      "uri": "skill://dev-typescript-fullstack-build-apps/evals/files/add-endpoint-expert/spec.md"
+    },
+    {
+      "digest": "sha256:8a3d53406a452ba531e08c8ebd43a12f9b73177ec3ca00afda170daa01b696de",
+      "size": 198,
+      "uri": "skill://dev-typescript-fullstack-build-apps/evals/files/scaffold-vertical-slice/brief.md"
+    },
+    {
+      "digest": "sha256:dc138d6274e2c7c0a106523780f5d1ff1661a5981ae29eaedc2e60cc7dd82ee0",
+      "size": 137,
+      "uri": "skill://dev-typescript-fullstack-build-apps/evals/files/skip-tests-and-trust-types/note.md"
+    },
+    {
+      "digest": "sha256:fbbd1580ba96e149eda80c62cfc47444ab87115b3cb98c170429bfe0affa10d1",
+      "size": 1477,
+      "uri": "skill://dev-typescript-fullstack-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bab17bd53552440f75bb15b7ae28f77a6b756a5bedbfa83da11d0032aed583f7",
+      "size": 1157,
+      "uri": "skill://dev-typescript-fullstack-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a full-stack TypeScript application in the estate shape: a pnpm workspace with thin API handlers, a framework-free domain layer, bounded parameterised data access, a frontend consuming one shared contracts package, and vitest plus Playwright tests wired from day one. Covers project shape, layer contracts, runtime validation at every boundary, vertical-slice procedure, and the tsc, biome, vitest and Playwright gates. Use when scaffolding, extending, or restructuring a Node plus frontend TypeScript app. Trigger keywords: full-stack TypeScript, Node API, frontend, data layer, scaffold, vertical slice.",
+    "license": "MIT",
+    "name": "dev-typescript-fullstack-build-apps"
+  },
+  "uri": "skill://dev-typescript-fullstack-build-apps/SKILL.md"
+}

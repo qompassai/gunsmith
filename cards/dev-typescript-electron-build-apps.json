@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "67ac73672f070562637a94715357078087bb683b7ef629ffa3d789128aeea211"
+  },
+  "files": [
+    {
+      "digest": "sha256:67ac73672f070562637a94715357078087bb683b7ef629ffa3d789128aeea211",
+      "size": 10890,
+      "uri": "skill://dev-typescript-electron-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:e8a7b1b948f01015408847780d83e07a37343d969617126cd9094dc3a5cf9841",
+      "size": 8510,
+      "uri": "skill://dev-typescript-electron-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:7b0fc04a32f4f8f61b241ca33608ef86dad0941c4c7ebb9446b97a75ac8cc7dc",
+      "size": 282,
+      "uri": "skill://dev-typescript-electron-build-apps/evals/files/package-aarch64-expert/spec.md"
+    },
+    {
+      "digest": "sha256:81088f6c3f427ccf2bb44b3b62ea168be1c0559d1b08cae0f33d50004b559417",
+      "size": 245,
+      "uri": "skill://dev-typescript-electron-build-apps/evals/files/scaffold-desktop-app/brief.md"
+    },
+    {
+      "digest": "sha256:b6205488d70e4cd3a8a151dd1a6089d7087609faaccd382d0fc1c0b401ba0ff2",
+      "size": 130,
+      "uri": "skill://dev-typescript-electron-build-apps/evals/files/ship-android-apk/note.md"
+    },
+    {
+      "digest": "sha256:c7bd010eea40974e8d72b3886e3fb355181aa91da559fd9d9c6d2bd5048fc2b4",
+      "size": 3295,
+      "uri": "skill://dev-typescript-electron-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:2e883b92e543c18f7a26dd988b7407b8df21df06603daa67007c4e31456c561b",
+      "size": 1748,
+      "uri": "skill://dev-typescript-electron-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:92b19c641e525e6f551bc0388b0db465d8138ebdc68d3a7d561fed03ea270aac",
+      "size": 1487,
+      "uri": "skill://dev-typescript-electron-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a desktop application with Electron and TypeScript: a hardened main process, a sandboxed preload bridge over IPC, a renderer with no Node access, vitest and Playwright-Electron tests from day one, and packaged releases for Windows and for Linux x86_64 and Linux aarch64 through electron-builder (the packager of record; Electron Forge is the named alternative), with native modules rebuilt per target architecture. Electron has no Android target. Use when scaffolding, extending, securing, or packaging an Electron desktop app. Trigger keywords: Electron, desktop app, main process, preload, IPC, electron-builder, Electron Forge, NSIS, AppImage, deb, aarch64 packaging.",
+    "license": "MIT",
+    "name": "dev-typescript-electron-build-apps"
+  },
+  "uri": "skill://dev-typescript-electron-build-apps/SKILL.md"
+}

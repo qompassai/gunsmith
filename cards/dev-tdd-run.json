@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a3ee90d37c6a99acf00ba85ce266b9ca5da1c44f3970cd8e5ff86002af0c6e2f"
+  },
+  "files": [
+    {
+      "digest": "sha256:d8e6d6123292cb25128e0e1889bc0d3cc9e388fb42d122ea2e238aeb822b580d",
+      "size": 3575,
+      "uri": "skill://dev-tdd-run/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+      "size": 1068,
+      "uri": "skill://dev-tdd-run/LICENSE"
+    },
+    {
+      "digest": "sha256:a3ee90d37c6a99acf00ba85ce266b9ca5da1c44f3970cd8e5ff86002af0c6e2f",
+      "size": 7421,
+      "uri": "skill://dev-tdd-run/SKILL.md"
+    },
+    {
+      "digest": "sha256:e6a84d21ae038b7392f1fd9d11f8872b6e89159c63506f2e7286710b74fff5b9",
+      "size": 10297,
+      "uri": "skill://dev-tdd-run/evals/evals.json"
+    },
+    {
+      "digest": "sha256:7c0c9aa16227163cd5d8f89e0410e44a3f525bc34df68428b3749305cf9197f5",
+      "size": 1947,
+      "uri": "skill://dev-tdd-run/references/mocking-at-boundaries.md"
+    },
+    {
+      "digest": "sha256:817f77fff56f496574844f1b3d3690e1847809de42eb6ed6c248c220f6457e08",
+      "size": 2490,
+      "uri": "skill://dev-tdd-run/references/test-examples.md"
+    },
+    {
+      "digest": "sha256:c5c8a983cba5fa17e838b7fe400c6059c9495b1a564fe7ab496e476b2a01f449",
+      "size": 1535,
+      "uri": "skill://dev-tdd-run/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:86e20b868c4e7f75e5d1dbd733675612b256904af0cb530e9f2c7778bf9ca546",
+      "size": 3624,
+      "uri": "skill://dev-tdd-run/references/upstream-provenance.md"
+    },
+    {
+      "digest": "sha256:d0f0386eb403c6a08312c39d7d3b375f39cfa6f58ffe64ed0bf761845313b6ae",
+      "size": 5464,
+      "uri": "skill://dev-tdd-run/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run test-driven development in any language \u2014 the red \u2192 green loop at pre-agreed seams, with the estate's 50/50 validation/adversarial test split, boundary-only mocking, and vertical tracer-bullet slices. Use when building a feature test-first, fixing a bug test-first, working a red-green cycle, writing integration tests, or reviewing a test suite for tautological, implementation-coupled, mock-drifted, or all-happy-path tests. For Rust-specific TDD, the Rust TDD skill governs its scope; this skill is the language-general loop.",
+    "license": "MIT",
+    "name": "dev-tdd-run"
+  },
+  "uri": "skill://dev-tdd-run/SKILL.md"
+}

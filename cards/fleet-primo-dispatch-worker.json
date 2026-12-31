@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7a9f10cc2dfa28d7ea9e5453db1d37af9ca29778d43dcdb96f5bd3fd0d2b67cb"
+  },
+  "files": [
+    {
+      "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "uri": "skill://fleet-primo-dispatch-worker/.write-lock"
+    },
+    {
+      "digest": "sha256:7a9f10cc2dfa28d7ea9e5453db1d37af9ca29778d43dcdb96f5bd3fd0d2b67cb",
+      "size": 34733,
+      "uri": "skill://fleet-primo-dispatch-worker/SKILL.md"
+    },
+    {
+      "digest": "sha256:9e30db8a7df984aa409ec72db6034c27fe7ab810b2015f82b9e39b7916dfa99a",
+      "size": 28953,
+      "uri": "skill://fleet-primo-dispatch-worker/evals/evals.json"
+    },
+    {
+      "digest": "sha256:daf833f3a9de7d316bce7d18cb7bd8b467e1345cad1ae7f3c06b25c32cf3867f",
+      "size": 141,
+      "uri": "skill://fleet-primo-dispatch-worker/evals/files/dispatch-blender-lane/NOTICE.md"
+    },
+    {
+      "digest": "sha256:12936d9920e1def60b057c5dcc11943c0548303be00daf5bd3c627f1fc9f8081",
+      "size": 269,
+      "uri": "skill://fleet-primo-dispatch-worker/evals/files/dispatch-blender-lane/brief.md"
+    },
+    {
+      "digest": "sha256:961444fa71df95c2f19458408a7e41ca32efb563f158478aeba24e2456fd8939",
+      "size": 129,
+      "uri": "skill://fleet-primo-dispatch-worker/evals/files/lane-finished-suspiciously-fast/NOTICE.md"
+    },
+    {
+      "digest": "sha256:417cd408181c9ca68f7c007b6ab88a09b0289760fc54c69d96c93b9931112c39",
+      "size": 38,
+      "uri": "skill://fleet-primo-dispatch-worker/evals/files/lane-finished-suspiciously-fast/output-tail.txt"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://fleet-primo-dispatch-worker/flake.lock"
+    },
+    {
+      "digest": "sha256:365f0e88c8b958175912c0c58b543c85e10b40415ec8efcc16362100f32f6e46",
+      "size": 986,
+      "uri": "skill://fleet-primo-dispatch-worker/flake.nix"
+    },
+    {
+      "digest": "sha256:a33f1734194c7e0e74dbdbe6a0b462000e0af372fd9c51ef2622db502a578ecf",
+      "size": 2699,
+      "uri": "skill://fleet-primo-dispatch-worker/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:ca9ae76f7ef80340597b48db5f8226a904b561e8f4dbb61758ce8f943edf620f",
+      "size": 12427,
+      "uri": "skill://fleet-primo-dispatch-worker/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Dispatch primo workers at maximum useful parallelism inside one consolidated worktree per task in persistent mode, primo-only with hatch held to records and coordination and its space guard proven against planted stale caches, with shared-target staging and an aggregate disk budget, plus preflight uptake, phase signalling, drift checks, checkpoint handover, and authorization carriage naming the whole content set a lane will read so execution-risk stops are discharged once instead of re-asked per lane or per file. Use when seating lanes, widening a fan-out, replacing a stopped worker, choosing clone versus worktree seats, sharing a cargo target, retiring seats, migrating hatch-resident work to primo, or dispatching under a standing authorization window.",
+    "name": "fleet-primo-dispatch-worker"
+  },
+  "uri": "skill://fleet-primo-dispatch-worker/SKILL.md"
+}

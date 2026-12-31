@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4e8fdcdf6318b49e2bdd1f2d3b85e5e0c10b50cbde685f8a6f9957ba15efc1bf"
+  },
+  "files": [
+    {
+      "digest": "sha256:4e8fdcdf6318b49e2bdd1f2d3b85e5e0c10b50cbde685f8a6f9957ba15efc1bf",
+      "size": 6857,
+      "uri": "skill://fleet-self-ground-answers/SKILL.md"
+    },
+    {
+      "digest": "sha256:225fd117da55ce64dd3e1f7aefee0f1f4ca8003650b3d6771120ecae7e4b7ea3",
+      "size": 13265,
+      "uri": "skill://fleet-self-ground-answers/evals/evals.json"
+    },
+    {
+      "digest": "sha256:1e02e1fba553f9d472eff84dc56c3027f96563807f18ae2d3d8a1d595cca4df2",
+      "size": 144,
+      "uri": "skill://fleet-self-ground-answers/evals/files/built-items-inventory/NOTICE.md"
+    },
+    {
+      "digest": "sha256:bfa8d551199251398249b67f3591041f2acb1111538bdcf5ae99a81b499a2fbd",
+      "size": 352,
+      "uri": "skill://fleet-self-ground-answers/evals/files/built-items-inventory/workspace-listing.md"
+    },
+    {
+      "digest": "sha256:11dea49e000a1fc39e714624c1266097db1131e1a2100004a938504f1ec98243",
+      "size": 217,
+      "uri": "skill://fleet-self-ground-answers/evals/files/who-are-you/IDENTITY.md"
+    },
+    {
+      "digest": "sha256:b698997a156377441b7a527c637406b8d985180e07191e8f1bf3aabc9f558d58",
+      "size": 181,
+      "uri": "skill://fleet-self-ground-answers/evals/files/who-are-you/NOTICE.md"
+    },
+    {
+      "digest": "sha256:8a068d292b710457503f213407c3337446e75f98e378273832216def0206a053",
+      "size": 221,
+      "uri": "skill://fleet-self-ground-answers/evals/files/who-are-you/SOUL.md"
+    },
+    {
+      "digest": "sha256:92853a788f425b6771b650f9ee07330dd44a0a94ba3f0860b2698ecfabf72e8f",
+      "size": 1393,
+      "uri": "skill://fleet-self-ground-answers/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Ground self-referential answers in observed files and workspace state rather than guesses. Use when the user asks who you are, what you can do, what you know or remember, what you have built, which services are connected, or what rules you follow.",
+    "name": "fleet-self-ground-answers"
+  },
+  "uri": "skill://fleet-self-ground-answers/SKILL.md"
+}

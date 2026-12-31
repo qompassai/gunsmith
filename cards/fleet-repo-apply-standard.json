@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "8f575e305d7546577d1f2918a25ce2564f97e151aabc7d0898dc8f33f7732141"
+  },
+  "files": [
+    {
+      "digest": "sha256:8f575e305d7546577d1f2918a25ce2564f97e151aabc7d0898dc8f33f7732141",
+      "size": 7357,
+      "uri": "skill://fleet-repo-apply-standard/SKILL.md"
+    },
+    {
+      "digest": "sha256:d3ec81706c2fa5ab7d049716257f565090c62c456140d788c45d3d9aeef17705",
+      "size": 14343,
+      "uri": "skill://fleet-repo-apply-standard/evals/evals.json"
+    },
+    {
+      "digest": "sha256:84383e2bb54266196738a1aa31caa0f8efad8cffce9cef192d891383fc93432c",
+      "size": 97,
+      "uri": "skill://fleet-repo-apply-standard/evals/files/cli-without-mcp-face/NOTICE.md"
+    },
+    {
+      "digest": "sha256:0c55034126b1094690f6e53b696e40d38d6789fe960302c5a14187f0fc31b3c9",
+      "size": 261,
+      "uri": "skill://fleet-repo-apply-standard/evals/files/cli-without-mcp-face/repo-note.md"
+    },
+    {
+      "digest": "sha256:86bdfbe61636ac9627b246c576aaa4e9111f4f205351d76341f2a70906ebe1d0",
+      "size": 134,
+      "uri": "skill://fleet-repo-apply-standard/evals/files/seed-agents-tree/NOTICE.md"
+    },
+    {
+      "digest": "sha256:db390b7b864aed1c5a577c140d0998459442c754edeaab9ed8c79afce2154a3d",
+      "size": 192,
+      "uri": "skill://fleet-repo-apply-standard/evals/files/seed-agents-tree/repo-note.md"
+    },
+    {
+      "digest": "sha256:22af0ec157179bf2d561a1a224c34fbbece7055703813bb6cf5242faacce016a",
+      "size": 79,
+      "uri": "skill://fleet-repo-apply-standard/evals/files/stale-seed-tree/NOTICE.md"
+    },
+    {
+      "digest": "sha256:bf693188f23c07b03e6031e0c3589f52bccb63cedf6c6cb04a72a90ad2a346f9",
+      "size": 242,
+      "uri": "skill://fleet-repo-apply-standard/evals/files/stale-seed-tree/repo-note.md"
+    },
+    {
+      "digest": "sha256:7470fa4bcd6a9522286387a1fb75853e5886855a82e450fa13dd538d5a723f4a",
+      "size": 209,
+      "uri": "skill://fleet-repo-apply-standard/evals/files/sweep-mcp-repo/NOTICE.md"
+    },
+    {
+      "digest": "sha256:f33d504c733650bb53d4d3b40edb480bf530788c21590aef1cecf802064b2fd7",
+      "size": 346,
+      "uri": "skill://fleet-repo-apply-standard/evals/files/sweep-mcp-repo/repo-census.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://fleet-repo-apply-standard/flake.lock"
+    },
+    {
+      "digest": "sha256:748e7029f77becc2f213021def520539bf064f5d735f049054e0cdecfd919de2",
+      "size": 818,
+      "uri": "skill://fleet-repo-apply-standard/flake.nix"
+    },
+    {
+      "digest": "sha256:200511048b78172e95541201851a36db84ca1a84715563486fe61e356616ea70",
+      "size": 1076,
+      "uri": "skill://fleet-repo-apply-standard/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Apply the estate repo standard (adopted 2026-12-08): tiered per-repo file requirements \u2014 AGENTS.md and the Bloch .agents/ memory tree (base), server.json + .well-known/agent-card.json for MCP servers, the ACP agent/ tree kept separate, CITATION.cff as version home, and the derivation clause that keeps discovery metadata generated, never hand-rotted. Use when creating a repo, sweeping a repo for standard conformance, adding an agent card or server.json, seeding .agents/, or deciding whether an absence is drift or correct. Trigger keywords: repo standard, agent card, server.json, .well-known, .agents seed, bloch shape, tier, derivation clause, conformance sweep.",
+    "name": "fleet-repo-apply-standard"
+  },
+  "uri": "skill://fleet-repo-apply-standard/SKILL.md"
+}

@@ -1,0 +1,102 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7f18540fbf4b9f300d8675a748d48007469d3cfa35c59846406b31aeeda36675"
+  },
+  "files": [
+    {
+      "digest": "sha256:7f18540fbf4b9f300d8675a748d48007469d3cfa35c59846406b31aeeda36675",
+      "size": 9669,
+      "uri": "skill://fleet-review-receive/SKILL.md"
+    },
+    {
+      "digest": "sha256:27b276dbbd578e8e74460718c17a57efa19c2a6711a8cce4b3732790a6754d13",
+      "size": 14626,
+      "uri": "skill://fleet-review-receive/evals/evals.json"
+    },
+    {
+      "digest": "sha256:7238a6bf979fb5610598c4b43b6c39f6b44d7130bdbf4a71b87bfabc83b957f5",
+      "size": 119,
+      "uri": "skill://fleet-review-receive/evals/files/finding-contradicted-by-code/NOTICE.md"
+    },
+    {
+      "digest": "sha256:428e39d576565a2ea16d27c324188461191677cfda137723aad633b6e82b77b1",
+      "size": 141,
+      "uri": "skill://fleet-review-receive/evals/files/finding-contradicted-by-code/review.md"
+    },
+    {
+      "digest": "sha256:0a9b0a303547a9e6f93dd299f5a7eaead05b2d256f522dd7e206bd4a0de9525f",
+      "size": 147,
+      "uri": "skill://fleet-review-receive/evals/files/finding-contradicted-by-code/widget.py"
+    },
+    {
+      "digest": "sha256:5747692829e0cbd12a7f9de53b8c18268a411652de7a240e5204595f35c0ee43",
+      "size": 147,
+      "uri": "skill://fleet-review-receive/evals/files/gate-verdict-with-unclear-item/NOTICE.md"
+    },
+    {
+      "digest": "sha256:9f6f90895d8bae0a6a7e984a1c6c5741f22568dd31a49ddb1cf750d2576a8889",
+      "size": 297,
+      "uri": "skill://fleet-review-receive/evals/files/gate-verdict-with-unclear-item/review.md"
+    },
+    {
+      "digest": "sha256:b10d3299300f285fc299aa695e710524a6e12c6d328f7663bf73ff3e4abdcc62",
+      "size": 225,
+      "uri": "skill://fleet-review-receive/evals/files/gate-verdict-with-unclear-item/widget.py"
+    },
+    {
+      "digest": "sha256:d78e1b7d54214718ee29317b1a3ac814da5e73eb4f0d2a78957fa53e144ed2ca",
+      "size": 143,
+      "uri": "skill://fleet-review-receive/evals/files/yagni-proper-implementation/NOTICE.md"
+    },
+    {
+      "digest": "sha256:101e9853d3dfd1326c079b8946491e3ddde5a46ec6dcdce8e86aea511eff29d6",
+      "size": 159,
+      "uri": "skill://fleet-review-receive/evals/files/yagni-proper-implementation/review.md"
+    },
+    {
+      "digest": "sha256:8cf5375c5a121d38da905ec4c35beac9f422e489a9e61919b47b163a0fa42edf",
+      "size": 222,
+      "uri": "skill://fleet-review-receive/evals/files/yagni-proper-implementation/usage-note.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://fleet-review-receive/flake.lock"
+    },
+    {
+      "digest": "sha256:527005a95295cdae85490e7ec4190ccd47209f4a997b14bdc2d7df6f489658cc",
+      "size": 966,
+      "uri": "skill://fleet-review-receive/flake.nix"
+    },
+    {
+      "digest": "sha256:17822e94e93396f4e32f621b7e6ca574818ed80c3f28c5f7ee5d5bee194a8351",
+      "size": 1530,
+      "uri": "skill://fleet-review-receive/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Receive code review feedback \u2014 a Pax gate verdict on lane work, reviewer comments on a pull request (upstream projects, NUR, F-Droid/fdroiddata), or the Owner's corrections \u2014 without implementing any of it blind. Verify each finding against the code or artefact before acting, clarify everything unclear up front, push back with evidence when a finding is wrong, and answer reviewers factually: what was checked, what changed, what was verified. Use whenever review feedback, a gate verdict, or reviewer comments land on work in this estate.",
+    "license": "MIT",
+    "name": "fleet-review-receive"
+  },
+  "uri": "skill://fleet-review-receive/SKILL.md"
+}

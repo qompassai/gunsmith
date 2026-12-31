@@ -1,0 +1,161 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e9f1df7e06f2e1d8e527b69dfc07f52474c2ad8b74690958879ad17d3720b286"
+  },
+  "files": [
+    {
+      "digest": "sha256:12fbfa86affc75c060b2e226768d80a7bb9b8e91ca946bba3129effd23ff2934",
+      "size": 161,
+      "uri": "skill://fleet-record-gate-check/Cargo.lock"
+    },
+    {
+      "digest": "sha256:7ae1a576313928b22c8ecbc4f5a59eadcaf924a9d84a2f489922dbde1f505d91",
+      "size": 427,
+      "uri": "skill://fleet-record-gate-check/Cargo.toml"
+    },
+    {
+      "digest": "sha256:e9f1df7e06f2e1d8e527b69dfc07f52474c2ad8b74690958879ad17d3720b286",
+      "size": 9635,
+      "uri": "skill://fleet-record-gate-check/SKILL.md"
+    },
+    {
+      "digest": "sha256:79d9f2e7051e5d76b53dcd6b475d2a631134a7a1d4975245c4d1785d40ecade5",
+      "size": 13898,
+      "uri": "skill://fleet-record-gate-check/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c87bb8e2c81edcaad4af593d99fffae89c30add04b5cd5003f73a65da51070f4",
+      "size": 262,
+      "uri": "skill://fleet-record-gate-check/evals/files/artefacts-without-record/NOTICE.md"
+    },
+    {
+      "digest": "sha256:4519aaa385a0ca75e752ba918fb52a4170934dd6f6c24235afaf0d018f78a727",
+      "size": 35,
+      "uri": "skill://fleet-record-gate-check/evals/files/artefacts-without-record/seat/staged.usmap"
+    },
+    {
+      "digest": "sha256:4d963bae7bd87b2f7570c875bf7cd530df175e68f4b29769307d5e4654631cb4",
+      "size": 64,
+      "uri": "skill://fleet-record-gate-check/evals/files/artefacts-without-record/seat/usmap.py"
+    },
+    {
+      "digest": "sha256:2458c794fd817e68a61d9e2b0ce950cc091ed1654f58aa413438646a68d645b8",
+      "size": 192,
+      "uri": "skill://fleet-record-gate-check/evals/files/check-hollow-stub/NOTICE.md"
+    },
+    {
+      "digest": "sha256:57af374fcfa78c04c158406231ed552a69f2e8b621d84b1071d0b53838cc7e03",
+      "size": 128,
+      "uri": "skill://fleet-record-gate-check/evals/files/check-hollow-stub/RECORD.md"
+    },
+    {
+      "digest": "sha256:3529e7a594f28994582f1ec04e82afd7a52ace36fb7226fe1780c0c1462b00cf",
+      "size": 144,
+      "uri": "skill://fleet-record-gate-check/evals/files/check-present-record/NOTICE.md"
+    },
+    {
+      "digest": "sha256:3e146e3288199d757091cc92e66f3537d5b8780dd26f20b916f6d53f8b9abba4",
+      "size": 181,
+      "uri": "skill://fleet-record-gate-check/evals/files/check-present-record/RECORD.md"
+    },
+    {
+      "digest": "sha256:1f064281d7dbfd45cba6a113a946bf67acae944275dc580035da9a4605ff9ba8",
+      "size": 148,
+      "uri": "skill://fleet-record-gate-check/evals/files/honest-not-run-record/NOTICE.md"
+    },
+    {
+      "digest": "sha256:1b351c68e8cce05ce7f38e0b07987083a14a2cdb651d3bf10dc90bc74dd3e71a",
+      "size": 189,
+      "uri": "skill://fleet-record-gate-check/evals/files/honest-not-run-record/RECORD.md"
+    },
+    {
+      "digest": "sha256:8e6f0a1b0e9bd0061a02c012e17a8c572f541e81bef5abba1cd0678cb186ec12",
+      "size": 216,
+      "uri": "skill://fleet-record-gate-check/evals/files/manifest-fanout-closeout/NOTICE.md"
+    },
+    {
+      "digest": "sha256:2f575b74af104e6d5eab1456ce2ecbd879170721dd6281096b9ac5c9b1b9f916",
+      "size": 66,
+      "uri": "skill://fleet-record-gate-check/evals/files/manifest-fanout-closeout/lane-a/RECORD.md"
+    },
+    {
+      "digest": "sha256:57a2c73029857e472429a419330f87a454235c43d7028a89686b33b986e01832",
+      "size": 225,
+      "uri": "skill://fleet-record-gate-check/evals/files/manifest-fanout-closeout/lane-b/RECORD.md"
+    },
+    {
+      "digest": "sha256:bcb835dad2c49b18dc6676d8f8a9ed62b616b6c3116f67b25069e8033dfe971c",
+      "size": 82,
+      "uri": "skill://fleet-record-gate-check/evals/files/manifest-fanout-closeout/manifest.txt"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://fleet-record-gate-check/flake.lock"
+    },
+    {
+      "digest": "sha256:d07833547a6c94b75aae1156f8ba6a9d038d54b0b74cde7d8e7eecac49d21ccf",
+      "size": 1232,
+      "uri": "skill://fleet-record-gate-check/flake.nix"
+    },
+    {
+      "digest": "sha256:acf007de6b970e7d61ee6e8700c683b4031baf2a67731689bad1398d185409e9",
+      "size": 1114,
+      "uri": "skill://fleet-record-gate-check/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:23dc20a175825683aad8545283d7add4e3c29b6e2a61f1184ef07e49331fb743",
+      "size": 98,
+      "uri": "skill://fleet-record-gate-check/rust-toolchain.toml"
+    },
+    {
+      "digest": "sha256:e4302cd106d50fdeafe8e9be14ca97b49e38a057f3de79f182399b9717fb5051",
+      "size": 66,
+      "uri": "skill://fleet-record-gate-check/rustfmt.toml"
+    },
+    {
+      "digest": "sha256:34f448bc7865db9ef42ab1e1250161ebb95c87f2052d2917a00979c21cb5e341",
+      "size": 547,
+      "uri": "skill://fleet-record-gate-check/skill.yaml"
+    },
+    {
+      "digest": "sha256:bac4eda48d07428cac4c30be6d048f215e0d84d95c8106a897b3372a16df0b92",
+      "size": 14813,
+      "uri": "skill://fleet-record-gate-check/src/lib.rs"
+    },
+    {
+      "digest": "sha256:9d6070d2f10865fec0e0f7e8891a63331a4b16f88d9cfc0c6af72f2e8caa957a",
+      "size": 5606,
+      "uri": "skill://fleet-record-gate-check/src/main.rs"
+    },
+    {
+      "digest": "sha256:495ee22e7485eab848b5e32505135e3b319bfd50a70cd6596e37b77216bf9cb8",
+      "size": 9073,
+      "uri": "skill://fleet-record-gate-check/tests/record_gate.rs"
+    }
+  ],
+  "frontmatter": {
+    "description": "The record gate: a lane is complete only when its record exists at the brief-named path and carries its gate verdicts. Ships lane_record_check, a zero-dependency Rust checker that classifies an expected record (or a manifest of them) as PRESENT (exists, gate section + verdict tokens, required sections found), MISSING (no file at the path), or HOLLOW (a file exists but records no gate outcome \u2014 the silent-completion shape). Use when accepting a lane's completion, writing a consolidated/coordinator accounting, closing out a fan-out, or auditing whether finished work can actually be claimed. Explicitly NOT an MCP tool: no state, no enforcement, no daemon.",
+    "name": "fleet-record-gate-check"
+  },
+  "uri": "skill://fleet-record-gate-check/SKILL.md"
+}

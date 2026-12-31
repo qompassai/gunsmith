@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e70f56e0fdd3eaa53f9cf10f1efa58696c42a4e8553f8613275bbd4d6dc7d23d"
+  },
+  "files": [
+    {
+      "digest": "sha256:e70f56e0fdd3eaa53f9cf10f1efa58696c42a4e8553f8613275bbd4d6dc7d23d",
+      "size": 15094,
+      "uri": "skill://fleet-primo-heavy-broker-operate/SKILL.md"
+    },
+    {
+      "digest": "sha256:526826dfbe19d087c90d0eecafa496fe6df276c5dab6e2b43bb8d9e3ca1fdf47",
+      "size": 8293,
+      "uri": "skill://fleet-primo-heavy-broker-operate/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e65d29c9c3d6323816ce70fa55724c10cdd6baa9111202575e7e22d9157d5375",
+      "size": 14990,
+      "uri": "skill://fleet-primo-heavy-broker-operate/references/diagnosis-playbook.md"
+    },
+    {
+      "digest": "sha256:e673e4e019f6eacd61d21e128b3b327168e573ebf8bcd73a10260c5772b6c991",
+      "size": 8630,
+      "uri": "skill://fleet-primo-heavy-broker-operate/references/journal-and-records.md"
+    },
+    {
+      "digest": "sha256:f36b7b8a25bc59235daf8ba279b84ac43d1ede6274964a892130a674a1865857",
+      "size": 12817,
+      "uri": "skill://fleet-primo-heavy-broker-operate/references/queue-discipline.md"
+    },
+    {
+      "digest": "sha256:1f904fbe7d81e2b2252aa295054b555f2bdba9c55ebe8ca31f8ac9abd3ca76ec",
+      "size": 5633,
+      "uri": "skill://fleet-primo-heavy-broker-operate/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate and diagnose the primo heavy broker \u2014 the FIFO class-lock admission broker for primo heavy compute (~/.local/share/pax/heavy-broker/): the FIFO queue (register once, idempotent by job-id, sequence-number order, strict head-of-line, 12 GiB RAM floor, global one-job serialization, stale-waiter lease reaping), the hash-chained queue journal and records of record (queue store, contention log, per-run summaries, C-6 ALERTS.md), status as the picture, the named refusal reasons and the wrapper/broker exit-code contract, and the failure diagnosis playbook (killed wrapper mid-wait or mid-run, duplicate job-ids, torn queue state, full broker-home filesystem, split admission, reboot with non-empty queue). Use when submitting or stuck behind brokered heavy work on primo, when a brokered job starves, is refused, or vanishes, or when changing how lanes share primo's heavy compute. Trigger keywords: heavy broker, primo-heavy-broker, run_brokered, queue-status, exit 3, ALERTS.md, broker starvation.",
+    "name": "fleet-primo-heavy-broker-operate"
+  },
+  "uri": "skill://fleet-primo-heavy-broker-operate/SKILL.md"
+}

@@ -1,7 +1,7 @@
 {
   "estate": {
     "audit": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "verdict": "unaudited"
     },
     "category_state": "pre-spine",
@@ -23,8 +23,8 @@
   },
   "files": [
     {
-      "digest": "sha256:3fe9b9b88c06dbb6d4efad609e390170130dca203ff3e2867c5aec153e650177",
-      "size": 3698,
+      "digest": "sha256:6a7ffc59dd3309ab3a51aba8f0fc11f8807ba55e3f5d24c4e456967c362687a7",
+      "size": 6174,
       "uri": "skill://fleet-pstack-mode/BENCHMARK.md"
     },
     {

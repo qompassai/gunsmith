@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "19aaebebf71094e5a4f9b4ae1a21b9c1f2b001d8b3d3570399fbbc5244f41d7a"
+  },
+  "files": [
+    {
+      "digest": "sha256:12b78989298e4d03e30a8b96f2e384aa67e0fde3b520e611f6e009e6e19f1648",
+      "size": 3583,
+      "uri": "skill://grill-with-docs/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+      "size": 1068,
+      "uri": "skill://grill-with-docs/LICENSE"
+    },
+    {
+      "digest": "sha256:19aaebebf71094e5a4f9b4ae1a21b9c1f2b001d8b3d3570399fbbc5244f41d7a",
+      "size": 1842,
+      "uri": "skill://grill-with-docs/SKILL.md"
+    },
+    {
+      "digest": "sha256:94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9",
+      "size": 145,
+      "uri": "skill://grill-with-docs/agents/openai.yaml"
+    },
+    {
+      "digest": "sha256:9b80da94ed0d4f8388ee67f83f04e427627c1ce78bc570e929fc23f3bf5f5a33",
+      "size": 10376,
+      "uri": "skill://grill-with-docs/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c75c8fa207b3bbec1222fe1c92517aa8be0c52e0717993c4914f710b14027ab3",
+      "size": 4236,
+      "uri": "skill://grill-with-docs/references/estate-intake-notes.md"
+    },
+    {
+      "digest": "sha256:8a8730c611d5ec5a9e299f0f2ebcc30682c52d03a0dd92d9d428d9604ceb95d2",
+      "size": 1207,
+      "uri": "skill://grill-with-docs/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:506175b41cf6676cf5cd611fd25f6c77b5eae513632068782393ec7f8d382116",
+      "size": 5427,
+      "uri": "skill://grill-with-docs/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+    "name": "grill-with-docs"
+  },
+  "uri": "skill://grill-with-docs/SKILL.md"
+}

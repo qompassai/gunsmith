@@ -1,0 +1,66 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e554ddf15f10d2b3801f624ef5632d7799d903298f2e3bb9e36197a51bc96700"
+  },
+  "files": [
+    {
+      "digest": "sha256:e554ddf15f10d2b3801f624ef5632d7799d903298f2e3bb9e36197a51bc96700",
+      "size": 8018,
+      "uri": "skill://home-listings-search/SKILL.md"
+    },
+    {
+      "digest": "sha256:bdc6e30e1a2eca17de4a5c7d4274a5054d4a6a39e0fcd9f4f75304cdbd2e4e7e",
+      "size": 12637,
+      "uri": "skill://home-listings-search/evals/evals.json"
+    },
+    {
+      "digest": "sha256:91f7a90ef32b6bba0752af121a090ef1fce9de727c0ca2a7064677dc42be845a",
+      "size": 409,
+      "uri": "skill://home-listings-search/evals/files/dedupe-cross-portal-listings/listings.md"
+    },
+    {
+      "digest": "sha256:efe80456df10cc3899e9e95046f82b6d8279e708b10112a766e92f6ce76f3bd2",
+      "size": 307,
+      "uri": "skill://home-listings-search/evals/files/full-monthly-cost-compare/cost-notes.md"
+    },
+    {
+      "digest": "sha256:8f726a4032549409f34324eca4b7e8827ec9a7184adff33efff5c9d4519d1f4e",
+      "size": 150,
+      "uri": "skill://home-listings-search/evals/files/open-house-visit-day/calendar-notes.md"
+    },
+    {
+      "digest": "sha256:0633909c8afb8432ff1c80c94a92901f8f7ffe1df4151526f96544c60dfcc339",
+      "size": 243,
+      "uri": "skill://home-listings-search/evals/files/open-house-visit-day/open-houses.md"
+    },
+    {
+      "digest": "sha256:bb679e4259214dfa9b3b81c7acabc26c5c1d15b3622e58b5931ea0983b4a15fe",
+      "size": 1401,
+      "uri": "skill://home-listings-search/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Find and compare homes to buy or rent in the market the user is looking in, deduplicate listings across portals, compare full monthly cost and travel time, and plan open-house visits or request private tours. Use for home search, rental search, listing comparison, open house, and tour planning.",
+    "name": "home-listings-search"
+  },
+  "uri": "skill://home-listings-search/SKILL.md"
+}

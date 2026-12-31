@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "51dc6661fee7c63d6f54243e4b0cf6f8ecb03bade77021c54344a474bdf152bc"
+  },
+  "files": [
+    {
+      "digest": "sha256:51dc6661fee7c63d6f54243e4b0cf6f8ecb03bade77021c54344a474bdf152bc",
+      "size": 7421,
+      "uri": "skill://health-records-review/SKILL.md"
+    },
+    {
+      "digest": "sha256:198087f06f25cc6a8a7d19df24d2054382edd791bd3113eb43bf4f905808692f",
+      "size": 13668,
+      "uri": "skill://health-records-review/evals/evals.json"
+    },
+    {
+      "digest": "sha256:2410194d2313cd7aaac7676818f467692cab58ee98e951126b73afaec0860544",
+      "size": 233,
+      "uri": "skill://health-records-review/evals/files/gap-raised-as-question/records-note.md"
+    },
+    {
+      "digest": "sha256:3e859111ff64ce35e7e4e4eb46f182a0e952a096f9f276ca41406fb5891f2ba4",
+      "size": 206,
+      "uri": "skill://health-records-review/evals/files/resolve-conflicting-results/conflict.md"
+    },
+    {
+      "digest": "sha256:0220c5b5981e6fa23fee80fa5be395094a188c9a9f47670da8ab062a3801dca0",
+      "size": 373,
+      "uri": "skill://health-records-review/evals/files/visit-summary-from-labs/labs.md"
+    },
+    {
+      "digest": "sha256:ca32b1ab42089c6076425683f1741cbe6ac6b7508e4180fb5aaf4fd9e45278be",
+      "size": 1475,
+      "uri": "skill://health-records-review/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Organise the user's health records and recent changes into a clear summary and useful questions for a clinician visit. Use for lab results, health record review, medication and condition summaries, visit preparation, and tracking down a missing or conflicting result.",
+    "name": "health-records-review"
+  },
+  "uri": "skill://health-records-review/SKILL.md"
+}

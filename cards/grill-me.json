@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "5fad3b268c40024a5e77bf52808b2433cc028d2e575e4035d1c7cd4f482ec197"
+  },
+  "files": [
+    {
+      "digest": "sha256:df15bd1cebe0b6569fc5a890b5c12ea961ab864e024d85aa2e701ba935bc0b78",
+      "size": 3569,
+      "uri": "skill://grill-me/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+      "size": 1068,
+      "uri": "skill://grill-me/LICENSE"
+    },
+    {
+      "digest": "sha256:5fad3b268c40024a5e77bf52808b2433cc028d2e575e4035d1c7cd4f482ec197",
+      "size": 1462,
+      "uri": "skill://grill-me/SKILL.md"
+    },
+    {
+      "digest": "sha256:c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b",
+      "size": 137,
+      "uri": "skill://grill-me/agents/openai.yaml"
+    },
+    {
+      "digest": "sha256:2c59f4015882983cf4c2668323e54140707a83f9e1dd3821d1367961ed8ed649",
+      "size": 9926,
+      "uri": "skill://grill-me/evals/evals.json"
+    },
+    {
+      "digest": "sha256:6350e981f1b016e5bc7efb65764f0b185e7b0dbb304fd936af5e123d3398c237",
+      "size": 3792,
+      "uri": "skill://grill-me/references/estate-intake-notes.md"
+    },
+    {
+      "digest": "sha256:8b2377c94c9c4a8a1151e73be141a8fc98f7ec446b833be136b612f81eed2014",
+      "size": 1132,
+      "uri": "skill://grill-me/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:edb437c5b3078bb4757bc90b2dc42f10158a2ee8d82e6687efb20ee8d07c050c",
+      "size": 4841,
+      "uri": "skill://grill-me/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "A relentless interview to sharpen a plan or design.",
+    "name": "grill-me"
+  },
+  "uri": "skill://grill-me/SKILL.md"
+}

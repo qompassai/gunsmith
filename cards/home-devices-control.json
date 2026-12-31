@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d064e80f19122fd80c784429f199d8f6c4fed9dfe980c4b8961a364bcaa5002e"
+  },
+  "files": [
+    {
+      "digest": "sha256:d064e80f19122fd80c784429f199d8f6c4fed9dfe980c4b8961a364bcaa5002e",
+      "size": 7459,
+      "uri": "skill://home-devices-control/SKILL.md"
+    },
+    {
+      "digest": "sha256:07eee428a5d520ffd491a7ae1260f7a97c3bb4bfcb15b3ee6753e2add3ceb3ae",
+      "size": 12155,
+      "uri": "skill://home-devices-control/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f10c4b4ceb5dc97ce496bad08f2eb9b4cf369cb9ac862a6ca86bcaf16887f26d",
+      "size": 292,
+      "uri": "skill://home-devices-control/evals/files/camera-events-yesterday/camera-events.md"
+    },
+    {
+      "digest": "sha256:28484e40274f5f6f4ebce59b75644bd67bb243879f80742bbd61ecfca5ea4725",
+      "size": 275,
+      "uri": "skill://home-devices-control/evals/files/evening-scene-item-report/scene-manifest.md"
+    },
+    {
+      "digest": "sha256:8d9f1f59e3e9fef6e7f2d7070beab5241dcbf64c3e2444e5a6968cbf18f58edf",
+      "size": 223,
+      "uri": "skill://home-devices-control/evals/files/set-lamp-explicit-state/home-state.md"
+    },
+    {
+      "digest": "sha256:9cb05dae3a4edb7474685ca7c2872dad364fca2c578edf517d2ee6467433dfa5",
+      "size": 1400,
+      "uri": "skill://home-devices-control/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Control the user's home equipment and routines, check recorded camera events, and confirm each change reached the requested state. Use for lights, heating, plugs, scenes, household routines, arrival and departure automation, and questions about what a home camera recorded.",
+    "name": "home-devices-control"
+  },
+  "uri": "skill://home-devices-control/SKILL.md"
+}

@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "063b6f4176184470a191acb20394c56fd213dfbe6e704b2ee9a13344aa94a711"
+  },
+  "files": [
+    {
+      "digest": "sha256:ea44c1841211dc1e2b6eceddf44252d63b22fb51cf56807212814582a1403070",
+      "size": 936,
+      "uri": "skill://gunsmith-registry-operate/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:063b6f4176184470a191acb20394c56fd213dfbe6e704b2ee9a13344aa94a711",
+      "size": 22481,
+      "uri": "skill://gunsmith-registry-operate/SKILL.md"
+    },
+    {
+      "digest": "sha256:56bbca6f33599bfa4a5076edd52f42d1a4565fcd7897a24fe53946c3c72ce117",
+      "size": 25559,
+      "uri": "skill://gunsmith-registry-operate/evals/evals.json"
+    },
+    {
+      "digest": "sha256:94747fd148990faff33c9d46eaee66e2dd2c1cc51d767fbd5b85eb026b2fcb29",
+      "size": 254,
+      "uri": "skill://gunsmith-registry-operate/evals/files/blanket-regenerate-refusal/census-note.md"
+    },
+    {
+      "digest": "sha256:56bc2fcef561912103d53cbc67096a7ef9e2f29cd54e5512932e826b2e1d3a16",
+      "size": 338,
+      "uri": "skill://gunsmith-registry-operate/evals/files/card-manager-census-workflow/census-note.md"
+    },
+    {
+      "digest": "sha256:cae86fdfcab71413ffc24ad22096baffe4d9b1eb9ea4a8d202cd1bfc2fc9905e",
+      "size": 191,
+      "uri": "skill://gunsmith-registry-operate/evals/files/census-export-multibyte-boundary/skill-snippet.md"
+    },
+    {
+      "digest": "sha256:a87f17c81d726240190a5c0ad601c7138f5c106a1fafec388bb0ad1eb9a0188d",
+      "size": 205,
+      "uri": "skill://gunsmith-registry-operate/evals/files/diagnose-sibling-scan-block/block-note.md"
+    },
+    {
+      "digest": "sha256:941610fac138f4a761c456042229a2264bf5cfd8527652579309cf36871a0f23",
+      "size": 225,
+      "uri": "skill://gunsmith-registry-operate/evals/files/manifest-bound-partial/tree-note.md"
+    },
+    {
+      "digest": "sha256:d95c3eec94d75700f34d3a544b4bb179e94048c3692015ee4ad49c300f7c0957",
+      "size": 241,
+      "uri": "skill://gunsmith-registry-operate/evals/files/record-declared-as-output/contract-excerpt.md"
+    },
+    {
+      "digest": "sha256:317e3a16f43e74aa2851e4f089ecbaefd4348d494cbefbc672bf1b16404127bf",
+      "size": 147,
+      "uri": "skill://gunsmith-registry-operate/evals/files/register-card-body-producer/card.json"
+    },
+    {
+      "digest": "sha256:eed755f038d1bd36f3a04f938ae3ed98a1fd0ee4b4692a703d35c1fc7f6407a7",
+      "size": 193,
+      "uri": "skill://gunsmith-registry-operate/evals/files/self-excluded-binding-record/layout.md"
+    },
+    {
+      "digest": "sha256:366bf15ccc6dca18d2bbee1d04398e2fdc7807cc6dd98e8c2a65e9de90d21d87",
+      "size": 180,
+      "uri": "skill://gunsmith-registry-operate/evals/files/submit-bare-receipt/receipt.json"
+    },
+    {
+      "digest": "sha256:9da91a5a4000a6c2ebb9e1fa86d440056aef6e9b4377b9323fcf1b659e03cce2",
+      "size": 210,
+      "uri": "skill://gunsmith-registry-operate/evals/files/wrapped-receipt-refused/receipt-file.json"
+    },
+    {
+      "digest": "sha256:ae062589f823afea01eb0e155c013e510246a56d864e705ed060f8a1387cdf6b",
+      "size": 2933,
+      "uri": "skill://gunsmith-registry-operate/references/beyond-registry-probe-20261220.md"
+    },
+    {
+      "digest": "sha256:3e6e27b18eb7335e00b144b62fdba3e6091426e3a1d70102aaea151c5b523a96",
+      "size": 1564,
+      "uri": "skill://gunsmith-registry-operate/references/live-census-20261219.md"
+    },
+    {
+      "digest": "sha256:ab27e1275e637d6cc89057385965037f0c65c3ecda0f06ccda3b8a50a2ea447c",
+      "size": 1768,
+      "uri": "skill://gunsmith-registry-operate/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:40bb420a55f0bd601dc3cf94d7d312444587e824f6f321f0bfa6b955842b6cbf",
+      "size": 3140,
+      "uri": "skill://gunsmith-registry-operate/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Operate gunsmith, the Qompass artefact-registry twin (bespoke is the restricted twin): register artefact cards, file task contracts, submit gate receipts, and read task-run verdicts \u2014 with the producer-resolution order, the receipt envelope the parser accepts (a wrapped envelope is refused and restated in the error), the sibling-scan baseline semantics, the self-excluded binding digest for records inside an output root, and the census-export provenance contract, as cured 2026-12-17 and lockstep-ported with the bespoke twin. Use when registering outputs with gunsmith, when task-run reports a wrong producer or an unregistered emitted child, when a receipt is refused, when lane close refuses at step 3 on the record artefact, or when census-export fails. Trigger keywords: gunsmith, artifact-register, artifact-gates, task-contract, task-run, producer, receipt, census-export, lane-close-check, record output, emitted child, binding_manifest_digest, card verify, card regenerate, skill-verify, skills-list.",
+    "name": "gunsmith-registry-operate"
+  },
+  "uri": "skill://gunsmith-registry-operate/SKILL.md"
+}

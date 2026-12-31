@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7d75a4169600a0d748e41e350f496df6877b97645fba3be6b5b30958090ec6e1"
+  },
+  "files": [
+    {
+      "digest": "sha256:9753aed4792fca3e0f40b035790b5310bd1daee4cd023977e56b38ae7d91168d",
+      "size": 3569,
+      "uri": "skill://grilling/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+      "size": 1068,
+      "uri": "skill://grilling/LICENSE"
+    },
+    {
+      "digest": "sha256:7d75a4169600a0d748e41e350f496df6877b97645fba3be6b5b30958090ec6e1",
+      "size": 3614,
+      "uri": "skill://grilling/SKILL.md"
+    },
+    {
+      "digest": "sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b",
+      "size": 113,
+      "uri": "skill://grilling/agents/openai.yaml"
+    },
+    {
+      "digest": "sha256:b8310c9d325c5760f82ab9e58a915ba405519c34217ab2cb5d1826594be74aad",
+      "size": 9896,
+      "uri": "skill://grilling/evals/evals.json"
+    },
+    {
+      "digest": "sha256:db3a8a262e84803f72a5a00b7d86904c35ef7383ffc49bc387cd825ec54350c8",
+      "size": 3066,
+      "uri": "skill://grilling/references/estate-intake-notes.md"
+    },
+    {
+      "digest": "sha256:1f425cca32e1676c49c4ba3198d8c921b2240f76d9d33964dfd9e12bce1c3765",
+      "size": 1311,
+      "uri": "skill://grilling/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8879a24d897f1c35abee789eb2ef737671673544603bb8b8063021ca060ab650",
+      "size": 5028,
+      "uri": "skill://grilling/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+    "name": "grilling"
+  },
+  "uri": "skill://grilling/SKILL.md"
+}

@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d53d4ecb305ec3840d9790744e0a674483b9b080a4aeca39cced8f52ef4ca5ed"
+  },
+  "files": [
+    {
+      "digest": "sha256:d53d4ecb305ec3840d9790744e0a674483b9b080a4aeca39cced8f52ef4ca5ed",
+      "size": 7032,
+      "uri": "skill://health-workouts-plan/SKILL.md"
+    },
+    {
+      "digest": "sha256:dd483332790b2ec5beb0ffcc01185062e61e8b5000a2d8200daaf9afeacac441",
+      "size": 13923,
+      "uri": "skill://health-workouts-plan/evals/evals.json"
+    },
+    {
+      "digest": "sha256:de66973d92b273d34aac6d1a68f0764e45cc559de827efd2e7de81a5739d118d",
+      "size": 299,
+      "uri": "skill://health-workouts-plan/evals/files/adjust-from-completed-sessions/session-log.md"
+    },
+    {
+      "digest": "sha256:1711e01aea4a3e98b716190cd431f032c66df476990565f84370061b599442d5",
+      "size": 233,
+      "uri": "skill://health-workouts-plan/evals/files/beginner-program-from-scratch/intake.md"
+    },
+    {
+      "digest": "sha256:6f4d9f034c380d933b7aeefb9e7101747da54a504b7b4a4773453ec338de3821",
+      "size": 186,
+      "uri": "skill://health-workouts-plan/evals/files/home-substitute-session/constraints.md"
+    },
+    {
+      "digest": "sha256:c547a409e87f605c55648a55965c80f9c5ac59ec5962d3dbf2daddb29fee344b",
+      "size": 1471,
+      "uri": "skill://health-workouts-plan/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Design a practical workout or training program and adjust it from completed sessions, reported effort, and recovery. Use for workout planning, training programs, session design, progression, and deloads.",
+    "name": "health-workouts-plan"
+  },
+  "uri": "skill://health-workouts-plan/SKILL.md"
+}

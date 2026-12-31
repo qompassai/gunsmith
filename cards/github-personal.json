@@ -1,7 +1,7 @@
 {
   "estate": {
     "audit": {
-      "date": "2026-12-18",
+      "date": "2026-12-31",
       "verdict": "unaudited"
     },
     "category_state": "pre-spine",
@@ -13,18 +13,18 @@
     },
     "eval": {
       "benchmark": "none",
-      "dataset": "absent"
+      "dataset": "present"
     },
-    "served_from": "qompass-skill-index/2",
+    "served_from": "gunsmith-skill-verify",
     "signature": {
       "oms": "absent"
     },
-    "skill_md_sha256": "f5f676c82c70345c584a9bb048f9588c9d72b07a21a295e8bb21fc42b69b7ca5"
+    "skill_md_sha256": "514d6bef7cd603cd2ed9a1ca2d12ada2c2f627232ee5e6300d22bab2af17e69d"
   },
   "files": [
     {
-      "digest": "sha256:f5f676c82c70345c584a9bb048f9588c9d72b07a21a295e8bb21fc42b69b7ca5",
-      "size": 4472,
+      "digest": "sha256:514d6bef7cd603cd2ed9a1ca2d12ada2c2f627232ee5e6300d22bab2af17e69d",
+      "size": 5749,
       "uri": "skill://github-personal/SKILL.md"
     },
     {
@@ -33,14 +33,34 @@
       "uri": "skill://github-personal/bin/gh.py"
     },
     {
-      "digest": "sha256:835855bf9ee53c877d8d00a14ad94bb1f1700d80276981fbe3bf46806b066b14",
-      "size": 593,
+      "digest": "sha256:90eac8caa34a1d0ec62bc2bad5a1047dd7b55b8f701a263832bc8bca4a1b5e12",
+      "size": 12934,
+      "uri": "skill://github-personal/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0468f3283719d29cb9aa9686a526385bc492a380d3b20e01ffec234ccce383c0",
+      "size": 286,
+      "uri": "skill://github-personal/evals/files/git-data-api-push/push-manifest.md"
+    },
+    {
+      "digest": "sha256:142fe4d602b5383ccd6f4ec21cfadd2d8e9f3cfccfa4847679ec1616aabfc089",
+      "size": 251,
+      "uri": "skill://github-personal/evals/files/paginated-repo-listing/request.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
       "uri": "skill://github-personal/flake.lock"
     },
     {
-      "digest": "sha256:8c5c4aeb1c56e0c7dbb7684581d22e82c9bee985b7e801d277ffffaa8c509e98",
-      "size": 1078,
+      "digest": "sha256:ab050b14dd4a8eeede9fbf39472d77f22a55729646ac0a05e3f1c50eb47a71fc",
+      "size": 956,
       "uri": "skill://github-personal/flake.nix"
+    },
+    {
+      "digest": "sha256:56b449d37f7751f1ff10c1eef7b818dfbd2afe71c49f5cb7aa4d35ebbf128d8d",
+      "size": 1729,
+      "uri": "skill://github-personal/references/touch-map.md"
     }
   ],
   "frontmatter": {

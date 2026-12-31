@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "4de84870d1a963fd0a211cd75def3a7ff7a4701678b85dc0a1b25846d6da0ce1"
+  },
+  "files": [
+    {
+      "digest": "sha256:4de84870d1a963fd0a211cd75def3a7ff7a4701678b85dc0a1b25846d6da0ce1",
+      "size": 6844,
+      "uri": "skill://health-fitness-track/SKILL.md"
+    },
+    {
+      "digest": "sha256:d11c5234d6b5e63ae63570f08da1ad71afac8a6c45fb88f37a09779eca2ea4cd",
+      "size": 13134,
+      "uri": "skill://health-fitness-track/evals/evals.json"
+    },
+    {
+      "digest": "sha256:15c3a8ac748a9b10cdd2eaad9c35159a0f59dfe0337a95a9c4b45bb00190a49b",
+      "size": 270,
+      "uri": "skill://health-fitness-track/evals/files/compare-periods-weight/weight-periods.md"
+    },
+    {
+      "digest": "sha256:441abe1069d477e7baa225184255dca95f3628b0abbf9285cf88b2c695476424",
+      "size": 248,
+      "uri": "skill://health-fitness-track/evals/files/deduplicate-device-workouts/duplicate-workout.md"
+    },
+    {
+      "digest": "sha256:5a1054ac51dbdd6a9f431d806bcec2ce9ea3f6c175941e2858685d0c2b1073f2",
+      "size": 279,
+      "uri": "skill://health-fitness-track/evals/files/seven-day-trend-review/week-export.md"
+    },
+    {
+      "digest": "sha256:ecd56e51c76873b86a72d49d92b64f385b8df718bb985665a1f1132b14f870b5",
+      "size": 1463,
+      "uri": "skill://health-fitness-track/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Review activity, sleep, recovery, training, and body measurements over time against the user's goals, using comparable data from their devices and apps. Use for fitness trends, sleep and recovery patterns, workout history, weight and body composition, and explaining changes between periods.",
+    "name": "health-fitness-track"
+  },
+  "uri": "skill://health-fitness-track/SKILL.md"
+}

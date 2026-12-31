@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "453957c312aef963948518c681c1397a794e7cb2994d105a2c82bc8863b2e134"
+  },
+  "files": [
+    {
+      "digest": "sha256:750850ce021a51b728f7297288042c19d3a0bedd108560f62c74d71ddd92f3d2",
+      "size": 6232,
+      "uri": "skill://game-vfx-emit-distance-trails/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:453957c312aef963948518c681c1397a794e7cb2994d105a2c82bc8863b2e134",
+      "size": 8213,
+      "uri": "skill://game-vfx-emit-distance-trails/SKILL.md"
+    },
+    {
+      "digest": "sha256:4324a8791810145a2098e5b99e586c38362076ba162d221bb7f18becd9c2391e",
+      "size": 13937,
+      "uri": "skill://game-vfx-emit-distance-trails/evals/evals.json"
+    },
+    {
+      "digest": "sha256:987f18850f99ec020a5c5856fdab2becfe24de3282740e508f4b10eac83347a2",
+      "size": 141,
+      "uri": "skill://game-vfx-emit-distance-trails/evals/files/cursor-wisp-trail/NOTICE.md"
+    },
+    {
+      "digest": "sha256:1b718a1f1f4896700cfff189ed883b460932d91fc349756b620305d4cbca0b07",
+      "size": 405,
+      "uri": "skill://game-vfx-emit-distance-trails/evals/files/cursor-wisp-trail/emitter-notes.md"
+    },
+    {
+      "digest": "sha256:c85043d8fd4921c1b98dfaae6f56957592b906e9b03c2d011bfb4ade9f939779",
+      "size": 154,
+      "uri": "skill://game-vfx-emit-distance-trails/evals/files/diagnose-lagging-motes/NOTICE.md"
+    },
+    {
+      "digest": "sha256:9bcbc97a338615fdbc4009737b2ec1a85e60ce0a83ce03a0c4df31f9439ae262",
+      "size": 649,
+      "uri": "skill://game-vfx-emit-distance-trails/evals/files/diagnose-lagging-motes/spawn-log.md"
+    },
+    {
+      "digest": "sha256:59a43188750305ced5eddbd41be718a30c460b2a07fbee1aa8f4584b9b227d8c",
+      "size": 1268,
+      "uri": "skill://game-vfx-emit-distance-trails/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:261bab55f4569e84edcb8ee8d82a7d0826ab82ede2fe9f88b18276f8cd82f126",
+      "size": 601,
+      "uri": "skill://game-vfx-emit-distance-trails/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "The general form of every estate trail: emit motes per unit of distance travelled rather than on a timer, so spacing along the path is constant at any driver speed \u2014 a flick draws the same continuous ribbon as a crawl. Covers sub-segment placement, the ring-buffer ordering trap, emitter lag, coasting, scatter expressed against the hanging plane's extent, camera-anchored 3D trails, and the rare idle breath. Trigger when authoring cursor wisps, pointer sparks, embers, magic trails, comet tails or any mote trail whose density must not follow the clock.",
+    "name": "game-vfx-emit-distance-trails"
+  },
+  "uri": "skill://game-vfx-emit-distance-trails/SKILL.md"
+}

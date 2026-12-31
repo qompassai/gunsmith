@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "89bd27738322980fd796fa3b6deab5a03edeaf635f3792e6d85c2c48f66b43cb"
+  },
+  "files": [
+    {
+      "digest": "sha256:89bd27738322980fd796fa3b6deab5a03edeaf635f3792e6d85c2c48f66b43cb",
+      "size": 10349,
+      "uri": "skill://game-source-fetch-kenney-kits/SKILL.md"
+    },
+    {
+      "digest": "sha256:e818aa4a8ca27b553c5ec0b062e02d85edd2684cdc175ecfd7d63b6712836e9e",
+      "size": 14495,
+      "uri": "skill://game-source-fetch-kenney-kits/evals/evals.json"
+    },
+    {
+      "digest": "sha256:79d7b3470d550e54aba5a3cc1cca363159b993a857683fd103bf447015d26a8e",
+      "size": 222,
+      "uri": "skill://game-source-fetch-kenney-kits/evals/files/fetch-verify-one-kit/request.md"
+    },
+    {
+      "digest": "sha256:040be038cfe9cc4642f4ea4255f90731ae9003ee5664ca7140a654dbcd1fc8ec",
+      "size": 219,
+      "uri": "skill://game-source-fetch-kenney-kits/evals/files/fixture-page-contradiction/page-noncc0.html"
+    },
+    {
+      "digest": "sha256:41949419800cc0308d3db217e4a25c6956df558a3e9d59e8110b75465ecfb697",
+      "size": 207,
+      "uri": "skill://game-source-fetch-kenney-kits/evals/files/search-platformer-leads/brief.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://game-source-fetch-kenney-kits/flake.lock"
+    },
+    {
+      "digest": "sha256:efd693751562ecc5eb84d32c892628b610e158fd80ea6d5e31d475cb44e7ae3f",
+      "size": 998,
+      "uri": "skill://game-source-fetch-kenney-kits/flake.nix"
+    },
+    {
+      "digest": "sha256:ea3407533dc9ba24ef38be8da1c0d2537f00521be838b2d54cba666d3a0cdd72",
+      "size": 1403,
+      "uri": "skill://game-source-fetch-kenney-kits/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:c60a71042d3d8cf63c2b36adb8f2c8ea1a5dd7b0a233031610766355b4562d36",
+      "size": 16827,
+      "uri": "skill://game-source-fetch-kenney-kits/scripts/__pycache__/kenney_fetch.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:3f429af7489b0a43a462d60700473ceff627a9dbac8fa3e811d9bb2b3d1b1af8",
+      "size": 8601,
+      "uri": "skill://game-source-fetch-kenney-kits/scripts/__pycache__/kenney_search.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:748522fc175c617a51bdb3138dc3317762cc77329758fd95fa0101778dc21a25",
+      "size": 14553,
+      "uri": "skill://game-source-fetch-kenney-kits/scripts/kenney_fetch.py"
+    },
+    {
+      "digest": "sha256:b6b186b8b63f745a1d9a40be43dc17551cd12250113bfb09d9cbc3f61fa6b7f5",
+      "size": 5877,
+      "uri": "skill://game-source-fetch-kenney-kits/scripts/kenney_search.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Source Kenney game-asset kits (kenney.nl \u2014 2D sprites, 3D kits, UI, audio) with a mandatory verification gate: search results are UNVERIFIED licence claims (leads), and a kit becomes usable only when kenney_fetch.py confirms the CC0 assertion on that kit's OWN page, downloads that one kit through the site's own free-download flow, cross-checks the zip's bundled licence file, and writes a per-item terms ledger entry with the SHA-256. Use when the Owner wants coherent shippable kits for build-ahead trial titles (torogao/lumen/ardor) or meister example content. Kenney also hosts/sells non-CC0 content (the paid All-in-1 bundle, the Kenney logo) \u2014 never ship, download into a title tree, or catalogue a kit on the site-wide CC0 position alone.",
+    "name": "game-source-fetch-kenney-kits"
+  },
+  "uri": "skill://game-source-fetch-kenney-kits/SKILL.md"
+}

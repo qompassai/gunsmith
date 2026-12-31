@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "eaab53aa3013d3e0c638391682421e7513c1f4b3a32f15e9c5d43086ba90f3a7"
+  },
+  "files": [
+    {
+      "digest": "sha256:eaab53aa3013d3e0c638391682421e7513c1f4b3a32f15e9c5d43086ba90f3a7",
+      "size": 9571,
+      "uri": "skill://game-title-author-versemend/SKILL.md"
+    },
+    {
+      "digest": "sha256:22e65b2e4bca64f403d5b8be0613dd6bbeb631f5416401feac6d0dd4754aebfd",
+      "size": 14446,
+      "uri": "skill://game-title-author-versemend/evals/evals.json"
+    },
+    {
+      "digest": "sha256:6e4ea0541833403d4ba0935f6537d14f0a168eea3abd7018d42359d1a4eb3718",
+      "size": 228,
+      "uri": "skill://game-title-author-versemend/evals/files/author-domain-level/brief.md"
+    },
+    {
+      "digest": "sha256:8717b89a4ea6dc823ecd9cb1cf22ddaea8bd85b275e28a05c9e8bcc80d748a9c",
+      "size": 163,
+      "uri": "skill://game-title-author-versemend/evals/files/run-stage1-gates/run-notes.md"
+    },
+    {
+      "digest": "sha256:01a2d74ec2e12b7cb1fdc7640aa2bb8e8a5880e7ece74591b9f37fd1d2030466",
+      "size": 213,
+      "uri": "skill://game-title-author-versemend/evals/files/trial-gate-suite-split/domain-notes.md"
+    },
+    {
+      "digest": "sha256:69440fa882175d305babc400a148ad1f5e1ffc6263896f960db27b0c568be983",
+      "size": 836,
+      "uri": "skill://game-title-author-versemend/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Author and gate versemend, the fantasy RPG that teaches real Tiger Style Lua: the 14-domain curriculum, commission and inscription-repair authoring (planting the seam), guild-trial gate suites split half validation / half adversarial, the three-route interpreter determinism proof (in-process mlua, system Lua, LuaJIT strand via jitrunner), and the nine root gate scripts. Use when building a versemend domain, writing a level/repair/trial, running its gates or proofs, or packaging its Android build. Distinct from dev-lua-tiger-style-apply-tiger-style (which teaches the agent to write Lua; this skill teaches authoring a curriculum that teaches it). Trigger keywords: versemend, domain authoring, guild trial, inscription repair, strand-proof, selftest, stage1-gates, gate2.sh, jitrunner, Spellwright.",
+    "name": "game-title-author-versemend"
+  },
+  "uri": "skill://game-title-author-versemend/SKILL.md"
+}

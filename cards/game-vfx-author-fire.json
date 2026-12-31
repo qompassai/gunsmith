@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "96ec3a83c0abecd008c6ac1b660370e760b5252fb21fe4d463fd2e2412469b41"
+  },
+  "files": [
+    {
+      "digest": "sha256:96ec3a83c0abecd008c6ac1b660370e760b5252fb21fe4d463fd2e2412469b41",
+      "size": 8719,
+      "uri": "skill://game-vfx-author-fire/SKILL.md"
+    },
+    {
+      "digest": "sha256:1874f416aff39364f4662942c4566837d29ef278c14a67dddffc19e89302a411",
+      "size": 13887,
+      "uri": "skill://game-vfx-author-fire/evals/evals.json"
+    },
+    {
+      "digest": "sha256:337daa80691eade8622ff6b0afcdbfcc1d23dae6dc2e2cfc49299068daa2376d",
+      "size": 186,
+      "uri": "skill://game-vfx-author-fire/evals/files/fireball-and-wall-beats/NOTICE.md"
+    },
+    {
+      "digest": "sha256:70f824131d5d5cc1e79aef0e5e173ec69eb20b4b635aa5ebc4846044807973db",
+      "size": 496,
+      "uri": "skill://game-vfx-author-fire/evals/files/fireball-and-wall-beats/brief.md"
+    },
+    {
+      "digest": "sha256:1d26b4fa093e9e69de9db8aa23981298f5ff347977356d0b31fe87c5f8b789e6",
+      "size": 139,
+      "uri": "skill://game-vfx-author-fire/evals/files/smoke-column-and-embers/NOTICE.md"
+    },
+    {
+      "digest": "sha256:19e4a1b99e6b5eca05bef8a6b49af35fb504548fee9ecbc68fbfdd63d49cb8d3",
+      "size": 436,
+      "uri": "skill://game-vfx-author-fire/evals/files/smoke-column-and-embers/scene-notes.md"
+    },
+    {
+      "digest": "sha256:6f46405b34b7fbee0596612650b916a7bc0d3aabac765949ee632b8d19367fdc",
+      "size": 1383,
+      "uri": "skill://game-vfx-author-fire/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:f5a8d742d1dc4529eb126d9d10c83023f5c7ff563208f32f94bc246bf6803c98",
+      "size": 533,
+      "uri": "skill://game-vfx-author-fire/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Fire and smoke as one visual language for 3D skill effects: ray-marched flame volumes whose turbulence rises with buoyancy instead of scrolling, a temperature field that drives colour, occlusion and soot, smoke lit only by the fire that made it, embers cooling on a curl field, and a world-space heat map the ground remembers. Trigger when authoring fireballs, flame walls, fire whirls, burning ground, wildfire fronts, smoke columns or smouldering aftermath for an estate title.",
+    "name": "game-vfx-author-fire"
+  },
+  "uri": "skill://game-vfx-author-fire/SKILL.md"
+}

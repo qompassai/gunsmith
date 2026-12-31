@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f697e22e82c8e425d5c0ed372f7c7fbcd800a949e4eaed6d1974e7b16961158e"
+  },
+  "files": [
+    {
+      "digest": "sha256:f697e22e82c8e425d5c0ed372f7c7fbcd800a949e4eaed6d1974e7b16961158e",
+      "size": 6351,
+      "uri": "skill://game-vfx-author-water-crystal/SKILL.md"
+    },
+    {
+      "digest": "sha256:f0305ec9c613cf3a75b1041f076f499a584cb347b3b8c3e21ba98825c8b6c47c",
+      "size": 15852,
+      "uri": "skill://game-vfx-author-water-crystal/evals/evals.json"
+    },
+    {
+      "digest": "sha256:eac0fd259675642bcb5bc01a36c135499668d1e55882909e2c7cade169df0b34",
+      "size": 160,
+      "uri": "skill://game-vfx-author-water-crystal/evals/files/crystal-shatter-heightfield/NOTICE.md"
+    },
+    {
+      "digest": "sha256:08af339537d798f91b5f12012e8e79e5a66c95a61d48f3c3562b24710180694f",
+      "size": 389,
+      "uri": "skill://game-vfx-author-water-crystal/evals/files/crystal-shatter-heightfield/shatter-notes.md"
+    },
+    {
+      "digest": "sha256:c571d30aeb855e25b909dab58fff7de8bc7421af2f90941b4f7e0b7ccd0d9ea4",
+      "size": 125,
+      "uri": "skill://game-vfx-author-water-crystal/evals/files/water-orb-skill/NOTICE.md"
+    },
+    {
+      "digest": "sha256:eb82c01d897a4f1dc051fb39ee1822416b9b7df6472b69e78b41187a58edc4e3",
+      "size": 385,
+      "uri": "skill://game-vfx-author-water-crystal/evals/files/water-orb-skill/brief.md"
+    },
+    {
+      "digest": "sha256:2008ba39a95015e1b0c35c224f6a42fe5f33ec27af25f5b05adc1ebfc4a07ddb",
+      "size": 1365,
+      "uri": "skill://game-vfx-author-water-crystal/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:f8e6187216531bae5e7a77a285d3a8c1507e97fcd6ae1352c3b090854a047ff5",
+      "size": 600,
+      "uri": "skill://game-vfx-author-water-crystal/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Water and crystal as one visual language for 3D skill effects: a ray-marched water orb that refracts the frame with an inverted horizon, beaded stream ropes, a whipping lash ending in a torn splash crown, crystals traced against their own half-space planes with dispersion and a climbing resonance band, shattering into Voronoi shards that fall and rest on a heightfield, caustics, and moon-glitter on tidal flats. Trigger when authoring water skills, crystal skills, splash/lash effects or shattering crystals for an estate title.",
+    "name": "game-vfx-author-water-crystal"
+  },
+  "uri": "skill://game-vfx-author-water-crystal/SKILL.md"
+}

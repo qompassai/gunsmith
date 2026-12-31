@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d58dbe06e42fbe46f09c1647f0829e4e4154118fd76a01dd889254b6eb3f29f0"
+  },
+  "files": [
+    {
+      "digest": "sha256:d58dbe06e42fbe46f09c1647f0829e4e4154118fd76a01dd889254b6eb3f29f0",
+      "size": 7239,
+      "uri": "skill://game-vfx-author-lightning/SKILL.md"
+    },
+    {
+      "digest": "sha256:aea40e0ad5ae4be5b5af2428364f0ea6eba0370977556bbfb1b7f0d3b0563bd1",
+      "size": 13239,
+      "uri": "skill://game-vfx-author-lightning/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a99cc02a6591b530169dc676ecdf1f799421b6158b620cb423d68f2e0925dae9",
+      "size": 149,
+      "uri": "skill://game-vfx-author-lightning/evals/files/chain-lightning-tree/NOTICE.md"
+    },
+    {
+      "digest": "sha256:743b7eb0fac12454176433d490d42c1274188891b902300485f2dec96a5d5f40",
+      "size": 376,
+      "uri": "skill://game-vfx-author-lightning/evals/files/chain-lightning-tree/brief.md"
+    },
+    {
+      "digest": "sha256:fbced605086c2ed52fb143160f54af34f30602b9a77d53dc7e91ec06b830b1a8",
+      "size": 158,
+      "uri": "skill://game-vfx-author-lightning/evals/files/ground-strike-cracks/NOTICE.md"
+    },
+    {
+      "digest": "sha256:2ac111ce13a1837a025f4bd66f3806baabb4f958d53bef8d14c0a8e6753d9aeb",
+      "size": 439,
+      "uri": "skill://game-vfx-author-lightning/evals/files/ground-strike-cracks/strike-notes.md"
+    },
+    {
+      "digest": "sha256:0ac371038d8181f0a317d166937e480d1f32f54e63948c03e5f74d3df32a5904",
+      "size": 1418,
+      "uri": "skill://game-vfx-author-lightning/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:a69981dc8693c1afcb962ca059d390a39f361003578c3fb30838e5464547a5c5",
+      "size": 580,
+      "uri": "skill://game-vfx-author-lightning/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Lightning and energy as one visual language for 3D skill effects, and the family head for the estate elemental VFX languages: channel trees (trunk, forks of forks, hair branchlets) that reach out as stepped leaders, flare on connect, hold, and fade through afterglow; a plasma orb with internal arcs; ground strikes crawling along the floor's own cracks; and the shared discipline \u2014 one effect clock, one composite, one distortion buffer, ink impact frames with hit-stop and a capped flash rate. Trigger when authoring lightning skills, energy orbs, chain lightning, ground strikes or air bursts for an estate title.",
+    "name": "game-vfx-author-lightning"
+  },
+  "uri": "skill://game-vfx-author-lightning/SKILL.md"
+}

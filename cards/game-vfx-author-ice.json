@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "32f8ea7dcc3d4fe671373ecd4fe62fad3f50221f4d834c8419776d45d9a27356"
+  },
+  "files": [
+    {
+      "digest": "sha256:32f8ea7dcc3d4fe671373ecd4fe62fad3f50221f4d834c8419776d45d9a27356",
+      "size": 7072,
+      "uri": "skill://game-vfx-author-ice/SKILL.md"
+    },
+    {
+      "digest": "sha256:e64834212724b934c46e6fc2fa6cfda5dcc2a8ec3f7716060ce9e70df5fdfc37",
+      "size": 15422,
+      "uri": "skill://game-vfx-author-ice/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f9ad9a89b7bf629253c8a9b2a0c171a2af12bdc3209e2f35d498c4bea078783b",
+      "size": 164,
+      "uri": "skill://game-vfx-author-ice/evals/files/blizzard-wind-column/NOTICE.md"
+    },
+    {
+      "digest": "sha256:89512cc1c4c812b89152b2c5e4795fa563c58523be93cc60c3ecbe4cc26719d4",
+      "size": 415,
+      "uri": "skill://game-vfx-author-ice/evals/files/blizzard-wind-column/scene-notes.md"
+    },
+    {
+      "digest": "sha256:f7e42a6874ceca9bd5b1c250a0fbb3c06a10657a872a9550c03e9c6d5f58ecde",
+      "size": 166,
+      "uri": "skill://game-vfx-author-ice/evals/files/frost-nova-ground/NOTICE.md"
+    },
+    {
+      "digest": "sha256:b2ab0bd58f941051ec681a57b5e99c1a64d3dc9563fb3e1181ccaffdd870f5de",
+      "size": 333,
+      "uri": "skill://game-vfx-author-ice/evals/files/frost-nova-ground/brief.md"
+    },
+    {
+      "digest": "sha256:a19ca6157fa0463a9996dda25715cb18c9b7bb9754b1ce44e7664563254c3950",
+      "size": 1339,
+      "uri": "skill://game-vfx-author-ice/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:9f346b1441f6dcd796df7ea79e6b0e2619ca47e236257664810f2cdfe01440b9",
+      "size": 535,
+      "uri": "skill://game-vfx-author-ice/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Ice and frost as one visual language for 3D skill effects: frost grown as a real dendritic tree from a seed and baked into a distance field the shader reveals by arrival time, faceted ice spikes ray-traced against their own half-space planes, shattering into convex pieces that tumble and rest, freezing mist marched in banks, and diamond dust. Trigger when authoring frost novas, ice spikes or walls, glacial eruptions, shattering ice, blizzards or frozen ground for an estate title.",
+    "name": "game-vfx-author-ice"
+  },
+  "uri": "skill://game-vfx-author-ice/SKILL.md"
+}

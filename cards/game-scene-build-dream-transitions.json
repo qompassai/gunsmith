@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "3d599af31d1770127547cc945c320b75b0aadd0073c85bf662488576d7102c6f"
+  },
+  "files": [
+    {
+      "digest": "sha256:3d599af31d1770127547cc945c320b75b0aadd0073c85bf662488576d7102c6f",
+      "size": 6284,
+      "uri": "skill://game-scene-build-dream-transitions/SKILL.md"
+    },
+    {
+      "digest": "sha256:23e07e49a3846947e21e9a14abd537577d32210c0e480b107fd1376e19aa6a32",
+      "size": 11745,
+      "uri": "skill://game-scene-build-dream-transitions/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f1121a6c20b747cda3de79252b61de0db3f3354b72d214f04cf8a277580c3d8a",
+      "size": 181,
+      "uri": "skill://game-scene-build-dream-transitions/evals/files/match-cut-on-motion-peak/brief.md"
+    },
+    {
+      "digest": "sha256:cfa6b5ce4bcd8022bbaa8364afeaed09e517911e0e1f05bd6a8516057d333e96",
+      "size": 147,
+      "uri": "skill://game-scene-build-dream-transitions/evals/files/particle-bloom-open/brief.md"
+    },
+    {
+      "digest": "sha256:d0a76599c96ac5482c5af98c7d0df0d1fe2bae78fedf5680be4d4e3f6afc0586",
+      "size": 4722,
+      "uri": "skill://game-scene-build-dream-transitions/references/bevy-notes.md"
+    },
+    {
+      "digest": "sha256:aacfd8edb804762df9b34c8b6f731c6c493c9ba22db32a361626572ace54fdbd",
+      "size": 5504,
+      "uri": "skill://game-scene-build-dream-transitions/references/techniques.md"
+    },
+    {
+      "digest": "sha256:2b4cc53eb5549bcc9968ffc6932663b7db2f3b48bfbb91d20ef837958d6d5397",
+      "size": 1377,
+      "uri": "skill://game-scene-build-dream-transitions/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:cc0dc5fa2c79e035613ddebff3db6b3a66e217ea0fb8aab81d2d65dd7e588681",
+      "size": 559,
+      "uri": "skill://game-scene-build-dream-transitions/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Move between scenes like a dream: particle-bloom opens, cross-dissolves through light or particle wash, iris wipes, match-cuts on motion peaks, and 2D-to-3D (or art-shift) dream transitions. Trigger when the Owner wants scene changes \u2014 level transitions, dream sequences, menu-to-game \u2014 that feel crafted instead of a hard cut.",
+    "name": "game-scene-build-dream-transitions"
+  },
+  "uri": "skill://game-scene-build-dream-transitions/SKILL.md"
+}

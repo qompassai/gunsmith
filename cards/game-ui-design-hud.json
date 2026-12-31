@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "ede35f722fb5ef0fb055a7e0b965d7fe51ed69df154450b63a7036dff5285477"
+  },
+  "files": [
+    {
+      "digest": "sha256:7843c3d960620ac0a0fdafe4e2b7341ed07487058b560cca348ac0ecf673c0ca",
+      "size": 3589,
+      "uri": "skill://game-ui-design-hud/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+      "size": 11395,
+      "uri": "skill://game-ui-design-hud/LICENSE"
+    },
+    {
+      "digest": "sha256:ede35f722fb5ef0fb055a7e0b965d7fe51ed69df154450b63a7036dff5285477",
+      "size": 8336,
+      "uri": "skill://game-ui-design-hud/SKILL.md"
+    },
+    {
+      "digest": "sha256:ac753085497fc245ffa725c442ae78c0f375bd4e873d5e0525a52c7ae7cefb33",
+      "size": 8676,
+      "uri": "skill://game-ui-design-hud/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ef5bcf908b948795db09fa5841133f50a0bdda7e39cd74f084c1e5e06c581207",
+      "size": 2823,
+      "uri": "skill://game-ui-design-hud/references/layout-and-flow.md"
+    },
+    {
+      "digest": "sha256:e76de9d3089f0e1d8a21e125de8327418a305c58fab51d9e4c6024a0b91f6b8b",
+      "size": 1131,
+      "uri": "skill://game-ui-design-hud/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:7ebe9655eb9e7faf017ef650a38012c64cdfb2671362b6899ee78f847f444abe",
+      "size": 2168,
+      "uri": "skill://game-ui-design-hud/references/upstream-provenance.md"
+    },
+    {
+      "digest": "sha256:273615ac5d586df063f8bf64f351b9d9ea844ac54c071841a12f86a97f4f4395",
+      "size": 5042,
+      "uri": "skill://game-ui-design-hud/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Design a game's HUD and menu flow for estate titles \u2014 anchor-and-container layout, one recorded scaling policy, safe-area insetting, full gamepad focus discipline, screens as a stack, and event-driven HUD state, on the estate Slint + deterministic-core idiom. Use when building or fixing a HUD, menu, inventory or overlay screen; when UI breaks at other resolutions, ignores safe areas, strands a gamepad user, or polls game state every frame. Mechanical layout gates live here; whether a HUD reads well in play is the Owner's eye verdict, not this skill's.",
+    "license": "Apache-2.0",
+    "name": "game-ui-design-hud"
+  },
+  "uri": "skill://game-ui-design-hud/SKILL.md"
+}

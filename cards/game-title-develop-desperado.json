@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "40899126e5a4ef5cbc50d604eff01ec905b088908b98cd112e3d206500d2951c"
+  },
+  "files": [
+    {
+      "digest": "sha256:40899126e5a4ef5cbc50d604eff01ec905b088908b98cd112e3d206500d2951c",
+      "size": 7573,
+      "uri": "skill://game-title-develop-desperado/SKILL.md"
+    },
+    {
+      "digest": "sha256:60b371b1800c831caf18ca1c99d407963856ff619fcfb46043e66d556e9be771",
+      "size": 12475,
+      "uri": "skill://game-title-develop-desperado/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4ab8b00ce609642e786466969fcae8eb10747588d31d6482a320a4fcafa5ae2e",
+      "size": 148,
+      "uri": "skill://game-title-develop-desperado/evals/files/regrade-time-plates/NOTICE.md"
+    },
+    {
+      "digest": "sha256:a253c90bb985ed9b6f7db48e40192364a59ce2af626b110bdf36c2b34a91bc08",
+      "size": 239,
+      "uri": "skill://game-title-develop-desperado/evals/files/regrade-time-plates/plate-constants.md"
+    },
+    {
+      "digest": "sha256:a3b7aa784d02a7e4bd9aeabad6faa6cbf704c6ee6d364308da8638ef87af4b9d",
+      "size": 134,
+      "uri": "skill://game-title-develop-desperado/evals/files/run-headless-gates/NOTICE.md"
+    },
+    {
+      "digest": "sha256:34c099afc620d769d0c8010cb73d68206fc8ce767d6cf9c43bb1341772c005db",
+      "size": 164,
+      "uri": "skill://game-title-develop-desperado/evals/files/run-headless-gates/change-note.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://game-title-develop-desperado/flake.lock"
+    },
+    {
+      "digest": "sha256:7f3fffccce9de4d6eaf30bd43c5fe9728e08f43e91fd5f001b4208f93e7e69a4",
+      "size": 1011,
+      "uri": "skill://game-title-develop-desperado/flake.nix"
+    },
+    {
+      "digest": "sha256:694b4a8b6775bf5cd0401738ab0bf1afa58178a02470c15e65e145d3b10d40ea",
+      "size": 2287,
+      "uri": "skill://game-title-develop-desperado/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Desperado, the Godot 4.7 space-western arena-duel jam title for GitHub Game Off 2026: its headless gates (tests/selftest.gd full-loop playthrough, tools/smoke.gd scroller-slice smoke), the tools/*.py generation and gate toolchain (gen_art, gen_music, gen_sfx, grade_plates, flash_gate, build_records), the single Linux export preset, La Forma / Shift design law, and jam submission and AI-disclosure discipline. Use when building, testing, generating assets for, exporting, or submitting Desperado. Trigger keywords: desperado, La Forma, selftest.gd, smoke.gd, Game Off 2026, San Aurelia, grade_plates, flash_gate.",
+    "name": "game-title-develop-desperado"
+  },
+  "uri": "skill://game-title-develop-desperado/SKILL.md"
+}

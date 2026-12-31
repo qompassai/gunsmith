@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0f3508ff5e6bbd60ca69b7f44ce7db55442be87c3fb4a7fbf8e7c61fac3152ad"
+  },
+  "files": [
+    {
+      "digest": "sha256:0f3508ff5e6bbd60ca69b7f44ce7db55442be87c3fb4a7fbf8e7c61fac3152ad",
+      "size": 7325,
+      "uri": "skill://game-scene-author-falling-leaves/SKILL.md"
+    },
+    {
+      "digest": "sha256:fcbbc5d3c8df11ebc9fcdd7f4639df841f8504787b232944fa2576a41fc811ac",
+      "size": 18426,
+      "uri": "skill://game-scene-author-falling-leaves/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d2a5f19f404a54926d7fc08ab787d2cbcf56b4b9a20fd7e942e89f250c185f7b",
+      "size": 205,
+      "uri": "skill://game-scene-author-falling-leaves/evals/files/author-maple-leaf-field/NOTICE.md"
+    },
+    {
+      "digest": "sha256:04f48062c027165271d5e1123fbc696b590a1483deba6a76497ce6670bf66af3",
+      "size": 304,
+      "uri": "skill://game-scene-author-falling-leaves/evals/files/author-maple-leaf-field/scene-brief.md"
+    },
+    {
+      "digest": "sha256:3aafc06ffa4eaf489594fc428c6fe49d1d0cef8d19ca288c9391e3b4feda8914",
+      "size": 219,
+      "uri": "skill://game-scene-author-falling-leaves/evals/files/prove-leaf-field-validation/NOTICE.md"
+    },
+    {
+      "digest": "sha256:ce6e6187424d7d9eec16aade4dcc409a043204319babd0c2bb021e1c6b645cab",
+      "size": 299,
+      "uri": "skill://game-scene-author-falling-leaves/evals/files/prove-leaf-field-validation/impl-notes.md"
+    },
+    {
+      "digest": "sha256:fb53e1a563f14e6580e690556e08855b2400ee1f8820745a4d10d95d3ca0ca0f",
+      "size": 1284,
+      "uri": "skill://game-scene-author-falling-leaves/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:86b08acfd28f43dccc8821240a029b267db9616aad06204d28379a46ad780055",
+      "size": 540,
+      "uri": "skill://game-scene-author-falling-leaves/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Falling leaves, petals, blossom or ash that read as leaves rather than confetti: each leaf tumbles on its own axis (face, edge, face again) and its sideways slip is driven by that same tumble, ninety degrees out of phase; both faces are baked and differ; density is set by band area, not count; recycling is ahead of the camera in 3D and across the viewport in 2D. Trigger when an ambient-life scene needs drifting foliage, petals or snowfall shapes with a recognisable silhouette.",
+    "name": "game-scene-author-falling-leaves"
+  },
+  "uri": "skill://game-scene-author-falling-leaves/SKILL.md"
+}

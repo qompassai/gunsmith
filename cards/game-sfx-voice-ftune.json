@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e262f1517b12f3e5d22f71b5c6d7dfdbf826c3b5ab0c6d2adcca67529795b9e0"
+  },
+  "files": [
+    {
+      "digest": "sha256:e262f1517b12f3e5d22f71b5c6d7dfdbf826c3b5ab0c6d2adcca67529795b9e0",
+      "size": 8291,
+      "uri": "skill://game-sfx-voice-ftune/SKILL.md"
+    },
+    {
+      "digest": "sha256:63e59fa6aaaada80afa513b4f2b1576bf5ba1edd095685e624eb8b04a1467271",
+      "size": 13796,
+      "uri": "skill://game-sfx-voice-ftune/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d498fcaad28b55832b10252d82f7753771d637168123b5068eac03fb1271c12a",
+      "size": 298,
+      "uri": "skill://game-sfx-voice-ftune/evals/files/measured-acceptance-of-take/take-metrics.md"
+    },
+    {
+      "digest": "sha256:8f9794c8fa95ee6688a7f968b766222e16ddf753c7f043ea27403576623ac17d",
+      "size": 326,
+      "uri": "skill://game-sfx-voice-ftune/evals/files/write-performance-sheet/scene-brief.md"
+    },
+    {
+      "digest": "sha256:3079f5f4b1bb97e114bd0a38f9d079d74fcbb0881133ea382f799b0ec13a9538",
+      "size": 1791,
+      "uri": "skill://game-sfx-voice-ftune/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Fine-tune a character's voice effects: shape her (or his) performed voice along the scene's emotion arc by writing a performance sheet (per-segment level targets and dynamic-range bands, crest placement, floor discipline), verifying the generation seat before any take (model snapshot present and hashed, runtime importable, output seat exists, pins recorded), running directed continuous takes on estate-local voice routes under the character's locked voice of record, and accepting or re-taking by measured per-second RMS against the sheet \u2014 never by ear alone and never by gain-riding. This is per-character effect tuning, not stem assembly: the sheet is the tuning target and the take is tuned until it measures on it. Trigger when a character's voice effects need tuning to a scene's emotion arc, when an arc measures flat, when staging continuous takes after a sound-design sheet, or when the request is vague \u2014 \"she sounds bored\", \"the scene feels flat\", \"tune his voice\".",
+    "name": "game-sfx-voice-ftune"
+  },
+  "uri": "skill://game-sfx-voice-ftune/SKILL.md"
+}

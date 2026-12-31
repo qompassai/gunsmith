@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d4474fa929ccb75c477aa692e7949f863b4e7016251629b16a1f32fc98d84ed1"
+  },
+  "files": [
+    {
+      "digest": "sha256:d4474fa929ccb75c477aa692e7949f863b4e7016251629b16a1f32fc98d84ed1",
+      "size": 7047,
+      "uri": "skill://game-scene-author-paper-cinder-transition/SKILL.md"
+    },
+    {
+      "digest": "sha256:abaa59a6373cfcccd5eada9a2ac84ea86c3726905b7c676510ed3f3c0756fa63",
+      "size": 13978,
+      "uri": "skill://game-scene-author-paper-cinder-transition/evals/evals.json"
+    },
+    {
+      "digest": "sha256:1bfd794461e7751724a1b3b013bc53deb2cce059fc1b71dfc28af82ed4f2d587",
+      "size": 184,
+      "uri": "skill://game-scene-author-paper-cinder-transition/evals/files/author-seeded-burn/brief.md"
+    },
+    {
+      "digest": "sha256:cc2b0c5e0ddaccd82dbb62a86c81e58a5cb4cfc3c98f3c013695f88cfe38db14",
+      "size": 152,
+      "uri": "skill://game-scene-author-paper-cinder-transition/evals/files/reduced-motion-still-crossfade/brief.md"
+    },
+    {
+      "digest": "sha256:9172c375711a7a038f0f0aee1b808fb5f18878c3941cb0ca0184afb30b50e495",
+      "size": 1283,
+      "uri": "skill://game-scene-author-paper-cinder-transition/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:4baeda8d34599c151ce69effd592f64fa35e8ba4fc6e5778744b3c0ea0c9499c",
+      "size": 579,
+      "uri": "skill://game-scene-author-paper-cinder-transition/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "A burn transition class for the dream-transitions catalogue: one composite pass over a frozen old frame and a live new scene, where a ragged ember front \u2014 bright beading thread, luminous ember gradient, torn porous charcoal \u2014 sweeps the frame on the timeline clock and the new scene is revealed live behind it. Trigger when a scene or chapter change should be eaten by a line of fire rather than faded, slid or dissolved.",
+    "name": "game-scene-author-paper-cinder-transition"
+  },
+  "uri": "skill://game-scene-author-paper-cinder-transition/SKILL.md"
+}

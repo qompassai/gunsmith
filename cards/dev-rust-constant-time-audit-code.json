@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "23952fa213cf55deba2571508c57f038ac96801656974ca531bec47180444bc7"
+  },
+  "files": [
+    {
+      "digest": "sha256:23952fa213cf55deba2571508c57f038ac96801656974ca531bec47180444bc7",
+      "size": 8753,
+      "uri": "skill://dev-rust-constant-time-audit-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:dd5bb143cadf44441dd43490d0d057ece1086e6a66183070bc15858cd72f3741",
+      "size": 15722,
+      "uri": "skill://dev-rust-constant-time-audit-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:19fcecab9ddedb556b3e03cfa33446acb67675c062a7ced340ea3a5b2584cbc6",
+      "size": 228,
+      "uri": "skill://dev-rust-constant-time-audit-code/evals/files/audit-mac-compare/NOTICE.md"
+    },
+    {
+      "digest": "sha256:2ec9905189f33cfe3b67c0326fea743b9f37e2bdcbd6665df754da10d73f7ec0",
+      "size": 352,
+      "uri": "skill://dev-rust-constant-time-audit-code/evals/files/audit-mac-compare/mac.rs"
+    },
+    {
+      "digest": "sha256:407cf2dbbf9c5fdd761e409792d6d298803b22134d649589a2eccd9ee3064e24",
+      "size": 218,
+      "uri": "skill://dev-rust-constant-time-audit-code/evals/files/audit-secret-division/NOTICE.md"
+    },
+    {
+      "digest": "sha256:b3efe473f4bcf241d8ae5e525249e28b541cbebba65b81667e26857269ac503b",
+      "size": 333,
+      "uri": "skill://dev-rust-constant-time-audit-code/evals/files/audit-secret-division/kdf.rs"
+    },
+    {
+      "digest": "sha256:bcbdfc3917cbde6cb649e62d6f9ed1d8743bd96bff723d96b582eaa2843baeb2",
+      "size": 272,
+      "uri": "skill://dev-rust-constant-time-audit-code/evals/files/public-input-branch-triage/NOTICE.md"
+    },
+    {
+      "digest": "sha256:61803a351cba2881d412cd38227d69965691997bdc3ddfaa783e33570446dbbe",
+      "size": 520,
+      "uri": "skill://dev-rust-constant-time-audit-code/evals/files/public-input-branch-triage/parse.rs"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-rust-constant-time-audit-code/flake.lock"
+    },
+    {
+      "digest": "sha256:8c2bd42744688b572ca03ddd1b60e443d4c7f37e0a48c69572a30048cf430ad2",
+      "size": 1038,
+      "uri": "skill://dev-rust-constant-time-audit-code/flake.nix"
+    },
+    {
+      "digest": "sha256:8f3ca0f7571292fd53273b9a483037744a6bf26ce4a31c6664fa33f84c796a0f",
+      "size": 2054,
+      "uri": "skill://dev-rust-constant-time-audit-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:35fb0a4c0fe780fd29ec42c79a4cc8234c02f3e1e7552ccd04539aa2ad199a08",
+      "size": 1325,
+      "uri": "skill://dev-rust-constant-time-audit-code/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Audit Rust cryptographic code for timing side channels the static way: build the code, inspect the emitted assembly for variable-time instructions and secret-dependent control flow, then triage every flagged operation by whether a secret actually reaches it. Covers secret-dependent branches, early-exit comparisons, division/modulo on secret data, secret-indexed table lookups, and the constant-time replacements (subtle-style ct comparisons, branchless selection, fixed-time arithmetic). Use when implementing or reviewing a signature, encryption, KEM, key derivation, MAC verification, or password-hash comparison routine in Rust, or when a reviewer asks whether a crypto path is constant-time. Trigger keywords: constant-time, timing side channel, secret-dependent branch, subtle, ct_eq, dudect, variable-time division.",
+    "name": "dev-rust-constant-time-audit-code"
+  },
+  "uri": "skill://dev-rust-constant-time-audit-code/SKILL.md"
+}

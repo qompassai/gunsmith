@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "797fb6ec535d7d6da9469188506d9cff094f81315bb21b81abbe031258d079e7"
+  },
+  "files": [
+    {
+      "digest": "sha256:797fb6ec535d7d6da9469188506d9cff094f81315bb21b81abbe031258d079e7",
+      "size": 12425,
+      "uri": "skill://dev-rust-axum-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:43d3cbbc0d50670e950dbdda745d89922b5889401d6bf6d407d56cf673419c6a",
+      "size": 12454,
+      "uri": "skill://dev-rust-axum-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:9ae88fb9a3e7e73303351962293e1af9ea3dcf3bed822d7302dbfaf5586c5bc4",
+      "size": 145,
+      "uri": "skill://dev-rust-axum-work-on/evals/files/add-route-with-state/NOTICE.md"
+    },
+    {
+      "digest": "sha256:9217168c8631dd3d41dda0e2d64fc4ce7408b9f909ddd40911f66b90762a5dd7",
+      "size": 135,
+      "uri": "skill://dev-rust-axum-work-on/evals/files/add-route-with-state/core-excerpt.rs"
+    },
+    {
+      "digest": "sha256:5c7f22120ef4f5d9b573442cd506f974644cc05d57effd6216ab835f2970a084",
+      "size": 333,
+      "uri": "skill://dev-rust-axum-work-on/evals/files/add-route-with-state/surface-lib-excerpt.rs"
+    },
+    {
+      "digest": "sha256:6a95037a8d797bf891145006eaba0ddb536446723024345d3c59b771c4ebd790",
+      "size": 142,
+      "uri": "skill://dev-rust-axum-work-on/evals/files/create-service-from-scaffold/NOTICE.md"
+    },
+    {
+      "digest": "sha256:ea4ec8d466c7e45b49f1b681aed649fdd945011abd40cbf7d3e6c474270e931e",
+      "size": 195,
+      "uri": "skill://dev-rust-axum-work-on/evals/files/create-service-from-scaffold/domain-sketch.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-axum-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:0ba8934ac665939ce265b62db9bcd01374c6e9d498d8def687694b87f8939211",
+      "size": 1206,
+      "uri": "skill://dev-rust-axum-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:bc6df839b2464721637a1b0632eb5b10545de6d7acc21461af76deeef0997404",
+      "size": 10027,
+      "uri": "skill://dev-rust-axum-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:924514aa0df47fc15c089516ff16edc8eb9d3381a4565c33ecd0f02eadd758c5",
+      "size": 1335,
+      "uri": "skill://dev-rust-axum-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:5366f1f1df4ff061d781f92f5b383bb81781bcef5f49bd196e846a2ae0bb87d0",
+      "size": 943,
+      "uri": "skill://dev-rust-axum-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Axum 0.8.9 web services in the estate shape: every Axum service follows the core/surface split \u2014 a framework-free core crate owning the domain logic and its typed errors, and a surface crate that alone depends on Axum, pins axum at =0.8.9 and tokio at =1.54.2, builds the Router, maps core errors to responses through IntoResponse, shares state through the State extractor as Arc<Mutex<Core>>, and is tested headlessly through the documented tower oneshot route. Covers the Router/handler/extractor model, the Infallible error model, the idiomatic bootstrap, and checked procedures for creating a web service from the ardor scaffold / wannier cell, adding a route, and upgrading the pinned version. Use when writing or reviewing an Axum service, a Router, handlers or extractors, or a Rust web-service backend. Trigger keywords: axum, Router, handler, extractor, IntoResponse, web service, oneshot, tokio serve.",
+    "name": "dev-rust-axum-work-on"
+  },
+  "uri": "skill://dev-rust-axum-work-on/SKILL.md"
+}

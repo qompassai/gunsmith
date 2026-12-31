@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "fa4ef73cb8d167c3486147e784e7d47837746b52b3199755fa5daae3e79ef601"
+  },
+  "files": [
+    {
+      "digest": "sha256:fa4ef73cb8d167c3486147e784e7d47837746b52b3199755fa5daae3e79ef601",
+      "size": 13554,
+      "uri": "skill://dev-rust-dioxus-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:65e48e738a1b8e675c0aca0e17c83f65a44b8e3a719cb3e930583e0e1ece6f57",
+      "size": 7534,
+      "uri": "skill://dev-rust-dioxus-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:6cfc99d2f91bdd647b98e8bf355e61fd2e118e2f2387f23afa1a20535f5e100b",
+      "size": 199,
+      "uri": "skill://dev-rust-dioxus-build-apps/evals/files/android-peripheral-plan/spec.md"
+    },
+    {
+      "digest": "sha256:457ba2f2399dfa8e2caead3deb87268d1cb7b21bd1cefa0bd08799f76b987b0b",
+      "size": 561,
+      "uri": "skill://dev-rust-dioxus-build-apps/evals/files/bundle-matrix-per-platform/brief.md"
+    },
+    {
+      "digest": "sha256:e27b655f009e4c4500f5f23050ab2468fdcab92cb86eb577774c8ed08592066f",
+      "size": 161,
+      "uri": "skill://dev-rust-dioxus-build-apps/evals/files/claim-native-mobile/brief.md"
+    },
+    {
+      "digest": "sha256:5c49efa7c1d27e98f37118bafef53388ac85df1960909c8214a319f81eda39cc",
+      "size": 165,
+      "uri": "skill://dev-rust-dioxus-build-apps/evals/files/scaffold-crud-app/brief.md"
+    },
+    {
+      "digest": "sha256:3cc5ad4ce8f5890fcbf10370a47c4bfe81f0b32d217996ea4451cda86465e2a3",
+      "size": 3128,
+      "uri": "skill://dev-rust-dioxus-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:18482b9891cde700454e27aae617df9f7dff4f2e17b3f446dd14ccf4a1ff9561",
+      "size": 1525,
+      "uri": "skill://dev-rust-dioxus-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:7f27c4ba14a9df14e36a75c66d1896b2a7ac63cc90d7899cb939a43bab659e1c",
+      "size": 1054,
+      "uri": "skill://dev-rust-dioxus-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a Dioxus application in Rust: one RSX codebase for web, desktop and mobile, bundled with the Dioxus CLI (dx) for Windows, Linux x86_64 and aarch64, and Android. Covers dx scaffold and serve, renderers (WebView desktop and mobile, WASM web), Android toolchain setup and honest mobile maturity limits, cross-compilation and signing. Use when scaffolding, extending, bundling or cross-compiling a Dioxus app. Trigger keywords: Dioxus, dx CLI, RSX, dioxus-web, dioxus-desktop, dioxus-mobile, Rust GUI.",
+    "license": "MIT",
+    "name": "dev-rust-dioxus-build-apps"
+  },
+  "uri": "skill://dev-rust-dioxus-build-apps/SKILL.md"
+}

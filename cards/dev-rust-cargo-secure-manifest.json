@@ -1,0 +1,92 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "bcea2d19a05fd2a66bacd843105d6e3f7f163905aacc430b42abdf9af6819581"
+  },
+  "files": [
+    {
+      "digest": "sha256:66d8fa292b2cfb701745dbb6aa09328077508415aa0b947211fe9a94da2cd064",
+      "size": 3613,
+      "uri": "skill://dev-rust-cargo-secure-manifest/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:bcea2d19a05fd2a66bacd843105d6e3f7f163905aacc430b42abdf9af6819581",
+      "size": 8535,
+      "uri": "skill://dev-rust-cargo-secure-manifest/SKILL.md"
+    },
+    {
+      "digest": "sha256:78e0fb571bccdbb095eea953e5ce3017ff82973f6b6b4188e1c60caddab0aae2",
+      "size": 13418,
+      "uri": "skill://dev-rust-cargo-secure-manifest/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-cargo-secure-manifest/flake.lock"
+    },
+    {
+      "digest": "sha256:b25600821c332a53eb127f316829788610033814b535ad70438640fdf105eb92",
+      "size": 1433,
+      "uri": "skill://dev-rust-cargo-secure-manifest/flake.nix"
+    },
+    {
+      "digest": "sha256:bab935523f4ad3daee26b2b277cff3d8743ae208588705715ecc116d0665ca0d",
+      "size": 1436,
+      "uri": "skill://dev-rust-cargo-secure-manifest/references/CENSUS.md"
+    },
+    {
+      "digest": "sha256:f0e2ab4f6f068968af3c5f6f4ea9bd92720d308ba34f1531ac3830b9ec2279e0",
+      "size": 8843,
+      "uri": "skill://dev-rust-cargo-secure-manifest/scripts/check_manifest.py"
+    },
+    {
+      "digest": "sha256:a4cace05fca39599c08dc28dc7d7f618d0180c8a4767b64dc8360e8cd02773bf",
+      "size": 6221,
+      "uri": "skill://dev-rust-cargo-secure-manifest/skill-card.md"
+    },
+    {
+      "digest": "sha256:1855534ae85c699db44981c82000266829e106fa398ef3b5a67521ee1d9db52e",
+      "size": 304,
+      "uri": "skill://dev-rust-cargo-secure-manifest/templates/member.Cargo.toml"
+    },
+    {
+      "digest": "sha256:7b16a1848c7f6d33fa6f19eb638f590069b46300c8e247c59802b858b4c48cf9",
+      "size": 87,
+      "uri": "skill://dev-rust-cargo-secure-manifest/templates/rust-toolchain.toml"
+    },
+    {
+      "digest": "sha256:adc932e9cff8eab8ebe3aa917cbaee546501f8e874a070902a527d3e2b9ff037",
+      "size": 1102,
+      "uri": "skill://dev-rust-cargo-secure-manifest/templates/workspace.Cargo.toml"
+    },
+    {
+      "digest": "sha256:3290f023abccc80cc4c1c931685a24a0fb7bce67631d3f7d66ef9080f045c028",
+      "size": 5609,
+      "uri": "skill://dev-rust-cargo-secure-manifest/tests/test_check_manifest.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Fix a Rust project's safety and build settings in Cargo.toml itself: edition 2024, exact dependency versions, a committed lockfile, denied warnings and unsafe code, overflow checks in release builds, no unreviewed build script. Ships a checker and templates. Use when starting a Rust workspace, when reviewing a Cargo.toml, or when a build differs between machines. Also covers an NTRanch crate and its rollout order. Not for how the code is written (dev-rust-tiger-style-apply-tiger-style), other TOML files (dev-toml-tiger-style-apply-tiger-style) or uploading a crate (dev-rust-cargo-publish-crates).",
+    "license": "Apache-2.0",
+    "name": "dev-rust-cargo-secure-manifest"
+  },
+  "uri": "skill://dev-rust-cargo-secure-manifest/SKILL.md"
+}

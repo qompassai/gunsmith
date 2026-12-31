@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "356cb3803b97d7baf5e90e1f619cbb6c545aeb5ef24aeb7e20c4845350a5a655"
+  },
+  "files": [
+    {
+      "digest": "sha256:356cb3803b97d7baf5e90e1f619cbb6c545aeb5ef24aeb7e20c4845350a5a655",
+      "size": 9716,
+      "uri": "skill://dev-rust-cargo-publish-crates/SKILL.md"
+    },
+    {
+      "digest": "sha256:769d0a0c5824bd3e9888707af6d891f88c10eff5b766daa1f02b243ee0f103cf",
+      "size": 17817,
+      "uri": "skill://dev-rust-cargo-publish-crates/evals/evals.json"
+    },
+    {
+      "digest": "sha256:1804095cf23799a1ad706972af4699c7df52e44778197f97646ce32cf05b61bf",
+      "size": 146,
+      "uri": "skill://dev-rust-cargo-publish-crates/evals/files/first-publish-name-claim/Cargo.toml"
+    },
+    {
+      "digest": "sha256:c2d58b51c36c23399a7cd29618a420b13a8002e4503f1b644e7d510b914deaf8",
+      "size": 135,
+      "uri": "skill://dev-rust-cargo-publish-crates/evals/files/first-publish-name-claim/NOTICE.md"
+    },
+    {
+      "digest": "sha256:1804095cf23799a1ad706972af4699c7df52e44778197f97646ce32cf05b61bf",
+      "size": 146,
+      "uri": "skill://dev-rust-cargo-publish-crates/evals/files/publish-version-from-live-tree/Cargo.toml"
+    },
+    {
+      "digest": "sha256:b3bb17660c241c6c8bde6c98503575b6d7d33cead51912bce060f3837921df67",
+      "size": 150,
+      "uri": "skill://dev-rust-cargo-publish-crates/evals/files/publish-version-from-live-tree/NOTICE.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-rust-cargo-publish-crates/flake.lock"
+    },
+    {
+      "digest": "sha256:035c082571dec2b3bb3fa06a25bed0a22f75db6c7b38766cbc112e12e683a759",
+      "size": 992,
+      "uri": "skill://dev-rust-cargo-publish-crates/flake.nix"
+    },
+    {
+      "digest": "sha256:c6dffb81b5218cd670e2848f3526191febfdaafb990bec00401460629c56e67d",
+      "size": 2339,
+      "uri": "skill://dev-rust-cargo-publish-crates/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Publish an estate Rust crate to crates.io the way that actually shipped: cargo publish on primo, with the account token read only inside the primo shell from pass (crates.io/ntranch-token for the NTRanch account) into CARGO_REGISTRY_TOKEN in the same invocation, a name-availability Gate 0 with positive controls, tree re-confirmation against the live head (never a stale mirror), a dry-run before the real publish, and independent API read-back (crate record, sole-owner check, not-yanked). Use when publishing a crate to crates.io, preparing a first publish (name claim), or verifying what crates.io carries for an estate crate. Trigger keywords: crates.io publish, cargo publish, CARGO_REGISTRY_TOKEN, ntranch-token, dry-run publish, sole owner, name claim, duenna 0.1.1.",
+    "name": "dev-rust-cargo-publish-crates"
+  },
+  "uri": "skill://dev-rust-cargo-publish-crates/SKILL.md"
+}

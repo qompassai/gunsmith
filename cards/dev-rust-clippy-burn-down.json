@@ -1,0 +1,141 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c7abf24787384087e599e92543370914c9ccd9704cfccc8d07f560c2d5cb6b2b"
+  },
+  "files": [
+    {
+      "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "uri": "skill://dev-rust-clippy-burn-down/.write-lock"
+    },
+    {
+      "digest": "sha256:a7f3c4b8fbc92370ca7541556e74ce8f049f8e1a26e05fed7ebaa93fa2bb1ea0",
+      "size": 3603,
+      "uri": "skill://dev-rust-clippy-burn-down/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:c7abf24787384087e599e92543370914c9ccd9704cfccc8d07f560c2d5cb6b2b",
+      "size": 9675,
+      "uri": "skill://dev-rust-clippy-burn-down/SKILL.md"
+    },
+    {
+      "digest": "sha256:073ebd60971ef0069c77c1cb520ec5c3932a1e889e5cc44ade309b97d1921816",
+      "size": 12445,
+      "uri": "skill://dev-rust-clippy-burn-down/evals/evals.json"
+    },
+    {
+      "digest": "sha256:56ac913792202b396ab503131190ee41eb524c61241954d0b6f165b4e15b5a2d",
+      "size": 80,
+      "uri": "skill://dev-rust-clippy-burn-down/evals/files/fix-correctness-lint/code/Cargo.toml"
+    },
+    {
+      "digest": "sha256:c561fa1b2a1b2c222cf210cd1a5b3d62307579635a0040dfd3cd815e5f9fae05",
+      "size": 248,
+      "uri": "skill://dev-rust-clippy-burn-down/evals/files/fix-correctness-lint/code/src/lib.rs"
+    },
+    {
+      "digest": "sha256:bd12ff8ad287407b178a9614728a3769fd4b5fa4455fa4c3d528b692a674d8f4",
+      "size": 58,
+      "uri": "skill://dev-rust-clippy-burn-down/evals/files/full-scan-tracker/code/Cargo.toml"
+    },
+    {
+      "digest": "sha256:7221735b97ae5433897391d161ad1e6d7a620165bde0082994e9590b6e33e99c",
+      "size": 170,
+      "uri": "skill://dev-rust-clippy-burn-down/evals/files/full-scan-tracker/code/src/lib.rs"
+    },
+    {
+      "digest": "sha256:935fcedae31e6e891cd3a60d369cee0702a7ab1373b3410814930314b45f7685",
+      "size": 120,
+      "uri": "skill://dev-rust-clippy-burn-down/evals/files/full-scan-tracker/code/src/util.rs"
+    },
+    {
+      "digest": "sha256:230fb0317f76234a5b63ccd67586bcb1a2bc031793f180daadcdf4396f591ec2",
+      "size": 80,
+      "uri": "skill://dev-rust-clippy-burn-down/evals/files/starter-policy/code/Cargo.toml"
+    },
+    {
+      "digest": "sha256:d4c0e95eee6e6c4ea659314487a86d4496bcf927a81be672c10dcd568aa88c25",
+      "size": 58,
+      "uri": "skill://dev-rust-clippy-burn-down/evals/files/wasm-const-fn/code/Cargo.toml"
+    },
+    {
+      "digest": "sha256:b5b44e922a9ca9a74f2ab67f27480f416c30ad77e7a2271471f60e5e22d6e6e9",
+      "size": 368,
+      "uri": "skill://dev-rust-clippy-burn-down/evals/files/wasm-const-fn/code/src/lib.rs"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-rust-clippy-burn-down/flake.lock"
+    },
+    {
+      "digest": "sha256:746aa9863a5d713ade9967192801dbb66b095a595bbc4acd9b82d6b2a94b5f19",
+      "size": 996,
+      "uri": "skill://dev-rust-clippy-burn-down/flake.nix"
+    },
+    {
+      "digest": "sha256:8a5a38c165a98494d90419e71ed9f67f1a29eab07908e527b4d224dd9accd45a",
+      "size": 1334,
+      "uri": "skill://dev-rust-clippy-burn-down/references/REFERENCES.md"
+    },
+    {
+      "digest": "sha256:7b640cb09e609f61e129c0abbf372bb1c7ee3eb4dc416ca62abbaba738cf244f",
+      "size": 3026,
+      "uri": "skill://dev-rust-clippy-burn-down/references/learnings-format.md"
+    },
+    {
+      "digest": "sha256:6936992e8cfd76d5ca6ab85bc0b2298eea0065b5c47f33c8f26a638157a7746f",
+      "size": 3286,
+      "uri": "skill://dev-rust-clippy-burn-down/references/lint-policy.md"
+    },
+    {
+      "digest": "sha256:09b17d60b4e6f4ff1d92e216e1a55a8e08def07e1c7004ba968c757507385c1b",
+      "size": 1439,
+      "uri": "skill://dev-rust-clippy-burn-down/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:6dbe7e1065356f8adf2f8ceef548779aca6c2cca83abf1453b0bcd78c13bc4fb",
+      "size": 3115,
+      "uri": "skill://dev-rust-clippy-burn-down/scripts/clippy_tracker.py"
+    },
+    {
+      "digest": "sha256:116e2c762bac49681749493ad161cdda26748ca3b51f719d6ffb0b81aae410af",
+      "size": 6004,
+      "uri": "skill://dev-rust-clippy-burn-down/skill-card.md"
+    },
+    {
+      "digest": "sha256:aaedba771bca94c97a3a7a645278de20ecfd7302f19e16222440d37b6f647be0",
+      "size": 772,
+      "uri": "skill://dev-rust-clippy-burn-down/skill.yaml"
+    },
+    {
+      "digest": "sha256:2ff2b2b0764fc0237c837d92915672557af877fedef289f9589b67db989cad14",
+      "size": 273,
+      "uri": "skill://dev-rust-clippy-burn-down/templates/LEARNINGS.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive a Rust workspace to strict clippy green (`-D warnings`, all targets, all features) incrementally and reviewably \u2014 one full-workspace force-warn scan, a compact per-lint tracker, curative fixes by lint class, one lint per commit. Use when a workspace has accumulated clippy debt, when a repo's clippy gate is red or has named residual diagnostics, or when starting a new Rust workspace that should begin strict.",
+    "name": "dev-rust-clippy-burn-down"
+  },
+  "uri": "skill://dev-rust-clippy-burn-down/SKILL.md"
+}

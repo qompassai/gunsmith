@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "cb6b4eb296ac69445724318260b27ba3d8f113a37be8cca3fa76f33fdc7ae349"
+  },
+  "files": [
+    {
+      "digest": "sha256:cb6b4eb296ac69445724318260b27ba3d8f113a37be8cca3fa76f33fdc7ae349",
+      "size": 9960,
+      "uri": "skill://dev-rust-cargo-fuzz-fuzz-crates/SKILL.md"
+    },
+    {
+      "digest": "sha256:5f1295e45f1408615429d7f0b08966c56ce997f2acac5dbf962f3c25cc6436a8",
+      "size": 12892,
+      "uri": "skill://dev-rust-cargo-fuzz-fuzz-crates/evals/evals.json"
+    },
+    {
+      "digest": "sha256:942eb249512149024b6249e3e5a7e5438cb26269a608ef8428d490fb856128dc",
+      "size": 152,
+      "uri": "skill://dev-rust-cargo-fuzz-fuzz-crates/evals/files/fuzz-a-bundle-parser/NOTICE.md"
+    },
+    {
+      "digest": "sha256:d44f75c8385faaeb239f377c9b6ee8f6f20ace6eb0fad2c33e277a62428e3603",
+      "size": 305,
+      "uri": "skill://dev-rust-cargo-fuzz-fuzz-crates/evals/files/fuzz-a-bundle-parser/lib-excerpt.rs"
+    },
+    {
+      "digest": "sha256:18251fdb797a0e50c5ea6164ebf4de94b7fdf7392d01d5e31e20c909dbb4a368",
+      "size": 138,
+      "uri": "skill://dev-rust-cargo-fuzz-fuzz-crates/evals/files/triage-crash-artifact/NOTICE.md"
+    },
+    {
+      "digest": "sha256:2754e5655d86f30cba40c5541199dc40d41090d39ed422650ba60f7ef86147d0",
+      "size": 194,
+      "uri": "skill://dev-rust-cargo-fuzz-fuzz-crates/evals/files/triage-crash-artifact/crash-artifact.txt"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-rust-cargo-fuzz-fuzz-crates/flake.lock"
+    },
+    {
+      "digest": "sha256:dc08dac54c28c2857c0f7396f278d9ba191b2bdac71bf05b92851c7226a1d9ab",
+      "size": 1000,
+      "uri": "skill://dev-rust-cargo-fuzz-fuzz-crates/flake.nix"
+    },
+    {
+      "digest": "sha256:c6ba15e0c442f02ce9d80283a9f321f139fab0b6d7b7da8d5dad5c37179c1310",
+      "size": 2373,
+      "uri": "skill://dev-rust-cargo-fuzz-fuzz-crates/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:0060fc4497eef2eeb5b6ed6ea2a92f11bb92b52c338ed6f7cc9a77d65f577d78",
+      "size": 1358,
+      "uri": "skill://dev-rust-cargo-fuzz-fuzz-crates/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Fuzz estate Rust crates with cargo-fuzz (libFuzzer backend): choose targets whose failure costs the most (parsers, decoders, unsafe/FFI boundaries, state machines), write a bounded fuzz_target! harness \u2014 raw bytes first, Arbitrary-derived structured inputs when the format has structure \u2014 run bounded campaigns under the pinned nightly with AddressSanitizer on for unsafe-bearing code, and triage every crash artifact to a reproduced, minimised regression test before calling it fixed. Covers the ASan build/run/report route for Rust and C/C++ targets in estate code, corpus and artifact handling, and coverage checks. Use when fuzzing a Rust crate, writing a fuzz_target!, exercising unsafe blocks or FFI, running code under ASan, reading an ASan report, or triaging a fuzz crash. Not for CUDA device code \u2014 that is dev-cuda-compute-sanitizer-diagnose-bugs. Custom fuzzer construction with LibAFL is reference-only (see Provenance).",
+    "name": "dev-rust-cargo-fuzz-fuzz-crates"
+  },
+  "uri": "skill://dev-rust-cargo-fuzz-fuzz-crates/SKILL.md"
+}

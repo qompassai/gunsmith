@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c09f392574be6b92564bace439b43e33a16ce0469137880541e4c9e778bfd5a8"
+  },
+  "files": [
+    {
+      "digest": "sha256:c09f392574be6b92564bace439b43e33a16ce0469137880541e4c9e778bfd5a8",
+      "size": 12154,
+      "uri": "skill://dev-rust-dioxus-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:e0992dc0945021e0ab2f22b03474914b71535b0aee0c119756371d959a142013",
+      "size": 17759,
+      "uri": "skill://dev-rust-dioxus-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ed0b89e7386d61f6c8ac81295c5b0fee6655ac9c66d32138905b8f0d9e1dba49",
+      "size": 226,
+      "uri": "skill://dev-rust-dioxus-work-on/evals/files/add-component/NOTICE.md"
+    },
+    {
+      "digest": "sha256:b05e196eb9d1ac7f868fa9e8721b670096f7a3aa66bbde6edc07693a8540798d",
+      "size": 712,
+      "uri": "skill://dev-rust-dioxus-work-on/evals/files/add-component/lib.rs"
+    },
+    {
+      "digest": "sha256:7147c6ce8bfee6d16b9818fc260f279525dcbdd050246d15abe0e894693ff3b0",
+      "size": 188,
+      "uri": "skill://dev-rust-dioxus-work-on/evals/files/create-web-app/NOTICE.md"
+    },
+    {
+      "digest": "sha256:836ac4cc7944b955e1a84cb4c8033fbc386c81aa596d8f523b3d09568be4757b",
+      "size": 292,
+      "uri": "skill://dev-rust-dioxus-work-on/evals/files/create-web-app/domain.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-dioxus-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:691c579c7246a25f0a919e1c5132b9496fca0cd309aacb9c59434f554e06a842",
+      "size": 1212,
+      "uri": "skill://dev-rust-dioxus-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:c5aeaef18bbd4abc534fba8d9233b18b26af9c9393900b61b483df93db1ca61f",
+      "size": 10914,
+      "uri": "skill://dev-rust-dioxus-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:8c231244f0a6623c113dc33b7fe206d78f13c3b2bac78d4a575badff75c8c077",
+      "size": 1358,
+      "uri": "skill://dev-rust-dioxus-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:20a24050ad880924548c6ad3b65854e1975515f79c00fe6fa19f66cd52c0e643",
+      "size": 941,
+      "uri": "skill://dev-rust-dioxus-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Dioxus 0.7.10 web apps in the estate shape: every Dioxus app follows the core/surface split \u2014 a framework-free core crate owning the domain logic and its typed errors, and a surface crate that alone depends on Dioxus, pins dioxus at =0.7.10 and dioxus-ssr at =0.7.10, declares the component tree with rsx!, takes core data in as component props, and is tested headlessly through the documented SSR route (VirtualDom + dioxus_ssr::render). Covers the component / render model, the signals state model, the CapturedError error model, the feature graph the scaffold's feature set is chosen against, the idiomatic bootstrap, and checked procedures for creating a web app from the ardor scaffold / wannier cell, adding a component, and upgrading the pinned version. Use when writing or reviewing a Dioxus app, rsx! components, VirtualDom rendering, or a Rust web frontend. Trigger keywords: dioxus, rsx, component, VirtualDom, use_signal, dioxus-ssr, SSR, web app, launch.",
+    "name": "dev-rust-dioxus-work-on"
+  },
+  "uri": "skill://dev-rust-dioxus-work-on/SKILL.md"
+}

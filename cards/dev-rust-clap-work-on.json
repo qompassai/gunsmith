@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "2935beeb06506c9fcc4d64c9578e6107bd2ad8e1ce45717a0140e36e8bb8d37f"
+  },
+  "files": [
+    {
+      "digest": "sha256:2935beeb06506c9fcc4d64c9578e6107bd2ad8e1ce45717a0140e36e8bb8d37f",
+      "size": 11084,
+      "uri": "skill://dev-rust-clap-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:f36c4242181f659c48b4db992ba2a5cbb5af4e7cac75ae3b0c48093fe623fefa",
+      "size": 17378,
+      "uri": "skill://dev-rust-clap-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:8ca523f566bd8fe00a8858c2df0c01ae4b315909cfd93a4e8e8bf38acf319f27",
+      "size": 265,
+      "uri": "skill://dev-rust-clap-work-on/evals/files/add-subcommand/NOTICE.md"
+    },
+    {
+      "digest": "sha256:99e2fee2ac8b2077bf7b3e3fae9f2c8765680544a286e5b42bb3ae1a8b9e6787",
+      "size": 494,
+      "uri": "skill://dev-rust-clap-work-on/evals/files/add-subcommand/lib.rs"
+    },
+    {
+      "digest": "sha256:db2bd8ba83adf95981c8ad92e7b843cb54e7d1d380182a3830b850b9dd769cd1",
+      "size": 213,
+      "uri": "skill://dev-rust-clap-work-on/evals/files/create-cli-from-scaffold/NOTICE.md"
+    },
+    {
+      "digest": "sha256:3501052d41afdb5316de06bdfd77e7ea09ea557a3ced707a65f830ee5583bd6f",
+      "size": 279,
+      "uri": "skill://dev-rust-clap-work-on/evals/files/create-cli-from-scaffold/domain.md"
+    },
+    {
+      "digest": "sha256:0b060663df9da3c12df78cdae05c5120b64256c3a01b76c9c4aca49e0c3f85c5",
+      "size": 212,
+      "uri": "skill://dev-rust-clap-work-on/evals/files/help-kind-exhaustive-match/NOTICE.md"
+    },
+    {
+      "digest": "sha256:62563ad6ce10a839cad82febaae5971e75d01bfdf8ad64b548bbfcf5c3d71f4d",
+      "size": 614,
+      "uri": "skill://dev-rust-clap-work-on/evals/files/help-kind-exhaustive-match/errors.rs"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-clap-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:345df5e69682c80b973f39c2501d2bebade7b74907b4d8729813db6e98cdd5ab",
+      "size": 1206,
+      "uri": "skill://dev-rust-clap-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:a6f37eb36510f2778978ccd9c4e24c28095f035a2732caa44afeb1e51f1bc30e",
+      "size": 8327,
+      "uri": "skill://dev-rust-clap-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:592a851914d92bd3022e65a2ed9829512fb999466ede1e8fec9512423a7ea3be",
+      "size": 1335,
+      "uri": "skill://dev-rust-clap-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:214f4248a3f9c3f9de85c947c647db9f27af0f4a585fbdc082f9cb07cc89be5b",
+      "size": 947,
+      "uri": "skill://dev-rust-clap-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on clap 4.6.10 command-line interfaces in the estate shape: every CLI follows the core/surface split \u2014 a framework-free core crate holding the domain service, and a surface crate that alone depends on clap, pins clap at =4.6.10 with the derive feature, defines the CLI with the documented derive API (Parser struct, Subcommand enum), delegates every operation to the core, and is exercised headlessly in-process through CommandFactory's debug_assert() checks and Parser::try_parse_from argument vectors. Covers the derive API surface, the Error/ErrorKind model, the feature graph, and the checked procedures for creating a CLI tool from the ardor scaffold / wannier cell, adding a subcommand, and upgrading the pinned version. Use when writing or reviewing a Rust CLI, a clap Parser/Subcommand definition, or a command-line tool for any estate project. Trigger keywords: clap, derive, Parser, Subcommand, try_parse_from, debug_assert, CLI tool, command line.",
+    "name": "dev-rust-clap-work-on"
+  },
+  "uri": "skill://dev-rust-clap-work-on/SKILL.md"
+}

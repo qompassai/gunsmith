@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "fab1f0644035ed5b6079f097e9620896f54908da7f7581d777901727adda885c"
+  },
+  "files": [
+    {
+      "digest": "sha256:fab1f0644035ed5b6079f097e9620896f54908da7f7581d777901727adda885c",
+      "size": 12693,
+      "uri": "skill://dev-rust-actix-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:c2843ac818b54d417015505dd40f915d5376bfb5e92840097f6e63ffbdc99e76",
+      "size": 12084,
+      "uri": "skill://dev-rust-actix-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:195da476008a60927aabcf355d41d9d4b736b009ba7f2284dc903d8c82929f63",
+      "size": 147,
+      "uri": "skill://dev-rust-actix-work-on/evals/files/add-route-to-surface/NOTICE.md"
+    },
+    {
+      "digest": "sha256:3971dc723108ff1cc82fe34d7c44765b2257e23b6c93ee49d9135eb38bed8eca",
+      "size": 191,
+      "uri": "skill://dev-rust-actix-work-on/evals/files/add-route-to-surface/core-excerpt.rs"
+    },
+    {
+      "digest": "sha256:55cc461582a82e32219fbd7c98f53e70335afbdd52e1e1872910c99df02eb010",
+      "size": 306,
+      "uri": "skill://dev-rust-actix-work-on/evals/files/add-route-to-surface/surface-lib-excerpt.rs"
+    },
+    {
+      "digest": "sha256:29932b5a47723b764a32c2e4f53a023af30566361f018d31a2f48d3376e8c899",
+      "size": 148,
+      "uri": "skill://dev-rust-actix-work-on/evals/files/create-service-from-scaffold/NOTICE.md"
+    },
+    {
+      "digest": "sha256:fc403001fc8fdae2d2ec64068d69d519c76440012096a6aec8a4e445688a1b30",
+      "size": 245,
+      "uri": "skill://dev-rust-actix-work-on/evals/files/create-service-from-scaffold/domain-sketch.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-actix-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:812f1f3817375395319aa144785eb2a2ed3e81a360d2957b43cc2ffb42df315f",
+      "size": 1209,
+      "uri": "skill://dev-rust-actix-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:f904cb66dbb837af1fd8e196d2ccd395124ea7415acdade8c49f59c3d1c90f04",
+      "size": 10969,
+      "uri": "skill://dev-rust-actix-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:4c6f9ebb561c48eb984b5636b3ae470dfa8a1099946046dcb0feb39a06408444",
+      "size": 1316,
+      "uri": "skill://dev-rust-actix-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:9155f15289928e96c43983a93ccfef83e915a159dd7f553763761426aa2c61b8",
+      "size": 859,
+      "uri": "skill://dev-rust-actix-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Actix Web 4.23.0 services in the estate shape: every Actix service follows the core/surface split \u2014 a framework-free core crate holding the domain service (validation, storage, invariants), and a surface crate that alone depends on actix-web, pins it at =4.23.0, owns the App, routing, extractors, shared-state registration, and the ResponseError mapping, and is exercised headlessly through actix_web::test. Covers the handler/extractor model, the idiomatic bootstrap, the error model, the documented headless test route, and the checked procedures for creating a web service from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing an actix-web service, an App, a handler, or web extractors. Trigger keywords: actix, actix-web, web service, HttpServer, App, handler, extractor, Responder, ResponseError, init_service.",
+    "name": "dev-rust-actix-work-on"
+  },
+  "uri": "skill://dev-rust-actix-work-on/SKILL.md"
+}

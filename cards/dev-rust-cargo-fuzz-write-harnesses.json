@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "164fea396076310c5be43a1c213f265a279abedee1697839b5cc9800a08d223f"
+  },
+  "files": [
+    {
+      "digest": "sha256:164fea396076310c5be43a1c213f265a279abedee1697839b5cc9800a08d223f",
+      "size": 8241,
+      "uri": "skill://dev-rust-cargo-fuzz-write-harnesses/SKILL.md"
+    },
+    {
+      "digest": "sha256:f7bc570075e262cf51d008d00d2f8b5a81ba9470d11768eaa197d668dc4f2416",
+      "size": 13147,
+      "uri": "skill://dev-rust-cargo-fuzz-write-harnesses/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a5c35677b16b6d4291356121f59afe350eabbcbd2bc69078c62c7237a40f4c1a",
+      "size": 89,
+      "uri": "skill://dev-rust-cargo-fuzz-write-harnesses/evals/files/first-harness-for-frame-parser/NOTICE.md"
+    },
+    {
+      "digest": "sha256:cd4ce13958b9ef4448512111c035e27272cdd35aa462ff955a22f4be0111292f",
+      "size": 180,
+      "uri": "skill://dev-rust-cargo-fuzz-write-harnesses/evals/files/first-harness-for-frame-parser/entry-point.rs"
+    },
+    {
+      "digest": "sha256:453a25c16b11f23ace2f52d477270df9db01e3641c8e68a51082761380053209",
+      "size": 106,
+      "uri": "skill://dev-rust-cargo-fuzz-write-harnesses/evals/files/structure-aware-input-mapping/NOTICE.md"
+    },
+    {
+      "digest": "sha256:2592b541c7b23f5a96b08d3ef1c0bb136aa7c4a3a2c6a49c1c50341d50081ca1",
+      "size": 266,
+      "uri": "skill://dev-rust-cargo-fuzz-write-harnesses/evals/files/structure-aware-input-mapping/api-notes.md"
+    },
+    {
+      "digest": "sha256:193f8f3738b2567695983219132dfc5c3a7b2a7589f5d0b3aab6c64e50f6acba",
+      "size": 1544,
+      "uri": "skill://dev-rust-cargo-fuzz-write-harnesses/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:83ade5d5bee5944dd8da4bf0b665e72b0d6461f27a688db37b353bf3db943d0a",
+      "size": 1250,
+      "uri": "skill://dev-rust-cargo-fuzz-write-harnesses/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Design and improve cargo-fuzz harnesses for Rust code: choose targets whose inputs are attacker-shaped (parsers, deserialisers, validators, protocol and file-format decoders), start from a minimal fuzz_target! that calls one entry point, grow it with size handling and typed input extraction (raw bytes first, structure-aware Arbitrary types when the API needs structure), and keep every iteration fast, deterministic, and free of harness-caused crashes. Covers diagnosing campaigns that find nothing and crashes that will not reproduce. Use when writing a first fuzz target, adding fuzzing to a parser or decoder, or when a fuzzing campaign stalls. Trigger keywords: fuzz, cargo-fuzz, fuzz_target, libfuzzer, Arbitrary, harness, corpus.",
+    "name": "dev-rust-cargo-fuzz-write-harnesses"
+  },
+  "uri": "skill://dev-rust-cargo-fuzz-write-harnesses/SKILL.md"
+}

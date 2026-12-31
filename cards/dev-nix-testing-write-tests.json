@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "015f912125cd2ea64ede607ae4743bf1a1fdf9573482da88726961ef47624d0d"
+  },
+  "files": [
+    {
+      "digest": "sha256:015f912125cd2ea64ede607ae4743bf1a1fdf9573482da88726961ef47624d0d",
+      "size": 7574,
+      "uri": "skill://dev-nix-testing-write-tests/SKILL.md"
+    },
+    {
+      "digest": "sha256:6a48cfa9a89676de38e77f118b0dc4eb24fb763103b0c31091164ca3fe18f9fc",
+      "size": 8571,
+      "uri": "skill://dev-nix-testing-write-tests/evals/evals.json"
+    },
+    {
+      "digest": "sha256:db1cd5274dfabfdeff9e376707929801c89ebc7387c5344af1b16ce491e24273",
+      "size": 390,
+      "uri": "skill://dev-nix-testing-write-tests/evals/files/level-matched-test-selection/brief.md"
+    },
+    {
+      "digest": "sha256:0b356c46f90a01f14928530e257b128c13a8b55f86cd5d24e2668096e0cb8957",
+      "size": 393,
+      "uri": "skill://dev-nix-testing-write-tests/evals/files/module-vm-test/spec.md"
+    },
+    {
+      "digest": "sha256:3cbeb87a26699bea2ed15f895eeb7b356f94676e0bfac2490a58c586cc580ebe",
+      "size": 387,
+      "uri": "skill://dev-nix-testing-write-tests/evals/files/test-lib-functions/brief.md"
+    },
+    {
+      "digest": "sha256:34c9a70d6deef59b0b017fcc651bb8625219dc1b3009e70e25ffbab8eff090ee",
+      "size": 1803,
+      "uri": "skill://dev-nix-testing-write-tests/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:b832a449bc3fd3252ef0825ba362f2ba3de76786daecb3029693ab8395ddfe36",
+      "size": 1210,
+      "uri": "skill://dev-nix-testing-write-tests/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write tests for Nix code at the level that can falsify each claim: flake checks for builds, evaluation tests for pure expressions, instantiation tests across systems, and NixOS VM tests for module behaviour, in the estate's half-validation / half-adversarial split. Use when adding or completing a test suite for a flake, lib functions, derivations, or NixOS/Home Manager modules, or when a suite passes but proves only that the flake parses. Trigger keywords: nix flake check, eval test, runTests, nix-instantiate, nixosTest, VM test, checks.",
+    "license": "MIT",
+    "name": "dev-nix-testing-write-tests"
+  },
+  "uri": "skill://dev-nix-testing-write-tests/SKILL.md"
+}

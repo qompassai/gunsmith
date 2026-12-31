@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "10b0940c0f92f6b471f2faef98b276542a76f1b26a380c78f61b0ec57f3153d3"
+  },
+  "files": [
+    {
+      "digest": "sha256:10b0940c0f92f6b471f2faef98b276542a76f1b26a380c78f61b0ec57f3153d3",
+      "size": 8831,
+      "uri": "skill://dev-powershell-fullstack-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:21ea3f1262cb0a67ce26b8b8f4a6d74737ca6cb894b447ca0e2f970f59118074",
+      "size": 9179,
+      "uri": "skill://dev-powershell-fullstack-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f0feb3de23a70d98cbc9f80782cadcf1d4fe1b54f4347b4735feb4cc6bcd8e60",
+      "size": 487,
+      "uri": "skill://dev-powershell-fullstack-build-apps/evals/files/data-layer-refactor/spec.md"
+    },
+    {
+      "digest": "sha256:5571ce974510dd4f5f3d0771a5ca814e64594a1a583248a6a081ddecb937637d",
+      "size": 456,
+      "uri": "skill://dev-powershell-fullstack-build-apps/evals/files/new-module-app-scaffold/brief.md"
+    },
+    {
+      "digest": "sha256:688e14d6a79153053262c5b1fd497ea1d4711f7902b95dce07a8d7cb0bc1b778",
+      "size": 396,
+      "uri": "skill://dev-powershell-fullstack-build-apps/evals/files/scoped-gate-for-single-layer-change/brief.md"
+    },
+    {
+      "digest": "sha256:cc7c7a6b06c446870fe6f563e3fadf95cf58af4e19137ce98529b25c96181c4d",
+      "size": 1747,
+      "uri": "skill://dev-powershell-fullstack-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:352faf039ec63f605d8c9a2db2f444ebef886d6d8e0a732be426d093b1b8c375",
+      "size": 1434,
+      "uri": "skill://dev-powershell-fullstack-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build full-stack PowerShell module applications in the estate idiom: a manifest-driven module (psd1/psm1, Public/Private layout) with advanced-function cmdlets at the entry layer, a domain layer of pure functions, a data-access layer wrapping REST and Microsoft Graph calls behind one function per operation, packaging for an internal repository, and Pester tests wired in from day one under the PowerShell Tiger Style standard. Use when creating or extending a PowerShell module application, an InTUI-class admin tool, or Windows/cross-platform automation meant to be reused rather than run once. Trigger keywords: PowerShell module, psd1, psm1, advanced function, Invoke-RestMethod, Microsoft Graph, module packaging, InTUI.",
+    "license": "MIT",
+    "name": "dev-powershell-fullstack-build-apps"
+  },
+  "uri": "skill://dev-powershell-fullstack-build-apps/SKILL.md"
+}

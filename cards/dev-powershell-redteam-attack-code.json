@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a85918e9a69a94a1e45379eabe9c7aa3c7ec00b1299727fce3b13b4c8cb29f72"
+  },
+  "files": [
+    {
+      "digest": "sha256:a85918e9a69a94a1e45379eabe9c7aa3c7ec00b1299727fce3b13b4c8cb29f72",
+      "size": 9570,
+      "uri": "skill://dev-powershell-redteam-attack-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:935613c05b6226d348eedcee7d32b70777ae1acace27d5f188a035f6f89a5fae",
+      "size": 8956,
+      "uri": "skill://dev-powershell-redteam-attack-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4ba924f00a0e0aaa6cf14072074b51a9b7b49d77c4ad41c8299b8d1111e53448",
+      "size": 469,
+      "uri": "skill://dev-powershell-redteam-attack-code/evals/files/attack-own-module/brief.md"
+    },
+    {
+      "digest": "sha256:2ea027fdcfa4cf6b7b2e53fb15377423a0b0b1a1182932d183f7fa8f90179082",
+      "size": 345,
+      "uri": "skill://dev-powershell-redteam-attack-code/evals/files/census-first-attack-ordering/brief.md"
+    },
+    {
+      "digest": "sha256:ce1eed5fffbe26e32aa81702239b871fa7fd431b70d34f1b2a2fc6906b6673b7",
+      "size": 537,
+      "uri": "skill://dev-powershell-redteam-attack-code/evals/files/jea-remoting-surface/spec.md"
+    },
+    {
+      "digest": "sha256:53d510ec9644488fd44620f44bc13c4a080c526daf781158dc3f61a9625839b0",
+      "size": 2524,
+      "uri": "skill://dev-powershell-redteam-attack-code/references/threat-model.md"
+    },
+    {
+      "digest": "sha256:328f148035fecf0e8c9dfaa418b02b3cf6b0db22e74daa2b5f907d862bcf7c29",
+      "size": 2073,
+      "uri": "skill://dev-powershell-redteam-attack-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:fdea1c9827799ec6b6841abba1e4c96a4e39c58bd6d1e8ed61710def6c392042",
+      "size": 1584,
+      "uri": "skill://dev-powershell-redteam-attack-code/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Red-team the Owner's own PowerShell scripts and modules: adversarial testing for command and argument injection through parameters, credential exposure in code, logs and transcripts, execution-policy and constrained-language misconceptions, remoting and JEA abuse surfaces, unsafe path handling, and untrusted deserialization. Builds a per-module threat model, runs attacks as Pester harnesses against authorised targets only, and records evidence under the estate security-engagement discipline. Use when attacking, hardening-reviewing, or pre-release testing the Owner's own PowerShell code. Trigger keywords: PowerShell red team, command injection, Invoke-Expression, credential exposure, PSRemoting, JEA, constrained language mode.",
+    "license": "MIT",
+    "name": "dev-powershell-redteam-attack-code"
+  },
+  "uri": "skill://dev-powershell-redteam-attack-code/SKILL.md"
+}

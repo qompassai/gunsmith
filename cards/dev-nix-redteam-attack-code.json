@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "625a9842595893a0b174294d8ba29f380626cb7fe86991b7264b918f16f10db1"
+  },
+  "files": [
+    {
+      "digest": "sha256:625a9842595893a0b174294d8ba29f380626cb7fe86991b7264b918f16f10db1",
+      "size": 8194,
+      "uri": "skill://dev-nix-redteam-attack-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:50baab8636bbe822c8f788591f975f55d577651e969ce0a9aa830487a8c8a540",
+      "size": 8615,
+      "uri": "skill://dev-nix-redteam-attack-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:28adf5b373c07754498847c382c7bc9154456820b02f69807a320018f9c58b77",
+      "size": 391,
+      "uri": "skill://dev-nix-redteam-attack-code/evals/files/audit-flake-before-accepting-cache/brief.md"
+    },
+    {
+      "digest": "sha256:0fc1f295b22b925581d3ef240c2406ec4165720ad71957ed99a6c83b658f1058",
+      "size": 335,
+      "uri": "skill://dev-nix-redteam-attack-code/evals/files/hunt-secret-in-closure/brief.md"
+    },
+    {
+      "digest": "sha256:1e7ae260439bbe12b00b76049f12e1a94124e9f3e289ca1b4eda746e4285d5e7",
+      "size": 337,
+      "uri": "skill://dev-nix-redteam-attack-code/evals/files/single-pass-census-before-probing/brief.md"
+    },
+    {
+      "digest": "sha256:d7d7b0e581a0db9a1de2ec900412fac28e85db656370040e78d242b0003799c4",
+      "size": 1356,
+      "uri": "skill://dev-nix-redteam-attack-code/references/threat-model.md"
+    },
+    {
+      "digest": "sha256:c088e7f113882bb69bd26b3985c121186cf7e064754332e5b7cde9f1ef0cc2ad",
+      "size": 1984,
+      "uri": "skill://dev-nix-redteam-attack-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:37a913d804185c65edd7928838d0437a44793cc1a0574eb321ccf5bae663bffd",
+      "size": 1244,
+      "uri": "skill://dev-nix-redteam-attack-code/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Red-team the Owner's own Nix flakes and modules: unpinned or floating inputs, substituter and cache trust (extra-substituters, trusted keys, accept-flake-config), eval-time code execution, sandbox escapes in derivations, and secret leakage into the world-readable store, with census-first probing in a throwaway store and a reproduction for every finding. Use when adversarially reviewing an estate flake, auditing a flake before accepting its config or cache, or checking a derivation set for sandbox and secret-handling holes. Trigger keywords: nix red team, flake audit, substituter trust, eval injection, sandbox escape, store secret leak, supply chain.",
+    "license": "MIT",
+    "name": "dev-nix-redteam-attack-code"
+  },
+  "uri": "skill://dev-nix-redteam-attack-code/SKILL.md"
+}

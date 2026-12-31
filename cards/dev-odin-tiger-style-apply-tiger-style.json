@@ -1,0 +1,116 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "09faeb52410906d7039118c945121a7cddddc67e552cb3421b4c21453fd6ca8c"
+  },
+  "files": [
+    {
+      "digest": "sha256:09faeb52410906d7039118c945121a7cddddc67e552cb3421b4c21453fd6ca8c",
+      "size": 5754,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/SKILL.md"
+    },
+    {
+      "digest": "sha256:d1bad08f533a5c6a862602a0c2cd492dea0ae20dec819800fdc55a688d54237b",
+      "size": 17765,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/evals/evals.json"
+    },
+    {
+      "digest": "sha256:618a6cc8e1ae0e2fcda249f3906f02d06950ae9f6248c3e4a2d0e4b13900b1be",
+      "size": 257,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/evals/files/allocator-failure-paths/arena.odin"
+    },
+    {
+      "digest": "sha256:6581adb761701a54676abacf2004d6c7dfea7cbd9350ad6027ebaf7f68f2ffd8",
+      "size": 353,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/evals/files/concurrency-lock-ordering/worker.odin"
+    },
+    {
+      "digest": "sha256:c828f2964633c2e414ac6381b17aa7e327674f74cc1a8ae35e470c1060b19002",
+      "size": 173,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/evals/files/pin-compiler-flags/build-notes.md"
+    },
+    {
+      "digest": "sha256:7fc921fe9e83181b953abd4c37904ef9189b0cb3a28970e16a72eba5dbe63092",
+      "size": 297,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/evals/files/validate-foreign-data/loader.odin"
+    },
+    {
+      "digest": "sha256:256dfe40ca0793b06af5702663bc1a06953b827530342d576b00548c8bfabf5a",
+      "size": 189,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/evals/files/write-worker-service/main.odin"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/flake.lock"
+    },
+    {
+      "digest": "sha256:32011a610bcea6938263eb108dc93b04bd6bc6e2e20b8951d35436e5d8950a85",
+      "size": 1039,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/flake.nix"
+    },
+    {
+      "digest": "sha256:1b1af9fc2dbe1331cdb9b271548cd803cde6b99b2b785e5e79e591315d2131e5",
+      "size": 20037,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/references/TIGER_STYLE_ODIN.md"
+    },
+    {
+      "digest": "sha256:94055e546f3b6a0d63cbb42035bb34a9adf3bbfa0d459eca9753ba58d9f3ca6e",
+      "size": 5892,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/references/foreign-security-os.md"
+    },
+    {
+      "digest": "sha256:940e68011b56e0bc8489dcb08b8ca026824e8991e8fa55737423281a5f8f00a1",
+      "size": 3926,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/references/jetson-and-performance.md"
+    },
+    {
+      "digest": "sha256:63cb28af21c0ff165d62673a920ff14a0bae22352c52fce999178456b5a61dc8",
+      "size": 6695,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/references/platforms-and-full-stack.md"
+    },
+    {
+      "digest": "sha256:9c32ba4fa40434795f248e938fc17495a3f13f5a759fd804f8982e8226857589",
+      "size": 6532,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/references/reference-package.md"
+    },
+    {
+      "digest": "sha256:a99073e3513c45e1900fd630223ca0c196f5c4d4b3d1c3ef8bd77680b4d553cb",
+      "size": 4435,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/references/testing-packaging-editor.md"
+    },
+    {
+      "digest": "sha256:09cb8f3f4d4de297b86656ab0b3d6502c186947e8648830cd620ccc1b41de55d",
+      "size": 2003,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:27afd63b8f94030c895fa130b1253cd8688262e58abd0a039fde68238ec4b1ea",
+      "size": 589,
+      "uri": "skill://dev-odin-tiger-style-apply-tiger-style/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write or review Odin code in the Owner's Tiger Style: safety-first Odin standard with explicit contracts, assertions, bounded work, and disciplined manual memory management. Use when writing, regenerating, refactoring, or reviewing Odin \u2014 especially native services, workers, and cross-platform code. See references/TIGER_STYLE_ODIN.md for the full guide.",
+    "name": "dev-odin-tiger-style-apply-tiger-style"
+  },
+  "uri": "skill://dev-odin-tiger-style-apply-tiger-style/SKILL.md"
+}

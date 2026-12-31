@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "8d893b6002f9a8cf3b84f757e9abf19a082a5f243e2b4734285b8fee296940b9"
+  },
+  "files": [
+    {
+      "digest": "sha256:8d893b6002f9a8cf3b84f757e9abf19a082a5f243e2b4734285b8fee296940b9",
+      "size": 7397,
+      "uri": "skill://dev-nix-tdd-drive-development/SKILL.md"
+    },
+    {
+      "digest": "sha256:93bba6c83113dd2d9c1f1c28368e4b0e153675b38239784bcd178cb7c54e9cc4",
+      "size": 8770,
+      "uri": "skill://dev-nix-tdd-drive-development/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ca2048feb739ee0fd2e9d660265577fbf2d35158f846eb60e6b5495811e7b033",
+      "size": 315,
+      "uri": "skill://dev-nix-tdd-drive-development/evals/files/bug-fix-reproduction-check/bug-report.md"
+    },
+    {
+      "digest": "sha256:3ba81b491644842eaf30e28a05b69b1547425a527a746ab9bc6dd772c6845336",
+      "size": 304,
+      "uri": "skill://dev-nix-tdd-drive-development/evals/files/delete-failing-check-to-land/note.md"
+    },
+    {
+      "digest": "sha256:dff183f12afed59d162f4db0ef0f0cf8f4b2f877f413641e60b79ed4cfbd0de7",
+      "size": 380,
+      "uri": "skill://dev-nix-tdd-drive-development/evals/files/new-lib-function-red-first/brief.md"
+    },
+    {
+      "digest": "sha256:17af85ed12086499a135c997ae43d478e38cb0950f4ab779a864a83699513b64",
+      "size": 274,
+      "uri": "skill://dev-nix-tdd-drive-development/evals/files/smallest-check-first-cycle/brief.md"
+    },
+    {
+      "digest": "sha256:c60489ab745921164dde653f63c7b239ac8282c2f46d58603f5d5df7760a67bb",
+      "size": 1875,
+      "uri": "skill://dev-nix-tdd-drive-development/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:4c969e76f54d2378ba2319c0f1ea5cef6cc9872d390b18d357e53bf4eabddc38",
+      "size": 1299,
+      "uri": "skill://dev-nix-tdd-drive-development/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive Nix development check-first: a failing flake check or evaluation test is written before the expression that makes it pass (RED), the production change is the minimum expression change that turns it green (GREEN), and refactoring \u2014 nixfmt, statix, deadnix, Tiger Style cleanup \u2014 happens only under a green nix flake check. Adapts the estate TDD loop into Nix idiom, with forced evaluation so lazy values cannot fake a RED or a GREEN. Use when implementing, bug-fixing, or refactoring flakes, lib functions, derivations, or modules test-first. Trigger keywords: Nix TDD, check-first, red-green-refactor, failing check first, nix flake check.",
+    "license": "MIT",
+    "name": "dev-nix-tdd-drive-development"
+  },
+  "uri": "skill://dev-nix-tdd-drive-development/SKILL.md"
+}

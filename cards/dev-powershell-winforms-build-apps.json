@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "968af90d684975a01acd403903455d38e1d6b7d076f4b0c8e0d47037dbac13f5"
+  },
+  "files": [
+    {
+      "digest": "sha256:968af90d684975a01acd403903455d38e1d6b7d076f4b0c8e0d47037dbac13f5",
+      "size": 11655,
+      "uri": "skill://dev-powershell-winforms-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:39a8d5f4f6a85c29800a8b4d90cc4341b465d43391f91173b651634135283c31",
+      "size": 8319,
+      "uri": "skill://dev-powershell-winforms-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b5fed53c969c0a76a8401c002a8c41746e7857772ca1ee9a33219f2d9e249256",
+      "size": 322,
+      "uri": "skill://dev-powershell-winforms-build-apps/evals/files/logic-first-scoped-testing/brief.md"
+    },
+    {
+      "digest": "sha256:7aa92b8fb0c2eaf332c922d8adf8dab5c38cd0302373746fcddf62a63d4d4b1d",
+      "size": 168,
+      "uri": "skill://dev-powershell-winforms-build-apps/evals/files/package-ps2exe-honest/spec.md"
+    },
+    {
+      "digest": "sha256:1ecd172943bdd09470e33d825fd2c0cc2331160e6ff68f9e30bb44a9fa645f28",
+      "size": 92,
+      "uri": "skill://dev-powershell-winforms-build-apps/evals/files/port-to-linux-android/note.md"
+    },
+    {
+      "digest": "sha256:07463e5bb1e67551eeffa77e7d4d04c3dede3b61f8dbc8ccd20d4fad8db6c418",
+      "size": 173,
+      "uri": "skill://dev-powershell-winforms-build-apps/evals/files/scaffold-winforms-tool/brief.md"
+    },
+    {
+      "digest": "sha256:35acadd2ad6b78d031110cb5d2c566c7431b27a622bf17480d1ce4c876761310",
+      "size": 3089,
+      "uri": "skill://dev-powershell-winforms-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:a51b6176f4460393d74afeff265a29cbee80f5793ff9ab8a662afa83d93d53b8",
+      "size": 1498,
+      "uri": "skill://dev-powershell-winforms-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:e5dcaf24a55c8c62b2935bc010f6dab2e9d384c0353a8c67a94b412fa624339a",
+      "size": 1344,
+      "uri": "skill://dev-powershell-winforms-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a Windows desktop GUI tool as a PowerShell script driving .NET Windows Forms: three-part scaffold separating testable logic from form construction and handlers, explicit -STA launchers, the Windows PowerShell 5.1 versus PowerShell 7 runtime choice, Pester and PSScriptAnalyzer gates, and honest packaging as script plus launcher with PS2EXE-style wrappers labelled as wrappers. States that Linux x86_64, Linux aarch64 and Android are not targets, with reasons. Use when building or packaging a PowerShell WinForms tool. Trigger keywords: PowerShell WinForms, System.Windows.Forms, Add-Type Forms, pwsh -STA, PS2EXE, Windows GUI script.",
+    "license": "MIT",
+    "name": "dev-powershell-winforms-build-apps"
+  },
+  "uri": "skill://dev-powershell-winforms-build-apps/SKILL.md"
+}

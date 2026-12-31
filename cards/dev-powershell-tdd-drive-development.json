@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f417c7da350c461f9f828a123392975dfcfe9260b59d9b7271f50a1acdac0dc2"
+  },
+  "files": [
+    {
+      "digest": "sha256:f417c7da350c461f9f828a123392975dfcfe9260b59d9b7271f50a1acdac0dc2",
+      "size": 7503,
+      "uri": "skill://dev-powershell-tdd-drive-development/SKILL.md"
+    },
+    {
+      "digest": "sha256:356e804cc48c21c648757623cbf2eb62a83586677c9dcec0fd01491f1f16cff5",
+      "size": 9072,
+      "uri": "skill://dev-powershell-tdd-drive-development/evals/evals.json"
+    },
+    {
+      "digest": "sha256:2171c4c120179d4e1c6c4530de26316ddcf9dc4f287b1ce8c3df0b3181244c61",
+      "size": 328,
+      "uri": "skill://dev-powershell-tdd-drive-development/evals/files/bug-fix-reproduction-test/bug-report.md"
+    },
+    {
+      "digest": "sha256:c18167a8aead0843237e6b0794b4b8c79b7c6e56e062bf94f38473d770690f64",
+      "size": 360,
+      "uri": "skill://dev-powershell-tdd-drive-development/evals/files/new-behaviour-red-first/brief.md"
+    },
+    {
+      "digest": "sha256:af3e88f752914341df3b130c5739d71bad0f54988bc64b04f9f4a77ed59fa4a8",
+      "size": 381,
+      "uri": "skill://dev-powershell-tdd-drive-development/evals/files/reproduction-test-for-credential-default/brief.md"
+    },
+    {
+      "digest": "sha256:e5e32abeacc2a8ec1a3919b018ea9dd220c378f5239cc3850723264677ac42fd",
+      "size": 1439,
+      "uri": "skill://dev-powershell-tdd-drive-development/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bf04c7b8555969d6e252f4b1432912911eb46b8f2452877e8e7be323c3ac1567",
+      "size": 1471,
+      "uri": "skill://dev-powershell-tdd-drive-development/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive PowerShell development test-first in Pester idiom: the dev-tdd-run red-green loop adapted to modules and scripts \u2014 one failing It written before the function that passes it, the RED failure observed with a filtered Invoke-Pester run, the minimum GREEN change, and refactoring only under a green suite. Covers seams in PowerShell (exported functions, mocked boundary cmdlets), the estate half-validation / half-adversarial split, and bug fixes that start as a failing reproduction test. Use when implementing, fixing, or refactoring PowerShell and the work should be led by tests. Trigger keywords: PowerShell TDD, Pester test-first, red-green-refactor, failing test first, Invoke-Pester.",
+    "license": "MIT",
+    "name": "dev-powershell-tdd-drive-development"
+  },
+  "uri": "skill://dev-powershell-tdd-drive-development/SKILL.md"
+}

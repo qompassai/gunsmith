@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7ebc899e1b235d3b01d4daf1068af9b87ed4f3110134d9599e23b79c50af06c9"
+  },
+  "files": [
+    {
+      "digest": "sha256:7ebc899e1b235d3b01d4daf1068af9b87ed4f3110134d9599e23b79c50af06c9",
+      "size": 7566,
+      "uri": "skill://dev-powershell-testing-write-tests/SKILL.md"
+    },
+    {
+      "digest": "sha256:e0863bb9ddbbfd8cc30e3960ed9df8acb4202b98c3c0120ec6d81886b7205bbe",
+      "size": 9250,
+      "uri": "skill://dev-powershell-testing-write-tests/evals/evals.json"
+    },
+    {
+      "digest": "sha256:667e7dd65b032cf313a3effca3110c56b0fef76d2e8454d1734ff094b55be915",
+      "size": 409,
+      "uri": "skill://dev-powershell-testing-write-tests/evals/files/complete-happy-path-suite/spec.md"
+    },
+    {
+      "digest": "sha256:1cc47440d38099f3182f8e709870735839234da984101ee101031d970edeeee8",
+      "size": 375,
+      "uri": "skill://dev-powershell-testing-write-tests/evals/files/foreach-consolidation-of-duplicated-cases/brief.md"
+    },
+    {
+      "digest": "sha256:d06829f267dee3041979d33504c4b15f818f6b6ebdd34be54cffe2b3317c0221",
+      "size": 501,
+      "uri": "skill://dev-powershell-testing-write-tests/evals/files/write-tests-for-cmdlet/brief.md"
+    },
+    {
+      "digest": "sha256:40fe9642202a1dabfc6d9725687af7ec7ee1c1a3d44867ab088affde899d399c",
+      "size": 1451,
+      "uri": "skill://dev-powershell-testing-write-tests/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:266c77c762b1b9f9114c54cac83b7e7005f33f35443109d5c7c8cc6cc3ee26ca",
+      "size": 1388,
+      "uri": "skill://dev-powershell-testing-write-tests/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write Pester tests for PowerShell in the estate idiom: Describe/Context/It structure, BeforeAll setup, Should assertions on pipeline objects and error records, Mock and InModuleScope for module-internal seams, TestDrive for filesystem cases, and data-driven -ForEach cases. Carries the estate test split \u2014 half validation, half adversarial \u2014 applied to cmdlets and scripts: parameter validation, $null/empty/boundary inputs, native exit-code failures, and mocked boundary failures. Use when writing or reviewing tests for a PowerShell module, script, or cmdlet, or when a suite is all happy-path. Trigger keywords: Pester, Describe, It, Should, Mock, InModuleScope, TestDrive, Invoke-Pester.",
+    "license": "MIT",
+    "name": "dev-powershell-testing-write-tests"
+  },
+  "uri": "skill://dev-powershell-testing-write-tests/SKILL.md"
+}

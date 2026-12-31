@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "6dcd67cfd892e2194aa0fbde4a715096f46f302200bc1ca522384bb592678cb7"
+  },
+  "files": [
+    {
+      "digest": "sha256:6dcd67cfd892e2194aa0fbde4a715096f46f302200bc1ca522384bb592678cb7",
+      "size": 11265,
+      "uri": "skill://dev-csharp-avalonia-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:f296a09e3bd163a44cece7f89977f18516a4776f26ab56962b498b9d32b072c6",
+      "size": 7963,
+      "uri": "skill://dev-csharp-avalonia-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:64c27c2cded39fe41c4b3d79a9dcd61e3851a49c3dbdb707f47cfb0ded05f665",
+      "size": 291,
+      "uri": "skill://dev-csharp-avalonia-build-apps/evals/files/publish-aarch64-expert/spec.md"
+    },
+    {
+      "digest": "sha256:644941b3ea5a9990c2e399fbba9dc9e85fa3f54a42ca2fe47cbdc1f3dd5949af",
+      "size": 223,
+      "uri": "skill://dev-csharp-avalonia-build-apps/evals/files/publish-matrix-verification/brief.md"
+    },
+    {
+      "digest": "sha256:ed5320b4e7b45f3b79b35f6a720e0a271bb124c162fbebf96d7e504596c458f9",
+      "size": 275,
+      "uri": "skill://dev-csharp-avalonia-build-apps/evals/files/scaffold-desktop-android/brief.md"
+    },
+    {
+      "digest": "sha256:123c7bbe101bf47019b37879e5a4e82de4729da7a68597acfe8c405df5a7b8ea",
+      "size": 235,
+      "uri": "skill://dev-csharp-avalonia-build-apps/evals/files/skip-android-signing/note.md"
+    },
+    {
+      "digest": "sha256:0c315b198c6f216542b6a3ff461735996a3dd99190c35e7ea4fe04f8c4d6f864",
+      "size": 2465,
+      "uri": "skill://dev-csharp-avalonia-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:a748e197d0a6371d1d199e1ee2d41354ae31abd27febd2c2450ec47d000db1da",
+      "size": 1636,
+      "uri": "skill://dev-csharp-avalonia-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8ac8b70904fea54863ac65cbd3a09eca5d644ab4359a4facf939d37d0a8b9065",
+      "size": 1144,
+      "uri": "skill://dev-csharp-avalonia-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build an Avalonia UI application in C# and XAML: one codebase rendered by Avalonia's own Skia drawing, shipping native artefacts on Windows, Linux x86_64, Linux aarch64 and Android via .NET for Android. Covers the multi-head project shape, dotnet publish per runtime identifier, Android signing, and the Linux system-library traps. Use when scaffolding, extending, or packaging an Avalonia desktop or phone app, and whenever a .NET app must ship on Linux. Trigger keywords: Avalonia, AXAML, linux-arm64, .NET for Android, Skia.",
+    "license": "MIT",
+    "name": "dev-csharp-avalonia-build-apps"
+  },
+  "uri": "skill://dev-csharp-avalonia-build-apps/SKILL.md"
+}

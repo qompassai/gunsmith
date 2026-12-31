@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "30c2d159a485ff6577489df0ba3a3d130264f37853a23c4695621e5da63cfee7"
+  },
+  "files": [
+    {
+      "digest": "sha256:30c2d159a485ff6577489df0ba3a3d130264f37853a23c4695621e5da63cfee7",
+      "size": 7841,
+      "uri": "skill://dev-cpp-fullstack-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:cf26e19e6d83b8dc3e63a7386582a0b6d97103a9fd86777d7dd1919447a84188",
+      "size": 8407,
+      "uri": "skill://dev-cpp-fullstack-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:55e73897acab4e224aadea71bff145d66bff4d0e42bccfd35aaa4ad696b2f68d",
+      "size": 146,
+      "uri": "skill://dev-cpp-fullstack-build-apps/evals/files/add-data-layer/spec.md"
+    },
+    {
+      "digest": "sha256:ae11776ab27e46a7ee3706e0f48b689c6839bc23e883c6d2ff9811f7faf0de14",
+      "size": 148,
+      "uri": "skill://dev-cpp-fullstack-build-apps/evals/files/new-app-scaffold/brief.md"
+    },
+    {
+      "digest": "sha256:f36af39c972b57c91562ff3fbdb07bbe54df087b8e6fc7b4b65cff9a35c77889",
+      "size": 182,
+      "uri": "skill://dev-cpp-fullstack-build-apps/evals/files/slice-gate-single-pass/brief.md"
+    },
+    {
+      "digest": "sha256:5bf89c6bb4ddbea394696774d8aa1d4f259ac520d8237c28d98dde153ad774b4",
+      "size": 1656,
+      "uri": "skill://dev-cpp-fullstack-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bb3c181d61f03f5664c32787a6ea2c2054d82aac492a9e8fee21247309f262d9",
+      "size": 1171,
+      "uri": "skill://dev-cpp-fullstack-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a complete C++ application end to end: service or CLI entry layer, domain layer, data layer, and tests wired from day one, under CMake discipline (presets, Ninja, pinned dependencies, warnings as errors). Covers project shape, layer boundaries, RAII ownership across layers, std::expected error flow, CTest gates, and the graphics edge via the estate OpenGL and Vulkan Tiger Style skills. Use when starting or extending a full C++ app, service, or tool. Trigger keywords: full-stack C++, CMake project, C++ service, layered architecture, new C++ app.",
+    "license": "MIT",
+    "name": "dev-cpp-fullstack-build-apps"
+  },
+  "uri": "skill://dev-cpp-fullstack-build-apps/SKILL.md"
+}

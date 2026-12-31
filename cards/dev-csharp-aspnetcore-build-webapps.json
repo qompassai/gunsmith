@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "9e548ef868b4efb26a255c4282dd0a5cfec8087e3883387df081fa876b9f9eba"
+  },
+  "files": [
+    {
+      "digest": "sha256:9e548ef868b4efb26a255c4282dd0a5cfec8087e3883387df081fa876b9f9eba",
+      "size": 10555,
+      "uri": "skill://dev-csharp-aspnetcore-build-webapps/SKILL.md"
+    },
+    {
+      "digest": "sha256:bed94cec1d3eacb325cb224e37aad9a5580545bbe3731eeb01213e7bb6f4515a",
+      "size": 8062,
+      "uri": "skill://dev-csharp-aspnetcore-build-webapps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:64c27c2cded39fe41c4b3d79a9dcd61e3851a49c3dbdb707f47cfb0ded05f665",
+      "size": 291,
+      "uri": "skill://dev-csharp-aspnetcore-build-webapps/evals/files/deploy-arm64-expert/spec.md"
+    },
+    {
+      "digest": "sha256:907894e9952fbd88c68382b08a843a4381cad1a5217ede56483682afe5a76673",
+      "size": 203,
+      "uri": "skill://dev-csharp-aspnetcore-build-webapps/evals/files/rid-smoke-matrix/brief.md"
+    },
+    {
+      "digest": "sha256:ed5320b4e7b45f3b79b35f6a720e0a271bb124c162fbebf96d7e504596c458f9",
+      "size": 275,
+      "uri": "skill://dev-csharp-aspnetcore-build-webapps/evals/files/scaffold-api/brief.md"
+    },
+    {
+      "digest": "sha256:123c7bbe101bf47019b37879e5a4e82de4729da7a68597acfe8c405df5a7b8ea",
+      "size": 235,
+      "uri": "skill://dev-csharp-aspnetcore-build-webapps/evals/files/ship-to-android/note.md"
+    },
+    {
+      "digest": "sha256:7f65be5e7472241301685942cf9806de9f825f9230bc857e15e7a07e7968b878",
+      "size": 2346,
+      "uri": "skill://dev-csharp-aspnetcore-build-webapps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:33f88ba313e78a4f4d85608337715470987159f68b4096676760d2c937c3f4a0",
+      "size": 1607,
+      "uri": "skill://dev-csharp-aspnetcore-build-webapps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:116193ab3130fdd67b0dde324d72882d933b95f2ae7fe2b8cf17994294986769",
+      "size": 1336,
+      "uri": "skill://dev-csharp-aspnetcore-build-webapps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build an ASP.NET Core web application or API in C#: minimal APIs or controllers over a framework-free domain layer, bounded parameterised data access, published per runtime identifier for Windows and Linux x86_64 and aarch64 servers. States that Android is not an ASP.NET Core target. Covers hosting forms, health checks, configuration and secrets discipline, and the publish-and-smoke gate. Use when scaffolding, extending, or packaging an ASP.NET Core webapp or API. Trigger keywords: ASP.NET Core, minimal API, controllers, Kestrel, dotnet publish, linux-arm64, web API.",
+    "license": "MIT",
+    "name": "dev-csharp-aspnetcore-build-webapps"
+  },
+  "uri": "skill://dev-csharp-aspnetcore-build-webapps/SKILL.md"
+}

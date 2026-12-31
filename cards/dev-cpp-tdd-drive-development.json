@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7977a1fbaa89e08ae3a57a56750b159a54b6b5b9d4d01e29cf794ed08fbbbf97"
+  },
+  "files": [
+    {
+      "digest": "sha256:7977a1fbaa89e08ae3a57a56750b159a54b6b5b9d4d01e29cf794ed08fbbbf97",
+      "size": 7686,
+      "uri": "skill://dev-cpp-tdd-drive-development/SKILL.md"
+    },
+    {
+      "digest": "sha256:dec58119a13cbfb21eeab881789f0c96c7066ef43deb0fd97510947f5c1a425c",
+      "size": 8615,
+      "uri": "skill://dev-cpp-tdd-drive-development/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d592b1030e847defb50b26623bcf98a54574963d7181518e822060e7d3cd001b",
+      "size": 110,
+      "uri": "skill://dev-cpp-tdd-drive-development/evals/files/bug-fix-reproduction-test/bug-report.md"
+    },
+    {
+      "digest": "sha256:2947594162d7eb68e8c81167e1f33e49e176a5ccf1fb775a8b134fd3e0dea835",
+      "size": 148,
+      "uri": "skill://dev-cpp-tdd-drive-development/evals/files/new-behaviour-red-first/brief.md"
+    },
+    {
+      "digest": "sha256:99145fa69391491a8975d9946ad7600f90a10204b19ec8cfd8937a4cb2170acf",
+      "size": 214,
+      "uri": "skill://dev-cpp-tdd-drive-development/evals/files/refactor-under-green-cpp/brief.md"
+    },
+    {
+      "digest": "sha256:114effa98320cd7970cf9376d822aa9570c5f8a47b9f473dfbb33e3ac34af35a",
+      "size": 1651,
+      "uri": "skill://dev-cpp-tdd-drive-development/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:815b872abfc9881536bdad7c114fe13fc582e11e0b3b5e549585626cd18aec93",
+      "size": 1176,
+      "uri": "skill://dev-cpp-tdd-drive-development/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Drive C++ development test-first in estate idiom: dev-tdd-run's red-green- refactor loop run through GoogleTest or Catch2 and CTest filters, one failing test observed before the minimum production change, refactoring only under a green suite, and the half validation / half adversarial split inside every cycle. Covers unit and integration placement in CMake targets and the sanitizer check that closes a landing. Use when implementing, bug-fixing, or refactoring C++ test-first. Trigger keywords: C++ TDD, red-green-refactor, failing test first, gtest TDD, Catch2 TDD.",
+    "license": "MIT",
+    "name": "dev-cpp-tdd-drive-development"
+  },
+  "uri": "skill://dev-cpp-tdd-drive-development/SKILL.md"
+}

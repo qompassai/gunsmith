@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "267b5fb59f5f6cd655d55fd29ec3b9fa8debd29edbddbe96c2bc485f85d1bd67"
+  },
+  "files": [
+    {
+      "digest": "sha256:267b5fb59f5f6cd655d55fd29ec3b9fa8debd29edbddbe96c2bc485f85d1bd67",
+      "size": 11340,
+      "uri": "skill://dev-csharp-blazor-build-webapps/SKILL.md"
+    },
+    {
+      "digest": "sha256:ac0623e04e45d76832fc4a58dda9561db837538f681e38b1d32f1b0e3a0ee514",
+      "size": 8171,
+      "uri": "skill://dev-csharp-blazor-build-webapps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:64c27c2cded39fe41c4b3d79a9dcd61e3851a49c3dbdb707f47cfb0ded05f665",
+      "size": 291,
+      "uri": "skill://dev-csharp-blazor-build-webapps/evals/files/add-hybrid-android-expert/spec.md"
+    },
+    {
+      "digest": "sha256:123c7bbe101bf47019b37879e5a4e82de4729da7a68597acfe8c405df5a7b8ea",
+      "size": 235,
+      "uri": "skill://dev-csharp-blazor-build-webapps/evals/files/android-without-maui/note.md"
+    },
+    {
+      "digest": "sha256:7af542c9d19d52b6b1afa1a90a67c9cee7450da7bec4caf66866b0751fc1db1f",
+      "size": 220,
+      "uri": "skill://dev-csharp-blazor-build-webapps/evals/files/render-mode-wasm-audit/brief.md"
+    },
+    {
+      "digest": "sha256:ed5320b4e7b45f3b79b35f6a720e0a271bb124c162fbebf96d7e504596c458f9",
+      "size": 275,
+      "uri": "skill://dev-csharp-blazor-build-webapps/evals/files/scaffold-webapp/brief.md"
+    },
+    {
+      "digest": "sha256:042029e9ba12b62093520ba5028c0f0933ae68def2a43c54c99d94e53e0808b6",
+      "size": 2622,
+      "uri": "skill://dev-csharp-blazor-build-webapps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:ae35eed1c6c49047c18a1de42bc5f5051721c4fc016b54365970d3106c8eeb02",
+      "size": 1715,
+      "uri": "skill://dev-csharp-blazor-build-webapps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:69a648032b3fad2b9c3361e58acac0a57016647a2209636dcd99a5ebe9a33487",
+      "size": 1338,
+      "uri": "skill://dev-csharp-blazor-build-webapps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a Blazor web application in C# and Razor components: Blazor Web App with server and WebAssembly render modes published as a Linux or Windows server artefact, plus the Android route stated honestly \u2014 Blazor reaches Android only as Blazor Hybrid inside a .NET MAUI shell. Covers render-mode choice, publish per runtime identifier, and the MAUI dependency for the phone cell. Use when scaffolding or packaging a Blazor webapp or a Blazor Hybrid phone app. Trigger keywords: Blazor, Razor components, Blazor Web App, WebAssembly, Blazor Hybrid, BlazorWebView, render mode.",
+    "license": "MIT",
+    "name": "dev-csharp-blazor-build-webapps"
+  },
+  "uri": "skill://dev-csharp-blazor-build-webapps/SKILL.md"
+}

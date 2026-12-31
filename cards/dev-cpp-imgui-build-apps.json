@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "be7bf2f370e60936cf449d1ecaa2037c2fe06b41cf950643d16412e148c4bbeb"
+  },
+  "files": [
+    {
+      "digest": "sha256:be7bf2f370e60936cf449d1ecaa2037c2fe06b41cf950643d16412e148c4bbeb",
+      "size": 11800,
+      "uri": "skill://dev-cpp-imgui-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:a5cdfca07ec26657c72b437f8ec69e0092321760fc0839021e712d0aa4b6cc34",
+      "size": 8090,
+      "uri": "skill://dev-cpp-imgui-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f2f826cd18ee60807e1a5752cbeb4ba851af7218d344bcbdb8abb775321af5c9",
+      "size": 183,
+      "uri": "skill://dev-cpp-imgui-build-apps/evals/files/android-package-expert/spec.md"
+    },
+    {
+      "digest": "sha256:c32b2526d49d6268dae43d624db3a42c80c255b27f1db60e753e11dab8f23e3c",
+      "size": 156,
+      "uri": "skill://dev-cpp-imgui-build-apps/evals/files/scaffold-imgui-tool/brief.md"
+    },
+    {
+      "digest": "sha256:8b9b2a35636c88e0428f629189f198a91456f5ef84ffbd0588eb3b2b5e1509a0",
+      "size": 220,
+      "uri": "skill://dev-cpp-imgui-build-apps/evals/files/target-matrix-audit/brief.md"
+    },
+    {
+      "digest": "sha256:274a9a687a4cc51238bf0366b65bd113e30583caaef7abb8cfbd54018b8a9b3b",
+      "size": 147,
+      "uri": "skill://dev-cpp-imgui-build-apps/evals/files/webview-shortcut/note.md"
+    },
+    {
+      "digest": "sha256:52efd728e04547b48b6a01b0f0076bf948b69c22d744a5d11db08ac346ee15fc",
+      "size": 2925,
+      "uri": "skill://dev-cpp-imgui-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:038449ec16edaa1647f470ff9f61c5300721790efef25cd61befb1fd803440ea",
+      "size": 1663,
+      "uri": "skill://dev-cpp-imgui-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:b776372bb1f340cd5f3e198e609a3947f65b30d23760f611846a76b9a14904cc",
+      "size": 1176,
+      "uri": "skill://dev-cpp-imgui-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build an immediate-mode GUI application in C++ with Dear ImGui hosted by SDL3: vendored imgui sources with the SDL3 platform backend and one renderer backend, a logic layer that never includes imgui.h, CMake builds for Windows and Linux x86_64, aarch64 cross-compilation with vendored SDL3, and Android as a real native app through SDL3's android-project Gradle route and the NDK, with release signing verified by apksigner. Covers CTest unit tests, a scripted smoke run, and an ASan/UBSan gate. Use when scaffolding, extending or porting an ImGui plus SDL tool, editor or overlay app across desktop and Android. Trigger keywords: Dear ImGui, imgui_impl_sdl3, SDL3, immediate mode, android-project, Gradle NDK, smoke test.",
+    "license": "MIT",
+    "name": "dev-cpp-imgui-build-apps"
+  },
+  "uri": "skill://dev-cpp-imgui-build-apps/SKILL.md"
+}

@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b4721fa08815841e3490d752722b46141c54bfe28f70baff808f8b35fd5f6f80"
+  },
+  "files": [
+    {
+      "digest": "sha256:b4721fa08815841e3490d752722b46141c54bfe28f70baff808f8b35fd5f6f80",
+      "size": 8971,
+      "uri": "skill://dev-cpp-redteam-attack-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:6489987536e8dd8381c62fd7b3ef321c0e203cdfeabeca9be82f19fd384031f6",
+      "size": 9111,
+      "uri": "skill://dev-cpp-redteam-attack-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0cb2bea9203e64f803df722b2f40289df886a39c3c278356753d7dc0f7369cd1",
+      "size": 231,
+      "uri": "skill://dev-cpp-redteam-attack-code/evals/files/campaign-crash-triage/brief.md"
+    },
+    {
+      "digest": "sha256:40c0710d5423f2c03ff79083c654a6968e74797d36f4f8aeb9e431440df12275",
+      "size": 194,
+      "uri": "skill://dev-cpp-redteam-attack-code/evals/files/lifetime-audit/spec.md"
+    },
+    {
+      "digest": "sha256:b8a488c3516775d1a7410c0f656fa4d674e12f8944e54477ceff90eb0bfbad01",
+      "size": 185,
+      "uri": "skill://dev-cpp-redteam-attack-code/evals/files/parser-fuzz/brief.md"
+    },
+    {
+      "digest": "sha256:194df5bc6b8315099d5512b11505809dc01bcc7f261b60b8329e54d3cd1047fa",
+      "size": 2194,
+      "uri": "skill://dev-cpp-redteam-attack-code/references/threat-model-cpp.md"
+    },
+    {
+      "digest": "sha256:ce1e24692e2966845384c3172822fbbc069e8aeb6ff216328c8f99da4609332d",
+      "size": 1895,
+      "uri": "skill://dev-cpp-redteam-attack-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:b4b8cf88b1332c48e4f54b89ead1c6ec1109aa87326a24f5605e706d7b9fd4f8",
+      "size": 1428,
+      "uri": "skill://dev-cpp-redteam-attack-code/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Red-team the owner's own C++ code: build the threat model for memory-safety and undefined-behaviour attack surfaces (bounds, lifetime, integer, race, parser, and deserialisation flaws), write libFuzzer harnesses, and run ASan, UBSan, and MSan evidence discipline where every finding carries a minimised reproducer and a regression test. Composes the estate security engagement family. Use only on the owner's own code under authorised work. Trigger keywords: C++ red team, libFuzzer, fuzz harness, memory safety audit, UB hunting, attack own code.",
+    "license": "MIT",
+    "name": "dev-cpp-redteam-attack-code"
+  },
+  "uri": "skill://dev-cpp-redteam-attack-code/SKILL.md"
+}

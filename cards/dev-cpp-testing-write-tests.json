@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7a9b45c9657c4fb81360e15177563be30522052dc903dbe1b70af9cbf77c10ab"
+  },
+  "files": [
+    {
+      "digest": "sha256:7a9b45c9657c4fb81360e15177563be30522052dc903dbe1b70af9cbf77c10ab",
+      "size": 7742,
+      "uri": "skill://dev-cpp-testing-write-tests/SKILL.md"
+    },
+    {
+      "digest": "sha256:76d67e1e4d2f3342807b727df89dd12bc891251b2761da4e55da4d53659796a2",
+      "size": 8634,
+      "uri": "skill://dev-cpp-testing-write-tests/evals/evals.json"
+    },
+    {
+      "digest": "sha256:33f86a7f8de668d2b98a59abe8ee85a1337b948f26ee85a312dd5b14d56a7afa",
+      "size": 157,
+      "uri": "skill://dev-cpp-testing-write-tests/evals/files/complete-the-split/brief.md"
+    },
+    {
+      "digest": "sha256:e6b6907c7307d82103663e81221e78f6b062d9ee7b7d81de0a80217f66c54ff1",
+      "size": 186,
+      "uri": "skill://dev-cpp-testing-write-tests/evals/files/sanitizer-gate/spec.md"
+    },
+    {
+      "digest": "sha256:6f0cd592c7a0c5d6917dd0c164638d7402d274b2595a596225d4f061577eebf5",
+      "size": 175,
+      "uri": "skill://dev-cpp-testing-write-tests/evals/files/split-count-audit-cpp/brief.md"
+    },
+    {
+      "digest": "sha256:347b8104ae00ae52492cf98dc02bf20d2d59cfefea2497983c1413fa5709e9dd",
+      "size": 1600,
+      "uri": "skill://dev-cpp-testing-write-tests/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:5f5e616671c462bdc3e11cba0ee4aa8164a2e94d38ec40c63ece15727151c852",
+      "size": 1131,
+      "uri": "skill://dev-cpp-testing-write-tests/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write C++ tests in estate idiom: GoogleTest or Catch2 driven by CTest, fixtures and parameterised cases, the estate split of half validation and half adversarial tests, and separate sanitizer build trees (ASan, UBSan, TSan) as part of the gate. Covers what belongs in unit, integration, and end-to-end tests, bounded deterministic runs, and coverage as a diagnostic rather than a target. Use when writing, extending, or reviewing a C++ test suite. Trigger keywords: gtest, Catch2, ctest, C++ tests, sanitizer tests, parameterised test.",
+    "license": "MIT",
+    "name": "dev-cpp-testing-write-tests"
+  },
+  "uri": "skill://dev-cpp-testing-write-tests/SKILL.md"
+}

@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "dbf5322793089432a831a06d96af193307c98a62b8439fbceaae3625a12dcd10"
+  },
+  "files": [
+    {
+      "digest": "sha256:dbf5322793089432a831a06d96af193307c98a62b8439fbceaae3625a12dcd10",
+      "size": 12359,
+      "uri": "skill://dev-cpp-qt-build-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:582f81407b80a8a60d65a033673ccd7ca4cd6080695e8a7bc2d0bda8efb03553",
+      "size": 8239,
+      "uri": "skill://dev-cpp-qt-build-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a286e50f478d3b144300dbe8d89bfba983b49d040dc0f149ee539a414d6b7f90",
+      "size": 218,
+      "uri": "skill://dev-cpp-qt-build-apps/evals/files/android-release-expert/spec.md"
+    },
+    {
+      "digest": "sha256:417519c37de4d6fb06c3b352bfb6a9b1104af2d3a6d22938ea1101e7ccc21a79",
+      "size": 221,
+      "uri": "skill://dev-cpp-qt-build-apps/evals/files/kit-resolution-audit/brief.md"
+    },
+    {
+      "digest": "sha256:e16d2a3a7087e8b7d2630ac7f42a2903c2de9457df01385e6a7bd5f3a804b6da",
+      "size": 163,
+      "uri": "skill://dev-cpp-qt-build-apps/evals/files/scaffold-qt-app/brief.md"
+    },
+    {
+      "digest": "sha256:a0bcc1ca046ea1ee3cea064179fdf0dea4f6e223c324215b83355d0fc0175de1",
+      "size": 126,
+      "uri": "skill://dev-cpp-qt-build-apps/evals/files/unsigned-apk-release/note.md"
+    },
+    {
+      "digest": "sha256:b8160a7f11d49b42b3b630152d7887bdd04dee77e59c51c6841f7e5b92e9c138",
+      "size": 3249,
+      "uri": "skill://dev-cpp-qt-build-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:eea7fd7c91057868fe346b750d85b4b9295ad05255940589c43cd89f1a7df629",
+      "size": 1836,
+      "uri": "skill://dev-cpp-qt-build-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:904648d4d0ffea230d691118127810a9e38e2b075a4dc4652f6b29248573c4ab",
+      "size": 1069,
+      "uri": "skill://dev-cpp-qt-build-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a GUI application in C++ with Qt 6: CMake with qt_standard_project_setup and qt_add_executable, Widgets or Quick/QML, Qt Test under CTest with the offscreen platform, and an ASan/UBSan host gate. Covers Windows deployment with windeployqt, Linux x86_64, Linux aarch64 cross-compilation with a host Qt plus a target Qt (no official prebuilt aarch64 kit, stated), and Qt for Android as a real native app: qt-cmake with the Android kit, SDK and NDK, apk and aab targets, and keystore signing verified with apksigner. Use when scaffolding, extending, cross-compiling or packaging a Qt 6 C++ app for desktop or Android. Trigger keywords: Qt6, qt-cmake, Qt for Android, windeployqt, androiddeployqt, QML, qt_add_executable, AAB.",
+    "license": "MIT",
+    "name": "dev-cpp-qt-build-apps"
+  },
+  "uri": "skill://dev-cpp-qt-build-apps/SKILL.md"
+}

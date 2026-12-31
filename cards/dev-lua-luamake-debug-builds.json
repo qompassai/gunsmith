@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "dcdebeea1aa6cd6d43a911bf4740a4258e463b860417a38f71408101753d6612"
+  },
+  "files": [
+    {
+      "digest": "sha256:381705e3bf154497b11adbfedfa5bdea47dc71190a5f2065ff373817585ff88a",
+      "size": 1545,
+      "uri": "skill://dev-lua-luamake-debug-builds/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:dcdebeea1aa6cd6d43a911bf4740a4258e463b860417a38f71408101753d6612",
+      "size": 19628,
+      "uri": "skill://dev-lua-luamake-debug-builds/SKILL.md"
+    },
+    {
+      "digest": "sha256:6b8689b4b6865a4a38fcb3cb5f406f7a496d68e3014439cd52cb1b5152dac75a",
+      "size": 24743,
+      "uri": "skill://dev-lua-luamake-debug-builds/evals/evals.json"
+    },
+    {
+      "digest": "sha256:fe18dfc3082ed526872257426a58e1e291b42545f42bc92167cbe470b93bed26",
+      "size": 7355,
+      "uri": "skill://dev-lua-luamake-debug-builds/references/debugging.md"
+    },
+    {
+      "digest": "sha256:f1d4214aa372b61f4894eab77dd09c59f2706e94dba791820f36027820023b69",
+      "size": 3401,
+      "uri": "skill://dev-lua-luamake-debug-builds/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:bc0bbb8c64044ff7c4abb807301d827ece70edecfad2ac7ec02076166369b473",
+      "size": 7378,
+      "uri": "skill://dev-lua-luamake-debug-builds/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write, modify, and debug luamake build scripts: make.lua target definitions (lm:exe / lm:dll / lm:lib / lm:source_set / lm:lua_*), lm:conf in its anonymous and named forms, deps vs objdeps, code generation, Lua C modules, Bee runtime integration via `luamake lua`, and triage of luamake / Ninja build failures. Use when a project's build is driven by luamake \u2014 the user is writing or troubleshooting make.lua, a target dependency, a generated-file ordering problem, or a build error in a luamake project \u2014 even when they do not name luamake. Do not use for purely general C/C++ compilation knowledge or for CMake / xmake / Bazel / Meson problems that do not involve luamake. Estate route of record on primo: the prefix install (see Position). Adapted from the English translation of actboy168/luamake's own skills/SKILL.md under the intake at hatch ~/workspace/luamake-skill-intake-20261220/RECORD.md.",
+    "name": "dev-lua-luamake-debug-builds"
+  },
+  "uri": "skill://dev-lua-luamake-debug-builds/SKILL.md"
+}

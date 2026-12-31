@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d9471a0168a7ca0ffc6c1004218e9f9bcbae99b8b054a712a8d86654d136a08b"
+  },
+  "files": [
+    {
+      "digest": "sha256:d9471a0168a7ca0ffc6c1004218e9f9bcbae99b8b054a712a8d86654d136a08b",
+      "size": 7892,
+      "uri": "skill://dev-lua-moonwalk-debug/SKILL.md"
+    },
+    {
+      "digest": "sha256:2e77ebd16a9765bcd5d751cde9cee9923ae6d127ce8c01453aafc45a450dd227",
+      "size": 13907,
+      "uri": "skill://dev-lua-moonwalk-debug/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e54a8df7ff920f12de2613d53954df102ef007600459621279776c74dffc44d2",
+      "size": 219,
+      "uri": "skill://dev-lua-moonwalk-debug/evals/files/full-dap-unknown-state/symptom.md"
+    },
+    {
+      "digest": "sha256:73c1673a0fd474679558ec011f5c258e0364107688fce69789eb477be58ac8a6",
+      "size": 278,
+      "uri": "skill://dev-lua-moonwalk-debug/evals/files/probe-localized-failure/failing-case.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-lua-moonwalk-debug/flake.lock"
+    },
+    {
+      "digest": "sha256:8d66edc76dfb309d7f561938c9100a6034c2cebf533b7bfe9e53fca04315aff3",
+      "size": 1015,
+      "uri": "skill://dev-lua-moonwalk-debug/flake.nix"
+    },
+    {
+      "digest": "sha256:939c764b6a9653349c96d34f3525d6a87ef3ad3214ba816965d4a14245af7ba2",
+      "size": 4978,
+      "uri": "skill://dev-lua-moonwalk-debug/references/debug-session.md"
+    },
+    {
+      "digest": "sha256:ad891da9a2a1def55cd2b7ef1b4a534130d7c11ca4e6c267801f177697f28ce6",
+      "size": 2943,
+      "uri": "skill://dev-lua-moonwalk-debug/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:3b973767fd06d56143aa39ff35e561a44fc74e052e17e76fa8efa1357556f151",
+      "size": 450,
+      "uri": "skill://dev-lua-moonwalk-debug/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Debug any Lua work with Moonwalk (the Owner''s Lua DAP debugger) inside headless Neovim nightly running his latest diver config. Includes the self-improvement loop: fix Moonwalk itself when it is at fault, rebuild, reinstall, and re-run.",
+    "name": "dev-lua-moonwalk-debug"
+  },
+  "uri": "skill://dev-lua-moonwalk-debug/SKILL.md"
+}

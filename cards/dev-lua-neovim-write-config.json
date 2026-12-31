@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "bf61623622f359acc1349633f809d6bf08628b2a6990a729c5df342df130687a"
+  },
+  "files": [
+    {
+      "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "uri": "skill://dev-lua-neovim-write-config/.write-lock"
+    },
+    {
+      "digest": "sha256:bf61623622f359acc1349633f809d6bf08628b2a6990a729c5df342df130687a",
+      "size": 10683,
+      "uri": "skill://dev-lua-neovim-write-config/SKILL.md"
+    },
+    {
+      "digest": "sha256:7c9cfaf22441bb3776565c86c972f42d647a5211dfc53120e3f0a95ce2cdd503",
+      "size": 14268,
+      "uri": "skill://dev-lua-neovim-write-config/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d40fafd684139acc75a8d612e08f6ba7d665fb62fa426c228be320e64daf7438",
+      "size": 318,
+      "uri": "skill://dev-lua-neovim-write-config/evals/files/add-source-keymap/existing-config.md"
+    },
+    {
+      "digest": "sha256:617c656322e0f2044e62ed56a93a496b6f31caba116bc787f30660b0561a4ba1",
+      "size": 265,
+      "uri": "skill://dev-lua-neovim-write-config/evals/files/shelve-keymap/shelve-note.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-lua-neovim-write-config/flake.lock"
+    },
+    {
+      "digest": "sha256:3c89dc5540f148ac3adbf47540541364a517709d5dd1290a95b9a0f306a63725",
+      "size": 988,
+      "uri": "skill://dev-lua-neovim-write-config/flake.nix"
+    },
+    {
+      "digest": "sha256:319c78c9847d785e3d98635219adc2d6848976887dc9af256ea9cf99e73625ab",
+      "size": 1765,
+      "uri": "skill://dev-lua-neovim-write-config/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d20455b2b9634b5339c65aaa45a66597c2094cea712450a491eedbbc8cd66960",
+      "size": 2638,
+      "uri": "skill://dev-lua-neovim-write-config/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write Neovim Lua for the 0.14-dev line in diver idiom: init.lua plus lua/ modules, vim.opt/vim.o, vim.keymap.set with desc and scope discipline (global vs buffer-local vs project-gated vs command-only, blank-buffer test), augrouped autocmds, native vim.lsp.config/enable, vim.pack, and headless testing with nvim -l and --headless. Use when writing or reviewing Neovim Lua config or plugins, or adding, moving, or shelving keymaps. Trigger keywords: Neovim Lua, init.lua, vim.api, vim.keymap, leader, blank buffer, autocmd, vim.pack, lua_ls.",
+    "name": "dev-lua-neovim-write-config"
+  },
+  "uri": "skill://dev-lua-neovim-write-config/SKILL.md"
+}

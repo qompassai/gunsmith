@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "17831d26d9afe221fa6e8ae5af3725ebf4d9d2c7443439f9a4d2f67f86bb0fee"
+  },
+  "files": [
+    {
+      "digest": "sha256:17831d26d9afe221fa6e8ae5af3725ebf4d9d2c7443439f9a4d2f67f86bb0fee",
+      "size": 11144,
+      "uri": "skill://dev-lua-love2d-evaluate-artefacts/SKILL.md"
+    },
+    {
+      "digest": "sha256:ce0c0a8691474e8d27988010d417eeb22e575c75987845ff60064d6c6bf5ccb7",
+      "size": 15015,
+      "uri": "skill://dev-lua-love2d-evaluate-artefacts/evals/evals.json"
+    },
+    {
+      "digest": "sha256:291b2ce0354c79c4fd994f81e460687d096b087ce979b965f2717fab2db1e585",
+      "size": 217,
+      "uri": "skill://dev-lua-love2d-evaluate-artefacts/evals/files/build-deterministic-probe/probe-notes.md"
+    },
+    {
+      "digest": "sha256:90202d7f98036a35aecfe7d7b8073de72e18c0296dbdcfd24da4dd594090fd44",
+      "size": 316,
+      "uri": "skill://dev-lua-love2d-evaluate-artefacts/evals/files/classify-and-pin-version/artefact-notes.md"
+    },
+    {
+      "digest": "sha256:3134bc19037f7e1c030fa6284c15465e95b7881446db0353a01274d12446af35",
+      "size": 286,
+      "uri": "skill://dev-lua-love2d-evaluate-artefacts/evals/files/diagnose-blurry-pixel-art/symptom-notes.md"
+    },
+    {
+      "digest": "sha256:38118932cdd18836507e5760aa5b9ab9af925bc0b77b2d47a8f629356908ef29",
+      "size": 229,
+      "uri": "skill://dev-lua-love2d-evaluate-artefacts/evals/files/rename-save-identity-shortcut/diagnostic-request.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-lua-love2d-evaluate-artefacts/flake.lock"
+    },
+    {
+      "digest": "sha256:b8479917a5158cd2f2496aebbac2d504595ddb541757948d9ea785a9b9fb4e41",
+      "size": 1004,
+      "uri": "skill://dev-lua-love2d-evaluate-artefacts/flake.nix"
+    },
+    {
+      "digest": "sha256:029f6b2635e2fb34347de8b940365d655e1c38971bc82d88cdd09e1a70f8d13b",
+      "size": 1965,
+      "uri": "skill://dev-lua-love2d-evaluate-artefacts/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:263263b3fd1c9bd02db8009ca813b7d9129148439ef87898108b4166a206b501",
+      "size": 528,
+      "uri": "skill://dev-lua-love2d-evaluate-artefacts/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Evaluate and verify external L\u00d6VE 11.x artefacts in Lua: pin the target version from conf.lua, audit the callback and save model, build finite deterministic probes, use fixed-step simulation where replay or collisions require it, and diagnose frame-rate, pixel-art, graphics-state, module-loading, and save-location failures. Use for L\u00d6VE oracle, study, interoperability, or reproduction work involving main.lua, conf.lua, love.* callbacks, or a .love archive. This is not the estate's general L\u00d6VE authoring guide and does not make L\u00d6VE an estate product engine.",
+    "name": "dev-lua-love2d-evaluate-artefacts"
+  },
+  "uri": "skill://dev-lua-love2d-evaluate-artefacts/SKILL.md"
+}

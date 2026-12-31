@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e5aabc3bdd419cf4e4bb8fc5f4f504e4e070af2680ce3465b57d6b82e426cee9"
+  },
+  "files": [
+    {
+      "digest": "sha256:55c832f74c1f91ef7df31b7c113bea441934cf4ca4304c3a3f088fec75ee8dc3",
+      "size": 6658,
+      "uri": "skill://dev-lua-luarocks-upload-packages/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:e5aabc3bdd419cf4e4bb8fc5f4f504e4e070af2680ce3465b57d6b82e426cee9",
+      "size": 5764,
+      "uri": "skill://dev-lua-luarocks-upload-packages/SKILL.md"
+    },
+    {
+      "digest": "sha256:d31c393eee8e955c403eeae99594d458d3030d30d662deed255f0ed543a3ece5",
+      "size": 7344,
+      "uri": "skill://dev-lua-luarocks-upload-packages/bin/__pycache__/upload.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:c3704576bc112c97f60967ad0f3e431b7e1f40ac9086cfd62439130197bf6629",
+      "size": 5987,
+      "uri": "skill://dev-lua-luarocks-upload-packages/bin/upload.py"
+    },
+    {
+      "digest": "sha256:3a46de1958d9e41b8992a12d8ad83a54e100e75d537fa8335862e718423f353c",
+      "size": 13891,
+      "uri": "skill://dev-lua-luarocks-upload-packages/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0f012a11193e7c347f189c8f87a1910611a28ae49197d5a43adc830c18d99a88",
+      "size": 143,
+      "uri": "skill://dev-lua-luarocks-upload-packages/evals/files/batch-upload-skip-gate/batch-list.md"
+    },
+    {
+      "digest": "sha256:18f51c2b3bafcd77941666e3dbdc8b9dd1524c4dd4a17fd35cf2bff96f10c889",
+      "size": 341,
+      "uri": "skill://dev-lua-luarocks-upload-packages/evals/files/publish-gated-rock/rock-under-test.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-lua-luarocks-upload-packages/flake.lock"
+    },
+    {
+      "digest": "sha256:fe3ea574c3da34cac77daf03d14a46d41bfdb19654caccf3f67dbcccec8721a4",
+      "size": 1023,
+      "uri": "skill://dev-lua-luarocks-upload-packages/flake.nix"
+    },
+    {
+      "digest": "sha256:fb5bebab361b5624b5d0913d18d1c527711040294441c88a6a03bfb8476fddc4",
+      "size": 2181,
+      "uri": "skill://dev-lua-luarocks-upload-packages/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Upload and manage LuaRocks packages on luarocks.org using the Owner's stored API key via the custom.luarocks connector: pack, upload (moonrocks protocol), and verify public listings. Use when asked to publish, upload, or check rocks on luarocks.org.",
+    "name": "dev-lua-luarocks-upload-packages"
+  },
+  "uri": "skill://dev-lua-luarocks-upload-packages/SKILL.md"
+}

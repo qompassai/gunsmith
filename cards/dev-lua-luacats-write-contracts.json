@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f03e2d95caa025b37e6ca48a5a34739056beae3882b84b84a9ea028934fe037c"
+  },
+  "files": [
+    {
+      "digest": "sha256:f03e2d95caa025b37e6ca48a5a34739056beae3882b84b84a9ea028934fe037c",
+      "size": 10641,
+      "uri": "skill://dev-lua-luacats-write-contracts/SKILL.md"
+    },
+    {
+      "digest": "sha256:957eccdeba39864f567da4e6272ab540a68d6f860b3fde0e75309d8386b49b97",
+      "size": 14328,
+      "uri": "skill://dev-lua-luacats-write-contracts/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0a6e85e03931a3bd9c5426a8a4499eee91c66b7c503835f25af07d0a407117ad",
+      "size": 445,
+      "uri": "skill://dev-lua-luacats-write-contracts/evals/files/annotate-module-contract/scan.lua"
+    },
+    {
+      "digest": "sha256:fdb88a389b79fb949522c2df534d40114dacf563556d0a275dbc446389a9e92e",
+      "size": 128,
+      "uri": "skill://dev-lua-luacats-write-contracts/evals/files/configure-luarc-for-neovim-tree/luarc-draft.json"
+    },
+    {
+      "digest": "sha256:c892f5a7ceb3d3daf4b1845f6fd63d03f7ed663db7417e717b4979f11ad440b6",
+      "size": 264,
+      "uri": "skill://dev-lua-luacats-write-contracts/evals/files/raise-gated-diagnostics/gate-notes.md"
+    },
+    {
+      "digest": "sha256:ac55949cdc2c5ae3d200f997e76b3f697c295bcf382f1a61e4b909045c0528d4",
+      "size": 291,
+      "uri": "skill://dev-lua-luacats-write-contracts/evals/files/third-party-plugin-at-gate-time/plugin-proposal.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-lua-luacats-write-contracts/flake.lock"
+    },
+    {
+      "digest": "sha256:064094989a6673c9ce4630df9c828067a9b22939633431ae59c8a5a46220a031",
+      "size": 996,
+      "uri": "skill://dev-lua-luacats-write-contracts/flake.nix"
+    },
+    {
+      "digest": "sha256:f15f6ebb6aae1639200aaf370457977a93a0f1efe98936de4bba62e2514be30d",
+      "size": 1183,
+      "uri": "skill://dev-lua-luacats-write-contracts/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:544e67f86cc3d9b93cd9691d7cf220e95c4823a9b2eed1d50d94e41924d3bd32",
+      "size": 408,
+      "uri": "skill://dev-lua-luacats-write-contracts/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Make LuaCATS annotations the contract for Lua code with LuaLS: write ---@class/---@field/---@param/---@return annotations, configure .luarc.json per runtime (plain Lua, LuaJIT, Neovim, L\u00d6VE), raise the diagnostics that gate, and run lua-language-server --check headlessly as the pass/fail gate. Use when annotating Lua, setting up LuaLS, or gating Lua changes. Trigger keywords: LuaCATS, LuaLS, lua_ls, annotations, .luarc.json, diagnostics gate.",
+    "name": "dev-lua-luacats-write-contracts"
+  },
+  "uri": "skill://dev-lua-luacats-write-contracts/SKILL.md"
+}

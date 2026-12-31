@@ -1,0 +1,71 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "eb1277a5749e4de214d330eb9f65602d5fcb6ac0a0114f0c25d675a87632ba3c"
+  },
+  "files": [
+    {
+      "digest": "sha256:eb1277a5749e4de214d330eb9f65602d5fcb6ac0a0114f0c25d675a87632ba3c",
+      "size": 10032,
+      "uri": "skill://dev-lua-redteam-attack-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:79c75d2a6a2dc636caf228d603c56aa1e5e9d401b7ea098cc819b7ed758800fc",
+      "size": 9408,
+      "uri": "skill://dev-lua-redteam-attack-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:570c2bf4cbb047a5b73352b8452064e136a8ffe9ca1fa4242271c8b2d77def0c",
+      "size": 332,
+      "uri": "skill://dev-lua-redteam-attack-code/evals/files/audit-embedded-sandbox/brief.md"
+    },
+    {
+      "digest": "sha256:139f5ee6b625cae6cecb6b92bcfd3470e79333a006f1a95c368629f2ef937abc",
+      "size": 378,
+      "uri": "skill://dev-lua-redteam-attack-code/evals/files/load-surface-census/spec.md"
+    },
+    {
+      "digest": "sha256:c100ede5558928087922102814cbd8d1ac18ea495db6594b970039e823f7a4b6",
+      "size": 473,
+      "uri": "skill://dev-lua-redteam-attack-code/evals/files/resource-exhaustion-budget-audit/brief.md"
+    },
+    {
+      "digest": "sha256:72c19c7b6fe71a344a3f3d5a6dadaff52480014aa7e77d03eb0eddd594bbfa21",
+      "size": 3171,
+      "uri": "skill://dev-lua-redteam-attack-code/references/threat-model.md"
+    },
+    {
+      "digest": "sha256:9394c54b9228c7d6a832383c2f70a9b68e16e2ffb2afc1ae967371226e8f1e26",
+      "size": 2102,
+      "uri": "skill://dev-lua-redteam-attack-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:63964dd707d22f602d889ef03f7309db1109390bc6766b6dc9f4449fbc6d4298",
+      "size": 1301,
+      "uri": "skill://dev-lua-redteam-attack-code/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Red-team the Owner's own Lua: adversarial testing of Lua code, embedded scripting layers, and interpreter hosts the Owner ships or runs. Covers the Lua threat model (sandbox escapes, load/loadstring and bytecode surfaces, debug library and FFI reach, hostile metatables, resource exhaustion), the attack harness in Lua pentest idiom, and evidence discipline under the estate engagement rules. Own systems and written authorization only. Use when attacking, auditing adversarially, or hardening the Owner's Lua applications, plugins, or embedded interpreters. Trigger keywords: Lua red team, sandbox escape, loadstring, LuaJIT FFI abuse, interpreter abuse, embedded Lua security.",
+    "name": "dev-lua-redteam-attack-code"
+  },
+  "uri": "skill://dev-lua-redteam-attack-code/SKILL.md"
+}

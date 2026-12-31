@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "59c18c14bd0bef5f466bdf7d27bfb95ddcbdc59f52fe44000a8fb16a8c3a5e7a"
+  },
+  "files": [
+    {
+      "digest": "sha256:59c18c14bd0bef5f466bdf7d27bfb95ddcbdc59f52fe44000a8fb16a8c3a5e7a",
+      "size": 6981,
+      "uri": "skill://dev-lua-rose-nvim-develop/SKILL.md"
+    },
+    {
+      "digest": "sha256:2e03df3f9765df3cb955374e89eed06c4f82b8522cfd68d2e84172f8f33dd973",
+      "size": 14408,
+      "uri": "skill://dev-lua-rose-nvim-develop/evals/evals.json"
+    },
+    {
+      "digest": "sha256:7b4c466abd5dd9cee9015ef570c625ce629ffbaec48c3edce475531c77266bf2",
+      "size": 245,
+      "uri": "skill://dev-lua-rose-nvim-develop/evals/files/choose-correct-home/homes-note.md"
+    },
+    {
+      "digest": "sha256:09a14dcd1f229fda5e24e169312691070d402403678655677f3c4993079a2b06",
+      "size": 309,
+      "uri": "skill://dev-lua-rose-nvim-develop/evals/files/edit-native-module/change-request.md"
+    },
+    {
+      "digest": "sha256:e799c812a8f05c94a96d2d4e50e366ae05e2fe2bf365e1ee5181b321066b35fc",
+      "size": 381,
+      "uri": "skill://dev-lua-rose-nvim-develop/evals/files/relax-trusted-default/change-request.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-lua-rose-nvim-develop/flake.lock"
+    },
+    {
+      "digest": "sha256:38a9d225c7ea02134954c4d382f04792137312b4f18ccd791b2fe1405f9c7e56",
+      "size": 992,
+      "uri": "skill://dev-lua-rose-nvim-develop/flake.nix"
+    },
+    {
+      "digest": "sha256:2f0c90ed54c940458feafd0a1201d5761f21ea3cdfc23b839f8eed4555f3d6e3",
+      "size": 1545,
+      "uri": "skill://dev-lua-rose-nvim-develop/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:3c4e1737297055da37083a168a6baf4d69b357a5ae6955b6511036babbca4b12",
+      "size": 470,
+      "uri": "skill://dev-lua-rose-nvim-develop/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on the Owner''s rose.nvim plugin: local in-Neovim AI chat and bounded planner\u2192coder\u2192validation\u2192reviewer workflows, Ollama backend, MCP/flow integration. Use when editing rose.nvim Lua, config, docs, or tests, or when debugging the rose\u2194flow link.",
+    "name": "dev-lua-rose-nvim-develop"
+  },
+  "uri": "skill://dev-lua-rose-nvim-develop/SKILL.md"
+}

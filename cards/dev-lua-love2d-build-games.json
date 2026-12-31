@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c5cc9557381739ba74b18a52321607b4bc5c5f7c2ab354895a14e9a35f8df3bc"
+  },
+  "files": [
+    {
+      "digest": "sha256:c5cc9557381739ba74b18a52321607b4bc5c5f7c2ab354895a14e9a35f8df3bc",
+      "size": 7171,
+      "uri": "skill://dev-lua-love2d-build-games/SKILL.md"
+    },
+    {
+      "digest": "sha256:06e81b6e1888340349bfc856f7f9ea3bb60a0ed49f64813ff8ffa38c88af1815",
+      "size": 14074,
+      "uri": "skill://dev-lua-love2d-build-games/evals/evals.json"
+    },
+    {
+      "digest": "sha256:333213ded9803f231ab5792343bb56ad1aad2d7a4e8bba40534e6a6b374b002c",
+      "size": 76,
+      "uri": "skill://dev-lua-love2d-build-games/evals/files/fix-conf-and-colours/conf.lua.txt"
+    },
+    {
+      "digest": "sha256:b8a6fb9166ca546725223090f055a105f114362b39d3d0fa9d85316d59c6c37e",
+      "size": 295,
+      "uri": "skill://dev-lua-love2d-build-games/evals/files/fix-conf-and-colours/main.lua"
+    },
+    {
+      "digest": "sha256:7cd2fb9136973f53b491d38218332b09e941f6890629f56973b51982b78147de",
+      "size": 171,
+      "uri": "skill://dev-lua-love2d-build-games/evals/files/package-love-archive/tree-listing.md"
+    },
+    {
+      "digest": "sha256:65e5eaa3eaaf4f9fb3c66819ff0efbccd08cb1c84b4d8f465f428504070933b5",
+      "size": 188,
+      "uri": "skill://dev-lua-love2d-build-games/evals/files/port-to-love-12-apis/request-notes.md"
+    },
+    {
+      "digest": "sha256:1d6fbf7b717bdfcf67f25d1fb1a3727fa03197e3a6196eb241153cfda7232521",
+      "size": 243,
+      "uri": "skill://dev-lua-love2d-build-games/evals/files/scaffold-callback-game/notes.md"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-lua-love2d-build-games/flake.lock"
+    },
+    {
+      "digest": "sha256:827f42e0d56fec1f2c571bb46a4738e615517f4c44e895762836210093c0c2e6",
+      "size": 993,
+      "uri": "skill://dev-lua-love2d-build-games/flake.nix"
+    },
+    {
+      "digest": "sha256:064f13ece15865a7a71378a770afecf8beda1f271ac0b7991fad2e97ed91b351",
+      "size": 1930,
+      "uri": "skill://dev-lua-love2d-build-games/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:20a9bff43eee67227864136c257a2097bb1b0c7e1ff69d384c2a62115b028c15",
+      "size": 387,
+      "uri": "skill://dev-lua-love2d-build-games/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build L\u00d6VE 11.5 games in Tiger Style Lua: the callback model (love.load/update/draw), conf.lua done right, the 20-module inventory, sandboxed love.filesystem, 0-1 float colours, and .love packaging and fused distribution. Use when writing, reviewing, or packaging L\u00d6VE/love2d Lua. Trigger keywords: L\u00d6VE, love2d, love.load, love.update, love.draw, conf.lua, .love file.",
+    "name": "dev-lua-love2d-build-games"
+  },
+  "uri": "skill://dev-lua-love2d-build-games/SKILL.md"
+}

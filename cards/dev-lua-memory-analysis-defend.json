@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7233eb7355031ceb5662c7bdcd115d4a97a7016bd3733e04b6e017f3393ef439"
+  },
+  "files": [
+    {
+      "digest": "sha256:7233eb7355031ceb5662c7bdcd115d4a97a7016bd3733e04b6e017f3393ef439",
+      "size": 7223,
+      "uri": "skill://dev-lua-memory-analysis-defend/SKILL.md"
+    },
+    {
+      "digest": "sha256:d2e178da4c0c04e95920d9a67b57029cefe36ca5d2e347601f49fa7d77379ee7",
+      "size": 14381,
+      "uri": "skill://dev-lua-memory-analysis-defend/evals/evals.json"
+    },
+    {
+      "digest": "sha256:61059ff7eebea23c903bbe48104c189f12a4bbbd03effed0c77b6b0421b8449a",
+      "size": 298,
+      "uri": "skill://dev-lua-memory-analysis-defend/evals/files/assess-injection-detection/telemetry-sketch.md"
+    },
+    {
+      "digest": "sha256:26dbf68eac87209d4f05ea90abef1996528b03326c8338098e8ae4d0315080ad",
+      "size": 1023,
+      "uri": "skill://dev-lua-memory-analysis-defend/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d39bf172f54cfcbe80ff2b70ce3faf12f185adebf3d6c88b943dc345395ff517",
+      "size": 440,
+      "uri": "skill://dev-lua-memory-analysis-defend/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Defend against Cheat Engine-class memory tooling: the detection surfaces for process-memory access, DLL injection, hardware breakpoints, and hypervisor/kernel (DBVM/DBK) techniques, plus hardening for MCP bridges and other full-control analysis channels. Use when protecting software you ship or systems you oversee. Trigger keywords: anti-cheat, DBVM detection, injection detection, hardware breakpoints, memory tampering, EDR.",
+    "name": "dev-lua-memory-analysis-defend"
+  },
+  "uri": "skill://dev-lua-memory-analysis-defend/SKILL.md"
+}

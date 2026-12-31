@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "913f0132079abae9c00e5b01b9c1868092bc0835763441b056ef4a3e7df48231"
+  },
+  "files": [
+    {
+      "digest": "sha256:913f0132079abae9c00e5b01b9c1868092bc0835763441b056ef4a3e7df48231",
+      "size": 9110,
+      "uri": "skill://dev-lua-luarocks-manage-lifecycle/SKILL.md"
+    },
+    {
+      "digest": "sha256:2c7d7cf68ea8a48c2a412986ec915fbcf81e8709ec72bcb95372fa819c672f2c",
+      "size": 14064,
+      "uri": "skill://dev-lua-luarocks-manage-lifecycle/evals/evals.json"
+    },
+    {
+      "digest": "sha256:9cbad0b389c2dff311d83c766d9bb40d81b666c67e042bb35a89072bd1faba78",
+      "size": 237,
+      "uri": "skill://dev-lua-luarocks-manage-lifecycle/evals/files/author-new-rockspec/draft.rockspec"
+    },
+    {
+      "digest": "sha256:1151c3c5c73f2e01fabe01b4b7327442747abe4cb2c7ec48e29bf99041d25a3a",
+      "size": 270,
+      "uri": "skill://dev-lua-luarocks-manage-lifecycle/evals/files/bump-version-discipline/change-notes.md"
+    },
+    {
+      "digest": "sha256:3be684ed52377dd244e84f2a004a2e25dcc19862dd2e414a1d324782179910ef",
+      "size": 234,
+      "uri": "skill://dev-lua-luarocks-manage-lifecycle/evals/files/make-loop-clean-tree/dependency-notes.md"
+    },
+    {
+      "digest": "sha256:a3222a2b3ce90d092af69d6e4f662e544909caa7bb620624b1e3c2861062838a",
+      "size": 354,
+      "uri": "skill://dev-lua-luarocks-manage-lifecycle/evals/files/repoint-source-to-working-home/current.rockspec"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://dev-lua-luarocks-manage-lifecycle/flake.lock"
+    },
+    {
+      "digest": "sha256:d9fc695a3bd6ff27f7076ceac6d5c0c11642bf949f68216d1d7ee694b18557a2",
+      "size": 1057,
+      "uri": "skill://dev-lua-luarocks-manage-lifecycle/flake.nix"
+    },
+    {
+      "digest": "sha256:c0c5059ecb30f1d1096fa483146fa3de92577e36c46e86f784751e4d92ce2ef2",
+      "size": 1669,
+      "uri": "skill://dev-lua-luarocks-manage-lifecycle/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:8b5bb5bdec212c003d730c877a3aad857208c0c7bffed1349819871aea335bac",
+      "size": 392,
+      "uri": "skill://dev-lua-luarocks-manage-lifecycle/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Make, update, test, and validate Lua rocks before publishing: rockspec authoring in the estate layout, the luarocks make loop, version-and-revision bump discipline, the busted route through luarocks test, and the four-gate validation stack (lint, LuaLS, StyLua, clean-tree install). Use when creating, changing, or bumping a rock, or preparing one for release. Trigger keywords: rockspec, luarocks make, luarocks test, luarocks lint, busted.",
+    "name": "dev-lua-luarocks-manage-lifecycle"
+  },
+  "uri": "skill://dev-lua-luarocks-manage-lifecycle/SKILL.md"
+}

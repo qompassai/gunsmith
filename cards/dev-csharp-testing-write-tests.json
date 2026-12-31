@@ -1,0 +1,103 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "50d5a49705a6863f856cca093af69840e079f3a37736f9476968985374703b2c"
+    },
+    "files": [
+      {
+        "digest": "sha256:50d5a49705a6863f856cca093af69840e079f3a37736f9476968985374703b2c",
+        "size": 8899,
+        "uri": "skill://dev-csharp-testing-write-tests/SKILL.md"
+      },
+      {
+        "digest": "sha256:0d2f92305ffa016d1a1e246dcf275181aa46c3fc97ca98aa84532724baa858f2",
+        "size": 8775,
+        "uri": "skill://dev-csharp-testing-write-tests/evals/evals.json"
+      },
+      {
+        "digest": "sha256:1e06fc9fc3414d4f79954b985f5830d593a9121fd50c319a3692a9755174ba1d",
+        "size": 233,
+        "uri": "skill://dev-csharp-testing-write-tests/evals/files/integration-test-real-database/spec.md"
+      },
+      {
+        "digest": "sha256:89fe6874d9c79d142b3dcd400c97591a87c87341096b278298dcd9e57b5bf497",
+        "size": 363,
+        "uri": "skill://dev-csharp-testing-write-tests/evals/files/split-count-audit-csharp/brief.md"
+      },
+      {
+        "digest": "sha256:d005e173e0b599b3ba51782c4ed647bab0d9239bcf942940e6fb4c26e0a98f5c",
+        "size": 166,
+        "uri": "skill://dev-csharp-testing-write-tests/evals/files/write-unit-tests-for-validator/brief.md"
+      },
+      {
+        "digest": "sha256:d7a416e0ed3354a1d43753aa3ed15b1c58f97258701a47fc527f373af7d9ace0",
+        "size": 1644,
+        "uri": "skill://dev-csharp-testing-write-tests/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:70726cf2c867765efa488f28e44ab1cb366f0b35ddd47a0caeb9075a7a97121f",
+        "size": 968,
+        "uri": "skill://dev-csharp-testing-write-tests/skill.yaml"
+      }
+    ],
+    "frontmatter": {
+      "description": "Write C# tests in xUnit and NUnit idiom: unit, integration, and end-to-end tests for services, libraries, and clients, carrying the estate split — half validation, half adversarial. Covers test placement and naming, assertions on values and typed exceptions, fakes and substitutes at system boundaries only, WebApplicationFactory and Testcontainers integration tests, and bounded dotnet test gates with coverlet coverage. Use when adding, completing, or reviewing a C# test suite. Trigger keywords: xUnit, NUnit, dotnet test, FluentAssertions, NSubstitute, Moq, Testcontainers, coverlet.",
+      "license": "MIT",
+      "name": "dev-csharp-testing-write-tests"
+    },
+    "uri": "skill://dev-csharp-testing-write-tests/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "dev-csharp-testing-write-tests",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/dev-csharp-testing-write-tests/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "completion"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    }
+  ],
+  "skill": "dev-csharp-testing-write-tests",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

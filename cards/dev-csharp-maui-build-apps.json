@@ -1,0 +1,119 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "a8c6efbe3cc1a3fd52f110cb9b03ede49eef7237c1bf3d790f6f9e43525efac7"
+    },
+    "files": [
+      {
+        "digest": "sha256:a8c6efbe3cc1a3fd52f110cb9b03ede49eef7237c1bf3d790f6f9e43525efac7",
+        "size": 10719,
+        "uri": "skill://dev-csharp-maui-build-apps/SKILL.md"
+      },
+      {
+        "digest": "sha256:a67b1e5216f9dc1b62c40820c62fede411308d48d7e768b13bc2002cd35658f5",
+        "size": 7655,
+        "uri": "skill://dev-csharp-maui-build-apps/evals/evals.json"
+      },
+      {
+        "digest": "sha256:64c27c2cded39fe41c4b3d79a9dcd61e3851a49c3dbdb707f47cfb0ded05f665",
+        "size": 291,
+        "uri": "skill://dev-csharp-maui-build-apps/evals/files/add-platform-feature-expert/spec.md"
+      },
+      {
+        "digest": "sha256:ed5320b4e7b45f3b79b35f6a720e0a271bb124c162fbebf96d7e504596c458f9",
+        "size": 275,
+        "uri": "skill://dev-csharp-maui-build-apps/evals/files/scaffold-android-windows/brief.md"
+      },
+      {
+        "digest": "sha256:123c7bbe101bf47019b37879e5a4e82de4729da7a68597acfe8c405df5a7b8ea",
+        "size": 235,
+        "uri": "skill://dev-csharp-maui-build-apps/evals/files/ship-linux-build/note.md"
+      },
+      {
+        "digest": "sha256:70939f08d57ed9e34334ba481ef75bf717b9a20bc894f2b953a4327b7cf72cf1",
+        "size": 349,
+        "uri": "skill://dev-csharp-maui-build-apps/evals/files/target-matrix-audit/brief.md"
+      },
+      {
+        "digest": "sha256:abcb25018a1ccaaa385c68f28f7461db2d24c753c28fe549e609b29bd3c3942f",
+        "size": 2614,
+        "uri": "skill://dev-csharp-maui-build-apps/references/framework-docs.md"
+      },
+      {
+        "digest": "sha256:d7b3b7e1c9a53cab4f967eb049fb8c38ee7d220cce8f2437272d690050b75a22",
+        "size": 1626,
+        "uri": "skill://dev-csharp-maui-build-apps/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:692e1b7dbcc8906573f779fc482a22d4da6fbf0ed3ebf10d92b2fd18a3f8b294",
+        "size": 1239,
+        "uri": "skill://dev-csharp-maui-build-apps/skill.yaml"
+      }
+    ],
+    "frontmatter": {
+      "description": "Build a .NET MAUI application in C# and XAML: one single-project app rendering real native controls on Android and on Windows (WinUI 3), with the maui workload, per-target builds, Android signing and the dotnet test gate. States plainly that MAUI has no Linux target and routes Linux work to Avalonia. Use when scaffolding, extending, or packaging a MAUI phone or Windows desktop app. Trigger keywords: MAUI, dotnet maui, single project, net-android, net-windows WinUI, XAML native controls.",
+      "license": "MIT",
+      "name": "dev-csharp-maui-build-apps"
+    },
+    "uri": "skill://dev-csharp-maui-build-apps/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "dev-csharp-maui-build-apps",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/dev-csharp-maui-build-apps/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "definition"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "dev-csharp-maui-build-apps",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

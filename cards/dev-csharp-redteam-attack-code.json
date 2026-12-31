@@ -1,0 +1,102 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "0a8ccf9498439555f419629e58702d2ed5472badfc67641806d76030c53c91bd"
+    },
+    "files": [
+      {
+        "digest": "sha256:0a8ccf9498439555f419629e58702d2ed5472badfc67641806d76030c53c91bd",
+        "size": 9231,
+        "uri": "skill://dev-csharp-redteam-attack-code/SKILL.md"
+      },
+      {
+        "digest": "sha256:ebfef795d41ee7d84b1c098a788d4271af2f0067987c378552e6bf02c9b839b6",
+        "size": 8113,
+        "uri": "skill://dev-csharp-redteam-attack-code/evals/evals.json"
+      },
+      {
+        "digest": "sha256:be419eab3e4826b180bce40dd6b09561d67e670a08b59b6a1a3ad19b484ed995",
+        "size": 279,
+        "uri": "skill://dev-csharp-redteam-attack-code/evals/files/probe-deserialization-endpoint/brief.md"
+      },
+      {
+        "digest": "sha256:edd53f7936435667175509afeff5ca0234ecd2f5518566023607940da76a02b8",
+        "size": 393,
+        "uri": "skill://dev-csharp-redteam-attack-code/evals/files/scope-trace-audit/brief.md"
+      },
+      {
+        "digest": "sha256:a965c791f577867cd8b064bd93532a3ed6b172d916fdd4153ea2e001a34b3c8c",
+        "size": 297,
+        "uri": "skill://dev-csharp-redteam-attack-code/evals/files/verify-auth-bypass-fix/spec.md"
+      },
+      {
+        "digest": "sha256:aab8f53c391d00153cb9f8eb10bd76f19ec630d90c62024459224b95d1bbc6d9",
+        "size": 2667,
+        "uri": "skill://dev-csharp-redteam-attack-code/references/threat-model.md"
+      },
+      {
+        "digest": "sha256:b1ecd0923d8f23bbb8263c9ab83d537faa9bf0a66d74d3e028b7ae3f065a5996",
+        "size": 2045,
+        "uri": "skill://dev-csharp-redteam-attack-code/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:5d1e11f65135a9230b404ff6756e43ecf25b58ed8975fe30364dda79706d90c6",
+        "size": 1108,
+        "uri": "skill://dev-csharp-redteam-attack-code/skill.yaml"
+      }
+    ],
+    "frontmatter": {
+      "description": "Red-team the owner's own C# code: adversarial testing of ASP.NET Core services, .NET libraries, and Unity clients, in C# idiom. Covers the per-ecosystem threat model — unsafe deserialization, SQL and command injection, auth and session abuse, SSRF, path traversal, and Unity-specific surfaces — plus a bounded attack harness and evidence discipline. Composes the security-* engagement family; authorised own-code work only. Use when attacking, fuzzing, or abuse-testing the owner's C# applications. Trigger keywords: red team, deserialization, BinaryFormatter, injection, session abuse, SSRF, Unity attack surface.",
+      "license": "MIT",
+      "name": "dev-csharp-redteam-attack-code"
+    },
+    "uri": "skill://dev-csharp-redteam-attack-code/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "dev-csharp-redteam-attack-code",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/dev-csharp-redteam-attack-code/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "dev-csharp-redteam-attack-code",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

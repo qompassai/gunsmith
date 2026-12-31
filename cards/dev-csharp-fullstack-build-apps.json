@@ -1,0 +1,109 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "eaadacb6ea21195f00516b05684ba68a24504ea057db13f963a2406d8812b4e7"
+    },
+    "files": [
+      {
+        "digest": "sha256:eaadacb6ea21195f00516b05684ba68a24504ea057db13f963a2406d8812b4e7",
+        "size": 8997,
+        "uri": "skill://dev-csharp-fullstack-build-apps/SKILL.md"
+      },
+      {
+        "digest": "sha256:a73988a59e6960ce312dc7150510a195fad6ffec00e2a23d4d5bb768dc6b0905",
+        "size": 8438,
+        "uri": "skill://dev-csharp-fullstack-build-apps/evals/evals.json"
+      },
+      {
+        "digest": "sha256:720496ee13c98e3466db8440abd4ac4a5a2efd63295e83e545a2cd4c9dce082b",
+        "size": 151,
+        "uri": "skill://dev-csharp-fullstack-build-apps/evals/files/add-data-layer-endpoint/spec.md"
+      },
+      {
+        "digest": "sha256:57e79cadfd794513456bf34ece312514dc7a5cf3f214a1b5b97d949c325f4557",
+        "size": 405,
+        "uri": "skill://dev-csharp-fullstack-build-apps/evals/files/locked-gate-audit/brief.md"
+      },
+      {
+        "digest": "sha256:bcdfa65e0aad0cf1c94210e7f625d7c85150d53174c81a5d0b0a3cfd708799d2",
+        "size": 224,
+        "uri": "skill://dev-csharp-fullstack-build-apps/evals/files/scaffold-service-skeleton/brief.md"
+      },
+      {
+        "digest": "sha256:0cb26e6b45bcee34c45619e02189674b576b1faab648dca48cc8d67127a83a14",
+        "size": 1734,
+        "uri": "skill://dev-csharp-fullstack-build-apps/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:a7b6a56def58ee5a95898c281687629a8a8a5c46f3dc7e3fdced18e659a8d7e8",
+        "size": 934,
+        "uri": "skill://dev-csharp-fullstack-build-apps/skill.yaml"
+      }
+    ],
+    "frontmatter": {
+      "description": "Build full-stack C# applications end to end: an ASP.NET Core service, its client, and its data layer in C# idiom, with dotnet tooling, an explicit solution shape, EF Core data access, and tests wired in from day one. Covers project layout, layered architecture, configuration and secrets discipline, and the bounded dotnet build/test gates that prove the stack works. Composes C# Tiger Style, and the Unity Tiger Style skill when a Unity client is in scope. Use when scaffolding, extending, or restructuring a C# application. Trigger keywords: ASP.NET Core, full-stack C#, dotnet new, Minimal APIs, Blazor, MAUI, EF Core, WebApplicationFactory.",
+      "license": "MIT",
+      "name": "dev-csharp-fullstack-build-apps"
+    },
+    "uri": "skill://dev-csharp-fullstack-build-apps/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "dev-csharp-fullstack-build-apps",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/dev-csharp-fullstack-build-apps/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "dev-csharp-fullstack-build-apps",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

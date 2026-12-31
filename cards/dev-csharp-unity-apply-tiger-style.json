@@ -1,0 +1,203 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "283b270c6ccfa1ececb56ce550dce4cffc9963d85555bf7c65456a2171210b04"
+    },
+    "files": [
+      {
+        "digest": "sha256:283b270c6ccfa1ececb56ce550dce4cffc9963d85555bf7c65456a2171210b04",
+        "size": 22016,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/SKILL.md"
+      },
+      {
+        "digest": "sha256:d51a32d7ceeaa5bef55f09af3dd9cb15a06e1963e6f05a645a21dc56991d9a62",
+        "size": 19036,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/evals/evals.json"
+      },
+      {
+        "digest": "sha256:dd7306745105babdbb1d7363b64759e5942dd7521dbdfe215550c06270edbb39",
+        "size": 257,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/evals/files/batchmode-asset-census/project-notes.md"
+      },
+      {
+        "digest": "sha256:10b970e2218e8e8ac32222119b192455698b334b4738aaebb4c0d227d35717f0",
+        "size": 224,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/evals/files/executemethod-sentinel-contract/NOTICE.md"
+      },
+      {
+        "digest": "sha256:a90981002ed479661fe07522b8867482274a60e031e3314e7ecdaa1c3b0510c1",
+        "size": 197,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/evals/files/meta-guid-audit/audit-notes.md"
+      },
+      {
+        "digest": "sha256:6f0dcdab103d403be585a3bcacc49b3a8a9567910b222b7324b1b3dedc96d55b",
+        "size": 165,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/evals/files/shutdown-crash-judgement/run-log.txt"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/flake.lock"
+      },
+      {
+        "digest": "sha256:c2978edc1cc52b062224cf862de5a7b759f398b589959f724c4c7f948563f1d2",
+        "size": 1205,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/flake.nix"
+      },
+      {
+        "digest": "sha256:9d3116ff6e73885f8a242a3c32a3e67617f21aef3f141cb35b45ebebe3b667b9",
+        "size": 20006,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/references/TIGER_STYLE_UNITY.md"
+      },
+      {
+        "digest": "sha256:1e77a67bb1d10d811fad38567e001387a61c303d107af2504fabf398a76e7523",
+        "size": 2764,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:687b3ff719d5886499f725f5c747063a994b0657e4a0de42a4b17758fb33d8b7",
+        "size": 11382,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/references/unity-census-and-converters.md"
+      },
+      {
+        "digest": "sha256:84b3a45c384a440a842cf3d53851962eafd321aac75a5c5bb89aee6497453fc4",
+        "size": 16192,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/references/unity-cli.md"
+      },
+      {
+        "digest": "sha256:8797bfee8692e21d9f14c6c0d88256bc9930e4642845d62d819e0e290a0d3b43",
+        "size": 11962,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/references/unity-editor-api.md"
+      },
+      {
+        "digest": "sha256:fbc2416f47c3fb5c21c10f29930d60a2ca77f72899ceedf3daeccef2101d7a33",
+        "size": 7669,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/references/unity-owner-diver-unverified.md"
+      },
+      {
+        "digest": "sha256:d8ed775a39ec7e0e616acb46c6c3a1c25ad849a113dcef1b22084bda18035d3d",
+        "size": 4932,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/references/unity-re-alignment.md"
+      },
+      {
+        "digest": "sha256:c294f05f08e1a015c76c43e8c6d46f69d1d5bfd5130215fc4e460fbb6a551fdc",
+        "size": 1020,
+        "uri": "skill://dev-csharp-unity-apply-tiger-style/skill.yaml"
+      }
+    ],
+    "frontmatter": {
+      "description": "Drive Unity from the CLI and Editor batchmode in the Owner's Tiger Style: the unity CLI (1.0.0-beta.13) and Editor 6000.6.6f1 routes with explicit contracts, the batchmode shutdown-crash discipline (judge by logs and outputs, never exit code alone), named deterministic converters with deterministic .meta GUIDs, URP-only content, static-only RE rules for Unity Mono and IL2CPP games, and honest broker reality (tackle IDEA-0003 and the custom.unity connector; no Seahawk for Unity). Use when working with Unity projects, .unitypackage files, batchmode builds or tests, Editor C# scripts, blendshapes and facial rigs, or studied Unity games. See references/TIGER_STYLE_UNITY.md for the full guide and references/unity-cli.md and references/unity-editor-api.md for the command and API tables.",
+      "name": "dev-csharp-unity-apply-tiger-style"
+    },
+    "uri": "skill://dev-csharp-unity-apply-tiger-style/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "dev-csharp-unity-apply-tiger-style",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/dev-csharp-unity-apply-tiger-style/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "export"
+    },
+    {
+      "owners": [
+        "seahawk"
+      ],
+      "tool": "gui.act_verified"
+    },
+    {
+      "owners": [
+        "seahawk"
+      ],
+      "tool": "gui.ground"
+    },
+    {
+      "owners": [
+        "seahawk"
+      ],
+      "tool": "gui.observe"
+    },
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "tx"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "dev-csharp-unity-apply-tiger-style",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

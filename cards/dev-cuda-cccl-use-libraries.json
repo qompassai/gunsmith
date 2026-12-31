@@ -1,0 +1,96 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "5443ab2489bc56363058c1783691f5bfb9d596613bde4c40d4c3debc1cd18c3e"
+    },
+    "files": [
+      {
+        "digest": "sha256:5443ab2489bc56363058c1783691f5bfb9d596613bde4c40d4c3debc1cd18c3e",
+        "size": 5058,
+        "uri": "skill://dev-cuda-cccl-use-libraries/SKILL.md"
+      },
+      {
+        "digest": "sha256:a1b77b17a1918f4b2778c8c8877e6d52e7d3914fc650b17cecafeb88e2bfa492",
+        "size": 18413,
+        "uri": "skill://dev-cuda-cccl-use-libraries/evals/evals.json"
+      },
+      {
+        "digest": "sha256:a38c4dd99b7e1de604acb26b5ba8ed325735b48b67f431b650f4ddfc52b6819d",
+        "size": 208,
+        "uri": "skill://dev-cuda-cccl-use-libraries/evals/files/init-type-truncation-fix/code/reduce_call.cu"
+      },
+      {
+        "digest": "sha256:c6ecda7b1b78f0cd3eb6293850e54071014a5960d88ba7bc43c518f5d8e94331",
+        "size": 189,
+        "uri": "skill://dev-cuda-cccl-use-libraries/evals/files/scan-with-explicit-policy/NOTICE.md"
+      },
+      {
+        "digest": "sha256:38107f27ca516f1078d417a7a39bb1937192348010b608104a36979ef6b0e8c4",
+        "size": 224,
+        "uri": "skill://dev-cuda-cccl-use-libraries/evals/files/thrust-reduce-determinism/code/sum_kernel.cu"
+      },
+      {
+        "digest": "sha256:1ef21775424766ccec816e4b991835023703395a3e3a55ef5866a94987e03c3c",
+        "size": 2445,
+        "uri": "skill://dev-cuda-cccl-use-libraries/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Use before hand-writing a CUDA C++ kernel for reductions, scans, sorting, top-k, histograms, segmented operations, or iterator transforms — check CCCL (Thrust/CUB/libcu++) first, and know the silent-wrong-result traps when you do use it. For candle-kernels and torogao GPU work on primo.",
+      "name": "dev-cuda-cccl-use-libraries"
+    },
+    "uri": "skill://dev-cuda-cccl-use-libraries/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "dev-cuda-cccl-use-libraries",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/dev-cuda-cccl-use-libraries/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "dev-cuda-cccl-use-libraries",
+  "unresolved_candidates": [
+    "gpu_to_gpu",
+    "inclusive_scan",
+    "local_tiger_style_cuda",
+    "run_to_run"
+  ],
+  "verdict": "well-formed"
+}

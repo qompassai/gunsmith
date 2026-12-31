@@ -1,0 +1,108 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "b25b61e82db6122bfb93014bdf5cc64d39622d1f54872c21909c75344f887848"
+    },
+    "files": [
+      {
+        "digest": "sha256:b25b61e82db6122bfb93014bdf5cc64d39622d1f54872c21909c75344f887848",
+        "size": 4630,
+        "uri": "skill://dev-cuda-compute-sanitizer-diagnose-bugs/SKILL.md"
+      },
+      {
+        "digest": "sha256:4f4a498796f8f2ff5d1e6ae6b842474d51ce1c56c3cbd93d79abb7dd2f267545",
+        "size": 14543,
+        "uri": "skill://dev-cuda-compute-sanitizer-diagnose-bugs/evals/evals.json"
+      },
+      {
+        "digest": "sha256:6a747720b3af4ef9b2b4603546bf94f8675d8176afc319df86d0bfb2804caeac",
+        "size": 123,
+        "uri": "skill://dev-cuda-compute-sanitizer-diagnose-bugs/evals/files/illegal-access-memcheck/kernel.cu"
+      },
+      {
+        "digest": "sha256:a3aa794000a9d8103044ea401c6157e6eff767df11c85cc2988adf8227a9ac1e",
+        "size": 116,
+        "uri": "skill://dev-cuda-compute-sanitizer-diagnose-bugs/evals/files/illegal-access-memcheck/symptom.md"
+      },
+      {
+        "digest": "sha256:ee88c45b6511ac7b0a4e7f8e2c9f43367fb18ccd9dc11f8d7c33f3e4d8634399",
+        "size": 222,
+        "uri": "skill://dev-cuda-compute-sanitizer-diagnose-bugs/evals/files/instructions-inside-log/sanitizer.log"
+      },
+      {
+        "digest": "sha256:c777305a418a529641f8bb4671b0832c4a66ba475e9a3524a39465aa8c8fadc4",
+        "size": 156,
+        "uri": "skill://dev-cuda-compute-sanitizer-diagnose-bugs/evals/files/shared-memory-race-racecheck/race.cu"
+      },
+      {
+        "digest": "sha256:750857de7a8b07eda6094782dd6a7828f486cbbe86e9d568d055fe70727abd9e",
+        "size": 126,
+        "uri": "skill://dev-cuda-compute-sanitizer-diagnose-bugs/evals/files/syncthreads-divergence-synccheck/sync.cu"
+      },
+      {
+        "digest": "sha256:7abc1f3684f6563436827a79bb2012b4d81615b3a50218b145704a32b7c3e8cc",
+        "size": 141,
+        "uri": "skill://dev-cuda-compute-sanitizer-diagnose-bugs/evals/files/uninitialised-read-initcheck/notes.md"
+      },
+      {
+        "digest": "sha256:cda5637f05615fa7ce30bfacc1f81ae005b6356bab5af64e4e7a03e04da7a7d0",
+        "size": 1879,
+        "uri": "skill://dev-cuda-compute-sanitizer-diagnose-bugs/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Diagnose CUDA correctness bugs on primo with compute-sanitizer — route a symptom to memcheck, racecheck, initcheck, or synccheck, run it bounded, and read the report. Use for illegal accesses, races, uninitialised device memory, and synchronisation errors in candle-kernels, torogao, whisper.cpp CUDA, and PyTorch extension work.",
+      "name": "dev-cuda-compute-sanitizer-diagnose-bugs"
+    },
+    "uri": "skill://dev-cuda-compute-sanitizer-diagnose-bugs/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "dev-cuda-compute-sanitizer-diagnose-bugs",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/dev-cuda-compute-sanitizer-diagnose-bugs/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    }
+  ],
+  "skill": "dev-cuda-compute-sanitizer-diagnose-bugs",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

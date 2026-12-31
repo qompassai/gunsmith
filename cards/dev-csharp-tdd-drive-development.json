@@ -1,0 +1,103 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "4ba66ba2c93ed37b4dfea7478a36e5655ddb86a970cb255224ba257459632d79"
+    },
+    "files": [
+      {
+        "digest": "sha256:4ba66ba2c93ed37b4dfea7478a36e5655ddb86a970cb255224ba257459632d79",
+        "size": 8305,
+        "uri": "skill://dev-csharp-tdd-drive-development/SKILL.md"
+      },
+      {
+        "digest": "sha256:a95c18845a506de58df202060f38a3a80a85384610f6a7ff18c2f81c1c6e42db",
+        "size": 8414,
+        "uri": "skill://dev-csharp-tdd-drive-development/evals/evals.json"
+      },
+      {
+        "digest": "sha256:4ff21065354a3e70b6dacd69f21a7f8ed460a29c40b626180ba9ccf81c9bec18",
+        "size": 169,
+        "uri": "skill://dev-csharp-tdd-drive-development/evals/files/bug-fix-reproduction-test/bug-report.md"
+      },
+      {
+        "digest": "sha256:24fc45867a8e7843573b20f8be967451009efce5edb79a7afc55bada49e5a84b",
+        "size": 139,
+        "uri": "skill://dev-csharp-tdd-drive-development/evals/files/new-behaviour-red-first/brief.md"
+      },
+      {
+        "digest": "sha256:91ffdbcf79c768694bf37c73bb37904d5a0d68b1b111104bc16dbcbf0a94283f",
+        "size": 342,
+        "uri": "skill://dev-csharp-tdd-drive-development/evals/files/refactor-under-green-csharp/brief.md"
+      },
+      {
+        "digest": "sha256:ee56f8f0b47a8a0c186eb5764dc8f81bfaa7244801826faae650eb7dab02c160",
+        "size": 1673,
+        "uri": "skill://dev-csharp-tdd-drive-development/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:a521ff4f1781a3c4dc87faa05a35af72d1f9c4d701c45c684e9ac34624982495",
+        "size": 959,
+        "uri": "skill://dev-csharp-tdd-drive-development/skill.yaml"
+      }
+    ],
+    "frontmatter": {
+      "description": "Drive C# development test-first in dotnet idiom: one failing xUnit or NUnit test is written before the production code that passes it, the RED failure is observed via a filtered dotnet test run, the GREEN change is the minimum that passes, and refactoring happens only under a green suite. Adapts dev-tdd-run's loop to C#, carrying the estate half-validation / half-adversarial split and bounded build/test gates. Use when implementing, bug-fixing, or refactoring C# and the work should be led by tests. Trigger keywords: TDD, red-green-refactor, failing test first, dotnet test, xUnit, NUnit.",
+      "license": "MIT",
+      "name": "dev-csharp-tdd-drive-development"
+    },
+    "uri": "skill://dev-csharp-tdd-drive-development/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 0,
+    "estate_minimum_met": false,
+    "issues": [
+      "evals.json top level is not a JSON object"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "dev-csharp-tdd-drive-development",
+    "sufficiency_structure_met": false,
+    "valid": false
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/dev-csharp-tdd-drive-development/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "diagnostics"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "implementation"
+    }
+  ],
+  "skill": "dev-csharp-tdd-drive-development",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

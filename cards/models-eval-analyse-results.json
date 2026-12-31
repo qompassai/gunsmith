@@ -1,0 +1,110 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "467c11d1ff3652d889d41e7acad80d82bdf26a9206f1f6489e34bc41c61af265"
+    },
+    "files": [
+      {
+        "digest": "sha256:467c11d1ff3652d889d41e7acad80d82bdf26a9206f1f6489e34bc41c61af265",
+        "size": 3838,
+        "uri": "skill://models-eval-analyse-results/SKILL.md"
+      },
+      {
+        "digest": "sha256:e525e20a26a1b2f2afa3f9a21b3aea9fa20a55dfc6d94c693f9e98ce214f7ef1",
+        "size": 14351,
+        "uri": "skill://models-eval-analyse-results/evals/evals.json"
+      },
+      {
+        "digest": "sha256:6eb638835035bc613b43d74e29c647ea4be87b4f49a4780031c8259fbf1425be",
+        "size": 295,
+        "uri": "skill://models-eval-analyse-results/evals/files/analyse-run-vs-baseline/results.csv"
+      },
+      {
+        "digest": "sha256:2ebb424b903920911401e3820e9440d18c55c3f77062fe3b01b2faf390d5c9a3",
+        "size": 681,
+        "uri": "skill://models-eval-analyse-results/evals/files/failure-clustering-transcripts/failing-outputs.md"
+      },
+      {
+        "digest": "sha256:7aa3bf82657a2a80f7c24a1dbe124ae7b88eca46446fe270f532d39fb89c9176",
+        "size": 226,
+        "uri": "skill://models-eval-analyse-results/evals/files/hidden-slice-regression/run-note.md"
+      },
+      {
+        "digest": "sha256:bec4b59ad221b3199584e02cf142138dfda82ce8d16465e3689d70852e020c1d",
+        "size": 398,
+        "uri": "skill://models-eval-analyse-results/evals/files/infra-anomalies-not-model-failures/failure-log.md"
+      },
+      {
+        "digest": "sha256:32f7843e8791c418346d8301f3860e3865082cec34112a4d2cd55f67ebb7cde6",
+        "size": 1625,
+        "uri": "skill://models-eval-analyse-results/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Analyse a completed model/agent evaluation run into decisions — per-task and per-slice breakdowns, failure clustering, and comparisons against the baseline run — instead of reporting a single aggregate score. Use after any estate eval (phlow workflows, Clef, trial bars) produces results.",
+      "name": "models-eval-analyse-results"
+    },
+    "uri": "skill://models-eval-analyse-results/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "models-eval-analyse-results",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/models-eval-analyse-results/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    }
+  ],
+  "skill": "models-eval-analyse-results",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

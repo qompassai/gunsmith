@@ -1,0 +1,112 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "46604a7de52a8003fec81f20258c84fb8dcfd4c12299812cbaeb74754a291b23"
+    },
+    "files": [
+      {
+        "digest": "sha256:46604a7de52a8003fec81f20258c84fb8dcfd4c12299812cbaeb74754a291b23",
+        "size": 3946,
+        "uri": "skill://models-benchmark-gate-accuracy/SKILL.md"
+      },
+      {
+        "digest": "sha256:ef6417f1ffed0f087bc4f5bc40edc56acec8df3097fd65766e5dc51c8befc48a",
+        "size": 16070,
+        "uri": "skill://models-benchmark-gate-accuracy/evals/evals.json"
+      },
+      {
+        "digest": "sha256:76d91146795eb160d1dbb1bee07a27df9e349550e040a04247fa858b09f5f659",
+        "size": 259,
+        "uri": "skill://models-benchmark-gate-accuracy/evals/files/eval-set-changed-mid-comparison/change-note.md"
+      },
+      {
+        "digest": "sha256:a6de07543b270fb5df39dadbcc5e703c37f5168ad87adc9996f78a06396f3263",
+        "size": 339,
+        "uri": "skill://models-benchmark-gate-accuracy/evals/files/guard-slice-breach-fails-gate/slice-table.md"
+      },
+      {
+        "digest": "sha256:f0a2969306f33d0d95790fc07552a6e2ef2c512c8642a727e4a323348011747f",
+        "size": 441,
+        "uri": "skill://models-benchmark-gate-accuracy/evals/files/quantisation-gate-verdict/scores.csv"
+      },
+      {
+        "digest": "sha256:80ab793a7f165e07a176c6cd244b5f01e49b672698fa00c43b60af5974ed8d21",
+        "size": 260,
+        "uri": "skill://models-benchmark-gate-accuracy/evals/files/tuned-on-the-eval-set/tuning-note.md"
+      },
+      {
+        "digest": "sha256:9c8f7eba4ae8b8da655b6548d5ca033eb3fbf2107d0381a655ac135e05f9b8a0",
+        "size": 1485,
+        "uri": "skill://models-benchmark-gate-accuracy/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Gate a model or serving change on accuracy with a statistical no-regression rule — a change passes only if the measured drop is within two standard errors of the baseline on a frozen eval set. Use when quantising, swapping, or re-serving a model whose quality must not silently regress.",
+      "name": "models-benchmark-gate-accuracy"
+    },
+    "uri": "skill://models-benchmark-gate-accuracy/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 7,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "case at index 6 has no non-empty `prompt`",
+      "case at index 6 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "models-benchmark-gate-accuracy",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/models-benchmark-gate-accuracy/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    }
+  ],
+  "skill": "models-benchmark-gate-accuracy",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

@@ -1,0 +1,103 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "04654ec85a5a005d4b0348707b26188b53247a3090c40cab2c266e6e98ff8e65"
+    },
+    "files": [
+      {
+        "digest": "sha256:04654ec85a5a005d4b0348707b26188b53247a3090c40cab2c266e6e98ff8e65",
+        "size": 3136,
+        "uri": "skill://models-nim-tune/SKILL.md"
+      },
+      {
+        "digest": "sha256:a6bd5301a28a20dc1c9564dfa79f2e21aec37f28733122747ca3b994f3645e32",
+        "size": 13806,
+        "uri": "skill://models-nim-tune/evals/evals.json"
+      },
+      {
+        "digest": "sha256:c9b83e8240913ecf161dc56f2ad15637523cefd68b8ca5da7201b92fceafff51",
+        "size": 114,
+        "uri": "skill://models-nim-tune/evals/files/freeze-baseline-before-tuning/NOTICE.md"
+      },
+      {
+        "digest": "sha256:2bba51bf37bdb6c6c19ed25889e5370ee08e2176d7ada14bef7fe4b772e3b8dd",
+        "size": 136,
+        "uri": "skill://models-nim-tune/evals/files/freeze-baseline-before-tuning/baseline-note.md"
+      },
+      {
+        "digest": "sha256:d983c02050569243e14a7d92dc69245408e21aa6c426bc1fc7a2f8a1acdca111",
+        "size": 155,
+        "uri": "skill://models-nim-tune/evals/files/honour-campaign-stop-condition/campaign-table.md"
+      },
+      {
+        "digest": "sha256:2717323e60b641579b4f48ac9450e17484bd1674602802900581a705503644b8",
+        "size": 152,
+        "uri": "skill://models-nim-tune/evals/files/single-knob-batch-step/campaign-table.md"
+      },
+      {
+        "digest": "sha256:fc0f2b8d1915a54b5f241efa9547d079db07798aaadbca48fbc59dc7cdff1d8b",
+        "size": 1717,
+        "uri": "skill://models-nim-tune/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Tune an estate serving configuration (Clef, rose, inference servers) as a disciplined campaign — one variable at a time, with proof the change actually engaged, measured against a frozen baseline. Use when a serving knob (batching, cache, precision, scheduling) is being adjusted for performance.",
+      "name": "models-nim-tune"
+    },
+    "uri": "skill://models-nim-tune/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "models-nim-tune",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/models-nim-tune/SKILL.md",
+  "referenced_tools": [],
+  "skill": "models-nim-tune",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

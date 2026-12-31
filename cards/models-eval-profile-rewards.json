@@ -1,0 +1,109 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "2010d51b76459dc30e572f96b111a60eb11c9212ac8668d7165573ef219e8b59"
+    },
+    "files": [
+      {
+        "digest": "sha256:2010d51b76459dc30e572f96b111a60eb11c9212ac8668d7165573ef219e8b59",
+        "size": 3043,
+        "uri": "skill://models-eval-profile-rewards/SKILL.md"
+      },
+      {
+        "digest": "sha256:21eb02b6fd13093df581f288daea36cd07829d843cc37ff516a5930aa50a4a9e",
+        "size": 13890,
+        "uri": "skill://models-eval-profile-rewards/evals/evals.json"
+      },
+      {
+        "digest": "sha256:d12af3f2e22485278628fa8cd5ec885b4f15b3696eff01d50e1ecaec237e87b3",
+        "size": 175,
+        "uri": "skill://models-eval-profile-rewards/evals/files/diagnose-zero-pass-tasks/task-notes.md"
+      },
+      {
+        "digest": "sha256:7bfe77736c463676cb327a0490eb0d3d9dbfe5df5a311d8e68676964e59c046c",
+        "size": 136,
+        "uri": "skill://models-eval-profile-rewards/evals/files/profile-suite-into-buckets/NOTICE.md"
+      },
+      {
+        "digest": "sha256:7d3c800a42d23d6357ea94a84bf3f7a4fd7f1d533e76312f577c97eebc90cee9",
+        "size": 129,
+        "uri": "skill://models-eval-profile-rewards/evals/files/profile-suite-into-buckets/task-rates.csv"
+      },
+      {
+        "digest": "sha256:ba7c215d5bd3007e7f45a911b9a572c10fb76115a21db61b0d303ec266afd03f",
+        "size": 188,
+        "uri": "skill://models-eval-profile-rewards/evals/files/reprofile-after-training-round/previous-profile.md"
+      },
+      {
+        "digest": "sha256:ca4b6407d042144278972d23a353dec7822223a5206c413183e469f017b7e90b",
+        "size": 1446,
+        "uri": "skill://models-eval-profile-rewards/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Profile per-task rewards/scores across an eval or RL task suite to choose what to train on — find saturated, impossible, noisy, and informative tasks before spending training compute. Use when selecting or pruning tasks for fine-tuning, RL, or a benchmark suite.",
+      "name": "models-eval-profile-rewards"
+    },
+    "uri": "skill://models-eval-profile-rewards/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "models-eval-profile-rewards",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/models-eval-profile-rewards/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    }
+  ],
+  "skill": "models-eval-profile-rewards",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

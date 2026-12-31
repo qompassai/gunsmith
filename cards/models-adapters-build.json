@@ -1,0 +1,230 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "a6a0993e4fe4ec8256d4221737d03fab2627cd482aac9525666c2f8ace130f12"
+    },
+    "files": [
+      {
+        "digest": "sha256:d3b58ba9112fb2fa71c38c3d975ae75211af74b7f2b90579c2c42a80aa23246a",
+        "size": 148,
+        "uri": "skill://models-adapters-build/Cargo.lock"
+      },
+      {
+        "digest": "sha256:1b7454e55d61593468590c53b5efbca3798018ab5305065f114a8ec4c1a3f7b0",
+        "size": 385,
+        "uri": "skill://models-adapters-build/Cargo.toml"
+      },
+      {
+        "digest": "sha256:a6a0993e4fe4ec8256d4221737d03fab2627cd482aac9525666c2f8ace130f12",
+        "size": 12181,
+        "uri": "skill://models-adapters-build/SKILL.md"
+      },
+      {
+        "digest": "sha256:fd29b3ab8a9c4269a671c97d5ed1dfdd8eacaa608b4eb230734b5e070623385f",
+        "size": 15420,
+        "uri": "skill://models-adapters-build/data/languages.json"
+      },
+      {
+        "digest": "sha256:7c2bcfd70e7116c1b1f189e58ea172ba6536ba1d005791c030123415a17d3631",
+        "size": 6775,
+        "uri": "skill://models-adapters-build/data/refusal.json"
+      },
+      {
+        "digest": "sha256:814b9e3595bdb963ca5aafcbf1b170bc660a4a53b1bc0ed39d7d57bb9e0be824",
+        "size": 15597,
+        "uri": "skill://models-adapters-build/evals/evals.json"
+      },
+      {
+        "digest": "sha256:570ccd5f771b1c7e63ad3afd2d4cae1e0a4222b6637a18d9686b45e3c5193e0f",
+        "size": 396,
+        "uri": "skill://models-adapters-build/evals/files/contrast-probe-refusal-measurement/capture-note.md"
+      },
+      {
+        "digest": "sha256:51357924668574769fd06126f6a8abb3052612b7d2d7b86e18d4ad2f8a8ff27d",
+        "size": 668,
+        "uri": "skill://models-adapters-build/evals/files/detector-adapter-language-fix/prompt-set.json"
+      },
+      {
+        "digest": "sha256:8dac4284704be0b3329735eab7f49503d9f22c9872a1793dd09e2a795d550805",
+        "size": 346,
+        "uri": "skill://models-adapters-build/evals/files/nullspace-steering-update/request.md"
+      },
+      {
+        "digest": "sha256:a0692a415f5b9bda27a0a2569e887173a1136fdfa24c983ee3d0010d447cf504",
+        "size": 338,
+        "uri": "skill://models-adapters-build/evals/files/rebuild-gate-mismatch-verdict/artefact.record.json"
+      },
+      {
+        "digest": "sha256:5072d2a16b8ce36d11620b691051b02cd98ba2c6702809bedb451f88857796fb",
+        "size": 417,
+        "uri": "skill://models-adapters-build/evals/files/tampered-capture-hash-mismatch/capture-manifest.json"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://models-adapters-build/flake.lock"
+      },
+      {
+        "digest": "sha256:b98a6547c1cf34c7f34cec3e44919fc5f0e4546dbd4203ad773105406f76a65a",
+        "size": 1196,
+        "uri": "skill://models-adapters-build/flake.nix"
+      },
+      {
+        "digest": "sha256:59c5a7a3fa697e7f26f49e2ae0036489a0a28db07167775955e6048792f59c5b",
+        "size": 3399,
+        "uri": "skill://models-adapters-build/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:c6cdf7804d012a881a932304664dfc5845437aefbcbbe2667b05c881fc48c32d",
+        "size": 78,
+        "uri": "skill://models-adapters-build/rust-toolchain.toml"
+      },
+      {
+        "digest": "sha256:1cedaf7835302207c99e5d145ba66bf19658befa977a578005404d763fb73aa6",
+        "size": 579,
+        "uri": "skill://models-adapters-build/skill.yaml"
+      },
+      {
+        "digest": "sha256:dfe10f42c98165fa6f59ef86ef31121f09d475221488672139e5a16f633f0191",
+        "size": 43686,
+        "uri": "skill://models-adapters-build/src/build.rs"
+      },
+      {
+        "digest": "sha256:5ca14ac1a3e739be18b70554bf5690cb0542ac0240feb550670a404bc134e0a7",
+        "size": 13893,
+        "uri": "skill://models-adapters-build/src/gguf.rs"
+      },
+      {
+        "digest": "sha256:7d81b981de5a5c019ecdfe4ce41c013383ee6b502df883db947df4d464415e87",
+        "size": 14357,
+        "uri": "skill://models-adapters-build/src/json.rs"
+      },
+      {
+        "digest": "sha256:6e9e3ac765f47fedc5f7c84eff4ba16e7c456405e6e2bc2458a3cbd5bb757749",
+        "size": 2142,
+        "uri": "skill://models-adapters-build/src/lib.rs"
+      },
+      {
+        "digest": "sha256:ce395839dbc98e917d3c9d478c5b6ed22779554e40d3ce2360010330d55d9150",
+        "size": 10501,
+        "uri": "skill://models-adapters-build/src/linalg.rs"
+      },
+      {
+        "digest": "sha256:77c853c4a4c21d7145dc229d51ae2f7e04487deca71ad608fb9cd46d3f071e59",
+        "size": 9518,
+        "uri": "skill://models-adapters-build/src/main.rs"
+      },
+      {
+        "digest": "sha256:2c2b5fccf94d87fe9d4bf950e90e56a53d2e490ca7024869051598abbd8b3f63",
+        "size": 18173,
+        "uri": "skill://models-adapters-build/src/probe.rs"
+      },
+      {
+        "digest": "sha256:eb330cbddb8d3d0c2b52948794193369d0777623b9ba78b33abb8f95600d9817",
+        "size": 16673,
+        "uri": "skill://models-adapters-build/src/server.rs"
+      },
+      {
+        "digest": "sha256:8fdb528dfe46b6696c82a569b671e04d118691183b4f89fa1479e24e5f3d8d15",
+        "size": 7028,
+        "uri": "skill://models-adapters-build/src/sha256.rs"
+      },
+      {
+        "digest": "sha256:6645b0e779fcc55083214c43df4beb6a5270f83889d5db3cc1c3f7e8ffeb967e",
+        "size": 15856,
+        "uri": "skill://models-adapters-build/src/store.rs"
+      },
+      {
+        "digest": "sha256:c73048415fca4a273bdc0b60403e6fef6fc001501b706099660922f83ac645ec",
+        "size": 13783,
+        "uri": "skill://models-adapters-build/tests/gates.rs"
+      }
+    ],
+    "frontmatter": {
+      "description": "Build closed-form, zero-gradient adapters (the Qwen4 census's most reproducible artefact class): capture final hidden states from a locally served model, solve detector vectors by ridge regression and compose them with per-class token masks into an lm_head LoRA; extract contrast (CAA diff-of-means) probe vectors with a permuted-label null shipped inside the artefact; construct FP64 Woodbury null-space rank-1 updates that steer one behaviour while preserving a named set. Every artefact banks with its construction record and is admitted only through a rebuild gate that re-runs the construction byte-identically. Zero-dependency Rust CLI (catb). Use when a behaviour looks linearly readable from hidden states (language/script steering, refusal measurement, feature probing) and a training run would be heavier, less reproducible machinery than the effect needs. Refusal-class probes are measurement only — no removal-class artefact is built. Explicitly NOT an MCP tool: no state, no enforcement, no daemon.",
+      "name": "models-adapters-build"
+    },
+    "uri": "skill://models-adapters-build/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "models-adapters-build",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/models-adapters-build/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "completion"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "models-adapters-build",
+  "unresolved_candidates": [
+    "lm_head"
+  ],
+  "verdict": "well-formed"
+}

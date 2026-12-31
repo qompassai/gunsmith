@@ -1,0 +1,103 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "5b66154c00375bcf6ad1af783558f56ef8d2bcab0be71f9b07905fdcc24baef6"
+    },
+    "files": [
+      {
+        "digest": "sha256:5b66154c00375bcf6ad1af783558f56ef8d2bcab0be71f9b07905fdcc24baef6",
+        "size": 4186,
+        "uri": "skill://models-rl-run-research-loop/SKILL.md"
+      },
+      {
+        "digest": "sha256:e761136a11ea8cda6da2abbcf7b34adb79a38fad24be0acdcaae59947bc77809",
+        "size": 11519,
+        "uri": "skill://models-rl-run-research-loop/evals/evals.json"
+      },
+      {
+        "digest": "sha256:b08a06f1411e7e8791a4113a29b840780cceb5a28aa6f134b3822c8510a1e147",
+        "size": 396,
+        "uri": "skill://models-rl-run-research-loop/evals/files/frozen-eval-plateau/plateau-note.md"
+      },
+      {
+        "digest": "sha256:2d4275ebda2b400949a5f5f5170b9830784f184101e66337d40b656a8f4143d8",
+        "size": 658,
+        "uri": "skill://models-rl-run-research-loop/evals/files/ledger-keep-or-revert/ledger-excerpt.md"
+      },
+      {
+        "digest": "sha256:aad656614238873938ae93c1683fdc69f78a5ede9548e7bab86fc29f824b864c",
+        "size": 441,
+        "uri": "skill://models-rl-run-research-loop/evals/files/set-up-bounded-loop/research-brief.md"
+      },
+      {
+        "digest": "sha256:f00c47510e21f35fd4c0e28a19153365125cddb9b8175c11b3c893aca9630dfa",
+        "size": 1899,
+        "uri": "skill://models-rl-run-research-loop/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Run an autonomous research loop (hypothesis, experiment, measure, keep-or-revert) under hard bounds — fixed budget, frozen evaluation, one change per iteration, and a complete iteration ledger. Use for self-directed tuning or architecture exploration in estate training/eval work.",
+      "name": "models-rl-run-research-loop"
+    },
+    "uri": "skill://models-rl-run-research-loop/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 5,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "models-rl-run-research-loop",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/models-rl-run-research-loop/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    }
+  ],
+  "skill": "models-rl-run-research-loop",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

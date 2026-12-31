@@ -1,0 +1,102 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "f832852b90ec4206280ee06e5665a92dc2ffbbec04cff40f0aac73c8706732dd"
+    },
+    "files": [
+      {
+        "digest": "sha256:f832852b90ec4206280ee06e5665a92dc2ffbbec04cff40f0aac73c8706732dd",
+        "size": 4155,
+        "uri": "skill://models-nim-benchmark/SKILL.md"
+      },
+      {
+        "digest": "sha256:ed7e65e306f3adfa5a84c0717aa07415844a405f4d1c0efe97daf1674628eb4d",
+        "size": 13482,
+        "uri": "skill://models-nim-benchmark/evals/evals.json"
+      },
+      {
+        "digest": "sha256:59f7dca8ee44c8b5bf389afb5035ee2d062a78a618f403791afbc3f7b54a4278",
+        "size": 152,
+        "uri": "skill://models-nim-benchmark/evals/files/measure-one-config-per-run/approved-plan.md"
+      },
+      {
+        "digest": "sha256:fae78708f11bcfa0c6e2860be668346360f5795c0e51252259b26265eed62267",
+        "size": 153,
+        "uri": "skill://models-nim-benchmark/evals/files/pin-primo-card-and-device-order/hardware-note.md"
+      },
+      {
+        "digest": "sha256:35887696cb5623433623eff8586d79d2be5dbb7b11202f3e88a359583255ddf9",
+        "size": 144,
+        "uri": "skill://models-nim-benchmark/evals/files/plan-serving-benchmark/NOTICE.md"
+      },
+      {
+        "digest": "sha256:d3bf773d7003bbabef1da6fc7f515d07729e43bf58f8758eb66ac0e4646a6338",
+        "size": 268,
+        "uri": "skill://models-nim-benchmark/evals/files/plan-serving-benchmark/plan-draft.md"
+      },
+      {
+        "digest": "sha256:864e9f8c0e4e6f9a01188024c0cf5d052920cc1a1614e2dbccc1fb54e6c80df4",
+        "size": 1884,
+        "uri": "skill://models-nim-benchmark/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Plan and run a benchmark of an estate-served model (Clef, rose, llama-class servers) under an approval-gated plan, reporting results as ranges with uncertainty — never point numbers. Use before any serving performance claim, comparison, or capacity decision.",
+      "name": "models-nim-benchmark"
+    },
+    "uri": "skill://models-nim-benchmark/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "models-nim-benchmark",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/models-nim-benchmark/SKILL.md",
+  "referenced_tools": [],
+  "skill": "models-nim-benchmark",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

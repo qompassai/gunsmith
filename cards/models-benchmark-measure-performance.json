@@ -1,0 +1,116 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "d0edcf0fdb6b6520444b598fe8e56922719dcc79074d66c67b4d4e2b7e04530d"
+    },
+    "files": [
+      {
+        "digest": "sha256:d0edcf0fdb6b6520444b598fe8e56922719dcc79074d66c67b4d4e2b7e04530d",
+        "size": 4021,
+        "uri": "skill://models-benchmark-measure-performance/SKILL.md"
+      },
+      {
+        "digest": "sha256:ffee661d20de11614815b4c7b662137cfa9fbc39a55b0132016ac29d37fa80c9",
+        "size": 14812,
+        "uri": "skill://models-benchmark-measure-performance/evals/evals.json"
+      },
+      {
+        "digest": "sha256:cbe3181d40981de7db9d60bb07b042fe56cd3ede20394b1f37356fb9c2c015bc",
+        "size": 326,
+        "uri": "skill://models-benchmark-measure-performance/evals/files/session-design-ab-configs/benchmark-request.md"
+      },
+      {
+        "digest": "sha256:12e0e2f233965201054240395f0265d1c4bbb3154f10cec311a73d37a0af22c5",
+        "size": 210,
+        "uri": "skill://models-benchmark-measure-performance/evals/files/throughput-claim-cross-check/harness-results.csv"
+      },
+      {
+        "digest": "sha256:e335f33c6748e9e45f8394d7f90a31dcb0bea7b6fb5075321784336add0914ac",
+        "size": 190,
+        "uri": "skill://models-benchmark-measure-performance/evals/files/throughput-claim-cross-check/server-usage.txt"
+      },
+      {
+        "digest": "sha256:a5ef7527d0b15077268f04726bc84b26fade0489305ce9e3b67ce783fdfd3c47",
+        "size": 393,
+        "uri": "skill://models-benchmark-measure-performance/evals/files/token-count-disagreement-invalid-cell/cell-note.md"
+      },
+      {
+        "digest": "sha256:db71f57a01fd7e32b8f3a3579fb1b36f0cd823818390294f7b882f2951e38fdd",
+        "size": 1956,
+        "uri": "skill://models-benchmark-measure-performance/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Benchmark LLM serving performance with token counts cross-validated between the load harness and the server, fixed session discipline, and no comparisons across sessions. Use for throughput/latency claims about Clef or any estate-served model, especially when two tools' numbers disagree.",
+      "name": "models-benchmark-measure-performance"
+    },
+    "uri": "skill://models-benchmark-measure-performance/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "models-benchmark-measure-performance",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/models-benchmark-measure-performance/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "models-benchmark-measure-performance",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

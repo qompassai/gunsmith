@@ -1,0 +1,140 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "9a9cebf452ca6f400b050b68c05797339f64249542571745769a3fe0dd24ceb4"
+    },
+    "files": [
+      {
+        "digest": "sha256:6c96e5e1268a1dec77bbaf725b51a9cde6fa593c14dfda1e0d8d69c5fb6051e7",
+        "size": 3597,
+        "uri": "skill://models-gguf-radar-scan/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:9a9cebf452ca6f400b050b68c05797339f64249542571745769a3fe0dd24ceb4",
+        "size": 4556,
+        "uri": "skill://models-gguf-radar-scan/SKILL.md"
+      },
+      {
+        "digest": "sha256:14daac54dfd0e422fd6c0c62c190ec3cc866dc0ff9d760d50626b3280fccc2e5",
+        "size": 13041,
+        "uri": "skill://models-gguf-radar-scan/evals/evals.json"
+      },
+      {
+        "digest": "sha256:ed7abfebd5431064dad0939c49f3b3e772b6a1ae77dae0ab6b2cedca7119d1f7",
+        "size": 189,
+        "uri": "skill://models-gguf-radar-scan/evals/files/blocked-artefact-quarantine/NOTICE.md"
+      },
+      {
+        "digest": "sha256:13a15246d4ea23e808010169f380ed6b0ae8dd1c2a63bcb3b406ab1909f80eda",
+        "size": 158,
+        "uri": "skill://models-gguf-radar-scan/evals/files/blocked-artefact-quarantine/artefact-fixture.txt"
+      },
+      {
+        "digest": "sha256:5d5cab22b26747a4421bc33b1c340966dcb3a68fc0e98b1add3bee4ead81ae27",
+        "size": 234,
+        "uri": "skill://models-gguf-radar-scan/evals/files/scan-new-gguf-before-load/NOTICE.md"
+      },
+      {
+        "digest": "sha256:f6d8276f096ea94a158d42b87bf1ea8fef459c2ac10f1a4ca34602a1af610ad4",
+        "size": 189,
+        "uri": "skill://models-gguf-radar-scan/evals/files/scan-new-gguf-before-load/artefact-fixture.txt"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://models-gguf-radar-scan/flake.lock"
+      },
+      {
+        "digest": "sha256:81a11321d65ae3114bd0dbccd705664bf9f54cae102dca87484156dc16981527",
+        "size": 935,
+        "uri": "skill://models-gguf-radar-scan/flake.nix"
+      },
+      {
+        "digest": "sha256:58b2383654c15ce6eddbb7dbcee366a16c925b29a660e65b73114067087eb444",
+        "size": 1672,
+        "uri": "skill://models-gguf-radar-scan/references/REFERENCES.md"
+      },
+      {
+        "digest": "sha256:52144fea660c93e8a4a68d11341b9dada1c77d09f06da6e646f30fbb18452fa3",
+        "size": 1205,
+        "uri": "skill://models-gguf-radar-scan/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:2d0ba7ba71be7d907dcc93af1025e18c120a60dad8624c822f2ba6829726c738",
+        "size": 5105,
+        "uri": "skill://models-gguf-radar-scan/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Run gguf-radar, the estate's GGUF intake scanner, from its /opt install: scan/compare-template/sanitize, the exit-code contract (0 pass, 2 block, 1 unreadable-block), and the intake law (every GGUF is scanned BEFORE first load; FAIL blocks loading, serving, and agent use; quarantine by MOVE, never delete on scan authority). Use when a GGUF artefact enters the estate, when a scan verdict needs citing, or when checking the scanner's own version and control hashes. Trigger keywords: gguf-radar, GGUF scan, intake gate, quarantine, sanitize, scan --no-color.",
+      "name": "models-gguf-radar-scan"
+    },
+    "uri": "skill://models-gguf-radar-scan/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "models-gguf-radar-scan",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/models-gguf-radar-scan/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "fathom"
+      ],
+      "tool": "scan_gguf_artifact"
+    }
+  ],
+  "skill": "models-gguf-radar-scan",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

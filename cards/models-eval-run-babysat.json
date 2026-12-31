@@ -1,0 +1,116 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "96804c9f2e8d8c3b3a5004a4b975bd7db852cf1cea06850f8a8b3ba5c076a2a4"
+    },
+    "files": [
+      {
+        "digest": "sha256:96804c9f2e8d8c3b3a5004a4b975bd7db852cf1cea06850f8a8b3ba5c076a2a4",
+        "size": 3285,
+        "uri": "skill://models-eval-run-babysat/SKILL.md"
+      },
+      {
+        "digest": "sha256:f10a7c5dec9bbd2afa3001f6457344bf4dc98d39b3933fcb9d7860b93c4bfd58",
+        "size": 13640,
+        "uri": "skill://models-eval-run-babysat/evals/evals.json"
+      },
+      {
+        "digest": "sha256:f771330c38702cec97eda976759f090441ad4decfb2e5a4dacf5e88fe735504d",
+        "size": 120,
+        "uri": "skill://models-eval-run-babysat/evals/files/babysit-cadence-health-check/babysit-log.md"
+      },
+      {
+        "digest": "sha256:4e278224c2d93a77547637d9fbe7dce7b50a395e4f2a307ac15828e38f425908",
+        "size": 151,
+        "uri": "skill://models-eval-run-babysat/evals/files/cancel-run-exact-handle/run-handle.txt"
+      },
+      {
+        "digest": "sha256:018c9658e243e58ba05a8d9ba40ce70150b796a700e8ec96cffb6a8ab6687b57",
+        "size": 135,
+        "uri": "skill://models-eval-run-babysat/evals/files/launch-long-eval-under-record/NOTICE.md"
+      },
+      {
+        "digest": "sha256:a22da58f783d63ca3f255b56825e9562ceb5357c50dee4f9f0b372c6ec50249f",
+        "size": 186,
+        "uri": "skill://models-eval-run-babysat/evals/files/launch-long-eval-under-record/launch-note.md"
+      },
+      {
+        "digest": "sha256:3a933190398960476ac4696656d02f5bb7c2ec2bb80fd5b2e985c34b62c20883",
+        "size": 2123,
+        "uri": "skill://models-eval-run-babysat/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Run a long evaluation as a babysat job — launched under a record, watched on a cadence with explicit health checks, and harvested into a complete results record — rather than fired and forgotten. Use for estate evals expected to run longer than ~15 minutes.",
+      "name": "models-eval-run-babysat"
+    },
+    "uri": "skill://models-eval-run-babysat/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "models-eval-run-babysat",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/models-eval-run-babysat/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "completion"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "eval"
+    }
+  ],
+  "skill": "models-eval-run-babysat",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

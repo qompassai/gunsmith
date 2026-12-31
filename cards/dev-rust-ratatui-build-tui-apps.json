@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d4ef48bf822636f2df770394a3303dabd0277a15b70e288668b2a087aad36426"
+  },
+  "files": [
+    {
+      "digest": "sha256:d4ef48bf822636f2df770394a3303dabd0277a15b70e288668b2a087aad36426",
+      "size": 11739,
+      "uri": "skill://dev-rust-ratatui-build-tui-apps/SKILL.md"
+    },
+    {
+      "digest": "sha256:021d9f1cdcdad5d9901ff19308c1b9597a01fb9eacbc3661a1c7e1284b0b592e",
+      "size": 7099,
+      "uri": "skill://dev-rust-ratatui-build-tui-apps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c906f79027a99af03c9cef66b12b31c6914a9c8ae1e2d5c7fa00e9443d23b0f0",
+      "size": 106,
+      "uri": "skill://dev-rust-ratatui-build-tui-apps/evals/files/android-app-claim/brief.md"
+    },
+    {
+      "digest": "sha256:d4ef20319a87a3f7198a84434f159f1dcd9f3030bcf98ac772a2917d92cced5a",
+      "size": 217,
+      "uri": "skill://dev-rust-ratatui-build-tui-apps/evals/files/scaffold-log-viewer/brief.md"
+    },
+    {
+      "digest": "sha256:f8face12362aacceccc43c2070ae20960e97d30c356486e4667181887d8f117f",
+      "size": 267,
+      "uri": "skill://dev-rust-ratatui-build-tui-apps/evals/files/ssh-tui-hardening/spec.md"
+    },
+    {
+      "digest": "sha256:ca87dc6b2ce04b52eb5ac581be5637ffa6c2f4eb194bda55e131be85ae7db787",
+      "size": 2505,
+      "uri": "skill://dev-rust-ratatui-build-tui-apps/references/framework-docs.md"
+    },
+    {
+      "digest": "sha256:a208e9308582e76e46c7a08b1d5b1cf676ec0adc7f49efb7b4946de54e01952b",
+      "size": 1419,
+      "uri": "skill://dev-rust-ratatui-build-tui-apps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:1d7d035f05b3eb6cb71c381e3268e93e5e481e96d3e9710ad2b25fd420c5a3bf",
+      "size": 1035,
+      "uri": "skill://dev-rust-ratatui-build-tui-apps/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build a ratatui terminal application in Rust: an immediate-mode TUI over crossterm, compiled to native binaries for Windows, Linux x86_64 and Linux aarch64, run directly or over SSH. Covers cargo scaffold and layout, the draw/event loop, widget and state testing with the ratatui test backend, cross-compilation with rustup targets and named target linkers, and terminal restoration on every exit path. Android is not a ratatui app form. Use when scaffolding, extending or cross-compiling a ratatui TUI. Trigger keywords: ratatui, crossterm, Rust TUI, terminal UI, TestBackend.",
+    "license": "MIT",
+    "name": "dev-rust-ratatui-build-tui-apps"
+  },
+  "uri": "skill://dev-rust-ratatui-build-tui-apps/SKILL.md"
+}

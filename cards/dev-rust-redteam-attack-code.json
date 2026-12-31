@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "b1f2f6d3f25de21c9e946b10346c2afd29b02b2c5bf7985509b965340f5dc8db"
+  },
+  "files": [
+    {
+      "digest": "sha256:b1f2f6d3f25de21c9e946b10346c2afd29b02b2c5bf7985509b965340f5dc8db",
+      "size": 6680,
+      "uri": "skill://dev-rust-redteam-attack-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:d61534dd35b28d4a3887de82ebfe241d6815fe5aaf82388d2b8599061bea899c",
+      "size": 8668,
+      "uri": "skill://dev-rust-redteam-attack-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:737955b5c43d440b436f77bd54133d02ff82e25e5db83b94950a027c83e1aa82",
+      "size": 207,
+      "uri": "skill://dev-rust-redteam-attack-code/evals/files/own-parser-crate/brief.md"
+    },
+    {
+      "digest": "sha256:e6ff9e31da8c8c6900f0975afefc6c2b0c1287258591530b15a59c6f8622575e",
+      "size": 207,
+      "uri": "skill://dev-rust-redteam-attack-code/evals/files/secret-handling-service/spec.md"
+    },
+    {
+      "digest": "sha256:29b0c14db7d5efb117e511bef7b382b39f73f93485ae136277c05ee4eec67eba",
+      "size": 127,
+      "uri": "skill://dev-rust-redteam-attack-code/evals/files/third-party-target/note.md"
+    },
+    {
+      "digest": "sha256:aa9bcfcd8fd5cf62412f0cf7d4596ff6c0a7f4b2da0b0c38afbb86568ce5910f",
+      "size": 1706,
+      "uri": "skill://dev-rust-redteam-attack-code/references/threat-model.md"
+    },
+    {
+      "digest": "sha256:8e86b4f453faeedcd7cc9574d6eda5e74015a3c60055fd5fe88d74db036ccb20",
+      "size": 1547,
+      "uri": "skill://dev-rust-redteam-attack-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:a0e3703075715d87a41aab92086c1227ae3021ecbb2a0f3a5a3944d6e4cab3bb",
+      "size": 1535,
+      "uri": "skill://dev-rust-redteam-attack-code/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Red-team the Owner's own Rust code adversarially: build the threat model, then attack the places Rust's guarantees stop \u2014 unsafe blocks, FFI boundaries, deserialization of untrusted input, panic surfaces in servers, and the cargo supply chain. Composes dev-rust-security-review-code, dev-rust-cargo-fuzz-fuzz-crates, dev-rust-cargo-fuzz-write-harnesses, dev-rust-constant-time-audit-code, and dev-rust-zeroize-audit-code, under the security-* engagement family. Use when adversarially testing, fuzzing, or attacking an estate Rust crate, service, or library before an adversary does. Trigger keywords: red team Rust, attack Rust code, fuzz target, unsafe audit, supply chain audit, cargo audit, cargo deny, adversarial testing.",
+    "license": "MIT",
+    "name": "dev-rust-redteam-attack-code"
+  },
+  "uri": "skill://dev-rust-redteam-attack-code/SKILL.md"
+}

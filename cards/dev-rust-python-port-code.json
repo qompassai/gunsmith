@@ -1,0 +1,107 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7b9c2f7941cba395f74b5f7815f0f944a5972a788b97a72c3f3bf929b372f9f4"
+  },
+  "files": [
+    {
+      "digest": "sha256:7b9c2f7941cba395f74b5f7815f0f944a5972a788b97a72c3f3bf929b372f9f4",
+      "size": 17515,
+      "uri": "skill://dev-rust-python-port-code/SKILL.md"
+    },
+    {
+      "digest": "sha256:3d5315bac6007f83b5990364aa7a2647e14cb69df6e555c6e1f8e7fb9f53607d",
+      "size": 15220,
+      "uri": "skill://dev-rust-python-port-code/evals/evals.json"
+    },
+    {
+      "digest": "sha256:02ea4419558fa376bd02332d08a1e437bdf722cce7f6ef0ccf139f8c27dd8c37",
+      "size": 115,
+      "uri": "skill://dev-rust-python-port-code/evals/files/census-python-app/NOTICE.md"
+    },
+    {
+      "digest": "sha256:7e868fa2a7e80526ba66708c111b2683d607cf41dd492860903c5fd86be86d3a",
+      "size": 142,
+      "uri": "skill://dev-rust-python-port-code/evals/files/census-python-app/code/app.py"
+    },
+    {
+      "digest": "sha256:c490a94d540c24ff097cc972dc5ed5f4b5755360b43eb6c3e9787fa97eadf853",
+      "size": 29,
+      "uri": "skill://dev-rust-python-port-code/evals/files/census-python-app/code/requirements.txt"
+    },
+    {
+      "digest": "sha256:1559eca28af900b0d8f139e919b4762e9227ed47b6a3beff2014a66b5dcbef6b",
+      "size": 109,
+      "uri": "skill://dev-rust-python-port-code/evals/files/oracle-differential-run/NOTICE.md"
+    },
+    {
+      "digest": "sha256:1236cb02d5bfc662413fdc4172837690cef1257d896e21d6316164d927f8b056",
+      "size": 220,
+      "uri": "skill://dev-rust-python-port-code/evals/files/oracle-differential-run/code/corpus-notes.md"
+    },
+    {
+      "digest": "sha256:b40fe3bcee1d22e338cfffd567aeee8085c52f0e10ed2ab60aee294ad27980ba",
+      "size": 105,
+      "uri": "skill://dev-rust-python-port-code/evals/files/port-module-with-drift-cases/NOTICE.md"
+    },
+    {
+      "digest": "sha256:1f2ab9f5912eacf3164715f63be6d5e0c8458ba079d71637a1deeef716ab1f7d",
+      "size": 199,
+      "uri": "skill://dev-rust-python-port-code/evals/files/port-module-with-drift-cases/code/scores.py"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-python-port-code/flake.lock"
+    },
+    {
+      "digest": "sha256:c40c629e582210d67338fdd39ce9b5c09f8e4d42739e1e0a396824c3d362701a",
+      "size": 1114,
+      "uri": "skill://dev-rust-python-port-code/flake.nix"
+    },
+    {
+      "digest": "sha256:780d2873a02dc527dc896ce36653048bfd179378f3fec582583cfe26f1e14153",
+      "size": 5159,
+      "uri": "skill://dev-rust-python-port-code/references/framework-semantics.md"
+    },
+    {
+      "digest": "sha256:3d0881537933d2cbdbd4a498222a63a548e3c6b823501b72ae1ad6f5564768ff",
+      "size": 9231,
+      "uri": "skill://dev-rust-python-port-code/references/mapping-tables.md"
+    },
+    {
+      "digest": "sha256:e2d14787f77d1ee83e7b4cf672aaf1983c383b36574f67ef5290be059778c8d0",
+      "size": 1696,
+      "uri": "skill://dev-rust-python-port-code/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:2ac1f3644f26ca3b03e4fb5338f0892356696edd26b89db182fb4f7bc92aa7ac",
+      "size": 1047,
+      "uri": "skill://dev-rust-python-port-code/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Port a Python app to Tiger Style Rust, estate shape: fathom census first (census_python_app / census_combined_app \u2014 .pyc inventory, module graph, distribution metadata, entry points, Flask/FastAPI/Django route literals); framework semantics from Python frameworks tracker; per-module port into wannier cell (framework-free core + pinned surface crate, edition 2024, workspace.package inheritance) via phlow planner/coder/reviewer loop; oracle differential vs original. Python idiom mapping; framework mapping (Flask, FastAPI, Django, Celery, Click/Typer, Pydantic, SQLAlchemy, pytest); Tiger Style contract checklist; failure modes: silent semantic drift, transliteration without behaviour, dependency substitution without crates.io availability check. Use: porting/rewriting/reviewing such a port (app, service, CLI, library) to Rust. Trigger keywords: python to rust, port python, flask rust, fastapi rust, django rust, census_python_app, oracle differential, wannier cell port.",
+    "license": "Apache-2.0",
+    "name": "dev-rust-python-port-code"
+  },
+  "uri": "skill://dev-rust-python-port-code/SKILL.md"
+}

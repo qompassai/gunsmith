@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "fa9c5e4a5b6977358ea04d3764133538b20e03708fea03f207759d7240738914"
+  },
+  "files": [
+    {
+      "digest": "sha256:fa9c5e4a5b6977358ea04d3764133538b20e03708fea03f207759d7240738914",
+      "size": 11900,
+      "uri": "skill://dev-rust-rtic-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:04023b4b703cce0e67138145471ba2c242ee4fc90ee09d52732ac1ed357ff93d",
+      "size": 14375,
+      "uri": "skill://dev-rust-rtic-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f3f02f49c14e1f6282ad2f9177318ec33fe800b302768bd437599b621eddfcfd",
+      "size": 166,
+      "uri": "skill://dev-rust-rtic-work-on/evals/files/add-software-task/NOTICE.md"
+    },
+    {
+      "digest": "sha256:2a71c61ae7abb0554a2bcbf489995a6143ec3e72c30ef08576e065850dd5d28b",
+      "size": 121,
+      "uri": "skill://dev-rust-rtic-work-on/evals/files/add-software-task/main.rs.excerpt"
+    },
+    {
+      "digest": "sha256:8f338a9da0298705e90cdc54d0086942239e4e1753df17ec8d230f096be8846e",
+      "size": 170,
+      "uri": "skill://dev-rust-rtic-work-on/evals/files/create-embedded-app/NOTICE.md"
+    },
+    {
+      "digest": "sha256:ad710fe9f1cbfb222324f4568424ca9acf7a13bdeb8a540c7306c6d14afb7d75",
+      "size": 136,
+      "uri": "skill://dev-rust-rtic-work-on/evals/files/create-embedded-app/surface.Cargo.toml.excerpt"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-rtic-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:faa4e69c057326f37cc3078932f14edde25c3c54850a7055083854625a91f127",
+      "size": 1288,
+      "uri": "skill://dev-rust-rtic-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:307838c355e64f2db711175a14ced0b7edfb8ff4bc26ec7ae43e3e650199ea0d",
+      "size": 11731,
+      "uri": "skill://dev-rust-rtic-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:70a78e98dc4d65b8e4c4a50dfbc6472d5034b5a9cfdf46c82504805965e3cfb7",
+      "size": 1347,
+      "uri": "skill://dev-rust-rtic-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:95bf11b23ac5886ec653132eb0e7fe282218d9140f9843d5cb04417162602e8a",
+      "size": 876,
+      "uri": "skill://dev-rust-rtic-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on RTIC 2.4.0 embedded applications in the estate shape: a framework-free, no_std core crate holding the domain store, and a surface crate that alone pins rtic at =2.4.0 (thumbv7-backend), owns the #[rtic::app] module for the book's lm3s6965 device class, and shares the core store as an RTIC resource between producer/consumer tasks using the documented .lock() pattern. Covers the core types and entry points (app, shared/local resources, Mutex, pend, spawn), the SRP model, the error model, the full feature graph (one backend feature, none by default), and checked procedures for creating an embedded app from the ardor scaffold / wannier cell, adding a task, and upgrading the pinned version. Use when writing or reviewing an RTIC app, a #[task], a shared resource, or an embedded build gate. Trigger keywords: rtic, #[rtic::app], SRP, shared resource, Mutex lock, dispatcher, lm3s6965, thumbv7m-none-eabi, embedded-task.",
+    "name": "dev-rust-rtic-work-on"
+  },
+  "uri": "skill://dev-rust-rtic-work-on/SKILL.md"
+}

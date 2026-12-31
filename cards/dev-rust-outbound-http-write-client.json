@@ -1,0 +1,92 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "8d9985146f7b5f8ff0d807a91337cba23cb38ec8b9f1484bfea432cda0772e35"
+  },
+  "files": [
+    {
+      "digest": "sha256:6c0d77de0f5db5fb4ae61e4c78363738b172377eb667955cde4354373e0f3b3b",
+      "size": 3623,
+      "uri": "skill://dev-rust-outbound-http-write-client/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:8d9985146f7b5f8ff0d807a91337cba23cb38ec8b9f1484bfea432cda0772e35",
+      "size": 5437,
+      "uri": "skill://dev-rust-outbound-http-write-client/SKILL.md"
+    },
+    {
+      "digest": "sha256:1c4f1cfc5083b399e5903a9e38ec6deb43c7b93464a81a92087535ccb6c31d88",
+      "size": 13135,
+      "uri": "skill://dev-rust-outbound-http-write-client/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-outbound-http-write-client/flake.lock"
+    },
+    {
+      "digest": "sha256:43a2cb5ade8a5ab73a1b2471cd7972d341e0ff7d376f1e9c443a1463756c8276",
+      "size": 1371,
+      "uri": "skill://dev-rust-outbound-http-write-client/flake.nix"
+    },
+    {
+      "digest": "sha256:dda482d402a28bc7eeecb1c46f19dda0e709835bf4b916d6362574cb6e4b0665",
+      "size": 981,
+      "uri": "skill://dev-rust-outbound-http-write-client/references/CENSUS.md"
+    },
+    {
+      "digest": "sha256:7fafc96450fb5f409a2e051048b8e5823c6163874ca26c97cca7a5d31cb0ceee",
+      "size": 5055,
+      "uri": "skill://dev-rust-outbound-http-write-client/skill-card.md"
+    },
+    {
+      "digest": "sha256:9494896682ba619f496db5a9ebe432934ca464ccf6ad6212c3a98a65b0a6c178",
+      "size": 31962,
+      "uri": "skill://dev-rust-outbound-http-write-client/templates/bounded-client/Cargo.lock"
+    },
+    {
+      "digest": "sha256:d1120e102bf5f11bb3eef24b65374a4c62a671c500879427e30e2aa4e84b3e3c",
+      "size": 657,
+      "uri": "skill://dev-rust-outbound-http-write-client/templates/bounded-client/Cargo.toml"
+    },
+    {
+      "digest": "sha256:7b16a1848c7f6d33fa6f19eb638f590069b46300c8e247c59802b858b4c48cf9",
+      "size": 87,
+      "uri": "skill://dev-rust-outbound-http-write-client/templates/bounded-client/rust-toolchain.toml"
+    },
+    {
+      "digest": "sha256:b6a7b6caa3ebb80514dbac7228aa973ebdc20321ac17bfa8fe0849c8cf3e57ae",
+      "size": 4905,
+      "uri": "skill://dev-rust-outbound-http-write-client/templates/bounded-client/src/lib.rs"
+    },
+    {
+      "digest": "sha256:f4268e9b6e94e404b59f754094d81bc4297c9e00819c2f5fde3d5a9ca7556765",
+      "size": 4041,
+      "uri": "skill://dev-rust-outbound-http-write-client/templates/bounded-client/tests/limits.rs"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write a Rust client that calls someone else's HTTP server with a limit on everything: total time, body size, attempts, redirects and retry waits, and errors that never leak the address. Ships a small tested crate to copy. Use when Rust code fetches a URL or calls a web API, or when a service hangs on a slow upstream. Not for writing the server (dev-rust-axum-work-on, dev-rust-actix-work-on, dev-rust-rocket-work-on), for Claude API calls, which use the official SDK, or for downloading large files.",
+    "license": "Apache-2.0",
+    "name": "dev-rust-outbound-http-write-client"
+  },
+  "uri": "skill://dev-rust-outbound-http-write-client/SKILL.md"
+}

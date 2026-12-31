@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "17153ad06240d82336d507437fa8d4a8bb507e3c086dad623e6d0a06e0b1098b"
+  },
+  "files": [
+    {
+      "digest": "sha256:17153ad06240d82336d507437fa8d4a8bb507e3c086dad623e6d0a06e0b1098b",
+      "size": 11738,
+      "uri": "skill://dev-rust-ratatui-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:d76223e01b38f7e30bfa91dc5357b4bf4dcd3acc4cd00900f17ef2e0b3f73114",
+      "size": 14504,
+      "uri": "skill://dev-rust-ratatui-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0e4f6c50ef4f71d8decc8544158fc440d4a268efab3e127181c87db442c7ace2",
+      "size": 116,
+      "uri": "skill://dev-rust-ratatui-work-on/evals/files/add-surface-unit/NOTICE.md"
+    },
+    {
+      "digest": "sha256:ac637eaa1e4e98878b21efc1c4ef17c40e2f2f24d5731c5f6144499e4fc7ab78",
+      "size": 116,
+      "uri": "skill://dev-rust-ratatui-work-on/evals/files/add-surface-unit/code/unit-notes.md"
+    },
+    {
+      "digest": "sha256:302de59e7932357aa1b26b45dc8f83d07dfc0401cd2136643ff9b21525d7b81a",
+      "size": 117,
+      "uri": "skill://dev-rust-ratatui-work-on/evals/files/create-tui-from-scaffold/NOTICE.md"
+    },
+    {
+      "digest": "sha256:f36b2d24132a6d7279a0c82ace90f93846908da54c099fd4c102144e682d7f8e",
+      "size": 151,
+      "uri": "skill://dev-rust-ratatui-work-on/evals/files/create-tui-from-scaffold/app-notes.md"
+    },
+    {
+      "digest": "sha256:3518d1b062628c59036734f6891fb593bdde2ed58cfe4d48bf4c7a7938ea3c47",
+      "size": 130,
+      "uri": "skill://dev-rust-ratatui-work-on/evals/files/fix-terminal-restore-and-draw-error/NOTICE.md"
+    },
+    {
+      "digest": "sha256:382c142dd99f5fb630fdd855ea25d266ebac80bb32ddd4863d9546bb14aba08e",
+      "size": 169,
+      "uri": "skill://dev-rust-ratatui-work-on/evals/files/fix-terminal-restore-and-draw-error/code/entry-notes.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-ratatui-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:7cf1e6c88b29609d5dab5f14dc8b26f5e2630258a69ad65f0e481e1ef2680fd7",
+      "size": 1212,
+      "uri": "skill://dev-rust-ratatui-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:806bab5bb0494783de3fd64bf7592c80a77799040d1b7f7fff515ddfb69e2e00",
+      "size": 9157,
+      "uri": "skill://dev-rust-ratatui-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:d9b6691c736a6f07d4e8cca58213db253b2c2d109649350448d8674260d6617b",
+      "size": 1356,
+      "uri": "skill://dev-rust-ratatui-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:2bd9148e2f12c553f09771ba98dee029636bf65578be3bbb22b1e4ee57f6cfdf",
+      "size": 840,
+      "uri": "skill://dev-rust-ratatui-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on ratatui 0.30.2 terminal user interfaces in the estate shape: a framework-free core crate holding the domain store, and a surface crate that alone pins ratatui at =0.30.2, owns the app struct and its widget tree (list + status bar) over a terminal backend, and is exercised headlessly through ratatui's documented TestBackend route (draw into a TestBackend terminal, assert on the buffer contents) in tests. Covers the immediate-rendering app model, the run()/init()/restore() entry points, the feature graph (defaults = crossterm 0.29 backend, all-widgets, macros, layout-cache), and checked procedures for creating a TUI app from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing a ratatui app, a Terminal draw loop, a Frame render function, or a widget tree. Trigger keywords: ratatui, crossterm, TestBackend, Terminal, Frame, TUI, tui-app.",
+    "name": "dev-rust-ratatui-work-on"
+  },
+  "uri": "skill://dev-rust-ratatui-work-on/SKILL.md"
+}

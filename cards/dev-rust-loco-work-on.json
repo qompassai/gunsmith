@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a5bec1665570888901ad037b1e2218bb2655b114407c337af425174e86aa9727"
+  },
+  "files": [
+    {
+      "digest": "sha256:a5bec1665570888901ad037b1e2218bb2655b114407c337af425174e86aa9727",
+      "size": 13431,
+      "uri": "skill://dev-rust-loco-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:7990c493be8e758562acf6a39f11aa79a4116f72de3a3dce7ac8c720a640d2be",
+      "size": 14246,
+      "uri": "skill://dev-rust-loco-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:894ac03711a33f6672bd5d303b67137ee9c7cb06e415d3f847ffc1a33f53dfec",
+      "size": 125,
+      "uri": "skill://dev-rust-loco-work-on/evals/files/add-items-controller/NOTICE.md"
+    },
+    {
+      "digest": "sha256:3043d8b0a80d6d68760e540e1ca0a1284b81802778475f114e074af10c7fd7a0",
+      "size": 147,
+      "uri": "skill://dev-rust-loco-work-on/evals/files/add-items-controller/code/controller-notes.md"
+    },
+    {
+      "digest": "sha256:655bd5289af356e6df3fd1c76e42a79f37d9d9b59e0df591e311a20dd6878702",
+      "size": 114,
+      "uri": "skill://dev-rust-loco-work-on/evals/files/create-service-from-scaffold/NOTICE.md"
+    },
+    {
+      "digest": "sha256:699a19b680438683ce330e3bcc78baa7a98e60e38693d630cb60d9b91ea7bae6",
+      "size": 143,
+      "uri": "skill://dev-rust-loco-work-on/evals/files/create-service-from-scaffold/service-notes.md"
+    },
+    {
+      "digest": "sha256:da99556945ca07170274c1fdb8af4d577e89a8de4ce93d32dc2fa7c11203f7ee",
+      "size": 132,
+      "uri": "skill://dev-rust-loco-work-on/evals/files/fix-db-free-boot-config/NOTICE.md"
+    },
+    {
+      "digest": "sha256:43ece66af8a0c3fa2d8d690d9e90e75e5e07c53701d0cd4f08c58d184b1c61c4",
+      "size": 71,
+      "uri": "skill://dev-rust-loco-work-on/evals/files/fix-db-free-boot-config/config/development.yaml"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-loco-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:6a29fc02c89485e5bac1351d6d743df934be92144150ad12182f82a1d8c8201f",
+      "size": 1206,
+      "uri": "skill://dev-rust-loco-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:ed2fe1d4e49a0ee4e082b0546bbb561b966d93f5790369972c93b2d271586a04",
+      "size": 11478,
+      "uri": "skill://dev-rust-loco-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:459252dc3fb8e4dc88f977933e5735db07ea398345029f517e7b692a02dcbd6b",
+      "size": 1361,
+      "uri": "skill://dev-rust-loco-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d696b809c90d81d9448c116632a8dc0137979d1d9a3cd3d224665468821d1b65",
+      "size": 1068,
+      "uri": "skill://dev-rust-loco-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Loco (loco-rs) 1.4.0 web services in the estate shape: a framework-free core crate holding the domain service, and a surface crate that alone depends on Loco, pinned loco-rs = \"=1.4.0\" with default features off (DB-free services select cli + cache_inmem; testing in dev-dependencies), with a Hooks impl booting via the no-DB create_app, controllers assembled as Routes and mounted through AppRoutes::with_default_routes, config/<env>.yaml per environment, a cli::main binary, and headless request tests via loco_rs::testing::request with #[serial]. Covers the Hooks trait, Routes/AppRoutes model, Error status mapping, feature discipline, and procedures for creating a service from the ardor scaffold / wannier cell, adding a controller, and upgrading the pinned version. Use when writing/reviewing a Loco app, a Hooks impl, a Loco controller, or a loco-rs dependency. Trigger keywords: loco, loco-rs, Hooks, AppRoutes, Routes, create_app, boot_test, testing::request, cargo loco, web service.",
+    "name": "dev-rust-loco-work-on"
+  },
+  "uri": "skill://dev-rust-loco-work-on/SKILL.md"
+}

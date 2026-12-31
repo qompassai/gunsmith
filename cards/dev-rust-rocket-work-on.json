@@ -1,0 +1,86 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "db2ae0ae95e62974965746a8a8176de0d624bc185591d57b992559141fae2f63"
+  },
+  "files": [
+    {
+      "digest": "sha256:db2ae0ae95e62974965746a8a8176de0d624bc185591d57b992559141fae2f63",
+      "size": 10010,
+      "uri": "skill://dev-rust-rocket-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:1d5f8dd773adf15437688487d27c339032027a0e4ba5dd561d49fb610130a42d",
+      "size": 16547,
+      "uri": "skill://dev-rust-rocket-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:012ea66edacb3fcf73e42c2f73a1c79918cc1c37c3d925fd085ae8004f5829eb",
+      "size": 120,
+      "uri": "skill://dev-rust-rocket-work-on/evals/files/add-route-with-guard/NOTICE.md"
+    },
+    {
+      "digest": "sha256:9f6493f2c0f3a677c66c7afa2bdf9fa743a0a1cad4ea45efc4f070d1e342053b",
+      "size": 157,
+      "uri": "skill://dev-rust-rocket-work-on/evals/files/add-route-with-guard/lib.rs.excerpt"
+    },
+    {
+      "digest": "sha256:745306325d3fc2d0e3a2cd016bbf8d7eecb14b7934d244d6eef335272658cac8",
+      "size": 177,
+      "uri": "skill://dev-rust-rocket-work-on/evals/files/create-service-from-scaffold/NOTICE.md"
+    },
+    {
+      "digest": "sha256:0f6dc6882b7792e1446369ed1e70b9dea48c8aba7ad756342892c731b6bf2ffa",
+      "size": 86,
+      "uri": "skill://dev-rust-rocket-work-on/evals/files/create-service-from-scaffold/notes-core.Cargo.toml"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-rocket-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:2c7f55e980136ae1ef332054d5c092ea715b3bd7f79824d5f116d3c687a4022e",
+      "size": 1209,
+      "uri": "skill://dev-rust-rocket-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:8b7808e8a65029924bc1ebf68dde0e2e99d480cae161af1ef694c9b2461353de",
+      "size": 7443,
+      "uri": "skill://dev-rust-rocket-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:76c1705e2bff7177cf93a541bf1cd2c4ca5251866c2cf7c215b9e45e48d6cf5a",
+      "size": 1379,
+      "uri": "skill://dev-rust-rocket-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:d6c8ac84ed4801f19eae665853214ba0fe962d8871a76f2728f2e5d6d633c51d",
+      "size": 840,
+      "uri": "skill://dev-rust-rocket-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Rocket 0.5.4 web services in the estate shape: a framework-free core crate holding the domain service and its typed errors, and a surface crate that alone depends on Rocket, pins rocket at =0.5.4, owns the Rocket builder, managed state, route handlers, guards, and responder mapping, and is exercised headlessly through Rocket's documented local client (rocket::local::blocking). Covers core types and entry points, the idiomatic bootstrap, the routing/handler and forwarding model, managed State, the Responder/Option/Result error model and catchers, and the checked procedures for creating a web service from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing a Rocket service, route handlers, request guards, or a Rocket scaffold. Trigger keywords: rocket, rocket.rs, routes!, launch, FromRequest, Responder, managed state, local client, web service.",
+    "name": "dev-rust-rocket-work-on"
+  },
+  "uri": "skill://dev-rust-rocket-work-on/SKILL.md"
+}

@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0a84de323c4208afbd0a361d2cdc35ec7728c610e2fc385824f467e17e19f6fa"
+  },
+  "files": [
+    {
+      "digest": "sha256:6e1dd3660cb3280600bb2426d45c48337162f61b96df95b8e4be0af379196a7d",
+      "size": 3631,
+      "uri": "skill://dev-rust-public-api-probe-compatibility/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:0a84de323c4208afbd0a361d2cdc35ec7728c610e2fc385824f467e17e19f6fa",
+      "size": 5440,
+      "uri": "skill://dev-rust-public-api-probe-compatibility/SKILL.md"
+    },
+    {
+      "digest": "sha256:bdae1684633e71c8478e882d75726db0515510a49ade4a6e6aed64a212540e80",
+      "size": 14030,
+      "uri": "skill://dev-rust-public-api-probe-compatibility/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-public-api-probe-compatibility/flake.lock"
+    },
+    {
+      "digest": "sha256:27d509bd9e6500dcc1d192d47b3357018fcdb970dc5350434024ad68dc5449a7",
+      "size": 1081,
+      "uri": "skill://dev-rust-public-api-probe-compatibility/flake.nix"
+    },
+    {
+      "digest": "sha256:be16dd347810aa2c25f77fa91be826fe1367ee998220ca70a542be0723dd265e",
+      "size": 1276,
+      "uri": "skill://dev-rust-public-api-probe-compatibility/references/CENSUS.md"
+    },
+    {
+      "digest": "sha256:dbf9453a6a67f444b168145dd863e745263334910de0b2458ed02470255589ae",
+      "size": 2724,
+      "uri": "skill://dev-rust-public-api-probe-compatibility/scripts/api_probe.py"
+    },
+    {
+      "digest": "sha256:e5735ede759f567c251787cf7e915ac1ba1367370272aa415cbac4fa2190c173",
+      "size": 5292,
+      "uri": "skill://dev-rust-public-api-probe-compatibility/skill-card.md"
+    },
+    {
+      "digest": "sha256:2a4d2fb5432df67b6eaae6349789acdc85cfb84789a0a6a0b883db522f6e3873",
+      "size": 3642,
+      "uri": "skill://dev-rust-public-api-probe-compatibility/tests/test_api_probe.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Decide whether a change to a Rust library breaks the people who use it, and so whether the next version is major, minor or patch. Ships a probe that compiles a user's code against the old and the new library. Use before releasing a library crate, when adding a field, variant, trait method or bound to a public item, or when designing an API that must grow later. Not for the upload itself (dev-rust-cargo-publish-crates), choosing dependency versions (dev-rust-cargo-secure-manifest) or interfaces that are not Rust (api-and-interface-design).",
+    "license": "Apache-2.0",
+    "name": "dev-rust-public-api-probe-compatibility"
+  },
+  "uri": "skill://dev-rust-public-api-probe-compatibility/SKILL.md"
+}

@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "ed3b1ece0281554cce3d79171922d1885f633d6dc164a93cfe5ef1f024b245b6"
+  },
+  "files": [
+    {
+      "digest": "sha256:ed3b1ece0281554cce3d79171922d1885f633d6dc164a93cfe5ef1f024b245b6",
+      "size": 12160,
+      "uri": "skill://dev-rust-macroquad-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:b90106fbf6ac8145c92cfe18b4478447bc65189630013a3bd32f86349443a875",
+      "size": 13951,
+      "uri": "skill://dev-rust-macroquad-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:3eca380e4ac37ddc116de5950deee4fa6e490771621a025ceca1311f8342c2c1",
+      "size": 108,
+      "uri": "skill://dev-rust-macroquad-work-on/evals/files/add-surface-unit/NOTICE.md"
+    },
+    {
+      "digest": "sha256:75d6e845c16b6d9a3ab7703e6c3f61cd0c0a73c4bef5f312a2c2021bf14785f2",
+      "size": 117,
+      "uri": "skill://dev-rust-macroquad-work-on/evals/files/add-surface-unit/code/unit-notes.md"
+    },
+    {
+      "digest": "sha256:077b3d5982ac79969d7144bcb8ab66b1d86ee5c29c9654f6e2e110a2aa8f7917",
+      "size": 118,
+      "uri": "skill://dev-rust-macroquad-work-on/evals/files/create-game-from-scaffold/NOTICE.md"
+    },
+    {
+      "digest": "sha256:bb2bc13fd26cd26e66d2079bed8b52ed62c47675dfc5f590577e9db6d16efda9",
+      "size": 145,
+      "uri": "skill://dev-rust-macroquad-work-on/evals/files/create-game-from-scaffold/game-notes.md"
+    },
+    {
+      "digest": "sha256:8c5c02afe97ae8cd10a22a890c5c931a8b6bf5ce6f1983cd8cee7ebf4c46ecdc",
+      "size": 100,
+      "uri": "skill://dev-rust-macroquad-work-on/evals/files/headless-step-frame-tests/NOTICE.md"
+    },
+    {
+      "digest": "sha256:bd1c2115a4d05c7e02fd4ef2b056caf1ddf87240ebee93523ebf12815af59633",
+      "size": 116,
+      "uri": "skill://dev-rust-macroquad-work-on/evals/files/headless-step-frame-tests/code/test-notes.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-macroquad-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:f6511c6a52b781c571b477472997a01c09c8e68cacd0c499b2d14d9f99e5c4fd",
+      "size": 1270,
+      "uri": "skill://dev-rust-macroquad-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:ce32ac48267e889a50cddfe45dbe09d1adc815cb05d21d3063872a98090bc141",
+      "size": 11213,
+      "uri": "skill://dev-rust-macroquad-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:b6142188ce1a041e811544a63d99382d849a0782e0ebf4ddea08f9b893cb07a4",
+      "size": 1345,
+      "uri": "skill://dev-rust-macroquad-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:5fbe51b80517c6fe74b92726a6f78b71857f0d4b29ad36dbec7a75e3125a0ecc",
+      "size": 951,
+      "uri": "skill://dev-rust-macroquad-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on macroquad 0.4.16 game loops in the estate shape: a framework-free core crate holding the game state (validated, bounded entity store with a per-frame step transition), and a surface crate that alone pins macroquad at =0.4.16, owns the #[macroquad::main] entry, the window_conf, the frame loop and all draw calls, and is exercised headlessly by driving its factored step_frame method (which delegates every state transition to the core) in tests \u2014 macroquad documents no headless test route, and window creation is the named headless limit. Covers the immediate per-frame loop model, the Conf / miniquad::Conf pair, the feature graph (6 flags, 0 default), and checked procedures for creating a game from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing a macroquad game loop, a #[macroquad::main] entry, or macroquad draw code. Trigger keywords: macroquad, miniquad, game loop, next_frame, window_conf, draw_circle, game-loop.",
+    "name": "dev-rust-macroquad-work-on"
+  },
+  "uri": "skill://dev-rust-macroquad-work-on/SKILL.md"
+}

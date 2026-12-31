@@ -1,0 +1,96 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "93f5b2f33e047f8552043cdf4dac20885bddd4cdce693c628de6efdaae48c04e"
+  },
+  "files": [
+    {
+      "digest": "sha256:93f5b2f33e047f8552043cdf4dac20885bddd4cdce693c628de6efdaae48c04e",
+      "size": 11393,
+      "uri": "skill://dev-rust-relm4-work-on/SKILL.md"
+    },
+    {
+      "digest": "sha256:75d2f0a361653c6585f56789be58ac6ed008024101add6fe637e014abba1a4e2",
+      "size": 14584,
+      "uri": "skill://dev-rust-relm4-work-on/evals/evals.json"
+    },
+    {
+      "digest": "sha256:6d105da4f93a9d4079ec2f60ec8d324f321511dfc0dbf4862fadd4a017acb803",
+      "size": 117,
+      "uri": "skill://dev-rust-relm4-work-on/evals/files/add-message-and-shown-value/NOTICE.md"
+    },
+    {
+      "digest": "sha256:e78cd6c0ebc459f060d82f9bfb93a20662dee4086d11c182030503e5acf2f5c5",
+      "size": 147,
+      "uri": "skill://dev-rust-relm4-work-on/evals/files/add-message-and-shown-value/code/unit-notes.md"
+    },
+    {
+      "digest": "sha256:19e7e55032e7aaa4612d10eb41c3cd3c2b534935d1e124464104a243ae871c10",
+      "size": 120,
+      "uri": "skill://dev-rust-relm4-work-on/evals/files/create-desktop-app-from-scaffold/NOTICE.md"
+    },
+    {
+      "digest": "sha256:6db6afacf9cbee5c192a86f60ccc62334a7995764fbd660c55e64212caaae6b7",
+      "size": 176,
+      "uri": "skill://dev-rust-relm4-work-on/evals/files/create-desktop-app-from-scaffold/app-notes.md"
+    },
+    {
+      "digest": "sha256:38424ef26a909b15209c6d2c979d04db2c34def184408a112bfe7610a2bc4451",
+      "size": 104,
+      "uri": "skill://dev-rust-relm4-work-on/evals/files/headless-apply-tests/NOTICE.md"
+    },
+    {
+      "digest": "sha256:74ea1d4013f5ca21e59f2d461221acae5623440b410aeb14d6a75253581c0221",
+      "size": 127,
+      "uri": "skill://dev-rust-relm4-work-on/evals/files/headless-apply-tests/code/test-notes.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://dev-rust-relm4-work-on/flake.lock"
+    },
+    {
+      "digest": "sha256:823cb2a5a74501ab1ffd128c527277a48c4e549f8bfb40ad8de6e66735ee6319",
+      "size": 1209,
+      "uri": "skill://dev-rust-relm4-work-on/flake.nix"
+    },
+    {
+      "digest": "sha256:43bb5ec673ba53769a418e6649dc621903509d8b44d99ba54a48d19cbe9e98ca",
+      "size": 11714,
+      "uri": "skill://dev-rust-relm4-work-on/references/docs-digest.md"
+    },
+    {
+      "digest": "sha256:2a8930be5719a69a46f8adf698c09fa1655a0ea02f930466e317ccd225c310f0",
+      "size": 1351,
+      "uri": "skill://dev-rust-relm4-work-on/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:45d508cd224ef618bb36fb352061f47802513983ef7ff0afdf428e132e854057",
+      "size": 847,
+      "uri": "skill://dev-rust-relm4-work-on/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work on Relm4 0.11.0 desktop apps in the estate shape: a framework-free core crate holding the domain store, and a surface crate that alone pins relm4 at =0.11.0, owns the model, the message enum, and a manual SimpleComponent implementation presenting the core store's items, exercised headlessly by driving the component's message logic directly (GTK widget construction is compile-gated only \u2014 Relm4 documents no in-process test route). Covers the Elm-style component model, the RelmApp entry point, the error-as-model-state discipline, the feature graph (default features only), and checked procedures for creating a desktop app from the ardor scaffold / wannier cell, adding a surface unit, and upgrading the pinned version. Use when writing or reviewing a Relm4 app, a SimpleComponent or Component implementation, a RelmApp bootstrap, or a GTK4 desktop surface. Trigger keywords: relm4, SimpleComponent, Component, RelmApp, ComponentSender, view!, desktop-app, GTK4.",
+    "name": "dev-rust-relm4-work-on"
+  },
+  "uri": "skill://dev-rust-relm4-work-on/SKILL.md"
+}

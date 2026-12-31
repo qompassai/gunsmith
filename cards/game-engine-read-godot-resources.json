@@ -1,0 +1,77 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a69953324445702746546c9f02efc07b89f2cc5d452834f95a7d7e7a05937720"
+  },
+  "files": [
+    {
+      "digest": "sha256:a69953324445702746546c9f02efc07b89f2cc5d452834f95a7d7e7a05937720",
+      "size": 6282,
+      "uri": "skill://game-engine-read-godot-resources/SKILL.md"
+    },
+    {
+      "digest": "sha256:f50638d872a411c733b77b33955058e367a8fc20bb8e684dc025c0a750bc4553",
+      "size": 13546,
+      "uri": "skill://game-engine-read-godot-resources/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d4188197a4114e1056060ed8a3739d8385e29c7657a9c43a54fa657919134fa6",
+      "size": 103,
+      "uri": "skill://game-engine-read-godot-resources/evals/files/absent-fields-and-cycle-report/NOTICE.md"
+    },
+    {
+      "digest": "sha256:b3237bddf5400b37e288797cc7bc4bedbb8dea5c62b385ddc2f26b7d0acf7b09",
+      "size": 307,
+      "uri": "skill://game-engine-read-godot-resources/evals/files/absent-fields-and-cycle-report/excerpts.txt"
+    },
+    {
+      "digest": "sha256:a8ae59e1a54a7a758170cf2594043d0d6ed8df6383fd2ced5dcb52c678509d35",
+      "size": 115,
+      "uri": "skill://game-engine-read-godot-resources/evals/files/classify-shared-item-database/NOTICE.md"
+    },
+    {
+      "digest": "sha256:ca75a63f6d6f36fdf176a887373f14953df0711e9925851cfeb3acf20c8e0ee0",
+      "size": 241,
+      "uri": "skill://game-engine-read-godot-resources/evals/files/classify-shared-item-database/items.tres"
+    },
+    {
+      "digest": "sha256:75d6e3c46b8c45cb6f19c3b0c3b2764ede875d6755eb070c6be37f3c78183444",
+      "size": 87,
+      "uri": "skill://game-engine-read-godot-resources/evals/files/local-to-scene-duplication/NOTICE.md"
+    },
+    {
+      "digest": "sha256:961710b4d42d3106e3346b6e3862ffd9b87fd990af1b59fa1aa8703d2ad7381f",
+      "size": 155,
+      "uri": "skill://game-engine-read-godot-resources/evals/files/local-to-scene-duplication/scenes.txt"
+    },
+    {
+      "digest": "sha256:9dfcfb0367088653836d33a30b9611eae116ce783813a4aa8325ecfcb102e200",
+      "size": 1451,
+      "uri": "skill://game-engine-read-godot-resources/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Read and lower Godot Resource data in estate terms: shared (flyweight) definitions versus per-instance copies, local-to-scene duplication, nested resource serialisation in .tres files, typed collections, and the string-ID / path discipline that census_godot_project surfaces and the estate-scene-spec/1 lowering must preserve. Use when reading a studied Godot project's data, designing data containers for an ardor title, or deciding whether a value is a shared definition, a copy, or runtime-only state. Trigger keywords: Resource, RefCounted, .tres, local_to_scene, duplicate, flyweight, nested resource, item database.",
+    "license": "Apache-2.0",
+    "name": "game-engine-read-godot-resources"
+  },
+  "uri": "skill://game-engine-read-godot-resources/SKILL.md"
+}

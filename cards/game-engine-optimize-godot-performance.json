@@ -1,0 +1,72 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "0b86624c992b8b2d47d708dc0c606f0ad10d190d5c883b955378411b97fec0ab"
+  },
+  "files": [
+    {
+      "digest": "sha256:b4fa5cebe3e8efc433dc0458b55fc1c8ba0c2a00ff6ce67f17e19d4de6dd5a82",
+      "size": 6587,
+      "uri": "skill://game-engine-optimize-godot-performance/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:0b86624c992b8b2d47d708dc0c606f0ad10d190d5c883b955378411b97fec0ab",
+      "size": 6448,
+      "uri": "skill://game-engine-optimize-godot-performance/SKILL.md"
+    },
+    {
+      "digest": "sha256:b16f13de5ffc1ab21ad13be290cd0afc520688143d27970933571529d404c68f",
+      "size": 18923,
+      "uri": "skill://game-engine-optimize-godot-performance/evals/evals.json"
+    },
+    {
+      "digest": "sha256:e9ae3bd4b75c8319cc8a3e341fb5c5cc7c9709ba6823320ce23c1368126303e3",
+      "size": 331,
+      "uri": "skill://game-engine-optimize-godot-performance/evals/files/frame-drops-triage/NOTICE.md"
+    },
+    {
+      "digest": "sha256:bf81cd4aecd8c2783b39084345a6092f2a62253b28c2dbbd8d5c3cd4214e361a",
+      "size": 518,
+      "uri": "skill://game-engine-optimize-godot-performance/evals/files/frame-drops-triage/profiler-capture.txt"
+    },
+    {
+      "digest": "sha256:21204208fbe0a87e6173138a2bb1b667e811c31b85c0c08d1707f4e820562109",
+      "size": 223,
+      "uri": "skill://game-engine-optimize-godot-performance/evals/files/physics-broadphase-cure/NOTICE.md"
+    },
+    {
+      "digest": "sha256:bdcd82aec8ca28993fc9819eb420e2abfca6a9cad38d4b662636dc271f41918a",
+      "size": 456,
+      "uri": "skill://game-engine-optimize-godot-performance/evals/files/physics-broadphase-cure/profiler-capture.txt"
+    },
+    {
+      "digest": "sha256:98d6e9eda9c841d3a68e973d2c97e731040a327774455b93900992613635bcaa",
+      "size": 1002,
+      "uri": "skill://game-engine-optimize-godot-performance/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "The estate performance skill: profile before optimising, name the bottleneck class (CPU logic, physics, draw calls, memory, load hitches), then apply the matching cure \u2014 pooling, visibility-gated processing, instanced/batched rendering, staggered expensive queries, simplified collision, worker-thread offload, texture compression. Written for torogao/lumen titles and for judging the performance of decompiled Godot projects under census. Use when a title drops frames, a budget is blown, or an optimisation is proposed. Trigger keywords: profiling, bottleneck, frame budget, object pooling, culling, draw calls, instancing, staggered updates, MultiMesh.",
+    "license": "Apache-2.0",
+    "name": "game-engine-optimize-godot-performance"
+  },
+  "uri": "skill://game-engine-optimize-godot-performance/SKILL.md"
+}

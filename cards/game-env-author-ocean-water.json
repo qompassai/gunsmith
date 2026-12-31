@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "590f072a9141a2bd34d8f33ea209fcd1821bda14ec7d37f2bd019398cdd5a483"
+  },
+  "files": [
+    {
+      "digest": "sha256:590f072a9141a2bd34d8f33ea209fcd1821bda14ec7d37f2bd019398cdd5a483",
+      "size": 12087,
+      "uri": "skill://game-env-author-ocean-water/SKILL.md"
+    },
+    {
+      "digest": "sha256:d6cb263e3d6a7bda2877754aa3cd5e16191e6de2ad1d09c0927ded9fb37fb608",
+      "size": 13627,
+      "uri": "skill://game-env-author-ocean-water/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c8de2c076b0c16ccdba38da26d0d5f126c02351db884983ae47424409b4e1cb9",
+      "size": 95,
+      "uri": "skill://game-env-author-ocean-water/evals/files/author-reference-spectrum/NOTICE.md"
+    },
+    {
+      "digest": "sha256:56ea0b671e9ed396bbd291f9d8a885c29b71f866d485bda1f67d2324f26f665e",
+      "size": 140,
+      "uri": "skill://game-env-author-ocean-water/evals/files/author-reference-spectrum/scene-notes.txt"
+    },
+    {
+      "digest": "sha256:a9f377b201df28fc55d5a9b8d5b2a424a755b5ab11c4af81e673ef4da30cc924",
+      "size": 63,
+      "uri": "skill://game-env-author-ocean-water/evals/files/buoyancy-inverts-spectrum/NOTICE.md"
+    },
+    {
+      "digest": "sha256:6f6fef4a9cf3cd98a1a18235fbe483c57358b2a8dd4175975955e433896a38e8",
+      "size": 181,
+      "uri": "skill://game-env-author-ocean-water/evals/files/buoyancy-inverts-spectrum/bug-report.txt"
+    },
+    {
+      "digest": "sha256:7742899147332f8113d6c750c871f3d2c4976aea93983d62972edbbc540d61f2",
+      "size": 119,
+      "uri": "skill://game-env-author-ocean-water/evals/files/harbour-four-probe-flotation/NOTICE.md"
+    },
+    {
+      "digest": "sha256:66d9f919073fbb5d024da49f1a8583ccca7185ec4476b5bae4e90871a7a2f8f1",
+      "size": 101,
+      "uri": "skill://game-env-author-ocean-water/evals/files/harbour-four-probe-flotation/harbour-notes.txt"
+    },
+    {
+      "digest": "sha256:03f895bf5653db9bb5d7e3ab4fc12f61bac0ce21a9e0d60ab32eeeb6cc4f119b",
+      "size": 1275,
+      "uri": "skill://game-env-author-ocean-water/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Open-ocean water for estate 3D scenes: a deep-water Gerstner spectrum (ocean-spec/1) shaded per pixel from its analytic derivatives, each wave faded at its own pixel footprint, Jacobian crest foam, Fresnel sky reflection plus a half-resolution planar pass, HDR sun glitter, subsurface crest light, Kelvin wakes and buoyancy queries that invert the same spectrum the renderer draws \u2014 plus the sheltered-water (harbour) variant: depth-aware planar reflections, rain rings, four-probe hull flotation and turn-following wake trails. Use when a torogao/lumen scene, WebGL/WebGPU output, or verdict still needs a sea, a horizon, a harbour, boats that float, or water that stays sharp from 2 m above the waves to the horizon. Trigger keywords: ocean, Gerstner, sea state, foam, wake, buoyancy, harbour water, planar reflection.",
+    "name": "game-env-author-ocean-water"
+  },
+  "uri": "skill://game-env-author-ocean-water/SKILL.md"
+}

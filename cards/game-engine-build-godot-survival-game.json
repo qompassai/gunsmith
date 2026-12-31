@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "733ef9dce1dedbce565cd33b5edffe26446bbbf100579ce518b3aad4e8f721eb"
+  },
+  "files": [
+    {
+      "digest": "sha256:733ef9dce1dedbce565cd33b5edffe26446bbbf100579ce518b3aad4e8f721eb",
+      "size": 5971,
+      "uri": "skill://game-engine-build-godot-survival-game/SKILL.md"
+    },
+    {
+      "digest": "sha256:dc171cc9715d96399f36274685232d157bc8a250c01062c3d1925fb1199078a7",
+      "size": 14337,
+      "uri": "skill://game-engine-build-godot-survival-game/evals/evals.json"
+    },
+    {
+      "digest": "sha256:fbbffc5ddc3d7369256e00f2bc9dbfb8d46deef0f7671a6a217aad084c6350c1",
+      "size": 212,
+      "uri": "skill://game-engine-build-godot-survival-game/evals/files/balance-needs-decay-table/decay-table.md"
+    },
+    {
+      "digest": "sha256:63c7354453e58aa4e923c506770ccb15086aafe1648b7ecdb26174f38a7d6657",
+      "size": 187,
+      "uri": "skill://game-engine-build-godot-survival-game/evals/files/scaffold-survival-title/title-brief.md"
+    },
+    {
+      "digest": "sha256:b621551917921464fc4c6f63024731bab916300293ee63063d3e0a55f10b7a24",
+      "size": 207,
+      "uri": "skill://game-engine-build-godot-survival-game/evals/files/transactional-crafting-and-discovery/recipe-table.md"
+    },
+    {
+      "digest": "sha256:1774ea02414553d16ce33c7c22bb7a5afccb1f340af17448d96c31f68b1290b7",
+      "size": 1304,
+      "uri": "skill://game-engine-build-godot-survival-game/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Survival-genre template for ardor and boudoir: activity-scaled needs decay with gradual (never instant) starvation consequences, tiered tool yields, stack-and-weight inventory discipline, recipe discovery instead of recipe guessing, spawn safe zones, and the world-state separation (clock and world state held outside UI). Use when scaffolding a survival, gathering, or crafting title, or reviewing its balance tables. Trigger keywords: survival, needs, hunger, decay rate, crafting, recipe discovery, tool tier, safe zone, stack limit, weight capacity.",
+    "license": "Apache-2.0",
+    "name": "game-engine-build-godot-survival-game"
+  },
+  "uri": "skill://game-engine-build-godot-survival-game/SKILL.md"
+}

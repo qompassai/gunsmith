@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "f3b390e9f69731d69c0f41458aad11ed3992a9f09cde0b2639deb84b767d53e9"
+  },
+  "files": [
+    {
+      "digest": "sha256:f3b390e9f69731d69c0f41458aad11ed3992a9f09cde0b2639deb84b767d53e9",
+      "size": 5902,
+      "uri": "skill://game-engine-architect-godot-signals/SKILL.md"
+    },
+    {
+      "digest": "sha256:3b8fbbada050fb036d31e0c475d64261ffdaca54c58d9153d22430832b208253",
+      "size": 13903,
+      "uri": "skill://game-engine-architect-godot-signals/evals/evals.json"
+    },
+    {
+      "digest": "sha256:5925916b468b3b1e5e30c4135f22368dceec0c51b73bcb127b7569edc5dd1da5",
+      "size": 440,
+      "uri": "skill://game-engine-architect-godot-signals/evals/files/census-decompiled-event-flow/snippet-notes.md"
+    },
+    {
+      "digest": "sha256:24fc241ec8d3168f39f3e596256a577e45dbce40cbe88f0f083c97598220ec60",
+      "size": 172,
+      "uri": "skill://game-engine-architect-godot-signals/evals/files/design-event-schema/scene-brief.md"
+    },
+    {
+      "digest": "sha256:5e2ba8ad860cbb191650400acb220c7126e52adc83c7efa2c58935e6a17f8372",
+      "size": 265,
+      "uri": "skill://game-engine-architect-godot-signals/evals/files/fix-ghost-connection/wiring-notes.md"
+    },
+    {
+      "digest": "sha256:c92c5c062af3ee39182dfe6b2d3b7c6e5ff77d614dd9ea9417f96b928872cd72",
+      "size": 948,
+      "uri": "skill://game-engine-architect-godot-signals/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Typed-event discipline for Godot-shaped systems and for the estate's shared event-graph work (G5): signals travel up, calls travel down, events are past-tense facts, buses are scoped by reach, one-shot and deferred connections are explicit, and dynamic connections are always disconnected. Use when reading decompiled GDScript event flow, designing an event schema for ardor/torogao/lumen, or reviewing a signal-heavy scene. Trigger keywords: signal up call down, typed signal, event bus, CONNECT_ONE_SHOT, CONNECT_DEFERRED, ghost connection, Callable bind unbind.",
+    "license": "Apache-2.0",
+    "name": "game-engine-architect-godot-signals"
+  },
+  "uri": "skill://game-engine-architect-godot-signals/SKILL.md"
+}

@@ -1,0 +1,67 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a9538fc6326aee15c87f4482f4fbe880fc7763f38aa6c602ff281f555ffc787b"
+  },
+  "files": [
+    {
+      "digest": "sha256:a9538fc6326aee15c87f4482f4fbe880fc7763f38aa6c602ff281f555ffc787b",
+      "size": 5275,
+      "uri": "skill://game-engine-compose-godot-entities/SKILL.md"
+    },
+    {
+      "digest": "sha256:a771af664549627bf47229144fd9934c33275a176c78f52a02790437e2d104f6",
+      "size": 15143,
+      "uri": "skill://game-engine-compose-godot-entities/evals/evals.json"
+    },
+    {
+      "digest": "sha256:f7a664690e2ec8ed9b4bd99e4bbf7b2d4ebf1a99aff06828bb7a135a286bb31b",
+      "size": 187,
+      "uri": "skill://game-engine-compose-godot-entities/evals/files/review-sibling-lookup/NOTICE.md"
+    },
+    {
+      "digest": "sha256:3d5e23716b0b4b071032ae03ecdfc671b14a040e7ba1a181d999be6e53d2a8f2",
+      "size": 255,
+      "uri": "skill://game-engine-compose-godot-entities/evals/files/review-sibling-lookup/poison_component.gd"
+    },
+    {
+      "digest": "sha256:cddd8ba28952312661af1e4fb40fa9a3406fbdf971c0b6a2cc297284ba94dad5",
+      "size": 198,
+      "uri": "skill://game-engine-compose-godot-entities/evals/files/split-god-object/NOTICE.md"
+    },
+    {
+      "digest": "sha256:0b22e9e390b3d77d46b1ab90abe6ca2e9b408651784d5c9d552993314e3ffdbc",
+      "size": 649,
+      "uri": "skill://game-engine-compose-godot-entities/evals/files/split-god-object/god_player.gd"
+    },
+    {
+      "digest": "sha256:03c3013df1f38c082d1876592d657badfbd4d72af1fcabe9224994b982ba4c9c",
+      "size": 1297,
+      "uri": "skill://game-engine-compose-godot-entities/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Entity composition discipline for ardor/torogao/lumen authoring: an entity is an orchestrator root plus single-responsibility components (health, velocity, hitbox, status, input, visual sync); components report up by events and receive work by calls down; dependencies are injected explicitly, never discovered by tree position; state lives as child state where that is the model. Use when designing an entity, splitting a god-object script, or reviewing component wiring in a scene spec. Trigger keywords: composition, orchestrator, has-a, component, health component, velocity component, signal up method down, dependency injection.",
+    "license": "Apache-2.0",
+    "name": "game-engine-compose-godot-entities"
+  },
+  "uri": "skill://game-engine-compose-godot-entities/SKILL.md"
+}

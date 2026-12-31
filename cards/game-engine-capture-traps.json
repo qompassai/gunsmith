@@ -1,0 +1,197 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a9ba526f655018c54f350e8330258fa761ea16dfd90fc32b561f8d9bb5959470"
+  },
+  "files": [
+    {
+      "digest": "sha256:3f9fdff0c28b7bd854e13b57e9387c925b5b8b00055fafaac1196a7d5bfcd0d1",
+      "size": 2689,
+      "uri": "skill://game-engine-capture-traps/ATTRIBUTION.md"
+    },
+    {
+      "digest": "sha256:a9ba526f655018c54f350e8330258fa761ea16dfd90fc32b561f8d9bb5959470",
+      "size": 7241,
+      "uri": "skill://game-engine-capture-traps/SKILL.md"
+    },
+    {
+      "digest": "sha256:4f0f1b81f89008c7bb56c52c0b4fc0fb45575893d331a33b2bfccc751cfde54d",
+      "size": 17457,
+      "uri": "skill://game-engine-capture-traps/evals/evals.json"
+    },
+    {
+      "digest": "sha256:38ee64803a443cbab7ece1dbd3d1bdd52fd2558066e4456a3ca9ef1722e7ce1b",
+      "size": 210,
+      "uri": "skill://game-engine-capture-traps/evals/files/find-loop-frame/NOTICE.md"
+    },
+    {
+      "digest": "sha256:218bc188b2420d9a7b619bc4ddb368694994513c2ece41494a842a4a2b13791a",
+      "size": 165,
+      "uri": "skill://game-engine-capture-traps/evals/files/find-loop-frame/frames/frame_001.png"
+    },
+    {
+      "digest": "sha256:5be3ba8d5490a9c3d8a6f574889bbf3fbc5c3febb580f9b11056802d299565c0",
+      "size": 164,
+      "uri": "skill://game-engine-capture-traps/evals/files/find-loop-frame/frames/frame_002.png"
+    },
+    {
+      "digest": "sha256:bf936b319c4407b19a8e56ab9455f2685f70fca79f96d113ccaae607bd09d0e0",
+      "size": 162,
+      "uri": "skill://game-engine-capture-traps/evals/files/find-loop-frame/frames/frame_003.png"
+    },
+    {
+      "digest": "sha256:4520e4d9c08492b02543baff1270aee2e674b466f2904127c22f231a7aafd31b",
+      "size": 165,
+      "uri": "skill://game-engine-capture-traps/evals/files/find-loop-frame/frames/frame_004.png"
+    },
+    {
+      "digest": "sha256:c16585fc87b959efee7efa484eb42b56795f13a01c503e2d3f9a43f0b8b9ba78",
+      "size": 163,
+      "uri": "skill://game-engine-capture-traps/evals/files/find-loop-frame/frames/frame_005.png"
+    },
+    {
+      "digest": "sha256:caa8a0df75968ffe9493d1fc664bceaeb38029e51636b457e7be8fb835122635",
+      "size": 163,
+      "uri": "skill://game-engine-capture-traps/evals/files/find-loop-frame/frames/frame_006.png"
+    },
+    {
+      "digest": "sha256:c8b5de5e0858bf991661606e641d7339b439bcad36f8a996ea650d0bd5906734",
+      "size": 165,
+      "uri": "skill://game-engine-capture-traps/evals/files/find-loop-frame/frames/frame_007.png"
+    },
+    {
+      "digest": "sha256:c2f8ac3320e17ba3f47a824392f056063dba25ce3dd2504e00d6fd42f5f474ac",
+      "size": 163,
+      "uri": "skill://game-engine-capture-traps/evals/files/find-loop-frame/frames/frame_008.png"
+    },
+    {
+      "digest": "sha256:b4fd524019a91d36f37ad86a6baba6141c0be360c88451d5c472ddbeb0177a1c",
+      "size": 164,
+      "uri": "skill://game-engine-capture-traps/evals/files/find-loop-frame/frames/frame_009.png"
+    },
+    {
+      "digest": "sha256:aae1d64646260a9849eb62f00b1698ea36326613069b37aa87b6948f8fc96aa6",
+      "size": 166,
+      "uri": "skill://game-engine-capture-traps/evals/files/find-loop-frame/frames/frame_010.png"
+    },
+    {
+      "digest": "sha256:bf936b319c4407b19a8e56ab9455f2685f70fca79f96d113ccaae607bd09d0e0",
+      "size": 162,
+      "uri": "skill://game-engine-capture-traps/evals/files/find-loop-frame/frames/frame_011.png"
+    },
+    {
+      "digest": "sha256:59c60e8bcbe5ddbe3189a7228bc4bef6ce6e87223c98c2521a9a31733560fba9",
+      "size": 165,
+      "uri": "skill://game-engine-capture-traps/evals/files/find-loop-frame/frames/frame_012.png"
+    },
+    {
+      "digest": "sha256:46485f08af44e9b83b53d05afc0ea58ca8ff5f91eac37522045af1f356257388",
+      "size": 165,
+      "uri": "skill://game-engine-capture-traps/evals/files/find-loop-frame/frames/frame_013.png"
+    },
+    {
+      "digest": "sha256:4b003cc3a2cb3aba8ba67cd5e1a8dfe60a4e67e32acf1f0fd157ef0e84d0b98e",
+      "size": 162,
+      "uri": "skill://game-engine-capture-traps/evals/files/find-loop-frame/frames/frame_014.png"
+    },
+    {
+      "digest": "sha256:13977a0c784f3ae804b53907278614ab6ecd65788c8bf17f32de26fea2708b61",
+      "size": 236,
+      "uri": "skill://game-engine-capture-traps/evals/files/loop-audio-cut/NOTICE.md"
+    },
+    {
+      "digest": "sha256:fa7ca6672896ca8e77c2f99617bc8a9a1d4642802df74fed48995dbb61158061",
+      "size": 264644,
+      "uri": "skill://game-engine-capture-traps/evals/files/loop-audio-cut/track.wav"
+    },
+    {
+      "digest": "sha256:4ae0a6cee3fb0c094f111829d251b7930f46b272a7033a71f897c8c801bedcca",
+      "size": 210,
+      "uri": "skill://game-engine-capture-traps/evals/files/slice-sprite-sheet/NOTICE.md"
+    },
+    {
+      "digest": "sha256:6d9489ed6814e8aaa16b54846e4c5b63331d4c829e29edcbe2174bff183b08da",
+      "size": 185,
+      "uri": "skill://game-engine-capture-traps/evals/files/slice-sprite-sheet/sheet.png"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://game-engine-capture-traps/flake.lock"
+    },
+    {
+      "digest": "sha256:8459fa1596da3bf264c78f01b01e6ddf7716ad883c4c1e448eea322401f28a3c",
+      "size": 1002,
+      "uri": "skill://game-engine-capture-traps/flake.nix"
+    },
+    {
+      "digest": "sha256:95073f7d38f3dd979bfd223e99f5d284984b3a48cfb54d0445de2be5d484f7c5",
+      "size": 5195,
+      "uri": "skill://game-engine-capture-traps/references/bevy-capture-traps.md"
+    },
+    {
+      "digest": "sha256:dd450c980f7f792f1dd2705756229de3170688ecf6d13bc7d7f8a905e365f5a9",
+      "size": 8545,
+      "uri": "skill://game-engine-capture-traps/references/godot-capture-traps.md"
+    },
+    {
+      "digest": "sha256:d7e606fb5192556b31c4e51c1693ff806ce8dd6e44f8c45c34df754073b7b705",
+      "size": 2147,
+      "uri": "skill://game-engine-capture-traps/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:07a2a60828d77b258fe841c44f934dcb8c99d75181daaef342c2b2064583f086",
+      "size": 7617,
+      "uri": "skill://game-engine-capture-traps/scripts/__pycache__/find_loop_frame.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:312df7666120b05ff8ce918bf7833937dd3fe53f0d5f1d27c0d79a3b87794741",
+      "size": 4833,
+      "uri": "skill://game-engine-capture-traps/scripts/__pycache__/grid_slice.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:54be5ce09ade7f4705342821797f8ae4fdda61b72d74bf7b72cc2d0ff6d3addf",
+      "size": 10186,
+      "uri": "skill://game-engine-capture-traps/scripts/__pycache__/loop_audio.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:689a947be536c1284aeb6f9d1557066c6e468b2eae57cae88dea1709104f1f06",
+      "size": 5539,
+      "uri": "skill://game-engine-capture-traps/scripts/find_loop_frame.py"
+    },
+    {
+      "digest": "sha256:490f7fdb416ba6eacd4b99d45e17b1da374fbca8c82532d82f99bea5a7d12e39",
+      "size": 4190,
+      "uri": "skill://game-engine-capture-traps/scripts/grid_slice.py"
+    },
+    {
+      "digest": "sha256:187a444204c534fefda0b344e60a774daed6a3c281e0111b16559fd70b5685a8",
+      "size": 7452,
+      "uri": "skill://game-engine-capture-traps/scripts/loop_audio.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Use when capturing deterministic screenshots or video from a Godot or Bevy game, when a Godot scene builds cleanly but nodes, properties, or shadows silently go missing, or when preparing small media utilities: Godot headless capture, Godot silent failure traps, Bevy capture from an offscreen render target, Bevy silent failure traps, grid slice of a sprite sheet into cells, finding a loop frame in a frame sequence, and cutting a seamless loop audio file. Trigger keywords: Godot headless capture, write-movie, silent failure traps, owner chain, SCRIPT ERROR gate, Bevy capture, offscreen render target, screenshot binary, grid slice, sprite sheet slice, loop frame, find loop point, loop audio, seamless loop, crossfade loop.",
+    "license": "MIT",
+    "name": "game-engine-capture-traps"
+  },
+  "uri": "skill://game-engine-capture-traps/SKILL.md"
+}

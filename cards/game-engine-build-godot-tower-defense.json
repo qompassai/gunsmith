@@ -1,0 +1,92 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d821fa46fbf503e00185ea8aa9687ee01020b1f8e501cff03eb02dbef02d0a35"
+  },
+  "files": [
+    {
+      "digest": "sha256:4a444a347e8d0fe42b6584216e4014ad4dd3e279b264f70bb54110d3757dd382",
+      "size": 3627,
+      "uri": "skill://game-engine-build-godot-tower-defense/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:d821fa46fbf503e00185ea8aa9687ee01020b1f8e501cff03eb02dbef02d0a35",
+      "size": 6333,
+      "uri": "skill://game-engine-build-godot-tower-defense/SKILL.md"
+    },
+    {
+      "digest": "sha256:3a9788255e6fb7637d47d119326f094ff0617f76e728ed35746c8bfb24a89bb0",
+      "size": 17637,
+      "uri": "skill://game-engine-build-godot-tower-defense/evals/evals.json"
+    },
+    {
+      "digest": "sha256:216d13af199eb411de86ea2b11975ce6ceb412b43c63786a5215b6539655a9de",
+      "size": 451,
+      "uri": "skill://game-engine-build-godot-tower-defense/evals/files/economy-interest-early-call/code/economy.gd"
+    },
+    {
+      "digest": "sha256:435e9a6c2270d80448fccd707c0ecbf39ecbfbd8cd7aad86365a3a1ff016ea55",
+      "size": 466,
+      "uri": "skill://game-engine-build-godot-tower-defense/evals/files/mazing-placement/code/placement.gd"
+    },
+    {
+      "digest": "sha256:567ed860e39b5a7f2c4071eb3874d13ecb2579f578902cb631b9272d0d7ca6f7",
+      "size": 752,
+      "uri": "skill://game-engine-build-godot-tower-defense/evals/files/review-design-checklist/design.md"
+    },
+    {
+      "digest": "sha256:caaf539eb7dc08ef9d670f4c66a2d1ad366f3bb6cedc7eb96f7cc5dbd602ce51",
+      "size": 684,
+      "uri": "skill://game-engine-build-godot-tower-defense/evals/files/scaffold-wave-data/code/wave_manager.gd"
+    },
+    {
+      "digest": "sha256:35ef488ef9e44562edcc52ad40119acf4ea2d31fe662b531b4b414c2ba1d4789",
+      "size": 274,
+      "uri": "skill://game-engine-build-godot-tower-defense/evals/files/scaffold-wave-data/spec.md"
+    },
+    {
+      "digest": "sha256:1a6726081762d2e0361ef9417a3a1d5854fa20abdc90da7492917a9c94f4e2c5",
+      "size": 839,
+      "uri": "skill://game-engine-build-godot-tower-defense/evals/files/targeting-priorities/code/tower.gd"
+    },
+    {
+      "digest": "sha256:2d9203de3b6432fca8b03b37edc14ecde8194f0e043362e86bca9140c4f0b797",
+      "size": 1256,
+      "uri": "skill://game-engine-build-godot-tower-defense/references/REFERENCES.md"
+    },
+    {
+      "digest": "sha256:177f41fdb75e56f4e30fb375f06ae7a35a46f042feb3dce0cab94d54de714a5d",
+      "size": 1290,
+      "uri": "skill://game-engine-build-godot-tower-defense/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:34a6a19aa74a7f5482f0e6e2bc7bacbd6b711d0b1071eb11c6082079db38dffb",
+      "size": 5552,
+      "uri": "skill://game-engine-build-godot-tower-defense/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Tower-defense template for ardor and boudoir: waves as data, towers as small state machines with named targeting priorities (first, last, strongest, weakest, closest) ranked by path progress, projectile lead prediction, throttled target acquisition, pooled projectiles and enemies, mazing only with path-existence validation before placement, and an economy with interest and early-call bonuses that cannot death-spiral. Use when scaffolding a TD or lane-defense title or reviewing its wave/targeting design. Trigger keywords: tower defense, wave manager, targeting priority, path progress, mazing, lead prediction, early call, interest economy.",
+    "license": "Apache-2.0",
+    "name": "game-engine-build-godot-tower-defense"
+  },
+  "uri": "skill://game-engine-build-godot-tower-defense/SKILL.md"
+}

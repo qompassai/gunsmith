@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d15283dc2dbdff055e7ff3f32da431a8333ef8e7007e33f4dda92a3a3cc4b6d2"
+  },
+  "files": [
+    {
+      "digest": "sha256:d15283dc2dbdff055e7ff3f32da431a8333ef8e7007e33f4dda92a3a3cc4b6d2",
+      "size": 6317,
+      "uri": "skill://game-engine-author-godot-shaders/SKILL.md"
+    },
+    {
+      "digest": "sha256:1a7a62ff28331fa98577ebfe7b5731a7d638b6a3c96f1d1d2ae9ad4ff98b8192",
+      "size": 13901,
+      "uri": "skill://game-engine-author-godot-shaders/evals/evals.json"
+    },
+    {
+      "digest": "sha256:1dea84b72182a2d938de5e7caee7c60dbea54dcf258cf7d80b8ea5cbc9c5b4c9",
+      "size": 188,
+      "uri": "skill://game-engine-author-godot-shaders/evals/files/hit-flash-without-breaking-batching/crowd-note.md"
+    },
+    {
+      "digest": "sha256:8b7d13573d87ad4b1f9c2b24acd2fb57a382ab0020b343f643dfad9955f0bb8e",
+      "size": 221,
+      "uri": "skill://game-engine-author-godot-shaders/evals/files/port-dissolve-effect/effect-note.md"
+    },
+    {
+      "digest": "sha256:4faecd4ec7c0dc748eeb4e4bbc7307f9b24b0b43b9b10ebf21ea45cfd3afc09c",
+      "size": 385,
+      "uri": "skill://game-engine-author-godot-shaders/evals/files/review-shader-draft/draft-notes.md"
+    },
+    {
+      "digest": "sha256:6c1a5b6b2f461892eabc4da2ce55f3aeb2d3a703643a649478b097ea2de9de5f",
+      "size": 1297,
+      "uri": "skill://game-engine-author-godot-shaders/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Portable shader-effect recipes rewritten for the estate's WGSL/GLSL surfaces: alpha-scissor and alpha-hash dissolve, per-instance hit-flash without breaking batching, triplanar projection for UV-less geometry, wind sway in the vertex stage, depth-based screen-space effects, and the cost rules behind them (branchless selection, vertex-before-fragment work, no macro toggles). Use when porting an effect seen in a Godot project, or authoring one of these effects for torogao/lumen. Extends local-vfx-* and media-particles-dissolve. Trigger keywords: dissolve, hit-flash, instance uniform, triplanar, alpha scissor, alpha hash, wind sway, screen-space effect, depth reconstruction.",
+    "license": "Apache-2.0",
+    "name": "game-engine-author-godot-shaders"
+  },
+  "uri": "skill://game-engine-author-godot-shaders/SKILL.md"
+}

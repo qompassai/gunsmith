@@ -1,0 +1,106 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "61961973e4be380aa29f3b471879e134b45b387c091b991490b18311439b2405"
+  },
+  "files": [
+    {
+      "digest": "sha256:61961973e4be380aa29f3b471879e134b45b387c091b991490b18311439b2405",
+      "size": 14561,
+      "uri": "skill://game-engine-godot-animation-convert/SKILL.md"
+    },
+    {
+      "digest": "sha256:cb28116b2b2e00529e73c7029750b14d5126e77e8f7e064f101fefc728df1c85",
+      "size": 20197,
+      "uri": "skill://game-engine-godot-animation-convert/evals/evals.json"
+    },
+    {
+      "digest": "sha256:57831592bc3ae107992be41f8fd775e60f70969b46b56528f4130d6e97f4f7ac",
+      "size": 260,
+      "uri": "skill://game-engine-godot-animation-convert/evals/files/census-godot-title/NOTICE.md"
+    },
+    {
+      "digest": "sha256:e1fc5e1539746be5f5d1257cb2abee2e73e1ec2c335f9366ede965102c24b638",
+      "size": 733,
+      "uri": "skill://game-engine-godot-animation-convert/evals/files/census-godot-title/pck_root/hero.tscn"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://game-engine-godot-animation-convert/flake.lock"
+    },
+    {
+      "digest": "sha256:7c3177c6da3676c5c1f2f5631de8c34c0d5505ae1cb3253b3a0e5f1c0f978485",
+      "size": 1016,
+      "uri": "skill://game-engine-godot-animation-convert/flake.nix"
+    },
+    {
+      "digest": "sha256:368c5384efdb5e42a5522ad0b9923dee597345a7b61eb1856463580c4987465b",
+      "size": 3214,
+      "uri": "skill://game-engine-godot-animation-convert/references/EASE.md"
+    },
+    {
+      "digest": "sha256:60564619e0d14e266d620a8ef3eefd16cbefb0d629c2258f413de0e6572bd9dc",
+      "size": 9597,
+      "uri": "skill://game-engine-godot-animation-convert/references/godot_ease.py"
+    },
+    {
+      "digest": "sha256:488bd05b32de5b14bdc80a7befa9c843ed7e7793b5da7eb671732052917d21b3",
+      "size": 1940,
+      "uri": "skill://game-engine-godot-animation-convert/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:329cee2cb7903550835939908d91ba9c4f5d5eecd4f4ba157a151120b2d80513",
+      "size": 19498,
+      "uri": "skill://game-engine-godot-animation-convert/tools/__pycache__/godot_text.cpython-312.pyc"
+    },
+    {
+      "digest": "sha256:7ee3e87d38c00ff8936b58ebf53fe2da297651ccbe1e864e998fc09b600eb67a",
+      "size": 15181,
+      "uri": "skill://game-engine-godot-animation-convert/tools/anim_census.py"
+    },
+    {
+      "digest": "sha256:363af7f153e60a0d005398c755fd680e3016fa87df225f1678c3e0e3207ceb01",
+      "size": 73242,
+      "uri": "skill://game-engine-godot-animation-convert/tools/convert.py"
+    },
+    {
+      "digest": "sha256:0fd4a5157e7defeba09dcde76c9ab0fdf4e2e7001fe2e0ffa2476ce515e9e811",
+      "size": 12047,
+      "uri": "skill://game-engine-godot-animation-convert/tools/godot_text.py"
+    },
+    {
+      "digest": "sha256:6ff21326fe530eacedf4033d928f24719b0434f38ca17663fdd32a945c484d82",
+      "size": 5653,
+      "uri": "skill://game-engine-godot-animation-convert/tools/script_census.py"
+    },
+    {
+      "digest": "sha256:ca9522eed1daed3137d9fd7b4e3eda077f0df98368b030ae312fa4f3ffedeadb",
+      "size": 22407,
+      "uri": "skill://game-engine-godot-animation-convert/tools/verify_conversion.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Convert a Godot title's animation data into frozen torogao-motion-clip/2 documents: two-route animation census (structural parser vs text counts, reconciled to zero), conversion under law v2.2 (three rate tiers, channel law, rig law, freeze through torogao-format's own motion-clip-check), an independent key-level verifier that shares no code with the converter, and a per-class measured loss report. Carries the fleet-shared Godot Math::ease reference (the true piecewise curve; the naive u^p law is struck). Proven on Modification App 0.12.3 (443 clips frozen, verifier PASS, governed runs byte-identical). Use when a Godot title's animation layer must be extracted and adapted into the estate, when a conversion must be re-run or audited, or when an eased segment, a bezier track, or a negative key time needs its conversion rule. Trigger keywords: godot animation convert, motion-clip, AnimationPlayer, SpriteFrames, bezier track, Math::ease, transition exponent, frame_zero_source_time, TG-CLIP, loss report.",
+    "name": "game-engine-godot-animation-convert"
+  },
+  "uri": "skill://game-engine-godot-animation-convert/SKILL.md"
+}

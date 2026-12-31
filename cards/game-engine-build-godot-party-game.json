@@ -1,0 +1,62 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "7cf54e595d029035693a81fa53e030622abf2a855adf41453e1e2777f20bfa39"
+  },
+  "files": [
+    {
+      "digest": "sha256:7cf54e595d029035693a81fa53e030622abf2a855adf41453e1e2777f20bfa39",
+      "size": 6159,
+      "uri": "skill://game-engine-build-godot-party-game/SKILL.md"
+    },
+    {
+      "digest": "sha256:578168c99794e127e21d26ce03a6fe4f410b0aa24f49be554a274959b95e73a5",
+      "size": 14518,
+      "uri": "skill://game-engine-build-godot-party-game/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b420f1b237e7f9534032f28428f0839a0ba7bdf827ebf8ba28fccd2c092e9ce0",
+      "size": 256,
+      "uri": "skill://game-engine-build-godot-party-game/evals/files/add-minigame-as-record/catalogue.md"
+    },
+    {
+      "digest": "sha256:fc6888baa9f20979febe41f3f2d2e244ee35d6d3cce1a680cf01df8e707fd9fb",
+      "size": 244,
+      "uri": "skill://game-engine-build-godot-party-game/evals/files/handle-mid-tournament-dropout/session-note.md"
+    },
+    {
+      "digest": "sha256:4446637c8034058a04fd98bc73c83c2dd1418dc0dc2deb7ddbe25b6b8691bb28",
+      "size": 209,
+      "uri": "skill://game-engine-build-godot-party-game/evals/files/scaffold-party-collection/title-brief.md"
+    },
+    {
+      "digest": "sha256:9f033884f7c0c3bad0ff732fc519cbb851171ee438ec83ba7900970274b6700b",
+      "size": 1233,
+      "uri": "skill://game-engine-build-godot-party-game/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Party / minigame-collection template for ardor and boudoir: minigames as data definitions, tournament state held outside minigame scenes, a dynamic input router that maps physical devices to player slots at runtime (joins and dropouts handled as events), standardised controls across every minigame, one-sentence instruction screens, 1v3 asymmetric balance, and per-player viewports for split-screen. Use when scaffolding a minigame collection or a local-multiplayer party title. Trigger keywords: party game, minigame, local multiplayer, dynamic input router, player join, dropout, 1v3, tournament scoring, split-screen.",
+    "license": "Apache-2.0",
+    "name": "game-engine-build-godot-party-game"
+  },
+  "uri": "skill://game-engine-build-godot-party-game/SKILL.md"
+}

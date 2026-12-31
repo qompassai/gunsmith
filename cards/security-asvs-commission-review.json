@@ -1,0 +1,147 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "cafcf2bb0f63e25c9b6327d78b2e5779f1f708913e7323971315fe1b3c5525f2"
+    },
+    "files": [
+      {
+        "digest": "sha256:aaefb30f78a63e620e1aa58d031fc55313ab838a35440267cd54254625ecfb15",
+        "size": 6319,
+        "uri": "skill://security-asvs-commission-review/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:cafcf2bb0f63e25c9b6327d78b2e5779f1f708913e7323971315fe1b3c5525f2",
+        "size": 6919,
+        "uri": "skill://security-asvs-commission-review/SKILL.md"
+      },
+      {
+        "digest": "sha256:b77625e994e3b170ab7a83774a4f02494799d8dc8c8a20b490e7494bce379fe2",
+        "size": 16020,
+        "uri": "skill://security-asvs-commission-review/evals/evals.json"
+      },
+      {
+        "digest": "sha256:91084a4afb4cc3b935d5769802c51786d402016aa1e604e798a03a3707dacf84",
+        "size": 109,
+        "uri": "skill://security-asvs-commission-review/evals/files/emr-review-target-and-plan/app-brief.md"
+      },
+      {
+        "digest": "sha256:eff987deee5e843b48fd24c49fb0f526b16bef257ae3e638ab4f23c09f58959d",
+        "size": 312,
+        "uri": "skill://security-asvs-commission-review/evals/files/evidence-pack-entry-check/pack-inventory.md"
+      },
+      {
+        "digest": "sha256:0bbc6eb30d9c29a9b098425c2491479e9ec26c109e37e214179dc117be19665c",
+        "size": 224,
+        "uri": "skill://security-asvs-commission-review/evals/files/go-live-gate-with-open-high/findings-summary.md"
+      },
+      {
+        "digest": "sha256:0ef7bd365c93770868dbfe0e59dee460332a683b063ffd5a40c7fb7af3c887a4",
+        "size": 133,
+        "uri": "skill://security-asvs-commission-review/evals/files/grant-app-business-logic-scope/app-brief.md"
+      },
+      {
+        "digest": "sha256:049fbc0afd62c064c4db998ecee0b573c41f2ade353b6d78ae1deb11e8d7c25d",
+        "size": 174,
+        "uri": "skill://security-asvs-commission-review/evals/files/retest-and-regression-suite/fix-claims.md"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://security-asvs-commission-review/flake.lock"
+      },
+      {
+        "digest": "sha256:97cd1cf1feb9d43f08994e242778f46faafddec6ea6434f81bd53587685246f5",
+        "size": 828,
+        "uri": "skill://security-asvs-commission-review/flake.nix"
+      },
+      {
+        "digest": "sha256:dd25eebe91cb9802066559d99be154da94100cf45a665a580f1c146467ecbebf",
+        "size": 1875,
+        "uri": "skill://security-asvs-commission-review/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:e32ce92543dedc85d5dfbf06a783cbcbb2d938e653cad4d74679d4a7f7f61fa9",
+        "size": 2626,
+        "uri": "skill://security-asvs-commission-review/templates/asvs-evidence-pack.md"
+      },
+      {
+        "digest": "sha256:3b76b6cbce3817adb3f62ee1d0ead4205b0e2af64bfeda8ebed19f77b9e04d1a",
+        "size": 1725,
+        "uri": "skill://security-asvs-commission-review/templates/review-gate-decision.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Plan and commission an external application security review against OWASP ASVS: set the target level (L2 for healthcare data, L3 selectively for authentication, access control, cryptography and audit logging), make the developer's evidence pack and self-assessment an entry criterion, run the review method mix (design review, authenticated dynamic testing, code review of auth/session/crypto paths, hosting configuration review), and operate a go-live gate on the findings. Use for pre-go-live EMR reviews and point-in-time reviews of client-data applications. Companion to bacchetta curriculum Module 04.",
+      "name": "security-asvs-commission-review"
+    },
+    "uri": "skill://security-asvs-commission-review/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 7,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "case at index 6 has no non-empty `prompt`",
+      "case at index 6 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "security-asvs-commission-review",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/security-asvs-commission-review/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "export"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "security-asvs-commission-review",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

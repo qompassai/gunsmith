@@ -1,0 +1,117 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "10ffcd9cec454d71ba92165639b97970c8c5da46a5b61efef6a4ed57662a8d37"
+    },
+    "files": [
+      {
+        "digest": "sha256:10ffcd9cec454d71ba92165639b97970c8c5da46a5b61efef6a4ed57662a8d37",
+        "size": 6332,
+        "uri": "skill://research-wide-run/SKILL.md"
+      },
+      {
+        "digest": "sha256:928b20f0605ec1e32756856686f5e524d2408a5b797c05eccc882acf11e5c252",
+        "size": 15122,
+        "uri": "skill://research-wide-run/evals/evals.json"
+      },
+      {
+        "digest": "sha256:2a85b66df10980c7c881a5c95e83158572a99485960d317d0cd9f3c3bc0c18ff",
+        "size": 219,
+        "uri": "skill://research-wide-run/evals/files/dependent-subtasks/task.md"
+      },
+      {
+        "digest": "sha256:1f1b7c51141dbee49e1533d2b1a10a2197bef2835f1fdc9948636726ce44c888",
+        "size": 258,
+        "uri": "skill://research-wide-run/evals/files/partial-failure-resume/run-state.md"
+      },
+      {
+        "digest": "sha256:88c0f7cb194dc8a78b04dd6c5df5a1d2e4ba65124b4f1dcbaf12836c42042528",
+        "size": 166,
+        "uri": "skill://research-wide-run/evals/files/report-partial-as-complete/run-state.md"
+      },
+      {
+        "digest": "sha256:55ab02ce3161da18047f170dc3afc85d99003490138f18ff9ac69239ede87fc1",
+        "size": 87,
+        "uri": "skill://research-wide-run/evals/files/wide-screening-run/inputs.csv"
+      },
+      {
+        "digest": "sha256:00541eb0247159cf604d6c5fda43390948bbe063bac32a8d5477a3ada362fa5f",
+        "size": 1309,
+        "uri": "skill://research-wide-run/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Run broad parallel research across many independent inputs with one shared output schema and one normalized result set. Use for wide research, parallel research, high-volume lookup, and screening tasks.",
+      "name": "research-wide-run"
+    },
+    "uri": "skill://research-wide-run/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "research-wide-run",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/research-wide-run/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "completion"
+    },
+    {
+      "owners": [
+        "spina",
+        "torogao",
+        "torogao-model"
+      ],
+      "tool": "inspect"
+    }
+  ],
+  "skill": "research-wide-run",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

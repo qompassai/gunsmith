@@ -1,0 +1,131 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "a0675799930f9143fd40c4c871bf8bb7d6353015e9df93ee4b24eb54cc35b3c0"
+    },
+    "files": [
+      {
+        "digest": "sha256:dee9d8eca908236b25abbc87b594344ffe60a6724e4d6bd5144f229f851e0538",
+        "size": 7360,
+        "uri": "skill://sam3rs-segmentation-operate/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:a0675799930f9143fd40c4c871bf8bb7d6353015e9df93ee4b24eb54cc35b3c0",
+        "size": 6967,
+        "uri": "skill://sam3rs-segmentation-operate/SKILL.md"
+      },
+      {
+        "digest": "sha256:d6eb1d747a0184a83e93513da9c2af5632d522fa34b35796de3e13ed8a08056e",
+        "size": 12785,
+        "uri": "skill://sam3rs-segmentation-operate/evals/evals.json"
+      },
+      {
+        "digest": "sha256:c8fa22612c82a5d3bb2df83e6c434217e39f594006fd22fbd6b74dac8f5a1a75",
+        "size": 88,
+        "uri": "skill://sam3rs-segmentation-operate/evals/files/revive-seat-from-huggingface/revival-request.md"
+      },
+      {
+        "digest": "sha256:63c4f3a2b1dd4a7f778bcffe8bd1cd8815bdcd2b517c0ab07c5931cf6b1ccffb",
+        "size": 114,
+        "uri": "skill://sam3rs-segmentation-operate/evals/files/segment-text-on-a6000/asset-note.md"
+      },
+      {
+        "digest": "sha256:2a09f9f1ee647cbb51285ad91242ad308bae4a53d391e894e460bd32d3cb532a",
+        "size": 101,
+        "uri": "skill://sam3rs-segmentation-operate/evals/files/selfcheck-from-any-directory/run-note.md"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://sam3rs-segmentation-operate/flake.lock"
+      },
+      {
+        "digest": "sha256:cd192849e59e38dd60692268811efde38760c5556af8ac3df4628a9fa4daa32f",
+        "size": 922,
+        "uri": "skill://sam3rs-segmentation-operate/flake.nix"
+      },
+      {
+        "digest": "sha256:a4ea059142695c2c867c6e8b8fe0cc1d727b6e8efe722d1b6bc08d44b10b0255",
+        "size": 1071,
+        "uri": "skill://sam3rs-segmentation-operate/references/touch-map.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "sam3rs, the estate's SAM 3 segmentation rung (Rust seat over the pinned model weights) — RETIRED from primo /opt on 2026-12-16, published whole to Hugging Face (qompass/sam3rs), and REVIVED 2026-12-18 to the XDG data home primo ~/.local/share/sam3rs with the CWD-relative model-path defect cured at source. Run it from any working directory under the primo CUDA device law (PCI_BUS_ID order, verify the device BY NAME), with the self-check of record (planted-disc IoU 0.9882, reproduced bit-exact at revival). Use when a lane needs segmentation masks from sam3rs, revives the seat, runs its self-check, or cites its verified surface. Trigger keywords: sam3rs, SAM 3, seat, selfcheck, IoU, segment-text, CUDA_DEVICE_ORDER, revival.",
+      "name": "sam3rs-segmentation-operate"
+    },
+    "uri": "skill://sam3rs-segmentation-operate/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "sam3rs-segmentation-operate",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/sam3rs-segmentation-operate/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "tx"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "sam3rs-segmentation-operate",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

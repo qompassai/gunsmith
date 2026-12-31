@@ -1,0 +1,127 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "absent",
+        "lock": "absent",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "f827f4d5f09c1298de6bc111d8461fa8e0547da393112d5fa11722c964cfe6cd"
+    },
+    "files": [
+      {
+        "digest": "sha256:e8ed927f8ae13021df3ff49cb7fa2f5bf5afad43141e519fba4486bf5dda2c19",
+        "size": 3613,
+        "uri": "skill://security-engagement-govern-run/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:ccc8ce0596c409480ef6c2f77df44734e1f1fa506ed37df77702b533f1553ac2",
+        "size": 1067,
+        "uri": "skill://security-engagement-govern-run/LICENSE"
+      },
+      {
+        "digest": "sha256:f827f4d5f09c1298de6bc111d8461fa8e0547da393112d5fa11722c964cfe6cd",
+        "size": 6238,
+        "uri": "skill://security-engagement-govern-run/SKILL.md"
+      },
+      {
+        "digest": "sha256:a3cb1a246c801d5396edbe91aa5767bba54823d05d2feca825282048a12476c0",
+        "size": 8223,
+        "uri": "skill://security-engagement-govern-run/evals/evals.json"
+      },
+      {
+        "digest": "sha256:b111e80e2ae4aa107ce2376a3d5f9a9bf1d3e47cfa13013895747682723a0c5c",
+        "size": 2205,
+        "uri": "skill://security-engagement-govern-run/references/engagement-records.md"
+      },
+      {
+        "digest": "sha256:772b53427134ba2867c5096d87a02df3f22538983dbb7735f556f30f6be760c7",
+        "size": 2595,
+        "uri": "skill://security-engagement-govern-run/references/playbooks.md"
+      },
+      {
+        "digest": "sha256:ccc2456178c5496554fb898129e4c9806f75311b789cd5efb48ac5aa61abc713",
+        "size": 1803,
+        "uri": "skill://security-engagement-govern-run/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:fe9aec1443a67cf5e827a2b461f9fdd3cbd3abf7e5f2bb76414a4e8bb420fcb0",
+        "size": 2128,
+        "uri": "skill://security-engagement-govern-run/references/upstream-provenance.md"
+      },
+      {
+        "digest": "sha256:18eaa231dbdaae80094e418381f8f2b7b126fb85b3341c75eb69216cba074492",
+        "size": 5059,
+        "uri": "skill://security-engagement-govern-run/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Run an authorized security engagement against the user's own systems or a named engagement target — recon, vulnerability analysis, exploitation validation, privilege escalation, persistence and exfiltration testing, reporting — under a hard authorization gate. Use when the user commissions a penetration test, red-team exercise, or security assessment of a named target. Without written authorization or proof of ownership for the target, this skill produces a plan only and tests nothing.",
+      "license": "MIT",
+      "name": "security-engagement-govern-run"
+    },
+    "uri": "skill://security-engagement-govern-run/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 5,
+    "estate_minimum_met": false,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "no negative case (a case with `expected_skill` null or `should_trigger` false)"
+    ],
+    "negative_count": 0,
+    "present": true,
+    "skill": "security-engagement-govern-run",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/security-engagement-govern-run/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "security-engagement-govern-run",
+  "unresolved_candidates": [
+    "unsafe_to_test"
+  ],
+  "verdict": "well-formed"
+}

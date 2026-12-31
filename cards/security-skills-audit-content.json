@@ -1,0 +1,126 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "f6513a5512ad4ed4c9a398ac02fa195d30ca12c2ac96ca3c735c65120c7ce612"
+    },
+    "files": [
+      {
+        "digest": "sha256:6f919308b8a6782100c041411f03bb0b1c404fb4bfde53dce7cd45f03db2d5b9",
+        "size": 3611,
+        "uri": "skill://security-skills-audit-content/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:f6513a5512ad4ed4c9a398ac02fa195d30ca12c2ac96ca3c735c65120c7ce612",
+        "size": 7992,
+        "uri": "skill://security-skills-audit-content/SKILL.md"
+      },
+      {
+        "digest": "sha256:e05bf9fa7b9ac3109094302d4595b85f517429e9cb980c7124bac0f0d94da058",
+        "size": 12319,
+        "uri": "skill://security-skills-audit-content/evals/evals.json"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://security-skills-audit-content/flake.lock"
+      },
+      {
+        "digest": "sha256:d6b65f0266e8ff83afefcb833a5d83521f60766900f80072198cc2b1a5cb2b01",
+        "size": 1038,
+        "uri": "skill://security-skills-audit-content/flake.nix"
+      },
+      {
+        "digest": "sha256:431070119e6d16278d85f7580a7c5d8fa6c490f2c37a1fc45b763b6d6d12f46f",
+        "size": 542,
+        "uri": "skill://security-skills-audit-content/references/CENSUS.md"
+      },
+      {
+        "digest": "sha256:fa1a0d0aa45323d527b0ab95a411c92b9945f72637cb390a149ca1d973c9150c",
+        "size": 16607,
+        "uri": "skill://security-skills-audit-content/scripts/skill_audit.py"
+      },
+      {
+        "digest": "sha256:198196af5e459ba51e1419c432968a20af6709740e9ee3f9bec7ef0dc423e3a4",
+        "size": 4361,
+        "uri": "skill://security-skills-audit-content/skill-card.md"
+      },
+      {
+        "digest": "sha256:47c6ac1857b677365d926d2f73066e7275126f7f133502ca0f66be497d7dfa33",
+        "size": 7044,
+        "uri": "skill://security-skills-audit-content/tests/test_skill_audit.py"
+      }
+    ],
+    "frontmatter": {
+      "description": "Audit a third-party skill, plugin or prompt pack for hidden or hostile content before anything in it is adapted, installed or trusted: a static scan of every file for orders aimed at the reading agent (English and Chinese), invisible or encoded text, credential and upload shapes, fetch-and-run and destructive commands, then a ruled verdict of CLEAN, FLAGGED or MALICIOUS-SUSPECT tied to the exact bytes. Use before adapting or installing any skill written outside the estate, when comparing skill collections, or when an adopted skill's source changes. Not for whole files from an outside agent (security-file-intake-screen) or model files (models-gguf-radar-scan, models-gate-run).",
+      "license": "Apache-2.0",
+      "name": "security-skills-audit-content"
+    },
+    "uri": "skill://security-skills-audit-content/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "security-skills-audit-content",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/security-skills-audit-content/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    },
+    {
+      "owners": [
+        "torogao"
+      ],
+      "tool": "validate"
+    }
+  ],
+  "skill": "security-skills-audit-content",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

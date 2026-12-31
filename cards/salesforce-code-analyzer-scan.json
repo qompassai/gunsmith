@@ -1,0 +1,130 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "4d057f6209ff739794fd5defeb736c9af2504be44a4c17ea5605b0bd9df3c24a"
+    },
+    "files": [
+      {
+        "digest": "sha256:4d057f6209ff739794fd5defeb736c9af2504be44a4c17ea5605b0bd9df3c24a",
+        "size": 7076,
+        "uri": "skill://salesforce-code-analyzer-scan/SKILL.md"
+      },
+      {
+        "digest": "sha256:75829251dc24b1bd7846f8a4021ae095b4cd9838ff5b89500a72428dd8a175cd",
+        "size": 12588,
+        "uri": "skill://salesforce-code-analyzer-scan/evals/evals.json"
+      },
+      {
+        "digest": "sha256:fe4fd1ccef7f1f44d67dd823e7c634903c74c5dd5d15869a2cc48c43cf85643e",
+        "size": 225,
+        "uri": "skill://salesforce-code-analyzer-scan/evals/files/fix-verify-loop-to-clean/force-app/main/default/classes/AccountService.cls"
+      },
+      {
+        "digest": "sha256:c8088a89bec8bb56fb90df3de98128466ad70ebc22c07e69577d06228ad0212a",
+        "size": 102,
+        "uri": "skill://salesforce-code-analyzer-scan/evals/files/fix-verify-loop-to-clean/last-scan-summary.md"
+      },
+      {
+        "digest": "sha256:a55dc8696dc187a8a7e7428de1e4344ae1dc11dcb5eb5237358bb5a9d3c6a899",
+        "size": 316,
+        "uri": "skill://salesforce-code-analyzer-scan/evals/files/flow-directory-scan/force-app/main/default/flows/Lead_Intake.flow-meta.xml"
+      },
+      {
+        "digest": "sha256:fe4fd1ccef7f1f44d67dd823e7c634903c74c5dd5d15869a2cc48c43cf85643e",
+        "size": 225,
+        "uri": "skill://salesforce-code-analyzer-scan/evals/files/full-project-scan-report/force-app/main/default/classes/AccountService.cls"
+      },
+      {
+        "digest": "sha256:39e65fa10b3fb5b89ee09d3584103bc23124b52d1add16a75a0dc9ebe14e5985",
+        "size": 1264,
+        "uri": "skill://salesforce-code-analyzer-scan/flake.lock"
+      },
+      {
+        "digest": "sha256:434ad567a3ce8d27ee0c3d88e1b45a2b0223a6ed88b8174f8bccd453401fb365",
+        "size": 1174,
+        "uri": "skill://salesforce-code-analyzer-scan/flake.nix"
+      },
+      {
+        "digest": "sha256:09691f720c435f98f92ce8e47916b922b8e225ed8a0b9ad9c974a367d4f11620",
+        "size": 2953,
+        "uri": "skill://salesforce-code-analyzer-scan/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:b4f46abc3f766a8b0a834e18adb941bbb07bbadfb1a14cff9a05b946cb39fb7e",
+        "size": 901,
+        "uri": "skill://salesforce-code-analyzer-scan/skill.yaml"
+      }
+    ],
+    "frontmatter": {
+      "description": "Scan and fix Salesforce code with Salesforce Code Analyzer (v5) and the lightning-flow-scanner through the `sf` CLI: run scans over Apex, flows, and metadata from the terminal or from the Owner's Neovim (which wires the analyzer as a linter), read the results, triage violations by severity, and drive the fix-verify loop until the scan is clean or the remainder is consciously accepted. Use when the user asks to \"run code analyzer\", \"scan this apex\", \"check this flow\", \"fix the analyzer violations\", or mentions PMD, ESLint-for-LWC, RetireJS, DFA, or flow-scanner findings. Companion to dev-apex-tiger-style-apply-tiger-style, which owns the edit/test/deploy loop this feeds.",
+      "name": "salesforce-code-analyzer-scan"
+    },
+    "uri": "skill://salesforce-code-analyzer-scan/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "salesforce-code-analyzer-scan",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/salesforce-code-analyzer-scan/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "diagnostics"
+    },
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "verify"
+    }
+  ],
+  "skill": "salesforce-code-analyzer-scan",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

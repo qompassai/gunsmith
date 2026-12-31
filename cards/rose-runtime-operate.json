@@ -1,0 +1,148 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "7af0a717fdfc26d208ef4dc0f2c0e6eccfd51b870d4c64fa3e3ced8bb3240cb0"
+    },
+    "files": [
+      {
+        "digest": "sha256:ff8f00d634bc53a078066b6f1328169ddf2cda3c95c9523055460f563c8de183",
+        "size": 3496,
+        "uri": "skill://rose-runtime-operate/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:7af0a717fdfc26d208ef4dc0f2c0e6eccfd51b870d4c64fa3e3ced8bb3240cb0",
+        "size": 7332,
+        "uri": "skill://rose-runtime-operate/SKILL.md"
+      },
+      {
+        "digest": "sha256:f87bab3a1fa7f1d029863d4970ff959606d915eee773c469e53a510e088b8f00",
+        "size": 15969,
+        "uri": "skill://rose-runtime-operate/evals/evals.json"
+      },
+      {
+        "digest": "sha256:745b33e23afb79b9ea95aa0c26f906a54eafa5046c533408a8b2598523f5b630",
+        "size": 161,
+        "uri": "skill://rose-runtime-operate/evals/files/exposure-posture-check/access-review.md"
+      },
+      {
+        "digest": "sha256:48057d7552498daa66ac34a0a0e66d71d1b3af7b0904e12aaa12847c96112437",
+        "size": 74,
+        "uri": "skill://rose-runtime-operate/evals/files/start-serve-on-demand/start-request.md"
+      },
+      {
+        "digest": "sha256:04df2191125265eaf556c92666e7132b6f9365d8ccc86e467a3a2e01eae1ebdc",
+        "size": 163,
+        "uri": "skill://rose-runtime-operate/evals/files/which-build-is-deployed/deployment-notes.md"
+      },
+      {
+        "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+        "size": 593,
+        "uri": "skill://rose-runtime-operate/flake.lock"
+      },
+      {
+        "digest": "sha256:d50ac5e77b4b78cd86a15e860f15a8ef3583ed9c7cffaedd30aa60c959893c13",
+        "size": 913,
+        "uri": "skill://rose-runtime-operate/flake.nix"
+      },
+      {
+        "digest": "sha256:3d647ca63d13defc1e251d947a1c277e8b91322a4d98efc47c8885a9eb0685be",
+        "size": 3717,
+        "uri": "skill://rose-runtime-operate/references/live-surface-20261219.md"
+      },
+      {
+        "digest": "sha256:208140fe92e77c5fbb63a1bcb39310cabfc580ffb670fc8aac6119b3085c3a2e",
+        "size": 1758,
+        "uri": "skill://rose-runtime-operate/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:62f6f80c03e2c7ee440c36667027a5274153e626ccf0a58da0e7e0cd5fbcc3a3",
+        "size": 5499,
+        "uri": "skill://rose-runtime-operate/skill-card.md"
+      }
+    ],
+    "frontmatter": {
+      "description": "Operate rose, the estate's local model runner (an Ollama-lineage Go fork), from its /opt install: the real subcommand surface (serve/create/show/run/stop/pull/push/list/ps/cp/rm/cert/ registry-key/identity-key/fit/tune/ops/launch — the old ask/route/chat/init commands are gone and `version` is a flag, not a command), the deployed rose-serve unit (which now runs the /opt binary), and the posture of record (loopback-only bind, unauthenticated HTTP API, ROSE_* env only, idle-off). Use when a lane needs rose's installed surface, its version state, or the truth about which build is deployed. Trigger keywords: rose, rose-serve, /opt/rose, model runner, loopback, ROSE_HOST, ROSE_MODELS.",
+      "name": "rose-runtime-operate"
+    },
+    "uri": "skill://rose-runtime-operate/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 8,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`",
+      "case at index 6 has no non-empty `prompt`",
+      "case at index 6 has no non-empty `expected_output`",
+      "case at index 7 has no non-empty `prompt`",
+      "case at index 7 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "rose-runtime-operate",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/rose-runtime-operate/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "census"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "hover"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "references"
+    }
+  ],
+  "skill": "rose-runtime-operate",
+  "unresolved_candidates": [
+    "id_ed25519",
+    "registry_ed25519"
+  ],
+  "verdict": "well-formed"
+}

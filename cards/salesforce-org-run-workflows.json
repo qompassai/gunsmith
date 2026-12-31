@@ -1,0 +1,141 @@
+{
+  "card": {
+    "estate": {
+      "audit": {
+        "date": "2026-12-31",
+        "verdict": "unaudited"
+      },
+      "category_state": "pre-spine",
+      "content_label": "sfw",
+      "environment": {
+        "flake": "present",
+        "lock": "committed",
+        "verification": "unverified"
+      },
+      "eval": {
+        "benchmark": "none",
+        "dataset": "present"
+      },
+      "served_from": "gunsmith-skill-verify",
+      "signature": {
+        "oms": "absent"
+      },
+      "skill_md_sha256": "d972c908f491d076e26c9c91d711407b53a548e2d11c12ab7d72ccf56d0eee83"
+    },
+    "files": [
+      {
+        "digest": "sha256:db23d5f873f1443638c67e43ea7a7be55502e26f973fca730cd65fbdfcd71b60",
+        "size": 5689,
+        "uri": "skill://salesforce-org-run-workflows/BENCHMARK.md"
+      },
+      {
+        "digest": "sha256:d972c908f491d076e26c9c91d711407b53a548e2d11c12ab7d72ccf56d0eee83",
+        "size": 8578,
+        "uri": "skill://salesforce-org-run-workflows/SKILL.md"
+      },
+      {
+        "digest": "sha256:7f181aba4b2814af9a6bffaf6a9ff6bcdc737a66d49fd3b9f283d585113b6776",
+        "size": 12826,
+        "uri": "skill://salesforce-org-run-workflows/evals/evals.json"
+      },
+      {
+        "digest": "sha256:ff6099ced0afc6c38cf08ca6b38c1a6602e15eaacdb64fab33d2d6b5e9153677",
+        "size": 194,
+        "uri": "skill://salesforce-org-run-workflows/evals/files/hands-on-unit-deploy-verify-park/sfdx-project.json"
+      },
+      {
+        "digest": "sha256:21c47fcc8c8fe4bf1cb15e12b71c30f9fed0a0bba5c5e4463676c2d0803f9e23",
+        "size": 164,
+        "uri": "skill://salesforce-org-run-workflows/evals/files/hands-on-unit-deploy-verify-park/unit-requirements.md"
+      },
+      {
+        "digest": "sha256:74e78a6c26f4d44658c7f7b3c68daf19082d2a91a3e600540226ad7a06be2897",
+        "size": 206,
+        "uri": "skill://salesforce-org-run-workflows/evals/files/seed-records-data-import/data/accounts.json"
+      },
+      {
+        "digest": "sha256:15b75c2d520156472df51736a55cb7d2d48b8438072022e1c4cdc1a8d9ba7204",
+        "size": 143,
+        "uri": "skill://salesforce-org-run-workflows/evals/files/session-expired-mid-module/handoff-note.md"
+      },
+      {
+        "digest": "sha256:39e65fa10b3fb5b89ee09d3584103bc23124b52d1add16a75a0dc9ebe14e5985",
+        "size": 1264,
+        "uri": "skill://salesforce-org-run-workflows/flake.lock"
+      },
+      {
+        "digest": "sha256:4265971c866b512b89224cb60b05f88c4846d83c782b783251703f34bf5d5dd9",
+        "size": 1157,
+        "uri": "skill://salesforce-org-run-workflows/flake.nix"
+      },
+      {
+        "digest": "sha256:fe27478b5976cff0062878d659d2948bb591c971fb6ea99611e2cebe8402d3b1",
+        "size": 3049,
+        "uri": "skill://salesforce-org-run-workflows/references/touch-map.md"
+      },
+      {
+        "digest": "sha256:ad1ac69598e3117638734cb6d0b5b3f87c6a4709e79f130e7a8093c785e42e90",
+        "size": 1053,
+        "uri": "skill://salesforce-org-run-workflows/skill.yaml"
+      }
+    ],
+    "frontmatter": {
+      "description": "Run Salesforce hands-on work from the terminal with the `sf` CLI against the Owner's orgs — inventory and target the right org, deploy/retrieve metadata in an SFDX project, run Apex tests, query with SOQL, and move data — the loop used to complete Trailhead hands-on challenges in a Trailhead Playground up to (never past) the graded Check Challenge click. Use when the user asks to \"do the hands-on part\", \"deploy this to the playground\", \"run the module challenge in the org\", \"query the org\", or is working a Trailhead module with an org-based unit. Companion to dev-apex-tiger-style-apply-tiger-style (the in-editor Apex loop). (An earlier version of this description also named a `salesforce-trailblazer` companion for the module queue; no such skill exists in the estate — Trailhead module work is this skill's own scope.)",
+      "name": "salesforce-org-run-workflows"
+    },
+    "uri": "skill://salesforce-org-run-workflows/SKILL.md"
+  },
+  "card_files_truncated": false,
+  "evals": {
+    "case_count": 6,
+    "estate_minimum_met": true,
+    "format": "canonical",
+    "issues": [
+      "case at index 0 has no non-empty `prompt`",
+      "case at index 0 has no non-empty `expected_output`",
+      "case at index 1 has no non-empty `prompt`",
+      "case at index 1 has no non-empty `expected_output`",
+      "case at index 2 has no non-empty `prompt`",
+      "case at index 2 has no non-empty `expected_output`",
+      "case at index 3 has no non-empty `prompt`",
+      "case at index 3 has no non-empty `expected_output`",
+      "case at index 4 has no non-empty `prompt`",
+      "case at index 4 has no non-empty `expected_output`",
+      "case at index 5 has no non-empty `prompt`",
+      "case at index 5 has no non-empty `expected_output`"
+    ],
+    "negative_count": 1,
+    "present": true,
+    "skill": "salesforce-org-run-workflows",
+    "sufficiency_structure_met": false,
+    "valid": false,
+    "warnings": []
+  },
+  "format_ok": true,
+  "home": "custom-skills",
+  "issues": [],
+  "path": "/home/phaedrus/.local/share/skills/salesforce-org-run-workflows/SKILL.md",
+  "referenced_tools": [
+    {
+      "owners": [
+        "spina"
+      ],
+      "tool": "compare"
+    },
+    {
+      "owners": [
+        "theodolite"
+      ],
+      "tool": "completion"
+    },
+    {
+      "owners": [
+        "torogao-model"
+      ],
+      "tool": "export"
+    }
+  ],
+  "skill": "salesforce-org-run-workflows",
+  "unresolved_candidates": [],
+  "verdict": "well-formed"
+}

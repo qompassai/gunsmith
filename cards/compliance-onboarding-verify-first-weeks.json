@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "21a4e264f7a276a3912d1a5619d36d7237a4eb909a32d484aa13eb2e01c56f9f"
+  },
+  "files": [
+    {
+      "digest": "sha256:21a4e264f7a276a3912d1a5619d36d7237a4eb909a32d484aa13eb2e01c56f9f",
+      "size": 7899,
+      "uri": "skill://compliance-onboarding-verify-first-weeks/SKILL.md"
+    },
+    {
+      "digest": "sha256:a556e8ede2b2ac98186b8e3b3df4491caaf8a457d54fe24be4a3ee655dc79d01",
+      "size": 14247,
+      "uri": "skill://compliance-onboarding-verify-first-weeks/evals/evals.json"
+    },
+    {
+      "digest": "sha256:2206c73383d2cc0c441eedc04643f20c75fe07cdd4e5f42196b55830487bf98c",
+      "size": 183,
+      "uri": "skill://compliance-onboarding-verify-first-weeks/evals/files/cloud-reality-check/questionnaire-systems.md"
+    },
+    {
+      "digest": "sha256:2fb20e00cd910fdc33989634ab126e0065e449172daadbee1d9011102d9edbb5",
+      "size": 335,
+      "uri": "skill://compliance-onboarding-verify-first-weeks/evals/files/cloud-reality-check/resource-graph-export.csv"
+    },
+    {
+      "digest": "sha256:4eb5416d8fd57b9f7c1b34214e5acc93c85c74601995b4bf847d3b5be77f9d8f",
+      "size": 281,
+      "uri": "skill://compliance-onboarding-verify-first-weeks/evals/files/day-one-pentest-status/questionnaire-excerpt.md"
+    },
+    {
+      "digest": "sha256:e3a49810713cc347ae051d0c68fad309257946a57c2288a4cd27063e56cceaef",
+      "size": 241,
+      "uri": "skill://compliance-onboarding-verify-first-weeks/evals/files/witnessed-restore-proof/backup-notes.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://compliance-onboarding-verify-first-weeks/flake.lock"
+    },
+    {
+      "digest": "sha256:9a1a9f427ca11366ec348dc1b21380f2d75134bae6b04d6d6e8d0823c1dda941",
+      "size": 859,
+      "uri": "skill://compliance-onboarding-verify-first-weeks/flake.nix"
+    },
+    {
+      "digest": "sha256:629304e5302d386aea3e47d29c0d68eb9f4a96f5900c7a062b288993e1133bab",
+      "size": 1694,
+      "uri": "skill://compliance-onboarding-verify-first-weeks/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run the first-two-weeks verification programme when starting an IT role in a small cloud-only healthcare nonprofit: replace questionnaire assertions with verified facts in the order an auditor would ask \u2014 penetration test status and the unnamed vendor, named account access, HIPAA officials, the vendor+BAA inventory, the cloud resource reality check, MFA coverage, break-glass, site census, backup proof by witnessed restore, logging spine, integration custody, and the day-14 leadership brief. Use when onboarding into an environment described by someone else's paperwork. Companion to bacchetta curriculum Module 10.",
+    "name": "compliance-onboarding-verify-first-weeks"
+  },
+  "uri": "skill://compliance-onboarding-verify-first-weeks/SKILL.md"
+}

@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "ab7121480f075335a09a35132646f2003f83b4df82ee6fa2c3a90a27cb9aee46"
+  },
+  "files": [
+    {
+      "digest": "sha256:ab7121480f075335a09a35132646f2003f83b4df82ee6fa2c3a90a27cb9aee46",
+      "size": 7849,
+      "uri": "skill://compliance-azure-verify-baseline/SKILL.md"
+    },
+    {
+      "digest": "sha256:3864b75c2cd8389bc484731c833f8221551fda5eddc9899d1f0f8d833d54b99a",
+      "size": 15835,
+      "uri": "skill://compliance-azure-verify-baseline/evals/evals.json"
+    },
+    {
+      "digest": "sha256:83320cf1945659e1b927c6f1fb7f26586e1d7b949f47e566d3febd269e1b87bb",
+      "size": 363,
+      "uri": "skill://compliance-azure-verify-baseline/evals/files/verify-blob-storage/storage-config.md"
+    },
+    {
+      "digest": "sha256:5dc53089197a70dd257cb6742da1f7dd27e194603a02f2a314067a3e649d4d9b",
+      "size": 421,
+      "uri": "skill://compliance-azure-verify-baseline/evals/files/verify-functions-and-key-vault/settings.md"
+    },
+    {
+      "digest": "sha256:a13406794a40831823071ed5383ca3474237d8d7b336ed052bcc8c29105c86cd",
+      "size": 466,
+      "uri": "skill://compliance-azure-verify-baseline/evals/files/verify-sql-serverless/sql-config.md"
+    },
+    {
+      "digest": "sha256:a4a298e849847c293327686fe4964085acd1632a2b94bb83be079edbfa646239",
+      "size": 287,
+      "uri": "skill://compliance-azure-verify-baseline/evals/files/verify-web-front-end/resource-summary.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://compliance-azure-verify-baseline/flake.lock"
+    },
+    {
+      "digest": "sha256:dce8827a6d4178265141a86ed794ac30986ca63de75403788f34af9c1cb0f718",
+      "size": 839,
+      "uri": "skill://compliance-azure-verify-baseline/flake.nix"
+    },
+    {
+      "digest": "sha256:ee51f3b8b3af41a79598f45d236fd727cc3c19d4dcd0899f2d7e84bfe1987237",
+      "size": 1965,
+      "uri": "skill://compliance-azure-verify-baseline/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Verify an Azure tenant against the HIPAA baseline, service by service: BAA in-scope verification, Azure SQL (Serverless), Blob Storage, Functions (Flex Consumption), VPN Gateway, Key Vault, resource-group governance with Azure Policy and Defender for Cloud, and the web front end (App Service / Static Web Apps). Use when baselining a tenant, preparing SRA evidence, reviewing a new Azure service before it touches ePHI, or running the monthly monitoring report. Companion to bacchetta curriculum Module 05.",
+    "name": "compliance-azure-verify-baseline"
+  },
+  "uri": "skill://compliance-azure-verify-baseline/SKILL.md"
+}

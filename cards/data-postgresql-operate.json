@@ -1,0 +1,82 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d100ca1330963f74cce830a74088302c26b2213f802b034a0b3ef25e3d9d14ea"
+  },
+  "files": [
+    {
+      "digest": "sha256:d4b18f8f1311314d4e8a30d74b1157a35b9c7ea754838f00659b4f5fcdf0c031",
+      "size": 3599,
+      "uri": "skill://data-postgresql-operate/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:d100ca1330963f74cce830a74088302c26b2213f802b034a0b3ef25e3d9d14ea",
+      "size": 6389,
+      "uri": "skill://data-postgresql-operate/SKILL.md"
+    },
+    {
+      "digest": "sha256:afbee46145a3d4bfff40f4d0a5f5922c7743dd8ff1c1e4120abdfc2fa1b06c7f",
+      "size": 12646,
+      "uri": "skill://data-postgresql-operate/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://data-postgresql-operate/flake.lock"
+    },
+    {
+      "digest": "sha256:c4e5f26adf7b98e31272f181ee755a934a5edb3e10623954a4da93f3865b56c3",
+      "size": 1359,
+      "uri": "skill://data-postgresql-operate/flake.nix"
+    },
+    {
+      "digest": "sha256:5679f9d476ffc990fc0f069f4aa813a7651cffa4d505e2469a8d8885821d9b62",
+      "size": 1127,
+      "uri": "skill://data-postgresql-operate/references/CENSUS.md"
+    },
+    {
+      "digest": "sha256:580c03787a476224ab8d0e917d7b5989fb3b5ebd8c5b1aff77537919b5800df7",
+      "size": 3155,
+      "uri": "skill://data-postgresql-operate/scripts/restore_drill.sh"
+    },
+    {
+      "digest": "sha256:9731bd60347f3915147f96ebdd085f87df873262bfbf6659890769c6658ea895",
+      "size": 459,
+      "uri": "skill://data-postgresql-operate/scripts/safe_change.sql"
+    },
+    {
+      "digest": "sha256:b5facd31d7dac1816a70374990725abd72e2b4161c61aafb070ba977a024f66c",
+      "size": 4788,
+      "uri": "skill://data-postgresql-operate/skill-card.md"
+    },
+    {
+      "digest": "sha256:75818588c210cea9096febe077fe60bf9178a7e646e7e978f76f897f3bfff320",
+      "size": 3431,
+      "uri": "skill://data-postgresql-operate/tests/test_operations.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run PostgreSQL without losing data or blocking it: prove a point-in-time restore on a throwaway server, and change a live table without queueing every reader behind a lock. Ships a restore drill and a safe migration template. Use when setting up backups, before a schema change on a busy table, or when a database hangs. Not for how SQL is written (dev-sql-tiger-style-apply-tiger-style) or a read-only login for an agent (data-postgresql-provision-read-role).",
+    "license": "Apache-2.0",
+    "name": "data-postgresql-operate"
+  },
+  "uri": "skill://data-postgresql-operate/SKILL.md"
+}

@@ -1,0 +1,81 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e63c4c60ba0e8c2e073ea1554b68dae227be38eae65152a928a9640b8798aeea"
+  },
+  "files": [
+    {
+      "digest": "sha256:e63c4c60ba0e8c2e073ea1554b68dae227be38eae65152a928a9640b8798aeea",
+      "size": 5418,
+      "uri": "skill://compliance-calendar-run/SKILL.md"
+    },
+    {
+      "digest": "sha256:c330843c1f04e1b5f79c3c49582023180f1c10e7a27068c985b4e6422635c50e",
+      "size": 15156,
+      "uri": "skill://compliance-calendar-run/evals/evals.json"
+    },
+    {
+      "digest": "sha256:dbe0d71e4ec842356d666d6abb8e4a517637c49762dbdfc0a7b09f88bda29e17",
+      "size": 368,
+      "uri": "skill://compliance-calendar-run/evals/files/correct-stale-date-with-source/calendar-instance.md"
+    },
+    {
+      "digest": "sha256:9c72aa1df9a9901408170f2acc3adcd1be1a09eb8bc171b3cafc0c5bc77d676e",
+      "size": 188,
+      "uri": "skill://compliance-calendar-run/evals/files/evidence-tree-retention/cycle-artefacts.md"
+    },
+    {
+      "digest": "sha256:022614129ed855f37b2cc1d3382cfd29b7c8c09b6328a3cd61111c448300585d",
+      "size": 362,
+      "uri": "skill://compliance-calendar-run/evals/files/instantiate-calendar/obligation-notes.md"
+    },
+    {
+      "digest": "sha256:4a79694d1bd2407b960944ab370a045dbcc370365b17d15344311b3a0cd1a474",
+      "size": 226,
+      "uri": "skill://compliance-calendar-run/evals/files/pentest-cycle-timeline/cycle-notes.md"
+    },
+    {
+      "digest": "sha256:85db149aea207fa332e860d367a4d76e8e5229cb343276f3b52b2ab0d4adc2a4",
+      "size": 521,
+      "uri": "skill://compliance-calendar-run/evals/files/quarterly-review-escalation/calendar-instance.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://compliance-calendar-run/flake.lock"
+    },
+    {
+      "digest": "sha256:b04941cdca30b8fc7a70027bca3cf8f47e0ef9867888225ade97c9b8fddc880e",
+      "size": 946,
+      "uri": "skill://compliance-calendar-run/flake.nix"
+    },
+    {
+      "digest": "sha256:412c3df6e67e4e421772f9551b624d556e71d7bec516152ecf2636c28bbb3f77",
+      "size": 1653,
+      "uri": "skill://compliance-calendar-run/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run the audit & assessment calendar for a small cloud-only healthcare nonprofit: keep every dated external obligation (annual penetration test, HIPAA risk assessment, application security reviews, OCR readiness) owned, scheduled, evidenced and impossible to silently lapse. Use when building or reviewing the obligation calendar, preparing an assessment cycle, assembling an evidence tree, or closing an obligation with a memo. Companion to bacchetta curriculum Module 01.",
+    "name": "compliance-calendar-run"
+  },
+  "uri": "skill://compliance-calendar-run/SKILL.md"
+}

@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a1c5b40e1b7a61b5d735d30d2f2f15dfe3d596aadbd97a07b8208c3806c6c08c"
+  },
+  "files": [
+    {
+      "digest": "sha256:a1c5b40e1b7a61b5d735d30d2f2f15dfe3d596aadbd97a07b8208c3806c6c08c",
+      "size": 13675,
+      "uri": "skill://comms-social-publish/SKILL.md"
+    },
+    {
+      "digest": "sha256:182f6263da7ca397ca127e72e4e21f1a7fb9fe280b616799e4365468da36d078",
+      "size": 13846,
+      "uri": "skill://comms-social-publish/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a9301aa63a83c6fae6f130155aef87528f03f7e8749c302e25fea48944a99f29",
+      "size": 227,
+      "uri": "skill://comms-social-publish/evals/files/caption-in-account-voice/photo-brief.md"
+    },
+    {
+      "digest": "sha256:e69818298db377087e5e016d2f1c6d5b6672fb903edd0b2890fbc88d599761f0",
+      "size": 447,
+      "uri": "skill://comms-social-publish/evals/files/caption-in-account-voice/recent-posts.md"
+    },
+    {
+      "digest": "sha256:cbb60ec87ed0355d56a4350f79b031d2390808a0adbf6f0e405240cbccdba713",
+      "size": 405,
+      "uri": "skill://comms-social-publish/evals/files/weekly-content-calendar/plan-brief.md"
+    },
+    {
+      "digest": "sha256:a04794426cf8935f431969bc60342652ad13e4c2d2014d658333af3a331ee9f4",
+      "size": 1337,
+      "uri": "skill://comms-social-publish/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Write social posts for an account the user manages, from captions, hashtags and replies to post concepts, series, giveaways and content calendars, in the account's own voice and from its own facts. Use for any post or concept request, even a quick caption, and to publish or schedule once the user approves the exact copy and media, then verify each post went out.",
+    "name": "comms-social-publish"
+  },
+  "uri": "skill://comms-social-publish/SKILL.md"
+}

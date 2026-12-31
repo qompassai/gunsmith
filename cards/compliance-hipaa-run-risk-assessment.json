@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "cf9cfbddfc2e6ca26aedbe7340c5340f78c6318302a51c0ecf7c83170fb0bafa"
+  },
+  "files": [
+    {
+      "digest": "sha256:cf9cfbddfc2e6ca26aedbe7340c5340f78c6318302a51c0ecf7c83170fb0bafa",
+      "size": 6405,
+      "uri": "skill://compliance-hipaa-run-risk-assessment/SKILL.md"
+    },
+    {
+      "digest": "sha256:7df46dc1cb91d318934dcd5866f279db5ccaecfc94d2970042749cb465a20325",
+      "size": 14537,
+      "uri": "skill://compliance-hipaa-run-risk-assessment/evals/evals.json"
+    },
+    {
+      "digest": "sha256:898451b53ce0e3097ceb5ce9b3a516cf24aa5919cc275e46f88e967a868f21b1",
+      "size": 395,
+      "uri": "skill://compliance-hipaa-run-risk-assessment/evals/files/charter-and-scope/org-brief.md"
+    },
+    {
+      "digest": "sha256:6a6fe1376049bcbc43e68f4ecef7043f83b27a61fd9ad6fb7b9735b9844500cc",
+      "size": 352,
+      "uri": "skill://compliance-hipaa-run-risk-assessment/evals/files/inventory-from-systems-of-record/finance-vendor-list.md"
+    },
+    {
+      "digest": "sha256:fd4b7cf413023ab36af8c1df7faafe49dbfa00df256903476a214ce9d6712a6c",
+      "size": 321,
+      "uri": "skill://compliance-hipaa-run-risk-assessment/evals/files/inventory-from-systems-of-record/resource-export.csv"
+    },
+    {
+      "digest": "sha256:083dbcc3a47836c544d6bf309a41a97665d84fe271ce5b978d835ae312a628fb",
+      "size": 255,
+      "uri": "skill://compliance-hipaa-run-risk-assessment/evals/files/register-causal-chains/draft-register.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://compliance-hipaa-run-risk-assessment/flake.lock"
+    },
+    {
+      "digest": "sha256:9565d25f27040daa589f96de767528e091d7cc044cff56341a07d1abac9917b6",
+      "size": 979,
+      "uri": "skill://compliance-hipaa-run-risk-assessment/flake.nix"
+    },
+    {
+      "digest": "sha256:5b2c1f5256b44e63c9b977164b3e91b97b931e5277fd44b0b5de5438f3fc00b2",
+      "size": 1656,
+      "uri": "skill://compliance-hipaa-run-risk-assessment/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run a HIPAA Security Rule risk analysis end to end on the NIST SP 800-30 Rev. 1 method for a small cloud-only healthcare nonprofit: charter, asset inventory built from systems of record, data-flow map, threat/vulnerability analysis, the risk register with full causal chains, and the risk management plan. Use when starting, refreshing, or delta-reviewing a security risk assessment, or when a register row needs a defensible likelihood/ impact derivation. Companion to bacchetta curriculum Module 02.",
+    "name": "compliance-hipaa-run-risk-assessment"
+  },
+  "uri": "skill://compliance-hipaa-run-risk-assessment/SKILL.md"
+}

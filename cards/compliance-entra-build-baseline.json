@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d030085cf3829c4912f09379ba95b8be5a6fbac2589b4761a24e31447332e094"
+  },
+  "files": [
+    {
+      "digest": "sha256:d030085cf3829c4912f09379ba95b8be5a6fbac2589b4761a24e31447332e094",
+      "size": 6777,
+      "uri": "skill://compliance-entra-build-baseline/SKILL.md"
+    },
+    {
+      "digest": "sha256:1cda3c0e254ab9b689148c8cbf8140ed971b0093aa31603655744e81cfc4e037",
+      "size": 14312,
+      "uri": "skill://compliance-entra-build-baseline/evals/evals.json"
+    },
+    {
+      "digest": "sha256:86a0d5ed27b2f5437610b4594a289dacafc410326684fd64eaf8e2104a5e7af2",
+      "size": 541,
+      "uri": "skill://compliance-entra-build-baseline/evals/files/baseline-from-tenant-notes/tenant-notes.md"
+    },
+    {
+      "digest": "sha256:b5add2b58952b0bc326d577d68c236536c6083b6ce4d31133facd3f5be4f89c6",
+      "size": 308,
+      "uri": "skill://compliance-entra-build-baseline/evals/files/break-glass-pair-setup/lockout-note.md"
+    },
+    {
+      "digest": "sha256:8190e52c09302523e6998d78c977fffcdde8eabdd814ad2ce7a9beb526500321",
+      "size": 279,
+      "uri": "skill://compliance-entra-build-baseline/evals/files/verify-legacy-auth-and-mfa/mfa-registration-report.csv"
+    },
+    {
+      "digest": "sha256:8d75af1313d6c1713002e1755a94991972e01031c22832b1131ba9c75ab43617",
+      "size": 307,
+      "uri": "skill://compliance-entra-build-baseline/evals/files/verify-legacy-auth-and-mfa/signin-log-summary.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://compliance-entra-build-baseline/flake.lock"
+    },
+    {
+      "digest": "sha256:9624f7f51423e236f73a9cf039ac7fa9ba75fec0aa49793b5d98d23fb28d9456",
+      "size": 840,
+      "uri": "skill://compliance-entra-build-baseline/flake.nix"
+    },
+    {
+      "digest": "sha256:6b1825b160e86a078ff13b56e60a0fdf2a8e976ff1ec618f59ae73d8850330c2",
+      "size": 1846,
+      "uri": "skill://compliance-entra-build-baseline/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Build and verify an Entra ID identity baseline for a small cloud-only healthcare nonprofit: the Conditional Access policy set (legacy-auth block, MFA for admins and all users, device trust, risk policies), break-glass discipline, privileged-access hygiene (separate admin accounts, PIM or compensating review), joiner/mover/leaver lifecycle, guest and service-principal inventories, and quarterly access reviews \u2014 all proven with reports, not impressions. Use when baselining a tenant, auditing MFA coverage, or preparing identity evidence for a risk assessment. Companion to bacchetta curriculum Module 06.",
+    "name": "compliance-entra-build-baseline"
+  },
+  "uri": "skill://compliance-entra-build-baseline/SKILL.md"
+}

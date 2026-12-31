@@ -1,0 +1,76 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "180a8ac66bb6fdc34dd83da9de8bd07be10f9995b4be9b25dc7fde2ffec49bfe"
+  },
+  "files": [
+    {
+      "digest": "sha256:180a8ac66bb6fdc34dd83da9de8bd07be10f9995b4be9b25dc7fde2ffec49bfe",
+      "size": 7577,
+      "uri": "skill://compliance-overlays-apply/SKILL.md"
+    },
+    {
+      "digest": "sha256:b52116793b95c660a761a08b93cbe3d0e017dfae07cd335d2e51eddc3cb76d2e",
+      "size": 15006,
+      "uri": "skill://compliance-overlays-apply/evals/evals.json"
+    },
+    {
+      "digest": "sha256:4e371cb08f8fabb252865bd7c99245c04a7021c0151b957ff4ed0d319286ab64",
+      "size": 262,
+      "uri": "skill://compliance-overlays-apply/evals/files/dv-data-separation/programme-list.md"
+    },
+    {
+      "digest": "sha256:1e7f421a7e5834df2a159bd1992b584b8e9cd2457917716f6d1a72d2d4c01c95",
+      "size": 429,
+      "uri": "skill://compliance-overlays-apply/evals/files/grant-register-retention/awards-list.md"
+    },
+    {
+      "digest": "sha256:06c49808b9e918e647e4ce3fe994dfa8808c6de50281c474781b1a70d05e385b",
+      "size": 399,
+      "uri": "skill://compliance-overlays-apply/evals/files/hmis-applicability-determination/grant-app-brief.md"
+    },
+    {
+      "digest": "sha256:3e455edf61eb50829827839c7a7d4dd3e8b1b9d4dc499904695f12f6b9e34617",
+      "size": 536,
+      "uri": "skill://compliance-overlays-apply/evals/files/mhmda-data-mapping/systems-inventory.md"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://compliance-overlays-apply/flake.lock"
+    },
+    {
+      "digest": "sha256:b0f13338b09e47f236264699383e8d1cf8a7c17529f9b7f4eaa7794645b97215",
+      "size": 820,
+      "uri": "skill://compliance-overlays-apply/flake.nix"
+    },
+    {
+      "digest": "sha256:be367604edf95f627765706c0c9dc4e173afbfe03287429af2bfe1001d6ea572",
+      "size": 1767,
+      "uri": "skill://compliance-overlays-apply/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work the overlays above HIPAA for a Washington healthcare nonprofit: the WA My Health My Data Act (where it applies despite HIPAA \u2014 the carve-out is data-level, not entity-level), HUD HMIS privacy/security standards and the applicability determination for a grant-tracking application, and the grant-compliance register (funder terms, retention reconciliation, single-audit readiness). Use when scoping a data-mapping exercise, answering an HMIS applicability question, or building the grant register. Companion to bacchetta curriculum Module 09.",
+    "name": "compliance-overlays-apply"
+  },
+  "uri": "skill://compliance-overlays-apply/SKILL.md"
+}

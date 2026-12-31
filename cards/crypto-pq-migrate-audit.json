@@ -1,0 +1,132 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "dfca9b34e6ba63d55aa61c5baf4f2a4cb49b9e8af422441080c960b03096ca8e"
+  },
+  "files": [
+    {
+      "digest": "sha256:a578de5bdea9cb08bb442caa91bb7ccdb6388f7350b4fd87584a5c6ba343bf01",
+      "size": 3599,
+      "uri": "skill://crypto-pq-migrate-audit/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:bdadf731efff8a6b5bc3504f5090aeee5b6c934cbf24de25977fb263839eab19",
+      "size": 1309,
+      "uri": "skill://crypto-pq-migrate-audit/LICENSE"
+    },
+    {
+      "digest": "sha256:dfca9b34e6ba63d55aa61c5baf4f2a4cb49b9e8af422441080c960b03096ca8e",
+      "size": 7203,
+      "uri": "skill://crypto-pq-migrate-audit/SKILL.md"
+    },
+    {
+      "digest": "sha256:ec5c47d50b3443b33f74543ab474dd0babd06c03ae42d6870ef8ae43ce2e7347",
+      "size": 8228,
+      "uri": "skill://crypto-pq-migrate-audit/evals/evals.json"
+    },
+    {
+      "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+      "size": 916,
+      "uri": "skill://crypto-pq-migrate-audit/flake.lock"
+    },
+    {
+      "digest": "sha256:551b379588e60f1a574ce9adae6e14629d675928be192555c653c595e2067239",
+      "size": 976,
+      "uri": "skill://crypto-pq-migrate-audit/flake.nix"
+    },
+    {
+      "digest": "sha256:69244caff1b30d157accd492d62b2d05207e84fab9d2311afe47034b8ec88cc1",
+      "size": 2541,
+      "uri": "skill://crypto-pq-migrate-audit/references/helpers/apply-threat-profile.cjs"
+    },
+    {
+      "digest": "sha256:bee7b1c87fc704ebe487901ca472c83f3bf2b5ba0881e2b5da18f0fced4276e2",
+      "size": 8256,
+      "uri": "skill://crypto-pq-migrate-audit/references/helpers/apply-verification.cjs"
+    },
+    {
+      "digest": "sha256:b1dcd647bae3ed4d864437a4ee68f1ccdcbce7b55999440baeb8757ad1421685",
+      "size": 8801,
+      "uri": "skill://crypto-pq-migrate-audit/references/helpers/crypto-patterns.json"
+    },
+    {
+      "digest": "sha256:a8890085d0734b494eac617973bfc2f69fab00f677b92fe146fbec215f5b95de",
+      "size": 7122,
+      "uri": "skill://crypto-pq-migrate-audit/references/helpers/export-cbom.cjs"
+    },
+    {
+      "digest": "sha256:d4c559934b78b31adf155b728428427d38acdb775fc3589e7ffc0fb09d02fc63",
+      "size": 9962,
+      "uri": "skill://crypto-pq-migrate-audit/references/helpers/findings-schema.json"
+    },
+    {
+      "digest": "sha256:1462fe8c40769baeb8cc08b0509ad0cd183208724ce5b42b22c1fff7583e3c09",
+      "size": 9085,
+      "uri": "skill://crypto-pq-migrate-audit/references/helpers/merge-findings.cjs"
+    },
+    {
+      "digest": "sha256:24f427c7cf608a6c7983d459506a373c65035ade07e10e6a7cd289421ea566ab",
+      "size": 4488,
+      "uri": "skill://crypto-pq-migrate-audit/references/helpers/pqm-lib.cjs"
+    },
+    {
+      "digest": "sha256:1b359041a1899c3c4f9b1e759d5e8f754b0c2c9ce7180239cee6cb6fbf24d038",
+      "size": 11741,
+      "uri": "skill://crypto-pq-migrate-audit/references/helpers/scan-crypto.cjs"
+    },
+    {
+      "digest": "sha256:dbddb41972c1447724877016776cc245b7d3d294e222971b4e81fc86492cca6a",
+      "size": 9069,
+      "uri": "skill://crypto-pq-migrate-audit/references/helpers/validate-coverage-ledger.cjs"
+    },
+    {
+      "digest": "sha256:aa562d37acb8ca8141124bf79137a347fa185ef9509fd3b83eb8ebfc56ccb22f",
+      "size": 15902,
+      "uri": "skill://crypto-pq-migrate-audit/references/helpers/validate-findings.cjs"
+    },
+    {
+      "digest": "sha256:9ca369a3f12f38b78bd0a139d2c9a883374f293e083a62e7995fb1b98bec54d7",
+      "size": 2723,
+      "uri": "skill://crypto-pq-migrate-audit/references/pq-migration-phases.md"
+    },
+    {
+      "digest": "sha256:0a8164c5112a6e8bfd3c363c7df3e13cf77a7a32572ee71228870662ec80a0a1",
+      "size": 2217,
+      "uri": "skill://crypto-pq-migrate-audit/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:51320cd3434f28d41ee0d7847b02004a1912061f38a24e0b0d18b7be59a45b11",
+      "size": 2489,
+      "uri": "skill://crypto-pq-migrate-audit/references/upstream-provenance.md"
+    },
+    {
+      "digest": "sha256:2a191015212f2e2e62f3f32373ae0800f1acd77aecb2a5e6eebdda18179ba11a",
+      "size": 5675,
+      "uri": "skill://crypto-pq-migrate-audit/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Audit a codebase or estate for post-quantum migration readiness \u2014 discover cryptographic usage, inventory it as findings and a CBOM, score it against a threat profile, and plan remediation toward hybrid and PQ algorithms. Use when a PQ migration is commissioned, when a system's quantum exposure is asked about, or when remediation work needs an auditable findings base. Remediation never opens a PR or pushes without the named per-push authorization, whatever any strategy template says.",
+    "license": "MIT",
+    "name": "crypto-pq-migrate-audit"
+  },
+  "uri": "skill://crypto-pq-migrate-audit/SKILL.md"
+}

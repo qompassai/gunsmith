@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "e94d5f267e660e2a1f16c844c6a8b3f43f97cc874917ee61e331b3658af1bf62"
+  },
+  "files": [
+    {
+      "digest": "sha256:e678f4acb499c3d5390254eeb934c57bb3ede045331e953d0f0278e7f916e3a1",
+      "size": 1573,
+      "uri": "skill://compliance-hipaa-gate-skills-serving/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:e94d5f267e660e2a1f16c844c6a8b3f43f97cc874917ee61e331b3658af1bf62",
+      "size": 9536,
+      "uri": "skill://compliance-hipaa-gate-skills-serving/SKILL.md"
+    },
+    {
+      "digest": "sha256:a91f402e8d19cc2cc6651de8d5fb9d3b11e36b904787297a48e15d86cac6a9e9",
+      "size": 19149,
+      "uri": "skill://compliance-hipaa-gate-skills-serving/evals/evals.json"
+    },
+    {
+      "digest": "sha256:27d6023d99866c1e7abedd3db1f8c4dab36cee6b7fd7cf5d8272f71b6c9f672e",
+      "size": 5029,
+      "uri": "skill://compliance-hipaa-gate-skills-serving/references/gate-checklists.md"
+    },
+    {
+      "digest": "sha256:fa2a8291ad025a05617a563395c0089017b2d8fd8e80624e8f5883676b6a5f39",
+      "size": 2668,
+      "uri": "skill://compliance-hipaa-gate-skills-serving/references/touch-map.md"
+    },
+    {
+      "digest": "sha256:dee1c61e03c252e274dc6a81cb715c3302861e7b5d7bde138a78b38981f72585",
+      "size": 5470,
+      "uri": "skill://compliance-hipaa-gate-skills-serving/skill-card.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Gate skills-over-MCP serving for PHI: apply the HIPAA determination's Gate A (authoring and storage) and Gate S (serving) to any skill that handles PHI \u2014 classification, PHI-content scan, segregated storage, access journal, authenticated scoped access, deprovisioning, risk analysis, incident readiness, and the BAA / hosting / consumer-surface preconditions \u2014 and refuse the six barred moves. Use before authoring, storing, or serving a PHI-handling skill via gunsmith; when triaging an artefact for PHI content; or when any skills-serving plan touches a covered entity. Consumes compliance-hipaa-run-risk-assessment (the \u00a7164.308(a)(1) SP 800-30 method) and ai-mcp-mcp-skill-async-serve-skills (the SEP-2640 serving mechanics); duplicates neither.",
+    "name": "compliance-hipaa-gate-skills-serving"
+  },
+  "uri": "skill://compliance-hipaa-gate-skills-serving/SKILL.md"
+}

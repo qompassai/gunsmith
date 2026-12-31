@@ -1,0 +1,87 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "present",
+      "lock": "committed",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "c8cdc791163d752b2fa865db2c9f5735dfbf9b61929c56382099e0d4371250bf"
+  },
+  "files": [
+    {
+      "digest": "sha256:688437f7eec35029e652be8394370dfe4e1d20fde75e1f113cf6da2c2f45f909",
+      "size": 3609,
+      "uri": "skill://compliance-scoping-determine/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:c8cdc791163d752b2fa865db2c9f5735dfbf9b61929c56382099e0d4371250bf",
+      "size": 6314,
+      "uri": "skill://compliance-scoping-determine/SKILL.md"
+    },
+    {
+      "digest": "sha256:4e671f3d4b93b43c82d40b1116d58712bf39eaf35e09ee3533b4fa874157140e",
+      "size": 12366,
+      "uri": "skill://compliance-scoping-determine/evals/evals.json"
+    },
+    {
+      "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+      "size": 593,
+      "uri": "skill://compliance-scoping-determine/flake.lock"
+    },
+    {
+      "digest": "sha256:23b68a7c9aad3e566af3de68053041813f61cce2e8a4276204b1a5caa493e9b5",
+      "size": 998,
+      "uri": "skill://compliance-scoping-determine/flake.nix"
+    },
+    {
+      "digest": "sha256:71bac343f628b5e8a8d411a6f0c1a85e1de268c1d9e537254d707fa9962c8d90",
+      "size": 3448,
+      "uri": "skill://compliance-scoping-determine/references/CENSUS.md"
+    },
+    {
+      "digest": "sha256:fbea48f0566e490e988eb4dc95e1c935c9e0c61c846cbdd15b76078103c5424e",
+      "size": 10261,
+      "uri": "skill://compliance-scoping-determine/references/instruments.json"
+    },
+    {
+      "digest": "sha256:d1a1b35207c2b95fb388e72693173b1e8c191fb97426e1f1a53cc3c0282b270f",
+      "size": 4097,
+      "uri": "skill://compliance-scoping-determine/scripts/check_scope.py"
+    },
+    {
+      "digest": "sha256:389212d755ffafdce079256dd13dbefff20bd5d46e03195a71abf895e94c8c2e",
+      "size": 5353,
+      "uri": "skill://compliance-scoping-determine/skill-card.md"
+    },
+    {
+      "digest": "sha256:824db434dbf3a906e8a1644a98940a866aaedb12b41c760b713bff58228aa68b",
+      "size": 4675,
+      "uri": "skill://compliance-scoping-determine/templates/scope.json"
+    },
+    {
+      "digest": "sha256:e296f99823d0a13590f91d11a59ba1e92631408237e9660378a297235306e63b",
+      "size": 3065,
+      "uri": "skill://compliance-scoping-determine/tests/test_check_scope.py"
+    }
+  ],
+  "frontmatter": {
+    "description": "Work out which laws and standards apply to a product or service before doing any of them: GDPR, CCPA, the EU Cyber Resilience and AI Acts, NIS2, PCI DSS, SOC 2, ISO 27001 and 42001, NIST CSF and 800-171, CMMC, FedRAMP. Ships a dated question list with official sources and a checker for the answers. Use when a customer asks \"are you compliant\", when entering a market, or when planning an audit. Not for doing the HIPAA analysis (compliance-hipaa-run-risk-assessment), state health and sector laws (compliance-overlays-apply), audit dates (compliance-calendar-run) or testing an app's security (security-asvs-commission-review).",
+    "license": "Apache-2.0",
+    "name": "compliance-scoping-determine"
+  },
+  "uri": "skill://compliance-scoping-determine/SKILL.md"
+}

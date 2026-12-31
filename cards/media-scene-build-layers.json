@@ -1,0 +1,76 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "c2ac235f70c05246d97957ddf068057c457cd046fb84a54e88ca2ec7e84a8ce7"
+ },
+ "files": [
+  {
+   "digest": "sha256:c2ac235f70c05246d97957ddf068057c457cd046fb84a54e88ca2ec7e84a8ce7",
+   "size": 9292,
+   "uri": "skill://media-scene-build-layers/SKILL.md"
+  },
+  {
+   "digest": "sha256:27bc6acc28628741336b12cb598520a57c03c62d1f6696ea4e1744bdb9e4834d",
+   "size": 13010,
+   "uri": "skill://media-scene-build-layers/evals/evals.json"
+  },
+  {
+   "digest": "sha256:2a9375a2a2b676bc94da6d95d567074f29977519aaa3c741a1fb016361709121",
+   "size": 139,
+   "uri": "skill://media-scene-build-layers/evals/files/build-25d-from-still/scene.md"
+  },
+  {
+   "digest": "sha256:d2e1ebea718b77538eb6364579cc10ae87342f076deb48a16d4bc21c2d414eda",
+   "size": 85,
+   "uri": "skill://media-scene-build-layers/evals/files/camera-move-first/move.md"
+  },
+  {
+   "digest": "sha256:b764290822c1d44eeee00b70b80e16e1584972460c89dd976fd00a30603d796c",
+   "size": 145,
+   "uri": "skill://media-scene-build-layers/evals/files/registered-passes-intake/passes.md"
+  },
+  {
+   "digest": "sha256:f35b50e58bd965a012ecb5772f2ae5cd1710a7560b07400c15e330c8951c2f4e",
+   "size": 83,
+   "uri": "skill://media-scene-build-layers/evals/files/relight-stage/relight.md"
+  },
+  {
+   "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+   "size": 593,
+   "uri": "skill://media-scene-build-layers/flake.lock"
+  },
+  {
+   "digest": "sha256:5deb19f1293bae1b91e67330a1ce276d3dfd33ea7468453751eff5264e603c2a",
+   "size": 822,
+   "uri": "skill://media-scene-build-layers/flake.nix"
+  },
+  {
+   "digest": "sha256:09fb2749bd57fe7ec62b5d99827a7c349c56d0cc5e10bc19ba48cc6329bbc387",
+   "size": 1098,
+   "uri": "skill://media-scene-build-layers/references/touch-map.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Image-to-scene: build a camera-projected 2.5D scene from one still plus REGISTERED passes \u2014 decoded depth, normals, object-ID mattes, authored roughness \u2014 all sharing the reference camera's UV rectangle, split into layers wherever depth jumps, inpainted behind occluders out to the declared camera move, so the still gains occlusion-correct parallax and camera-matched material response. Includes the manifest form (layer record with ranges in scene units), the registration discipline (decode before resize, nearest for categorical IDs, soft coverage kept separate from binary labels), and the relight stage (one raking-key event shown in full material and in clay from the same camera). Use beside scene-3d/1 authoring when a composition exists as a picture and needs depth, a camera move, or relighting. Trigger keywords: depth-mapped layers, image-to-scene, 2.5D projection, registered passes, disocclusion, camera projection, relight layers.",
+  "name": "media-scene-build-layers"
+ },
+ "uri": "skill://media-scene-build-layers/SKILL.md"
+}

@@ -1,0 +1,71 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "absent",
+   "lock": "absent",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "4129bd0bed81e82498a992b8f5b6728274855f0b09d66f2ebc9ed33589d77c87"
+ },
+ "files": [
+  {
+   "digest": "sha256:4129bd0bed81e82498a992b8f5b6728274855f0b09d66f2ebc9ed33589d77c87",
+   "size": 10561,
+   "uri": "skill://media-voice-speak/SKILL.md"
+  },
+  {
+   "digest": "sha256:f66863d6d4a0de9b9c12dad374cea4b73b9337f50fb52c107e966344ece351cd",
+   "size": 16642,
+   "uri": "skill://media-voice-speak/evals/evals.json"
+  },
+  {
+   "digest": "sha256:65b54f8f325273fdc79e4e3b32d68e69436dd0ddb71d95a991c708ce7f6240b4",
+   "size": 286,
+   "uri": "skill://media-voice-speak/evals/files/final-refusal-no-retry/render-log.md"
+  },
+  {
+   "digest": "sha256:7513465bb2812a634be382df5b290a9e97a7b7597c4a043464d8f84b90d6fba3",
+   "size": 309,
+   "uri": "skill://media-voice-speak/evals/files/mixed-language-note/note-text.md"
+  },
+  {
+   "digest": "sha256:52e1cc85002c3ec27dffacc9d83144c0c4f2f7c963ba268c9838fb915bfe2711",
+   "size": 328,
+   "uri": "skill://media-voice-speak/evals/files/two-speaker-dialogue-script/dialogue.md"
+  },
+  {
+   "digest": "sha256:020b72ef6297ae48ed69b9fdbd723cb7d7902f05ffa3020727310d62af5b91ee",
+   "size": 211,
+   "uri": "skill://media-voice-speak/evals/files/verbatim-reading-passage/passage.txt"
+  },
+  {
+   "digest": "sha256:36295260233a97352ee180b74372606f4befaa47d37e8982da9316de5d48ed10",
+   "size": 341,
+   "uri": "skill://media-voice-speak/evals/files/voice-note-plain-message/message-draft.md"
+  },
+  {
+   "digest": "sha256:0701c9bb9452062fc079626063ee5123c43dd873229253da092a5e624b9c37de",
+   "size": 1963,
+   "uri": "skill://media-voice-speak/references/touch-map.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Render text the user has already written into a single short spoken audio file: send a voice note or voice message, narrate a document or a scheduled task, or read supplied wording aloud as given. Input is finished text; output is one audio file, in a single voice or a short dialogue reading. No topic research, no episode script, no series, feed, or catalogue. Not for transcribing a recording or a live voice conversation.",
+  "name": "media-voice-speak"
+ },
+ "uri": "skill://media-voice-speak/SKILL.md"
+}

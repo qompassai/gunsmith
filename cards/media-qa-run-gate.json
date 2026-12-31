@@ -1,0 +1,101 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "27307c607ba176bf2ddacf7a192ee18c1320a678211dead16e96ada7dee450db"
+ },
+ "files": [
+  {
+   "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "size": 0,
+   "uri": "skill://media-qa-run-gate/.write-lock"
+  },
+  {
+   "digest": "sha256:27307c607ba176bf2ddacf7a192ee18c1320a678211dead16e96ada7dee450db",
+   "size": 11094,
+   "uri": "skill://media-qa-run-gate/SKILL.md"
+  },
+  {
+   "digest": "sha256:85de2d0ecb2ed54f4d8d19945a0676f3c2e7e78d80559febd8ddaddd15b910ea",
+   "size": 12672,
+   "uri": "skill://media-qa-run-gate/evals/evals.json"
+  },
+  {
+   "digest": "sha256:ec3df40b1e0f1cff3f54e6e177cc86f94fc5b63e1ca048f46234b34ffd1dbf45",
+   "size": 99,
+   "uri": "skill://media-qa-run-gate/evals/files/podcast-episode-gate/episode.md"
+  },
+  {
+   "digest": "sha256:7a912a03d4a32c4742139bd4f7cd29f9c0ba0b59ad7b699e378c932cd63dd640",
+   "size": 114,
+   "uri": "skill://media-qa-run-gate/evals/files/revalidate-positive-controls/controls.md"
+  },
+  {
+   "digest": "sha256:b1dce2ca04eee56b067ed28de469847f6e591181e724ce6d89903004072cf962",
+   "size": 103,
+   "uri": "skill://media-qa-run-gate/evals/files/sfx-library-wav/sfx.md"
+  },
+  {
+   "digest": "sha256:5c8029edbc9a284bc73f6e5539e25d1ab70201fa1c48ce252fd5828537ca9d9c",
+   "size": 97,
+   "uri": "skill://media-qa-run-gate/evals/files/youtube-clip-checks/clip.md"
+  },
+  {
+   "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+   "size": 916,
+   "uri": "skill://media-qa-run-gate/flake.lock"
+  },
+  {
+   "digest": "sha256:7024af4691e96c0932e11ff8737f63a875e6447b1c4350e9dfc7470f485de61a",
+   "size": 998,
+   "uri": "skill://media-qa-run-gate/flake.nix"
+  },
+  {
+   "digest": "sha256:8b95dae7744cd597676bb855babe40882088b7187fdf542a900d3228740c311d",
+   "size": 6790,
+   "uri": "skill://media-qa-run-gate/references/CHECKS.md"
+  },
+  {
+   "digest": "sha256:910992f3fdf68137b877d372ce069c67ff6eb1dc336baed82b22cdadd701a6de",
+   "size": 2685,
+   "uri": "skill://media-qa-run-gate/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:7a1028c15c5ca2703d04cc8950ce9e1ca4b9d951595d6db0d9b17b4a4966ca8b",
+   "size": 17406,
+   "uri": "skill://media-qa-run-gate/scripts/make_controls.py"
+  },
+  {
+   "digest": "sha256:2ca03f770911e31a09bf67ec0b30145d19ea630422835085bf1d147d0cd97cf5",
+   "size": 45863,
+   "uri": "skill://media-qa-run-gate/scripts/media_qa.py"
+  },
+  {
+   "digest": "sha256:fd76652f17b14b8c1c6d39461f45230769769c9f423428a0044e95177ab88ee8",
+   "size": 2879,
+   "uri": "skill://media-qa-run-gate/skill.yaml"
+  }
+ ],
+ "frontmatter": {
+  "description": "Run the estate's deterministic media-QA gate over finished audio, video or still files before delivery: loudness against named presets (podcast/youtube/ebu/\u2026), true peak, loudness range, dead air, clipping, truncation, missing/silent track, black frames, frozen frames, stream alignment, caption\u2194audio offset, narration pace, presenter-name check, format and audio-format conformance, blank-still detection, and a conservative lip-sync correlation check. Per-check PASS/FAIL/SKIP with measured values, fail-closed (an unprobable file fails; a run that measured nothing exits non-zero). Fully local: ffmpeg/ffprobe + stdlib Python, no network, no API keys. Use when a podcast episode, trailer, img2video clip, festival audio file or verdict-pack media is about to ship, or when asked to QA, check or validate a media file's levels, silence, captions, sync or format.",
+  "name": "media-qa-run-gate"
+ },
+ "uri": "skill://media-qa-run-gate/SKILL.md"
+}

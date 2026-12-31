@@ -1,0 +1,81 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "94d807c212be684c37dc65b5a7c6fe88b419e0ca71a4776a8f83a7e84b71f2cb"
+ },
+ "files": [
+  {
+   "digest": "sha256:94d807c212be684c37dc65b5a7c6fe88b419e0ca71a4776a8f83a7e84b71f2cb",
+   "size": 6858,
+   "uri": "skill://media-readme-refresh/SKILL.md"
+  },
+  {
+   "digest": "sha256:475a5178e80b860aa246c74c59fb8cf33560603d00ab08a70bc8a3300539fb85",
+   "size": 12495,
+   "uri": "skill://media-readme-refresh/evals/evals.json"
+  },
+  {
+   "digest": "sha256:a712d46830aa9b1c278121c8945ce4bf09c5574b162c5de2fdb0bf6f78df25a7",
+   "size": 90,
+   "uri": "skill://media-readme-refresh/evals/files/breathing-idle-supersede/idles.md"
+  },
+  {
+   "digest": "sha256:9eb4957b0b3701ed801d20385fab6e08c4d59d392085e41739acbec53fa85577",
+   "size": 105,
+   "uri": "skill://media-readme-refresh/evals/files/profile-blank-check/profiles.md"
+  },
+  {
+   "digest": "sha256:30cb96c9b72c013c35e2770fa679e2570f042cd04814cacee42e195a32291edf",
+   "size": 142,
+   "uri": "skill://media-readme-refresh/evals/files/regenerate-companion-gifs/refresh.md"
+  },
+  {
+   "digest": "sha256:cf1db282c88e76da70ab4d194f9db4eac01376d0d27117cde992717c48998a6d",
+   "size": 72,
+   "uri": "skill://media-readme-refresh/evals/files/update-readme-table/table.md"
+  },
+  {
+   "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+   "size": 916,
+   "uri": "skill://media-readme-refresh/flake.lock"
+  },
+  {
+   "digest": "sha256:f74c2a5d7d131116588e851f5ea4ff01d81cda6fc81e873bc047c3316451f428",
+   "size": 1022,
+   "uri": "skill://media-readme-refresh/flake.nix"
+  },
+  {
+   "digest": "sha256:b15ff8d235cd853407c3587823975ed4a4bf74a1d30a1408cff65849fbc4f5a2",
+   "size": 2336,
+   "uri": "skill://media-readme-refresh/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:4985bb8046e4970d5fbd80978401478c7223492ab3af0fdddaefbbb60727df37",
+   "size": 487,
+   "uri": "skill://media-readme-refresh/skill.yaml"
+  }
+ ],
+ "frontmatter": {
+  "description": "Regenerate light-show README companion media: animated GIFs from the sprite sheets, 64x64 profile PNGs, consistent sizing, transparency cleanup, blank-image detection, and table updates. Trigger when README companion art looks wrong, has blank images, or needs new GIFs.",
+  "name": "media-readme-refresh"
+ },
+ "uri": "skill://media-readme-refresh/SKILL.md"
+}

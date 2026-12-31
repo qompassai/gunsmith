@@ -1,0 +1,81 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "6bec28c979cac939ba9333df2d6598cde85d3178fbc8cc4844a97e42bdf2e0d0"
+ },
+ "files": [
+  {
+   "digest": "sha256:6bec28c979cac939ba9333df2d6598cde85d3178fbc8cc4844a97e42bdf2e0d0",
+   "size": 9213,
+   "uri": "skill://media-section-tours-build/SKILL.md"
+  },
+  {
+   "digest": "sha256:356c2daf2b151a33e0d0f7a72befe55abcf4fb38a458f06385c66191975d0dda",
+   "size": 14787,
+   "uri": "skill://media-section-tours-build/evals/evals.json"
+  },
+  {
+   "digest": "sha256:0e6f1addabb60149b798049d19b7f4005cd3e86c9a665865814176712f0e4cbb",
+   "size": 246,
+   "uri": "skill://media-section-tours-build/evals/files/build-fleet-tour/NOTICE.md"
+  },
+  {
+   "digest": "sha256:6a5c15d157c3ba8d50030154dadd1d617ec83dfe1b31ee7041ea3f0c645d0ce3",
+   "size": 242,
+   "uri": "skill://media-section-tours-build/evals/files/extend-ranch-new-chapter/NOTICE.md"
+  },
+  {
+   "digest": "sha256:9fc85e2c4ab716d4f3d2b31228438abf14d221a7e9f0c1ffb5fc3437318486b3",
+   "size": 248,
+   "uri": "skill://media-section-tours-build/evals/files/new-variant-underspecified/NOTICE.md"
+  },
+  {
+   "digest": "sha256:3e19376219f2220c314c91ca613862fb76ce7a96fc7adef1f839527eb8579027",
+   "size": 216,
+   "uri": "skill://media-section-tours-build/evals/files/render-hook-preview/NOTICE.md"
+  },
+  {
+   "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+   "size": 593,
+   "uri": "skill://media-section-tours-build/flake.lock"
+  },
+  {
+   "digest": "sha256:d8a52008be60851c5b48cd83da42decb3a00d48961525503f9b6bdb172f50565",
+   "size": 827,
+   "uri": "skill://media-section-tours-build/flake.nix"
+  },
+  {
+   "digest": "sha256:08e2eefb877f4474b75c50072bf2bbaf5adfadf49d721a3059ff991446e3871e",
+   "size": 2089,
+   "uri": "skill://media-section-tours-build/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:e05db7e177393f84b729a11ef0772df86005959749cd3e083e8e7cce0d3df210",
+   "size": 888,
+   "uri": "skill://media-section-tours-build/skill.yaml"
+  }
+ ],
+ "frontmatter": {
+  "description": "Build chaptered WebGL section-tour animations in the estate grammar reverse-engineered from a reference tour (study: ~/workspace/mobbin-anim-templates-20261210/RECORD.md): clay diorama kit with one saturated accent and one warning accent used exactly once, fixed type column and bottom chrome over a full-bleed scene, chaptered vignettes on one eased camera path with scene state a pure function of progress, a forward-projected intent ribbon, a mid-tour scan-mode material inversion reusing the same geometry, hotspot glyphs and callout cards, and fade-through-background transitions closing in a loop. Ships as the wannier threejs cell fleet-section-tour (Qompass AI) and the boudoir catalogue template ranch-section-tour (NTRanch). Use when authoring, extending, or reviewing a section-tour animation, a chaptered story page, or a scan-mode scene. Trigger keywords: section tour, chaptered animation, intent ribbon, scan mode, clay diorama, fleet-section-tour, ranch-section-tour, scroll-scrubbed tour.",
+  "name": "media-section-tours-build"
+ },
+ "uri": "skill://media-section-tours-build/SKILL.md"
+}

@@ -1,0 +1,76 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "ec146c36f66df79ae3530c99d48b2c1902177cd1afc53d839f2930da431342f8"
+ },
+ "files": [
+  {
+   "digest": "sha256:ec146c36f66df79ae3530c99d48b2c1902177cd1afc53d839f2930da431342f8",
+   "size": 14202,
+   "uri": "skill://media-video-corpus-acquire/SKILL.md"
+  },
+  {
+   "digest": "sha256:1a4f82be8103dfbd99dd34611cce858366b8ed0e93da74e425467f88adf51d82",
+   "size": 16450,
+   "uri": "skill://media-video-corpus-acquire/evals/evals.json"
+  },
+  {
+   "digest": "sha256:b31aa13b9cfc4bc2194960330a2342769591e9328310d6ce8b8371e317f7c9db",
+   "size": 231,
+   "uri": "skill://media-video-corpus-acquire/evals/files/census-new-creator/NOTICE.md"
+  },
+  {
+   "digest": "sha256:6a7282814c88c0bcaa6d5489175ea5686462c7f1201e5373e9a5de70b46e473e",
+   "size": 231,
+   "uri": "skill://media-video-corpus-acquire/evals/files/classify-scope/NOTICE.md"
+  },
+  {
+   "digest": "sha256:8134dc2e1cfd954b19575475e1587536d6a3b6aee0e2126dfff1945fdb9809cb",
+   "size": 207,
+   "uri": "skill://media-video-corpus-acquire/evals/files/dedupe-reuploaded-work/NOTICE.md"
+  },
+  {
+   "digest": "sha256:d3f07e1016a554a9bd69f6c7d2a8c34d3611a8a819487e674554e625799493ce",
+   "size": 235,
+   "uri": "skill://media-video-corpus-acquire/evals/files/volume-cap-tiers/NOTICE.md"
+  },
+  {
+   "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+   "size": 593,
+   "uri": "skill://media-video-corpus-acquire/flake.lock"
+  },
+  {
+   "digest": "sha256:596f72793abf011ad75c137e01027e71a37c38d75d64720f9b4d877d0bf8b137",
+   "size": 831,
+   "uri": "skill://media-video-corpus-acquire/flake.nix"
+  },
+  {
+   "digest": "sha256:c5d2c595b10d4fb389eaa45c1b73f17c2049b810d69a630a9bb50de6624d20cc",
+   "size": 1533,
+   "uri": "skill://media-video-corpus-acquire/references/touch-map.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Acquire a video tutorial / technique corpus for reverse-engineering study: census a creator's live platform catalogue and its archive.org mirrors completely before downloading anything, dedupe the two surfaces into unique works on title + duration (never on platform id), classify scope by title-level evidence, route each work to its archive.org twin where one exists, choose one verified file per work from archive.org metadata, tier the set under a volume cap computed before any download, and verify every file by size + md5 + sha1 into a ledger. Born in the NTRanch lane (the Anime Nyan programme, 2026-11-02) but the method is lane-neutral corpus engineering and applies to any creator / platform pair. Use when building a video RE corpus, censusing a creator catalogue across platforms, or planning archive.org acquisition for a tutorial set. Trigger keywords: tutorial corpus acquisition, archive.org census, cross-platform dedupe, creator catalogue census, video RE corpus.",
+  "name": "media-video-corpus-acquire"
+ },
+ "uri": "skill://media-video-corpus-acquire/SKILL.md"
+}

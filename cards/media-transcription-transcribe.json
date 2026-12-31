@@ -1,0 +1,81 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "a6afba1931e1c9d787717918ac1d4fa744a0c8d4c32c5aa9b6923d767f8663ed"
+ },
+ "files": [
+  {
+   "digest": "sha256:a6afba1931e1c9d787717918ac1d4fa744a0c8d4c32c5aa9b6923d767f8663ed",
+   "size": 16167,
+   "uri": "skill://media-transcription-transcribe/SKILL.md"
+  },
+  {
+   "digest": "sha256:3eb4aefa4629b2f05a3f993863b651e25132f190acb8770c73fcf7247fe1fdf6",
+   "size": 14759,
+   "uri": "skill://media-transcription-transcribe/evals/evals.json"
+  },
+  {
+   "digest": "sha256:3a24900cd1c140c84e0585dced793dc26ed38e07274b63117a4ff40f828cdee4",
+   "size": 191,
+   "uri": "skill://media-transcription-transcribe/evals/files/chunk-over-cap/NOTICE.md"
+  },
+  {
+   "digest": "sha256:e44b55b364cdd3f17da32bee1e039a3a8ea887e7521d4a30b9d4bd532ca85a0e",
+   "size": 194,
+   "uri": "skill://media-transcription-transcribe/evals/files/gpu-route-device/NOTICE.md"
+  },
+  {
+   "digest": "sha256:de5f6929a559e5d43bdfe9ad79e3f9816de6e12d33be862a71f40a094448dac4",
+   "size": 205,
+   "uri": "skill://media-transcription-transcribe/evals/files/loop-census-run/NOTICE.md"
+  },
+  {
+   "digest": "sha256:a5a3df58fac0e7c85c1917d88a391942af9d78d2cff32dcfad0042a6a60d85e4",
+   "size": 180,
+   "uri": "skill://media-transcription-transcribe/evals/files/short-single-pass/NOTICE.md"
+  },
+  {
+   "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+   "size": 916,
+   "uri": "skill://media-transcription-transcribe/flake.lock"
+  },
+  {
+   "digest": "sha256:ac43783c3e3f1b88e410dfe52872e12824335276aa9551725bc9efb43e690d89",
+   "size": 1012,
+   "uri": "skill://media-transcription-transcribe/flake.nix"
+  },
+  {
+   "digest": "sha256:c7a232dc5f57168ff3c04cec62d3ea1c051023c4ca9dbf033409a5815c2643a2",
+   "size": 1988,
+   "uri": "skill://media-transcription-transcribe/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:4d25e0c6b7a6ab67f0e7b9dd59c5bfed4a40a99272db4aca1cb8d5caefdb8f39",
+   "size": 13715,
+   "uri": "skill://media-transcription-transcribe/scripts/loop_census.py"
+  }
+ ],
+ "frontmatter": {
+  "description": "Convert a long recorded video or audio file into a written text transcript on primo \u2014 the input is a recording, the output is text. Two proven routes (whisper.cpp CPU and GPU torch large-v3): pre-flight against the 3,600 s single-pass cap, chunk media over the cap into ~3,300 s WAV segments with a recorded chunk map, transcribe chunk by chunk with whisper-cli and the large-v3-turbo model, stitch with timestamp offsets and seam marks, and ship every transcript with a full provenance block. File processing only under the AUDIO SILENCE RULE \u2014 nothing is ever played aloud. Use when transcribing a video or audio file, especially one over an hour, when a single pass is refused, or when a transcript needs to stand as a record. Trigger keywords: transcribe long video, whisper chunked, large-v3-turbo, transcript lane, 3600 second cap.",
+  "name": "media-transcription-transcribe"
+ },
+ "uri": "skill://media-transcription-transcribe/SKILL.md"
+}

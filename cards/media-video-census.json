@@ -1,0 +1,111 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "01b922e072987c3b44310309c7a66354a033059404e3651830da51d4aa2eefcc"
+ },
+ "files": [
+  {
+   "digest": "sha256:91181692b6e876bc9d3516845fb8fec3ee150cff9822e7754e3a348b113ae2b3",
+   "size": 4113,
+   "uri": "skill://media-video-census/BENCHMARK.md"
+  },
+  {
+   "digest": "sha256:01b922e072987c3b44310309c7a66354a033059404e3651830da51d4aa2eefcc",
+   "size": 9330,
+   "uri": "skill://media-video-census/SKILL.md"
+  },
+  {
+   "digest": "sha256:e0df5d9c897d181d50ca96624e7deb8c4e5362c031025c9cfa7584d6204eaaca",
+   "size": 14092,
+   "uri": "skill://media-video-census/evals/evals.json"
+  },
+  {
+   "digest": "sha256:5e27ca99f4619ebfc5d9a6e06bd78a35f2571e292b6e9ae274d9ca22c9fca829",
+   "size": 130,
+   "uri": "skill://media-video-census/evals/files/census-silent-clip/NOTICE.md"
+  },
+  {
+   "digest": "sha256:b8ef347789e328aca2afd773f09333498e981b07a927fa154457a4d6aff138c4",
+   "size": 5053,
+   "uri": "skill://media-video-census/evals/files/census-silent-clip/silent.mp4"
+  },
+  {
+   "digest": "sha256:60745bcdd577f468fb3b30b6cf3563d1f065609467745fde2b1b0fda7b57f8a6",
+   "size": 158,
+   "uri": "skill://media-video-census/evals/files/census-tiny-clip/NOTICE.md"
+  },
+  {
+   "digest": "sha256:9150b7ea20a8509d432ade4045210ea7e788848da2b0d4b4743c8ea6ade3e816",
+   "size": 20035,
+   "uri": "skill://media-video-census/evals/files/census-tiny-clip/clip.mp4"
+  },
+  {
+   "digest": "sha256:6521218329a91491e68e21ec813bae355c23c33f1dac78cbe18f4b0cc6c9bba5",
+   "size": 124,
+   "uri": "skill://media-video-census/evals/files/loudness-and-silence-map/NOTICE.md"
+  },
+  {
+   "digest": "sha256:92f5cca9767b38323a235ee7a958a75c981a4a612c8bd314854d31f200852921",
+   "size": 16811,
+   "uri": "skill://media-video-census/evals/files/loudness-and-silence-map/tone-and-tail.mp4"
+  },
+  {
+   "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+   "size": 916,
+   "uri": "skill://media-video-census/flake.lock"
+  },
+  {
+   "digest": "sha256:5f0d67ad93a271b4d40d033be24f94153094870c0317ef8c896b4f82ce3d68a0",
+   "size": 1001,
+   "uri": "skill://media-video-census/flake.nix"
+  },
+  {
+   "digest": "sha256:4c02caf81b5b3a04ba349136635c08e2ac95ac557b725a43af8e0eae7f14dc61",
+   "size": 2923,
+   "uri": "skill://media-video-census/references/THRESHOLDS.md"
+  },
+  {
+   "digest": "sha256:7db5b1e9f894283fcd71c37ae0cf39427b018c904756b46b374dcd6cb9f52480",
+   "size": 2443,
+   "uri": "skill://media-video-census/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:98d1f01f21ab2335500fbd586013cb3eb0f32fa045926d2ae5765833ccf042fc",
+   "size": 3707,
+   "uri": "skill://media-video-census/scripts/make_controls.py"
+  },
+  {
+   "digest": "sha256:d32a723f6523eb5cc250786fb7a6d8dce136110abf0a097b42a90e81902ea194",
+   "size": 28888,
+   "uri": "skill://media-video-census/scripts/video_census.py"
+  },
+  {
+   "digest": "sha256:9b7ab5740268a45ce158a0c5a023ca8156fe5257f1c136dae7d27d86d026ba24",
+   "size": 5716,
+   "uri": "skill://media-video-census/skill-card.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Take a deterministic census of a video file before any audit, adaptation, or production planning that depends on what the video actually is: stream/format facts from ffprobe, a cut census (shot count, shot-length distribution, cuts per minute), a cadence census (duplicate-frame ratio \u2014 full-cadence vs held-frame), active-area geometry over time (letterbox/pillarbox segments, black segments), an audio census (integrated LUFS, true peak, loudness range, silence map), and captioned evidence stills. Output is one structured census (JSON + Markdown): every number carries its method, anything unmeasurable is NOT MEASURED, never estimated. Fully local (ffmpeg/ffprobe + stdlib Python); nothing played aloud. Use when a video arrives for fathom-style audit (a reference video to learn from, a candidate for adaptation, a delivered cut to characterise), when a plan needs the reference's cut density / cadence / geometry / loudness, or when asked to census, characterise, or take the measure of a video file.",
+  "name": "media-video-census"
+ },
+ "uri": "skill://media-video-census/SKILL.md"
+}

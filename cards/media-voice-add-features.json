@@ -1,0 +1,71 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "f3411ad30dee041889419f27797bf300f90cd9e68f3be259b0f878bad2d4d3bb"
+ },
+ "files": [
+  {
+   "digest": "sha256:f3411ad30dee041889419f27797bf300f90cd9e68f3be259b0f878bad2d4d3bb",
+   "size": 17092,
+   "uri": "skill://media-voice-add-features/SKILL.md"
+  },
+  {
+   "digest": "sha256:b5e776c96079f8cc219b3a75dd85fd9015389651e21810d9c5f911c21d6a1920",
+   "size": 14514,
+   "uri": "skill://media-voice-add-features/evals/evals.json"
+  },
+  {
+   "digest": "sha256:cf072bc452812583987d7f1295d985cdec31819ef48218d71f1899985c670931",
+   "size": 166,
+   "uri": "skill://media-voice-add-features/evals/files/add-dictation/NOTICE.md"
+  },
+  {
+   "digest": "sha256:e74011ed37d6d8b0d6b62ce5434bd547be6d5f1f3058b1f6a488af1f7b375be7",
+   "size": 193,
+   "uri": "skill://media-voice-add-features/evals/files/add-read-aloud/NOTICE.md"
+  },
+  {
+   "digest": "sha256:117f36a97a721dd4246c0e8c09870eda078fc151f7598d0450aa9b6307386e2d",
+   "size": 215,
+   "uri": "skill://media-voice-add-features/evals/files/character-voice-request/NOTICE.md"
+  },
+  {
+   "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+   "size": 916,
+   "uri": "skill://media-voice-add-features/flake.lock"
+  },
+  {
+   "digest": "sha256:c6bb0aeb45fa90f5d28c65d928dc6a87d037413e4350c358e8578c8da260baf4",
+   "size": 977,
+   "uri": "skill://media-voice-add-features/flake.nix"
+  },
+  {
+   "digest": "sha256:786ffa907ea9c8c597bd4a8d482380cecc193a6cbe02e716914446392994f859",
+   "size": 1462,
+   "uri": "skill://media-voice-add-features/references/touch-map.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Build spoken-input and spoken-output capability into an estate app or product surface: wire dictation (speech-to-text), read-aloud (text-to-speech), voice notes, and voice mode into software, on estate routes, local first. The deliverable is working app functionality and a chosen route, not an audio artefact for listening. Route table: whisper STT for dictation and transcription, Kokoro and Phonon for utility read-aloud, Qwen3-TTS through torori for locked character voices (Aria discipline), the spoken-audio surface for conversational voice notes. The Grok realtime leg from the source plugin is carried as a designed, unverified route \u2014 the estate holds no xAI API key of record \u2014 and realtime duplex, streaming STT, and diarization are named gaps, never back-filled with a paid signup. Use when adding dictation, transcription, read-aloud, narration, or voice output, or when choosing a voice route. Trigger keywords: dictation, transcribe, STT, read aloud, TTS, voice mode, narration, voice route.",
+  "name": "media-voice-add-features"
+ },
+ "uri": "skill://media-voice-add-features/SKILL.md"
+}

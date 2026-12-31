@@ -1,0 +1,86 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "aea34b5d4a1e5177858f37a5673f5ee9e1a89029b5ef06420315c7037b32fbb0"
+ },
+ "files": [
+  {
+   "digest": "sha256:aea34b5d4a1e5177858f37a5673f5ee9e1a89029b5ef06420315c7037b32fbb0",
+   "size": 6271,
+   "uri": "skill://media-scan-reveal-topology/SKILL.md"
+  },
+  {
+   "digest": "sha256:7543f9fe170b03aebf2480059259d22fd754da2ac8b761340cdd6cbe314d9ec6",
+   "size": 13583,
+   "uri": "skill://media-scan-reveal-topology/evals/evals.json"
+  },
+  {
+   "digest": "sha256:118abb53d79a613a4190f297c54d660dc3cd02c745e4d1d5183744e8b85110df",
+   "size": 89,
+   "uri": "skill://media-scan-reveal-topology/evals/files/cage-nearest-neighbour/cage.md"
+  },
+  {
+   "digest": "sha256:c6d4ba8f5e0404f4da93e95531719297bafb89436f84c8214aeca22deadd5be1",
+   "size": 132,
+   "uri": "skill://media-scan-reveal-topology/evals/files/character-handoff-scan/handoff.md"
+  },
+  {
+   "digest": "sha256:05a832cb9b55517d7dd6c2046cc0a4c92c007dd2284d46cad8232d5261e4168d",
+   "size": 117,
+   "uri": "skill://media-scan-reveal-topology/evals/files/construction-reveal-order/construction.md"
+  },
+  {
+   "digest": "sha256:69823306b3498bf36d35d264b4fc9eaac7e7d71ea0544b8ea634a07d37c0eb0d",
+   "size": 94,
+   "uri": "skill://media-scan-reveal-topology/evals/files/district-survey-pulse/district.md"
+  },
+  {
+   "digest": "sha256:70548ec177d304887e796af90bdac51550872ef4de4067e686d236222d1adef5",
+   "size": 77,
+   "uri": "skill://media-scan-reveal-topology/evals/files/reduced-motion-handoff/motion.md"
+  },
+  {
+   "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+   "size": 593,
+   "uri": "skill://media-scan-reveal-topology/flake.lock"
+  },
+  {
+   "digest": "sha256:6b1e32f89b12482b015d82924dc15a3efc13359bd2079ed2532524c7b0e46150",
+   "size": 820,
+   "uri": "skill://media-scan-reveal-topology/flake.nix"
+  },
+  {
+   "digest": "sha256:01bad7d614f2b6ac4ddbf615e40ae5b337c56e05bbef32dd91bfa78d39a451ef",
+   "size": 1531,
+   "uri": "skill://media-scan-reveal-topology/references/touch-map.md"
+  },
+  {
+   "digest": "sha256:c9e475d8b0610e10f18cc317d0d7a3289b47e69fb1d03544036c5b5bf4b2bed1",
+   "size": 524,
+   "uri": "skill://media-scan-reveal-topology/skill.yaml"
+  }
+ ],
+ "frontmatter": {
+  "description": "Reveal geometry with a scan sampled from the mesh's actual topology: dots and wireframe travel across the surface, driven by one signed distance field, before the solid resolves \u2014 for city survey pulses, staged construction reveals and character handoffs. Trigger when a scene, district or character should be disclosed by a scan rather than a fade or a screen-space effect.",
+  "name": "media-scan-reveal-topology"
+ },
+ "uri": "skill://media-scan-reveal-topology/SKILL.md"
+}

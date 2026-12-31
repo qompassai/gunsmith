@@ -1,0 +1,76 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "1291c3127307832d30f913c55ee79724cf9615c6823fad1d6be0d7aa355b0e75"
+ },
+ "files": [
+  {
+   "digest": "sha256:1291c3127307832d30f913c55ee79724cf9615c6823fad1d6be0d7aa355b0e75",
+   "size": 6987,
+   "uri": "skill://media-topography-build/SKILL.md"
+  },
+  {
+   "digest": "sha256:df8c471f355ec4901690827249b1f2f81a7a5a3943c5a261d7cfe54eafad47bd",
+   "size": 16194,
+   "uri": "skill://media-topography-build/evals/evals.json"
+  },
+  {
+   "digest": "sha256:42499796e13353341388916b656081f483b34b03217d3de07e211b176d5e12d1",
+   "size": 212,
+   "uri": "skill://media-topography-build/evals/files/build-heightfield-surface/NOTICE.md"
+  },
+  {
+   "digest": "sha256:542fe788efa18581c580b8f87bab742a8feb62328e10cb60a0b119cb92d0e5ab",
+   "size": 173,
+   "uri": "skill://media-topography-build/evals/files/gpu-contour-stroke/NOTICE.md"
+  },
+  {
+   "digest": "sha256:bc05fd25ab7184418508ba4959dcc02d11eaf32ae5439d133817cb559a671610",
+   "size": 226,
+   "uri": "skill://media-topography-build/evals/files/plan-view-selection/NOTICE.md"
+  },
+  {
+   "digest": "sha256:5200889691276c54eaae7150cf7555e2ebfb3b929de0c0e1c1a9dea1d9c0d9db",
+   "size": 238,
+   "uri": "skill://media-topography-build/evals/files/seismic-wave-event/NOTICE.md"
+  },
+  {
+   "digest": "sha256:c4b5161949e118fe6de144d395336e6598ae6bad7e6515eebdd5fb478f63ab7f",
+   "size": 593,
+   "uri": "skill://media-topography-build/flake.lock"
+  },
+  {
+   "digest": "sha256:8f483ecd8a97a3af6f0544089bd627f1791eb4ef7b108f5774428775850691dd",
+   "size": 821,
+   "uri": "skill://media-topography-build/flake.nix"
+  },
+  {
+   "digest": "sha256:25814e886572cfbdf36406cb7296f2c9757c915a1db5f1eba72919e3c6021a96",
+   "size": 1437,
+   "uri": "skill://media-topography-build/references/touch-map.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Dressed data surfaces from one reproducible height field: thin elevation contours (marching-triangles line extraction or the GPU fract-level stroke) and a raised relief view shaded from the SAME heights, so plan and relief can never disagree; localised highlight within a soft radius; and a press-triggered seismic wave \u2014 a distance-timed impulse front over seeded grains that advance, crest, recoil and settle back to their exact rest positions. Use for map-like surfaces, timeline atlases, topographic backdrops, museum / briefing surfaces in 3D scene authoring, or any scene that shows terrain as data. Trigger keywords: topography, contours, isolines, relief map, height field, seismic wave, dressed data surface.",
+  "name": "media-topography-build"
+ },
+ "uri": "skill://media-topography-build/SKILL.md"
+}

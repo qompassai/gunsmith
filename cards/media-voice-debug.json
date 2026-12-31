@@ -1,0 +1,81 @@
+{
+ "estate": {
+  "audit": {
+   "date": "2026-12-31",
+   "verdict": "unaudited"
+  },
+  "category_state": "pre-spine",
+  "content_label": "sfw",
+  "environment": {
+   "flake": "present",
+   "lock": "committed",
+   "verification": "unverified"
+  },
+  "eval": {
+   "benchmark": "none",
+   "dataset": "present"
+  },
+  "served_from": "gunsmith-skill-verify",
+  "signature": {
+   "oms": "absent"
+  },
+  "skill_md_sha256": "5cb5df3a7ddf88bd937a732d419cd84635ddde9313b22e842bd0f3b99b5e802b"
+ },
+ "files": [
+  {
+   "digest": "sha256:5cb5df3a7ddf88bd937a732d419cd84635ddde9313b22e842bd0f3b99b5e802b",
+   "size": 14191,
+   "uri": "skill://media-voice-debug/SKILL.md"
+  },
+  {
+   "digest": "sha256:dad4bc696efc7f828f9c98a1b5ffebdc82c9c25dae74d3bea5a8a4db7b3477a6",
+   "size": 15859,
+   "uri": "skill://media-voice-debug/evals/evals.json"
+  },
+  {
+   "digest": "sha256:b8d5ac3319514fae03fbdbd3c26cc39a9ad4a4e9e500f30c666764b742c28277",
+   "size": 189,
+   "uri": "skill://media-voice-debug/evals/files/fix-loop-kokoro/NOTICE.md"
+  },
+  {
+   "digest": "sha256:737c762a441316caa5ff2464dbbf1abba0776a822f28c669b36614c7ce401b5b",
+   "size": 280,
+   "uri": "skill://media-voice-debug/evals/files/install-sink-contract/NOTICE.md"
+  },
+  {
+   "digest": "sha256:5685e1a268ebcf5fb6a2870ad9937689fb97b03b5c459bff998f5d2481fb2456",
+   "size": 230,
+   "uri": "skill://media-voice-debug/evals/files/instrument-no-logging/NOTICE.md"
+  },
+  {
+   "digest": "sha256:fffad07be5270ff2b362a8dd8a48f9815a3c434226a2d03849340dabbd462ddb",
+   "size": 175,
+   "uri": "skill://media-voice-debug/evals/files/verify-sink-smoke/NOTICE.md"
+  },
+  {
+   "digest": "sha256:c74680f282dc9efe84ed201758027a2b8e26848934e85f9c82c72d144e15c76f",
+   "size": 227,
+   "uri": "skill://media-voice-debug/evals/files/whisper-oom-device/NOTICE.md"
+  },
+  {
+   "digest": "sha256:ad9365ffffd55d9a711c7f8f8fcfaa249462c14aac4d244a8c9614f3780ebb8d",
+   "size": 916,
+   "uri": "skill://media-voice-debug/flake.lock"
+  },
+  {
+   "digest": "sha256:b333c3db1c93cf36e83da7352204d7c11516a799313bfa9abab7f9d45af4dbc6",
+   "size": 964,
+   "uri": "skill://media-voice-debug/flake.nix"
+  },
+  {
+   "digest": "sha256:169a98e4d8f81754523ac52addbc3283f1df5aacd36dfbacc7e531e7058b8aea",
+   "size": 1095,
+   "uri": "skill://media-voice-debug/references/touch-map.md"
+  }
+ ],
+ "frontmatter": {
+  "description": "Fix a broken estate voice feature by debugging the software from its logs, not guesses: propose the instrumentation plan and stop for alignment, install a dev-only NDJSON log pipeline (client logger to a local sink, audio reduced to byte counts \u2014 never raw audio, tokens, or keys), then run the fix loop: match the reported symptom to a log signature, fix one thing, re-test, and append the confirmed row. The deliverable is a diagnosed, repaired integration \u2014 no listening artefact is produced. Hook points and the starter symptom table cover the estate's stacks \u2014 whisper transcription, Kokoro and torori/Qwen3-TTS generation, app mic and playback wiring \u2014 plus the designed-unverified Grok realtime leg. Use when voice mode, dictation, or read-aloud misbehaves, when a voice feature has no debug logging yet, or when a voice session must be reconstructed after the fact. Trigger keywords: debug voice, voice logs, NDJSON, voice session, dictation broken, read-aloud broken.",
+  "name": "media-voice-debug"
+ },
+ "uri": "skill://media-voice-debug/SKILL.md"
+}

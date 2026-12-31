@@ -1,0 +1,56 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "fa9e0ae5675464c29a6a7947a62eae41be9b815008080412de5f8267b0ed318f"
+  },
+  "files": [
+    {
+      "digest": "sha256:fa9e0ae5675464c29a6a7947a62eae41be9b815008080412de5f8267b0ed318f",
+      "size": 6053,
+      "uri": "skill://game-production-studio-gate-check/SKILL.md"
+    },
+    {
+      "digest": "sha256:1fb71430dd37d0f7e88b6abd68304b742aafa582a89004ab316120d9ecf0cd7e",
+      "size": 13553,
+      "uri": "skill://game-production-studio-gate-check/evals/evals.json"
+    },
+    {
+      "digest": "sha256:663009323e53873dcd0227c22969a16e49a578ba545f979ef6f0aa67ce6604f5",
+      "size": 185,
+      "uri": "skill://game-production-studio-gate-check/evals/files/run-story-ready-gate/NOTICE.md"
+    },
+    {
+      "digest": "sha256:1e38898521c467983167c1957a4839d86d7455cec4d8bff5993a2cd4045159af",
+      "size": 347,
+      "uri": "skill://game-production-studio-gate-check/evals/files/run-story-ready-gate/story.md"
+    },
+    {
+      "digest": "sha256:413c83dc5516f9a9eae94a4379e9f5bd713ca17867d827ac0c810e800d950acc",
+      "size": 3002,
+      "uri": "skill://game-production-studio-gate-check/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Run one named gate from the studio gate registry against an artifact, story, or phase transition. Always runs the deterministic layer first (existence, parsing, required sections, registry integrity, tests, evidence, domain grant, build) and only then the judgment layer, where a seated reviewer role reads the gate definition in its own context and returns a verdict in the fixed vocabulary. Use whenever any studio skill or the Owner calls for a gate by id (\"run the pillars gate\", \"gate-check the phase transition\", \"is this story ready\"), or at a phase transition under the project's process weight. Do NOT use to invent ad-hoc reviews \u2014 a review that matters becomes a registry gate first.",
+    "name": "game-production-studio-gate-check"
+  },
+  "uri": "skill://game-production-studio-gate-check/SKILL.md"
+}

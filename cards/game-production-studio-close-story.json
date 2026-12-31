@@ -1,0 +1,91 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "d998d205180e4a6bb67bfd9363f425bc03aaa524b8be168c5cf3c3fa8cf56ad8"
+  },
+  "files": [
+    {
+      "digest": "sha256:d998d205180e4a6bb67bfd9363f425bc03aaa524b8be168c5cf3c3fa8cf56ad8",
+      "size": 5513,
+      "uri": "skill://game-production-studio-close-story/SKILL.md"
+    },
+    {
+      "digest": "sha256:567b1a07e00a86b6e5af25dc8ba576bd560351dc9c57cdf47b3751a5c50d6ffe",
+      "size": 16994,
+      "uri": "skill://game-production-studio-close-story/evals/evals.json"
+    },
+    {
+      "digest": "sha256:0fd134c2c9711fdab479002f912016fabc28b2d7ddbbedd034805ee3e96fd028",
+      "size": 172,
+      "uri": "skill://game-production-studio-close-story/evals/files/close-a-clean-story/NOTICE.md"
+    },
+    {
+      "digest": "sha256:cd6b028e43f1660142a94ea316dd08c03bb7b7a9ab333b22ae7909375b336210",
+      "size": 309,
+      "uri": "skill://game-production-studio-close-story/evals/files/close-a-clean-story/story.md"
+    },
+    {
+      "digest": "sha256:69d123bbe30ba78ddc774ff1dbe682b8b7cd3cf80467823dfce386e5dcadee2a",
+      "size": 394,
+      "uri": "skill://game-production-studio-close-story/evals/files/close-a-clean-story/work-record.md"
+    },
+    {
+      "digest": "sha256:7eb674b2147baed5940e2c1174a23e7d4bcbf94678e7e6ba7537be27a8df8cb4",
+      "size": 152,
+      "uri": "skill://game-production-studio-close-story/evals/files/collect-outstanding-gate-verdicts/NOTICE.md"
+    },
+    {
+      "digest": "sha256:1287dc8e91cf590cfda49cf3893b577723f839fbfd4b322c8a767ee191147848",
+      "size": 336,
+      "uri": "skill://game-production-studio-close-story/evals/files/collect-outstanding-gate-verdicts/story.md"
+    },
+    {
+      "digest": "sha256:44187ddb737dca9c583cdc39818dcd5de878a0d3dc72aa18d824c3a41fb860bd",
+      "size": 218,
+      "uri": "skill://game-production-studio-close-story/evals/files/collect-outstanding-gate-verdicts/work-record.md"
+    },
+    {
+      "digest": "sha256:b79c3c80b8f31898dc6c62ba6120c79df52fd44073c4720a7a7a8c584d3c16c6",
+      "size": 177,
+      "uri": "skill://game-production-studio-close-story/evals/files/failing-deterministic-check/NOTICE.md"
+    },
+    {
+      "digest": "sha256:cb5449ae4618467bca1e6965dd88e7635ced689121a4bfb35bd885baa26f078f",
+      "size": 171,
+      "uri": "skill://game-production-studio-close-story/evals/files/failing-deterministic-check/story.md"
+    },
+    {
+      "digest": "sha256:e42abc11ed7f885c6cb00fc1b5c6ad5bec98d3564b161e21b2883908781c4e71",
+      "size": 184,
+      "uri": "skill://game-production-studio-close-story/evals/files/failing-deterministic-check/work-record.md"
+    },
+    {
+      "digest": "sha256:44ae771d4d9d38842c3db4357f9bd0e6c5aeb1d273b4fbbf09af7559ba3fd297",
+      "size": 2590,
+      "uri": "skill://game-production-studio-close-story/references/touch-map.md"
+    }
+  ],
+  "frontmatter": {
+    "description": "Close a completed studio story. Runs the closure checks (artifacts-out exist and parse, tests and build results on record, evidence present for visual stories, writes stayed inside the domain grant), collects any outstanding gate verdicts, stamps the story record with its evidence, updates the state file, and writes the decision log entries. Use when a dev-story run hands off for closure, or when the Owner says \"close story <id>\" or \"is this story done\". Do NOT use to close a story whose work is incomplete or whose deterministic checks fail \u2014 those return to game-production-studio-execute-story, and this skill will say so.",
+    "name": "game-production-studio-close-story"
+  },
+  "uri": "skill://game-production-studio-close-story/SKILL.md"
+}

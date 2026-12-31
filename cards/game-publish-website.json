@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "1c1ceda00db6b78ec1a7eac40220d02e41bb3f7c6b199ffb2e0fa281ca34e85d"
+  },
+  "files": [
+    {
+      "digest": "sha256:1042428187566f415153244973c6b9d5b1919ce78f610e2799197162f9638ee4",
+      "size": 486,
+      "uri": "skill://game-publish-website/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:1c1ceda00db6b78ec1a7eac40220d02e41bb3f7c6b199ffb2e0fa281ca34e85d",
+      "size": 4445,
+      "uri": "skill://game-publish-website/SKILL.md"
+    },
+    {
+      "digest": "sha256:2c1931bcd76dba30794570de55afbbf0b482fe776bfb2705c030f689688ba2f8",
+      "size": 5792,
+      "uri": "skill://game-publish-website/evals/evals.json"
+    },
+    {
+      "digest": "sha256:d086b829f127ebf3381feaae8ceeb30f4a98ec095915512053a6850dba5d2b45",
+      "size": 818,
+      "uri": "skill://game-publish-website/references/tools.md"
+    },
+    {
+      "digest": "sha256:fdae57863818c92fb98d1a80f167f35edbae832044c03fad93100bcf65c71353",
+      "size": 1827,
+      "uri": "skill://game-publish-website/skill-card.md"
+    },
+    {
+      "digest": "sha256:53c6ce2b75896c33cbbda042bfa5a61f85cefe043c0f16f95102a4b18c03c597",
+      "size": 538,
+      "uri": "skill://game-publish-website/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Publish an estate game by direct distribution: a verified desktop build on the qompass.ai download page and attached to a GitHub Release. Use when asked to publish, release, or check direct-download readiness for an estate game for Windows or desktop. Read game-publish-core first for the field sheet and the agent/Owner split.",
+    "name": "game-publish-website"
+  },
+  "uri": "skill://game-publish-website/SKILL.md"
+}

@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "1c500b2b05ec60bd413f1b76b1c03de2d74c4ce0517bbb7357d2de3ee4eeaf6a"
+  },
+  "files": [
+    {
+      "digest": "sha256:066937047bd5a8d81a277f1b5c91236ecc51d4e3a56a9454e47208929dc43d03",
+      "size": 484,
+      "uri": "skill://game-publish-fdroid/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:1c500b2b05ec60bd413f1b76b1c03de2d74c4ce0517bbb7357d2de3ee4eeaf6a",
+      "size": 6956,
+      "uri": "skill://game-publish-fdroid/SKILL.md"
+    },
+    {
+      "digest": "sha256:b88fde07bae6ba5ecd884aa216eac3ac6bd3375368d37f7d8cb6c4a31fae72ae",
+      "size": 5963,
+      "uri": "skill://game-publish-fdroid/evals/evals.json"
+    },
+    {
+      "digest": "sha256:1f415a0b39922a38cceb875e1f9c49c41a1606261adaacabcee6ecf40e8ad6a4",
+      "size": 978,
+      "uri": "skill://game-publish-fdroid/references/venue-docs.md"
+    },
+    {
+      "digest": "sha256:814b3c09d346eb8c96654658039b3980fffe353f1277d76939c4cbdb53d92979",
+      "size": 1832,
+      "uri": "skill://game-publish-fdroid/skill-card.md"
+    },
+    {
+      "digest": "sha256:3f0fc6b45f8c7ed5c8022635c8937a992a5c6af3325ecbae755eb4ea02723ed4",
+      "size": 551,
+      "uri": "skill://game-publish-fdroid/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Publish an estate game to F-Droid: FLOSS eligibility, the fdroiddata recipe, from-source build proof, and the signing choice. Use when asked to publish, submit, or check F-Droid readiness for an estate game. Generic F-Droid mechanics live in release-fdroid-publish; read game-publish-core first for the field sheet and the agent/Owner split.",
+    "name": "game-publish-fdroid"
+  },
+  "uri": "skill://game-publish-fdroid/SKILL.md"
+}

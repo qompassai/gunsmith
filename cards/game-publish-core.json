@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "a9ca6ced433722b75cbcf4c1185b156d089af2d1a0bc61637687d35cc5ec6645"
+  },
+  "files": [
+    {
+      "digest": "sha256:e6d164db92dcd48093f29f7d89a043eab201edcfd130eb498b559d0507517106",
+      "size": 480,
+      "uri": "skill://game-publish-core/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:a9ca6ced433722b75cbcf4c1185b156d089af2d1a0bc61637687d35cc5ec6645",
+      "size": 6069,
+      "uri": "skill://game-publish-core/SKILL.md"
+    },
+    {
+      "digest": "sha256:f1af4bab3da715f4d71d7c12a5007f7253c7452252072c478a680fc4211772bf",
+      "size": 5976,
+      "uri": "skill://game-publish-core/evals/evals.json"
+    },
+    {
+      "digest": "sha256:b15cd28bee94c10e9c56c472bc902f0b51fe57ae3a14dd9b0d7a3da7c02b9ba5",
+      "size": 1237,
+      "uri": "skill://game-publish-core/references/tools.md"
+    },
+    {
+      "digest": "sha256:fd4df61dcfa666f29189f1d3fbae92a2512f4546d1ac62c512aee8181c4c1c76",
+      "size": 1963,
+      "uri": "skill://game-publish-core/skill-card.md"
+    },
+    {
+      "digest": "sha256:5a1b7611b67f62e64eb83bc5138798e95ed7680407ca483e6c4583ea1c3fe92c",
+      "size": 602,
+      "uri": "skill://game-publish-core/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Shared core for publishing an estate game: the interactive field sheet every channel needs, artifact-level verification, the agent/Owner split, and the release record shape. Use first when asked to publish, release, ship, or check release readiness for any estate game on any channel; the per-channel skills (game-publish-google-play, game-publish-fdroid, game-publish-website) build on this core.",
+    "name": "game-publish-core"
+  },
+  "uri": "skill://game-publish-core/SKILL.md"
+}

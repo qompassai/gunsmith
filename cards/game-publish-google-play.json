@@ -1,0 +1,61 @@
+{
+  "estate": {
+    "audit": {
+      "date": "2026-12-31",
+      "verdict": "unaudited"
+    },
+    "category_state": "pre-spine",
+    "content_label": "sfw",
+    "environment": {
+      "flake": "absent",
+      "lock": "absent",
+      "verification": "unverified"
+    },
+    "eval": {
+      "benchmark": "none",
+      "dataset": "present"
+    },
+    "served_from": "gunsmith-skill-verify",
+    "signature": {
+      "oms": "absent"
+    },
+    "skill_md_sha256": "544ee36c5d10bec963b099668ce5aa7cf50a4152d300002fa826649237c1318c"
+  },
+  "files": [
+    {
+      "digest": "sha256:676fd3bd147bff5de277d83086328a8523596eebf83b5ff298931994da537a58",
+      "size": 494,
+      "uri": "skill://game-publish-google-play/BENCHMARK.md"
+    },
+    {
+      "digest": "sha256:544ee36c5d10bec963b099668ce5aa7cf50a4152d300002fa826649237c1318c",
+      "size": 8028,
+      "uri": "skill://game-publish-google-play/SKILL.md"
+    },
+    {
+      "digest": "sha256:81f124c0b9ef694735538b62db9d6d1fdbeca41e721468e5f19d094075d5d82f",
+      "size": 6344,
+      "uri": "skill://game-publish-google-play/evals/evals.json"
+    },
+    {
+      "digest": "sha256:a393aaaac938200035407f0eca43e87b15e6ad46dfa4efefab2c32ea7f07ad97",
+      "size": 1487,
+      "uri": "skill://game-publish-google-play/references/venue-docs.md"
+    },
+    {
+      "digest": "sha256:773ba8b3c55a45f4944be2acc90280152f8fe085e949c3209019ea93b9dfebcd",
+      "size": 1820,
+      "uri": "skill://game-publish-google-play/skill-card.md"
+    },
+    {
+      "digest": "sha256:1b1786b673e8df5d33fc0dffeec9f894f948714767055c61039dfd18f2f6f65b",
+      "size": 563,
+      "uri": "skill://game-publish-google-play/skill.yaml"
+    }
+  ],
+  "frontmatter": {
+    "description": "Publish an estate game to Google Play: build and artefact verification, signing split, Play Console forms, the closed-test rule for newer personal accounts, and the target-API floor. Use when asked to publish, release, ship, or check Play readiness for an estate game. Read game-publish-core first for the field sheet and the agent/Owner split.",
+    "name": "game-publish-google-play"
+  },
+  "uri": "skill://game-publish-google-play/SKILL.md"
+}

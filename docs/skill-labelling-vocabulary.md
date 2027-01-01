@@ -117,6 +117,26 @@ MCP-related, so a mechanism domain would classify nothing.
   (`neovim, helix`). There is no generic editor value; a cross-editor
   skill earns its list by actually applying to each editor named.
 
+### 2.10 `governance`
+
+- **Definition:** a skill whose primary content is the standing rules of
+  a named system: who may do what, what may move where, what is refused,
+  and how the rules are applied in code and records.
+- **Inclusion test:** is the skill's primary content a rule set for a
+  named system, rather than a technique for producing work?
+- Members of record: `meister-lane-law` (meister's lane law) and bloch's
+  fleet lane law. Adopted by Owner ruling 2027-01-01 (§7).
+
+### 2.11 `teaching-and-learning`
+
+- **Definition:** teaching and guided learning — instruction, tutoring,
+  curriculum, and study method whose work product is a person's
+  understanding.
+- **Inclusion test:** is the work product someone's learning — the
+  understanding gained by the person the skill teaches or guides?
+- Members of record: `learning-owner-teach` and `learning-course-teach`.
+  Adopted by Owner ruling 2027-01-01 (§7).
+
 ## 3. Aspects
 
 An aspect subdivides a domain that has a recognised internal taxonomy.
@@ -257,13 +277,12 @@ skill, the field, and why each near value fails — as an amendment
 candidate. Gaps are data for the next ruling, never a licence to force
 a fit.
 
-**First amendment candidate of record (2027-01-01):** `meister-lane-law`
-(meister repo) fits no domain in §2: its subject is a rule set — one named
-server's lane law — not a technique for producing work in any domain
-above. Candidate value: `governance` — a skill whose primary content is
-the standing rules of a named system: who may do what, what may move
-where, what is refused, and how the rules are applied in code and
-records. Inclusion test: is the skill's primary content a rule set for a
-named system, rather than a technique for producing work? (Bloch's fleet
-lane law would be a second member.) The skill carries no sensitivity tag —
-none in §4 applies — and its `domain` stays absent pending this ruling.
+**Adoptions of record (2027-01-01):** the first two amendment candidates
+were adopted by Owner ruling 2027-01-01 12:26:24 PT ("Adopt both
+amendments (governance + teaching)") and now stand in the vocabulary
+proper: `governance` (§2.10), proposed for `meister-lane-law` — a rule
+set for one named server, fitting no earlier domain — with bloch's fleet
+lane law as its second member; and `teaching-and-learning` (§2.11),
+proposed for `learning-owner-teach`, whose sibling
+`learning-course-teach` joins it. `meister-lane-law`'s own relabel under
+§2.10 is a repo-slot act in the meister repo, not part of this document.

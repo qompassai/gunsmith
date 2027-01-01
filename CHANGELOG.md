@@ -2,6 +2,10 @@
 
 All notable changes to gunsmith are recorded here.
 
+## 0.17.1 — 2027-01-01
+
+- Skill-labelling vocabulary amendments adopted (Owner ruling 2027-01-01 12:26:24 PT): `governance` (§2.10) and `teaching-and-learning` (§2.11) move from §7 amendment candidates into the vocabulary proper in `docs/skill-labelling-vocabulary.md`; §7 records the adoptions. Docs only — no code or tool-surface change. Step 0 of the registry labelling pass.
+
 ## 0.17.0 — 2027-01-01
 
 - slotsync (Owner ruling 2027-01-01): new lib module + `slotsync` bin. `.agents/skills` is canonical and hand-edited; `.claude/skills` is a generated, hash-gated copy. `slotsync sync <repo>` rebuilds the generated slot byte-exact (manual copies, never links; generated-only files removed; each slot's own README.md preserved untouched); `slotsync check <repo>` recomputes SHA-256 over both trees (slot README.md files excluded) and exits nonzero naming every divergent path. Symlinks inside a slot are refused. Built for the `.agents`-canonical fleet conversion; the fleet gate run rides the installed tool.

@@ -535,6 +535,24 @@ pub fn ingest_tree(
                 None => json!({"verdict": "unavailable"}),
             };
         }
+        // Advisory slice-assessment stamp (SkillSlicer step
+        // 3B, see `skillscan`): the deterministic gates above
+        // have already decided this enrol; the stamp is
+        // additive evidence only. It runs only when an assess
+        // model is configured and the checker answers
+        // `assess`; any failure stamps nothing, and no level
+        // can change this enrol's outcome.
+        if !gate_off {
+            let assess_cfg = crate::skillscan::Gate::assess_config();
+            if let Some(stamp) = gate.stamp_advisory(
+                &tree.dir,
+                assess_cfg.as_ref(),
+                &crate::skillscan::Gate::data_dir(),
+                &tree.name,
+            ) {
+                record["slice-assessment"] = stamp;
+            }
+        }
         record["provenance"]["last_reconciled"] = json!(date);
         if changed {
             let state = record["lifecycle"]["state"]

@@ -465,7 +465,7 @@ dependencies = [
 
 [[package]]
 name = "gunsmith"
-version = "0.17.2"
+version = "0.17.3"
 dependencies = [
  "axum",
  "crossterm",

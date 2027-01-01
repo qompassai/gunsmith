@@ -137,6 +137,23 @@ MCP-related, so a mechanism domain would classify nothing.
 - Members of record: `learning-owner-teach` and `learning-course-teach`.
   Adopted by Owner ruling 2027-01-01 (§7).
 
+### 2.12 `business-ops`
+
+- **Definition:** operations performed on behalf of a person or a
+  business, where the work product is the handled task itself — a
+  managed mailbox, a followed-up meeting, images sourced for use, a
+  booked trip.
+- **Inclusion test:** is the work product the completed operation —
+  the task done on the principal's behalf — rather than a finding
+  about it or the state of a machine?
+- Distinguished from `research-and-evaluation` (§2.7), whose work
+  product is a finding, a measurement, or a verdict, and from
+  `infrastructure` (§2.8), whose work product is the state of a
+  machine, a deployment, or an operational capability.
+- Members of record: `comms-email-manage`,
+  `knowledge-meetings-follow-up`, `media-images-search`, and
+  `travel-hotels-book`. Adopted by Owner ruling 2027-01-01 (§7).
+
 ## 3. Aspects
 
 An aspect subdivides a domain that has a recognised internal taxonomy.
@@ -286,3 +303,15 @@ lane law as its second member; and `teaching-and-learning` (§2.11),
 proposed for `learning-owner-teach`, whose sibling
 `learning-course-teach` joins it. `meister-lane-law`'s own relabel under
 §2.10 is a repo-slot act in the meister repo, not part of this document.
+
+A third adoption followed the same day: `business-ops` (§2.12), by
+Owner ruling 2027-01-01 14:09:54 PT ("add the domain of
+business-ops"). The candidate arose from the registry labelling pilot:
+seven sampled skills performed operations on a principal's behalf and
+fit no domain honestly. Under the Owner's ruling of 2027-01-01
+14:02:37 PT, two of the seven (grocery shopping and workout planning)
+stand as named exceptions outside the class, and one (live page
+checks) took `research-and-evaluation` on its own inclusion test; the
+remaining four, expanded under the same ruling to serve small and
+medium businesses beside the person, are the domain's members of
+record.

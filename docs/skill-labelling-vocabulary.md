@@ -177,22 +177,28 @@ over, never to the route taken to reach it.
 ### 2.13 `writing`
 
 - **Definition:** authorship — drafting and substantially revising
-  prose that will be read as the author's own: letters, manuscripts,
-  reviews, reports, posts, and documentation in the author's name,
-  including voice work that shapes prose against a measured style.
-- **Inclusion test:** is the work product the prose itself — text
-  handed over to be read as the author's own — rather than a finding
-  about a subject, a task handled for a principal, or a change to an
-  artefact or a machine?
+  authored documents that will be read as the author's own work:
+  prose (letters, manuscripts, reviews, reports, posts, and
+  documentation in the author's name, including voice work that
+  shapes prose against a measured style), spreadsheets, and
+  presentations, where the deliverable is the document itself.
+- **Inclusion test:** is the work product the document itself — an
+  authored document handed over to be read as the author's own —
+  rather than a finding about a subject, a task handled for a
+  principal, or a change to an artefact or a machine?
 - Distinguished from `publishing` (§2.6), which releases finished
-  work to a venue — writing ends at the finished draft, before any
-  release; from `research-and-evaluation` (§2.7), whose work product
-  is a finding, a measurement, or a verdict; from `business-ops`
-  (§2.12), whose work product is a task handled on a principal's
-  behalf; and from `art-and-media` (§2.5), whose media are image,
-  video, audio, animation, and 3D — not prose.
-- Members of record: `writing-owner-voice-draft`. Adopted by Owner
-  ruling 2027-01-01 (§7).
+  work to a venue — writing ends at the finished document, before
+  any release; from `research-and-evaluation` (§2.7), whose work
+  product is a finding, a measurement, or a verdict; from
+  `business-ops` (§2.12), whose work product is a task handled on a
+  principal's behalf; and from `art-and-media` (§2.5), whose media
+  are image, video, audio, animation, and 3D — not documents: a
+  skill whose deliverable is audio stays `art-and-media` even when
+  it authors the words that audio performs.
+- Members of record: `writing-owner-voice-draft`,
+  `knowledge-documents-manage`. Adopted by Owner ruling 2027-01-01
+  (§7); widened from prose to authored documents by Owner ruling
+  2027-01-01 15:46:42 PT (§7).
 
 ### 2.14 `security-operations`
 
@@ -424,3 +430,20 @@ is this domain; assessing and reporting on a target's posture
 remains `research-and-evaluation` under the product test; and the
 `offensive-security` tag (§4) stays a sensitivity claim on its own
 axis, never a domain.
+
+A widening followed the same day: `writing` (§2.13), adopted for
+prose, now covers authored documents generally — prose,
+spreadsheets, and presentations whose product is a document read
+as the author's own work — by Owner ruling 2027-01-01 15:46:42 PT
+("Extend §2.13: writing covers authored documents — prose,
+spreadsheets, presentations"). The candidate was the full labelling
+pass's single amendment candidate: `knowledge-documents-manage`,
+which manages documents of every authored form, had been labelled
+`writing` as closest fit against a prose-only text; under the
+widened text the label is true by the text, and no relabel is
+needed. The widening only admits: every standing `writing` label
+was re-checked against the widened text and none changes fit, and
+the borderline named at the adoption —
+`game-nsfw-voice-author-hypno-technique`, whose deliverable is
+audio — stays `art-and-media`, because §2.13 requires the product
+to be a document and audio is not one.

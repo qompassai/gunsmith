@@ -2,6 +2,10 @@
 
 All notable changes to gunsmith are recorded here.
 
+## 0.17.6 — 2027-01-01
+
+- Skill-labelling vocabulary: `writing` (§2.13) widened from prose to authored documents generally (Owner ruling 2027-01-01 15:46:42 PT) — prose, spreadsheets, and presentations whose product is a document read as the author's own work; the full labelling pass's single amendment candidate, `knowledge-documents-manage`, is true by the text under the widened definition, and no standing label changes. §7 records the widening. Docs only — no code or tool-surface change. Numbering note: this release takes 0.17.6; the pending instructions, slotsync, and card-regeneration cures renumber on their rebase landings.
+
 ## 0.17.5 — 2027-01-01
 
 - Skill-labelling vocabulary: `security-operations` (§2.14) adopted into the vocabulary proper (Owner ruling 2027-01-01 14:53:19 PT) — operating security agents and tooling, whose work product is the executed operation with its evidence, distinguished from `research-and-evaluation` (assessing and reporting on a target's posture), from `business-ops` (a handled task), and from the `offensive-security` tag (a sensitivity claim on a different axis); §7 records the adoption and its path through the labelling pilot's labelled-with-reservation finding. Docs only — no code or tool-surface change. Numbering note: this release takes 0.17.5; the pending instructions and slotsync cures renumber on their rebase landings.

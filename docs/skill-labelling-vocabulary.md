@@ -45,6 +45,20 @@ work is for — never by the mechanism. There is no domain for the protocol,
 the transport, or the tooling shape: nearly every estate skill is
 MCP-related, so a mechanism domain would classify nothing.
 
+**The product test.** Choose by the deliverable — what the skill
+hands over when it finishes — not by the motions it performs on the
+way. A deliverable that is a verdict on an external fact — a
+finding, a measurement, a judgement that something outside the
+skill's own work is so — belongs to `research-and-evaluation`
+(§2.7). A deliverable that is a change to an artefact or to machine
+state belongs to the domain of the artefact changed: the
+engineering domain whose work that artefact is (§2.1–§2.6, §2.8).
+A deliverable that is a handled task — the operation itself, done
+on a principal's behalf — belongs to `business-ops` (§2.12). Where
+a skill both performs another domain's motion and produces a
+verdict, the verdict governs: the test is applied to what is handed
+over, never to the route taken to reach it.
+
 ### 2.1 `software-development`
 
 - **Definition:** writing, building, testing, and maintaining code, where
@@ -98,6 +112,12 @@ MCP-related, so a mechanism domain would classify nothing.
   grills, benchmarks, gates, measurement.
 - **Inclusion test:** is the work product a finding, a measurement, or a
   verdict?
+- Release verification belongs here: a skill that checks a release,
+  publication, or submission landed as intended across its surfaces,
+  and hands over the agreement verdict, is `research-and-evaluation`
+  however much of the publish motion it performs on the way.
+  `publishing` (§2.6) takes the skill whose deliverable is the
+  release itself.
 
 ### 2.8 `infrastructure`
 
@@ -315,3 +335,17 @@ checks) took `research-and-evaluation` on its own inclusion test; the
 remaining four, expanded under the same ruling to serve small and
 medium businesses beside the person, are the domain's members of
 record.
+
+A fourth ruling the same day drew a boundary the labelling pilot's
+blind re-check had exposed: `research-and-evaluation` (§2.7) and
+`publishing` (§2.6) both claimed release-verification skills, each
+passing its own inclusion test, and the vocabulary did not say which
+centre governed. By Owner ruling 2027-01-01 14:52:06 PT ("Amend the
+vocabulary with the product test; release verification lands in
+research-and-evaluation"), §2 now states the product test — a skill
+is classified by its deliverable: a verdict on an external fact to
+`research-and-evaluation`, a change to an artefact or machine state
+to that artefact's engineering domain, a handled task to
+`business-ops` (§2.12) — and §2.7 names release verification as its
+own. No new value enters; the boundary between two standing values
+is drawn.

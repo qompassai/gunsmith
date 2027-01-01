@@ -2,6 +2,10 @@
 
 All notable changes to gunsmith are recorded here.
 
+## 0.17.3 — 2027-01-01
+
+- Skill-labelling vocabulary: the product test adopted (Owner ruling 2027-01-01 14:52:06 PT) — §2 now classifies by the deliverable (a verdict on an external fact → `research-and-evaluation`; a change to an artefact or machine state → that artefact's engineering domain; a handled task → `business-ops`), and §2.7 names release verification as research-and-evaluation, drawing the §2.7/§2.6 boundary the labelling pilot's blind re-check exposed; §7 records the ruling. Docs only — no code or tool-surface change. Numbering note: this release takes 0.17.3; the pending instructions and slotsync cures renumber on their rebase landings.
+
 ## 0.17.2 — 2027-01-01
 
 - Skill-labelling vocabulary: `business-ops` (§2.12) adopted into the vocabulary proper (Owner ruling 2027-01-01 14:09:54 PT) — operations-on-behalf work, whose work product is the handled task itself, distinguished from `research-and-evaluation` (a finding) and `infrastructure` (machine and fleet state); §7 records the adoption and its path through the labelling pilot and the 14:02:37 PT expansion ruling. Docs only — no code or tool-surface change. Numbering note: this release takes 0.17.2; the pending instructions and slotsync cures renumber on rebase.

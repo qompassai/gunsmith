@@ -2,6 +2,10 @@
 
 All notable changes to gunsmith are recorded here.
 
+## 0.17.0 — 2027-01-01
+
+- slotsync (Owner ruling 2027-01-01): new lib module + `slotsync` bin. `.agents/skills` is canonical and hand-edited; `.claude/skills` is a generated, hash-gated copy. `slotsync sync <repo>` rebuilds the generated slot byte-exact (manual copies, never links; generated-only files removed; each slot's own README.md preserved untouched); `slotsync check <repo>` recomputes SHA-256 over both trees (slot README.md files excluded) and exits nonzero naming every divergent path. Symlinks inside a slot are refused. Built for the `.agents`-canonical fleet conversion; the fleet gate run rides the installed tool.
+
 ## 0.16.0 — 2026-12-24
 
 - Stamp provenance cure (Owner commission 2026-12-24 08:07 PT): `card_regenerate` takes deploy-carried `source_commit` provenance (CLI `regenerate --source-commit <sha>`), verified against the member mirror's object store and stamped in short form; the manifest commit and the mirror checkout HEAD degrade to named fallbacks (`source_commit_basis` in the result). Under explicit provenance the server.json stamp base is the repo copy at that commit (`server_json_base` in the result), curing both the ardor wrong-stamp defect (11c85c1 stamped instead of the deployed d2b765f) and the stale 0.3.0-era versionNote the /opt-base restamp kept propagating.

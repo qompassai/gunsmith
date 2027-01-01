@@ -1,0 +1,6 @@
+{
+  "artefact_id": "lane-a/texture-tree",
+  "class": "asset_bundle",
+  "producer": "lane-a-worker@r42@final",
+  "manifest_digest": "sha256:1111"
+}

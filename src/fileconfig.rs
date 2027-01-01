@@ -45,6 +45,15 @@ pub struct FileConfig {
     /// keeps its own cache; refresh with
     /// `skillscan --intel <cache> refresh`.
     pub skillscan_intel: Option<PathBuf>,
+    /// The advisory assess model name (env
+    /// `GUNSMITH_SKILLSCAN_ASSESS_MODEL` outranks this; see
+    /// `skillscan`). Absent = the advisory stamp wiring is
+    /// inactive: no stamp, no hold line, no error.
+    pub skillscan_assess_model: Option<String>,
+    /// The rose base URL for the advisory assess stage (env
+    /// `GUNSMITH_SKILLSCAN_ROSE_URL` outranks this; see
+    /// `skillscan`). Absent = the checker's own default.
+    pub skillscan_assess_rose_url: Option<String>,
     /// The skillcompat checker binary (env
     /// `GUNSMITH_SKILLCOMPAT_BIN` outranks this; see
     /// `skillcompat`).

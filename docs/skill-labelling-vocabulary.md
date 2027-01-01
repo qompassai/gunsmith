@@ -194,6 +194,37 @@ over, never to the route taken to reach it.
 - Members of record: `writing-owner-voice-draft`. Adopted by Owner
   ruling 2027-01-01 (§7).
 
+### 2.14 `security-operations`
+
+- **Definition:** operating security agents and tooling — running a
+  security operation against an authorised target set under its
+  rules of engagement: reconnaissance, exploitation, privilege
+  escalation, lateral movement, and command-and-control carried out
+  by the agent or tool the skill drives. The work product is the
+  executed operation, with the evidence it produces.
+- **Inclusion test:** is the work product the operation itself —
+  the engagement run under its authorisation — rather than a
+  judgement about a target's posture?
+- Distinguished from `research-and-evaluation` (§2.7): assessing,
+  auditing, or studying a target's posture hands over a finding or
+  a verdict and stays in §2.7 under the product test, however
+  offensive the material studied. This domain takes the skill that
+  runs the operation; an engagement's report is the operation's
+  evidence, not a separate verdict deliverable.
+- Distinguished from `business-ops` (§2.12): both hand over a
+  performed operation, but a security operation is conducted
+  against a target under written authorisation and rules of
+  engagement; the narrower domain claims the work.
+- Distinguished from the `offensive-security` tag (§4): the tag is
+  a sensitivity claim on a different axis — it states what a skill
+  can touch, and a skill in any domain carries it when it teaches
+  or performs attacking a system. The domain states what the work
+  is for. A skill in this domain will ordinarily carry the tag;
+  the tag alone never makes the domain.
+- Members of record:
+  `ai-mcp-mcp-skill-over-mcp-async-operate-decepticon`. Adopted by
+  Owner ruling 2027-01-01 (§7).
+
 ## 3. Aspects
 
 An aspect subdivides a domain that has a recognised internal taxonomy.
@@ -378,3 +409,18 @@ drafts prose to be read as the Owner's. Publishing (§2.6) releases
 finished work to a venue, and art-and-media (§2.5) names no prose
 medium, so the vocabulary had no writing home; the domain is
 defined by the product test — the deliverable is the prose itself.
+
+A further adoption followed the same day: `security-operations`
+(§2.14), by Owner ruling 2027-01-01 14:53:19 PT ("Add a
+security-operations domain for operating security agents and
+tooling"). The candidate was the labelling pilot's
+labelled-with-reservation finding:
+`ai-mcp-mcp-skill-over-mcp-async-operate-decepticon`, which operates
+an autonomous red-team agent, had been placed in
+`research-and-evaluation` for want of an honest home — its product
+is the executed engagement, not a finding. The section draws the
+line the reservation named: operating security agents and tooling
+is this domain; assessing and reporting on a target's posture
+remains `research-and-evaluation` under the product test; and the
+`offensive-security` tag (§4) stays a sensitivity claim on its own
+axis, never a domain.

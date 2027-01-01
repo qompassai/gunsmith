@@ -2,6 +2,10 @@
 
 All notable changes to gunsmith are recorded here.
 
+## 0.17.5 — 2027-01-01
+
+- Skill-labelling vocabulary: `security-operations` (§2.14) adopted into the vocabulary proper (Owner ruling 2027-01-01 14:53:19 PT) — operating security agents and tooling, whose work product is the executed operation with its evidence, distinguished from `research-and-evaluation` (assessing and reporting on a target's posture), from `business-ops` (a handled task), and from the `offensive-security` tag (a sensitivity claim on a different axis); §7 records the adoption and its path through the labelling pilot's labelled-with-reservation finding. Docs only — no code or tool-surface change. Numbering note: this release takes 0.17.5; the pending instructions and slotsync cures renumber on their rebase landings.
+
 ## 0.17.4 — 2027-01-01
 
 - Skill-labelling vocabulary: `writing` (§2.13) adopted into the vocabulary proper (Owner ruling 2027-01-01 14:52:51 PT) — authorship whose work product is prose meant to be read as the author's own, distinguished from `publishing` (the release of finished work), `research-and-evaluation` (a finding), `business-ops` (a handled task), and `art-and-media` (non-prose media); §7 records the adoption and its path through the labelling pilot's gap class B. Docs only — no code or tool-surface change. Numbering note: this release takes 0.17.4; the pending instructions and slotsync cures renumber on their rebase landings.

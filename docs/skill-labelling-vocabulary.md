@@ -1,0 +1,269 @@
+# Skill labelling — the vocabulary of record
+
+- **Status:** of record. Ruled by the Owner, 2027-01-01. A value enters or
+  changes only by a new Owner ruling recorded against this document (§7).
+- **Home:** gunsmith is the registry server of record; this document is the
+  vocabulary its registry — and every repo skill slot — labels against.
+- **What this is:** the controlled vocabulary for the estate keys carried in
+  a skill's `metadata` map. The Agent Skills specification standardises the
+  frontmatter fields and defines `metadata` as a free-form string-to-string
+  map; it names no keys inside that map. These keys are the estate's own,
+  and no outside tool knows what they mean — the vocabulary is ours to
+  define, and this document is the definition.
+
+## 1. The fields
+
+| Key | Presence | Values | Answers |
+|---|---|---|---|
+| `domain` | required, exactly one (gap rule §7) | one domain value (§2) | What is this work for? |
+| `aspect` | optional, at most one | one aspect of the skill's domain (§3) | Which part of that domain? |
+| `language` | optional | one or more language names, comma-separated | Which language is the point? |
+| `content_label` | optional | one or more sensitivity tags, comma-separated (§4) | What can this touch? |
+
+Rules that bind every field:
+
+- **Present only where it applies.** A field that does not apply is absent,
+  never set to a placeholder. There is no "none" value.
+- **Every value names an activity or a concrete thing.** A value that names
+  the absence of a property — a catch-all, a safety claim — is not a value.
+  Two words were rejected on exactly this ground: `general` and `dual-use`.
+- **Multi-valued fields are comma-separated lists** inside the one string
+  the spec's map allows.
+- **`domain` is exactly one.** A skill has one home, and being forced to
+  choose is what keeps the choice honest. The single exception is a
+  tool-named domain (§2.9), whose value lists every tool the skill
+  applies to.
+- **The narrower domain wins.** Where two domains could claim a skill, the
+  one with the more specific inclusion test takes it.
+- **A gap is reported, never forced.** If no value honestly fits, the field
+  stays absent and the gap is reported as an amendment candidate (§7).
+
+## 2. Domains
+
+MCP skills are classified by the purpose of the server — what the server's
+work is for — never by the mechanism. There is no domain for the protocol,
+the transport, or the tooling shape: nearly every estate skill is
+MCP-related, so a mechanism domain would classify nothing.
+
+### 2.1 `software-development`
+
+- **Definition:** writing, building, testing, and maintaining code, where
+  no narrower domain claims the work.
+- **Inclusion test:** is the work product code, and does no narrower domain
+  in this section take it?
+
+### 2.2 `systems-programming`
+
+- **Definition:** code that forms the platform other software runs on —
+  operating systems, runtimes, compilers, allocators, drivers, protocol
+  stacks.
+- **Inclusion test:** does the artefact produced run beneath, or as the
+  runtime for, other software?
+- Carries the systems aspect set (§3.1).
+
+### 2.3 `reverse-engineering`
+
+- **Definition:** recovering the structure, behaviour, or content of an
+  existing artefact whose internals are not given.
+- **Inclusion test:** is the object of the work an artefact the user did
+  not author, whose internals must be recovered rather than read from
+  its source?
+- Carries the reverse-engineering aspect set (§3.2).
+
+### 2.4 `game-development`
+
+- **Definition:** making games and game-making tools — engines, scenes,
+  gameplay systems, game production pipelines.
+- **Inclusion test:** is the work product a game, or a tool whose purpose
+  is making games? (A game-maker server's skills land here by the server's
+  purpose, whatever mechanism they use.)
+
+### 2.5 `art-and-media`
+
+- **Definition:** producing or transforming images, animation, audio,
+  video, and other media assets, and the pipelines that produce them.
+- **Inclusion test:** is the work product a media asset, or a pipeline
+  whose output is media assets?
+
+### 2.6 `publishing`
+
+- **Definition:** packaging, releasing, and distributing finished work —
+  stores, registries, release mechanics, submission routes.
+- **Inclusion test:** is the work product a release — the finished
+  artefact placed where its audience gets it?
+
+### 2.7 `research-and-evaluation`
+
+- **Definition:** finding out and judging — literature work, audits,
+  grills, benchmarks, gates, measurement.
+- **Inclusion test:** is the work product a finding, a measurement, or a
+  verdict?
+
+### 2.8 `infrastructure`
+
+- **Definition:** machines, deployment, system administration, and fleet
+  operations — keeping the estate running.
+- **Inclusion test:** is the work product the state of a machine, a
+  deployment, or an operational capability?
+
+### 2.9 Tool-named domains
+
+- **Definition:** where a skill's subject is one named tool, the domain is
+  the tool's plain name — `neovim`, never a category built around it
+  (`neovim-tooling` does not exist).
+- **Inclusion test:** would the skill be meaningless without this specific
+  tool?
+- A skill applicable to several editors lists them all by name
+  (`neovim, helix`). There is no generic editor value; a cross-editor
+  skill earns its list by actually applying to each editor named.
+
+## 3. Aspects
+
+An aspect subdivides a domain that has a recognised internal taxonomy.
+Aspects exist only where a domain defines a set; a skill in any other
+domain carries no aspect. Choose the aspect that covers the majority of
+the skill's procedures; if no single aspect covers the majority, omit the
+aspect rather than force one.
+
+### 3.1 Systems-programming aspects
+
+The standard systems curriculum: virtualisation, concurrency, persistence,
+and the toolchain layer.
+
+- `kernels-and-os` — kernel internals, scheduling, system calls, OS
+  services. **Test:** is the subject the kernel or the OS's own services?
+- `memory-and-allocators` — virtual memory, allocator design, ownership
+  and reclamation. **Test:** is the subject how memory is laid out,
+  allocated, or reclaimed?
+- `concurrency` — threading, synchronisation, async runtimes, lock-free
+  structures. **Test:** is the subject how parallel work is coordinated?
+- `networking` — sockets, transport protocols, protocol stacks, messaging
+  systems. **Test:** is the subject moving data between processes or
+  machines?
+- `compilers-and-runtimes` — compilers, linkers, language runtimes,
+  virtual machines. **Test:** is the subject the machinery that turns
+  source into running programs, or keeps them running?
+- `drivers-and-hardware` — device drivers, hardware interfaces, embedded
+  targets. **Test:** is the subject software's boundary with a specific
+  device?
+- `performance-engineering` — profiling, measurement, and optimisation of
+  systems software. **Test:** is the work product a measured speed or
+  resource improvement?
+
+### 3.2 Reverse-engineering aspects
+
+The field's static/dynamic split, extended by target class.
+
+- `static-analysis` — disassembly, decompilation, and structure recovery
+  without executing the target. **Test:** does the method avoid running
+  the target?
+- `dynamic-analysis` — debugging, tracing, and instrumentation of a
+  running target. **Test:** does the method require the target to execute
+  under observation?
+- `firmware-and-embedded` — firmware images, bootloaders, and bytecode
+  targets. **Test:** is the target a firmware image or an embedded
+  artefact rather than a hosted program?
+- `protocol-and-format-recovery` — wire protocols, file formats,
+  containers, asset formats. **Test:** is the recovered thing a format or
+  a protocol?
+- `protection-analysis` — packers, obfuscation, DRM, and the cryptographic
+  constructions protecting an artefact. **Test:** is the artefact
+  deliberately protected against analysis, and is defeating that
+  protection the work?
+- `memory-analysis` — live-process memory, pointer chains, runtime
+  structure recovery. **Test:** does the method read or write a running
+  process's memory?
+
+## 4. Sensitivity tags (`content_label`)
+
+Tags state what a skill can touch. They are positive claims only: a tag is
+present because it applies, and absence asserts nothing beyond "no tag
+applies". Any number of tags may apply. Lane law reads this axis: the
+`adult` tag governs the public org separation, and a skill carrying any
+hazard tag (`offensive-security`, `cryptography`, `sensitive-data`,
+`privileged-ops`) is held to the guardrails-and-adversarial-evaluation
+standard at enrolment. Material with no tag on the NTRanch side is treated
+as `adult` by default until labelled — the fail-closed default is
+unchanged by this vocabulary.
+
+- `adult` — **Definition:** the skill produces, handles, or is bound to
+  adult material. **Test:** does this skill's worked material belong on
+  the adult-content side of the org separation?
+- `offensive-security` — **Definition:** red teaming, penetration testing,
+  and exploitation of vulnerabilities. **Test:** does the skill teach or
+  perform attacking a system?
+- `cryptography` — **Definition:** designing, implementing, operating, or
+  evaluating cryptographic constructions and key material. **Test:** does
+  the skill create, handle, or evaluate keys, signatures, or cipher
+  constructions?
+- `sensitive-data` — **Definition:** credentials, personal data, and
+  private records. **Test:** does the skill read, move, or transform data
+  whose disclosure would harm someone?
+- `privileged-ops` — **Definition:** operating live systems, processes,
+  devices, or accounts, and destructive or hard-to-reverse actions.
+  **Test:** does following the skill change state on a live system or
+  account, or perform an action that cannot simply be undone?
+
+## 5. Worked examples
+
+```yaml
+# A Diver Lua skill — its subject is Neovim itself
+metadata:
+  domain: neovim
+  language: lua
+
+# phlow runtime work
+metadata:
+  domain: systems-programming
+  language: rust
+
+# torori's on-device voice driver — Rust orchestrating a Python model
+# driver; the work product is voice audio, so the domain is the media
+# purpose
+metadata:
+  domain: art-and-media
+  language: rust, python
+  content_label: sensitive-data
+
+# A fathom key-recovery skill — the subject is not a language, so none
+# is named
+metadata:
+  domain: reverse-engineering
+  aspect: protection-analysis
+  content_label: cryptography
+
+# A Ferrugo kernel skill
+metadata:
+  domain: systems-programming
+  aspect: kernels-and-os
+  language: rust
+```
+
+## 6. What this vocabulary does not govern
+
+A skill's metadata labels the skill. Values a skill's *subject system*
+uses at runtime are that system's own vocabulary and are untouched by
+this document: meister's record envelopes, for example, carry their own
+`content_label: sfw` stamp as a wire value of meister's lane law, whatever
+the meister-lane-law skill's own metadata says. The two uses share a key
+name by history; they are not the same labelling, and neither is evidence
+for the other.
+
+## 7. Amendments
+
+New values enter this vocabulary only by an Owner ruling recorded against
+this document. A labeller who finds no honest value reports the gap — the
+skill, the field, and why each near value fails — as an amendment
+candidate. Gaps are data for the next ruling, never a licence to force
+a fit.
+
+**First amendment candidate of record (2027-01-01):** `meister-lane-law`
+(meister repo) fits no domain in §2: its subject is a rule set — one named
+server's lane law — not a technique for producing work in any domain
+above. Candidate value: `governance` — a skill whose primary content is
+the standing rules of a named system: who may do what, what may move
+where, what is refused, and how the rules are applied in code and
+records. Inclusion test: is the skill's primary content a rule set for a
+named system, rather than a technique for producing work? (Bloch's fleet
+lane law would be a second member.) The skill carries no sensitivity tag —
+none in §4 applies — and its `domain` stays absent pending this ruling.

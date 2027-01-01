@@ -2,6 +2,10 @@
 
 All notable changes to gunsmith are recorded here.
 
+## 0.17.4 — 2027-01-01
+
+- Skill-labelling vocabulary: `writing` (§2.13) adopted into the vocabulary proper (Owner ruling 2027-01-01 14:52:51 PT) — authorship whose work product is prose meant to be read as the author's own, distinguished from `publishing` (the release of finished work), `research-and-evaluation` (a finding), `business-ops` (a handled task), and `art-and-media` (non-prose media); §7 records the adoption and its path through the labelling pilot's gap class B. Docs only — no code or tool-surface change. Numbering note: this release takes 0.17.4; the pending instructions and slotsync cures renumber on their rebase landings.
+
 ## 0.17.3 — 2027-01-01
 
 - Skill-labelling vocabulary: the product test adopted (Owner ruling 2027-01-01 14:52:06 PT) — §2 now classifies by the deliverable (a verdict on an external fact → `research-and-evaluation`; a change to an artefact or machine state → that artefact's engineering domain; a handled task → `business-ops`), and §2.7 names release verification as research-and-evaluation, drawing the §2.7/§2.6 boundary the labelling pilot's blind re-check exposed; §7 records the ruling. Docs only — no code or tool-surface change. Numbering note: this release takes 0.17.3; the pending instructions and slotsync cures renumber on their rebase landings.

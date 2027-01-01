@@ -174,6 +174,26 @@ over, never to the route taken to reach it.
   `knowledge-meetings-follow-up`, `media-images-search`, and
   `travel-hotels-book`. Adopted by Owner ruling 2027-01-01 (§7).
 
+### 2.13 `writing`
+
+- **Definition:** authorship — drafting and substantially revising
+  prose that will be read as the author's own: letters, manuscripts,
+  reviews, reports, posts, and documentation in the author's name,
+  including voice work that shapes prose against a measured style.
+- **Inclusion test:** is the work product the prose itself — text
+  handed over to be read as the author's own — rather than a finding
+  about a subject, a task handled for a principal, or a change to an
+  artefact or a machine?
+- Distinguished from `publishing` (§2.6), which releases finished
+  work to a venue — writing ends at the finished draft, before any
+  release; from `research-and-evaluation` (§2.7), whose work product
+  is a finding, a measurement, or a verdict; from `business-ops`
+  (§2.12), whose work product is a task handled on a principal's
+  behalf; and from `art-and-media` (§2.5), whose media are image,
+  video, audio, animation, and 3D — not prose.
+- Members of record: `writing-owner-voice-draft`. Adopted by Owner
+  ruling 2027-01-01 (§7).
+
 ## 3. Aspects
 
 An aspect subdivides a domain that has a recognised internal taxonomy.
@@ -349,3 +369,12 @@ to that artefact's engineering domain, a handled task to
 `business-ops` (§2.12) — and §2.7 names release verification as its
 own. No new value enters; the boundary between two standing values
 is drawn.
+
+A fourth adoption followed the same day: `writing` (§2.13), by
+Owner ruling 2027-01-01 14:52:51 PT ("Add a writing domain — the
+product is prose"). The candidate was the labelling pilot's gap
+class B, a single sampled skill: `writing-owner-voice-draft`, which
+drafts prose to be read as the Owner's. Publishing (§2.6) releases
+finished work to a venue, and art-and-media (§2.5) names no prose
+medium, so the vocabulary had no writing home; the domain is
+defined by the product test — the deliverable is the prose itself.

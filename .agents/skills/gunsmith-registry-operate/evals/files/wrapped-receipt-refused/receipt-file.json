@@ -1,0 +1,10 @@
+{
+  "submit": {
+    "gate": "lane-close-check",
+    "gate_revision": "3",
+    "result": "pass",
+    "manifest_digest": "sha256:2222",
+    "toolchain_digest": "sha256:3333",
+    "record_path": "RECORD.md"
+  }
+}

@@ -40,6 +40,7 @@ pub mod skills;
 pub mod skillscan;
 pub mod skillserve;
 pub mod skillstore;
+pub mod slotsync;
 pub mod snapshot;
 pub mod taskexport;
 pub mod taskgate;

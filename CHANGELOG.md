@@ -2,6 +2,10 @@
 
 All notable changes to gunsmith are recorded here.
 
+## 0.17.2 — 2027-01-01
+
+- Skill-labelling vocabulary: `business-ops` (§2.12) adopted into the vocabulary proper (Owner ruling 2027-01-01 14:09:54 PT) — operations-on-behalf work, whose work product is the handled task itself, distinguished from `research-and-evaluation` (a finding) and `infrastructure` (machine and fleet state); §7 records the adoption and its path through the labelling pilot and the 14:02:37 PT expansion ruling. Docs only — no code or tool-surface change. Numbering note: this release takes 0.17.2; the pending instructions and slotsync cures renumber on rebase.
+
 ## 0.17.1 — 2027-01-01
 
 - Skill-labelling vocabulary amendments adopted (Owner ruling 2027-01-01 12:26:24 PT): `governance` (§2.10) and `teaching-and-learning` (§2.11) move from §7 amendment candidates into the vocabulary proper in `docs/skill-labelling-vocabulary.md`; §7 records the adoptions. Docs only — no code or tool-surface change. Step 0 of the registry labelling pass.

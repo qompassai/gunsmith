@@ -200,7 +200,8 @@ fn card_verify_output_schema() -> serde_json::Map<String, Value> {
     map
 }
 
-/// `skill_verify` returns one fixed shape (see `skills::verify`).
+/// `skill_verify` returns one fixed shape: the `skills::verify` core plus the
+/// `evals`, `card`, and `card_files_truncated` enrichments `ops::skill_verify` adds.
 fn skill_verify_output_schema() -> serde_json::Map<String, Value> {
     let mut map = serde_json::Map::new();
     map.insert("type".to_string(), json!("object"));
@@ -225,7 +226,10 @@ fn skill_verify_output_schema() -> serde_json::Map<String, Value> {
                 }
             },
             "unresolved_candidates": {"type": "array", "items": {"type": "string"}},
-            "verdict": {"type": "string", "enum": ["malformed", "well-formed"]}
+            "verdict": {"type": "string", "enum": ["malformed", "well-formed"]},
+            "evals": {"type": ["object", "null"]},
+            "card": {"type": "object"},
+            "card_files_truncated": {"type": "boolean"}
         }),
     );
     map.insert(
@@ -238,7 +242,10 @@ fn skill_verify_output_schema() -> serde_json::Map<String, Value> {
             "issues",
             "referenced_tools",
             "unresolved_candidates",
-            "verdict"
+            "verdict",
+            "evals",
+            "card",
+            "card_files_truncated"
         ]),
     );
     map.insert("additionalProperties".to_string(), json!(false));
